@@ -93,16 +93,23 @@ test('wordPool keeps only the level, in id order, when no topics are chosen', ()
   assert.deepEqual(pool.map((w) => w.id), pool.map((w) => w.id).slice().sort());
 });
 
-test('wordPool ignores topics when the filtered pool would be under 60 words', () => {
-  const pool = wordPool(small, 1, ['mind']);
-  assert.equal(pool.length, 100);
+test('wordPool uses only chosen-topic words when there are at least 60', () => {
+  const pool = wordPool(big, 1, ['mind', 'talk']);
+  const onTopic = big.filter((w) => w.level === 1 && ['mind', 'talk'].includes(w.topics[0]));
+  assert.ok(onTopic.length >= 60);
+  assert.deepEqual(pool.map((w) => w.id), onTopic.map((w) => w.id));
 });
 
-test('wordPool keeps chosen-topic and untagged words when the pool is big enough', () => {
-  const pool = wordPool(big, 1, ['mind', 'talk']);
-  assert.ok(pool.length >= 60);
-  assert.ok(pool.every((w) => w.level === 1 && (w.topics.length === 0 || ['mind', 'talk'].includes(w.topics[0]))));
-  assert.ok(pool.some((w) => w.topics.length === 0));
+test('wordPool tops a small topic up to 60 words, the same ones every time', () => {
+  const pool = wordPool(small, 1, ['mind']);
+  const onTopic = small.filter((w) => w.level === 1 && w.topics[0] === 'mind');
+  assert.ok(onTopic.length > 0 && onTopic.length < 60);
+  assert.equal(pool.length, 60);
+  assert.ok(pool.every((w) => w.level === 1));
+  assert.deepEqual(pool.slice(0, onTopic.length).map((w) => w.id), onTopic.map((w) => w.id));
+  assert.equal(new Set(pool.map((w) => w.id)).size, 60);
+  assert.deepEqual(wordPool(small, 1, ['mind']).map((w) => w.id), pool.map((w) => w.id));
+  assert.deepEqual(wordPool(small, 1, ['talk', 'mind']).map((w) => w.id), wordPool(small, 1, ['mind', 'talk']).map((w) => w.id));
 });
 
 test('wordPool treats all seven topics like no filter', () => {

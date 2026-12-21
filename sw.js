@@ -84,3 +84,6 @@ self.addEventListener('fetch', (event) => {
   if (new URL(request.url).origin !== self.location.origin) return;
   event.respondWith(respond(request));
 });
+
+// Released versions and a hash of their files (checked by tests/sw-assets.test.js):
+// lexi-1 025d68e09990

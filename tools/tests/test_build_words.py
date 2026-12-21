@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
 from build_words import (  # noqa: E402
     level_for_zipf, topic_for_lexfile, is_excluded, clean_example,
-    format_origin, pick_sense, word_pattern,
+    format_origin, pick_sense, word_pattern, rude_words, is_rude_text, scrub, _topic,
 )
 
 ETYM = {
@@ -148,3 +148,77 @@ class PickSenseTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+BLOCK = {'shit', 'bitch', 'penis', 'sexual', 'intercourse', 'butt', 'anal', 'cock', 'pussy', 'two words'}
+
+
+class RudeTextTests(unittest.TestCase):
+    def setUp(self):
+        self.rude = rude_words(BLOCK)
+
+    def test_rude_words_and_their_forms(self):
+        for text in ['shitty', 'bitchy', 'a bitch', 'spastic', 'a flaccid penis', 'From pussy + foot.']:
+            self.assertTrue(is_rude_text(text, self.rude), text)
+
+    def test_ordinary_words_that_contain_rude_ones(self):
+        for text in ['butter', 'buttery', 'analysis', 'analogous', 'cocktail', 'peacock', 'cocky',
+                     'abstaining from sexual intercourse', 'butt against', 'scathing']:
+            self.assertFalse(is_rude_text(text, self.rude), text)
+
+
+class ScrubTests(unittest.TestCase):
+    def setUp(self):
+        self.rude = rude_words(BLOCK)
+
+    def word(self, **kw):
+        w = {'id': 'lousy', 'w': 'lousy', 'senses': [{'def': 'very bad', 'ex': ['a lousy day']}],
+             'syn': ['bad', 'shitty', 'rotten'], 'origin': 'From louse + -y.'}
+        w.update(kw)
+        return w
+
+    def test_drops_rude_synonyms(self):
+        self.assertEqual(scrub(self.word(), self.rude)['syn'], ['bad', 'rotten'])
+
+    def test_drops_rude_examples_and_other_senses(self):
+        w = self.word(senses=[{'def': 'very bad', 'ex': ['a lousy penis joke', 'a lousy day']},
+                              {'def': 'relating to the penis', 'ex': []},
+                              {'def': 'infested with lice', 'ex': ['a lousy coat']}])
+        self.assertEqual(scrub(w, self.rude)['senses'], [
+            {'def': 'very bad', 'ex': ['a lousy day']},
+            {'def': 'infested with lice', 'ex': ['a lousy coat']},
+        ])
+
+    def test_drops_a_rude_origin(self):
+        self.assertIsNone(scrub(self.word(origin='From pussy + foot.'), self.rude)['origin'])
+
+    def test_rejects_a_word_whose_meaning_is_rude(self):
+        self.assertIsNone(scrub(self.word(w='penile', id='penile', senses=[{'def': 'of the penis', 'ex': []}]), self.rude))
+
+    def test_clean_word_unchanged(self):
+        w = self.word(syn=['bad', 'rotten'])
+        self.assertEqual(scrub(w, self.rude), w)
+
+
+class TopicTests(unittest.TestCase):
+    SYNSETS = {
+        'adj1': {'lexfile': 'adj.pert', 'similar': []},
+        'sat1': {'lexfile': 'adj.all', 'similar': ['head1']},
+        'head1': {'lexfile': 'adj.all', 'similar': [], 'sense_rels': [('derivation', 'joy-n')]},
+        'plant': {'lexfile': 'noun.plant', 'similar': []},
+        'feel': {'lexfile': 'noun.feeling', 'similar': []},
+        'bare': {'lexfile': 'adj.all', 'similar': []},
+    }
+    SENSES = {'tree-n': 'plant', 'joy-n': 'feel'}
+
+    def test_adjective_from_a_plant_word_is_nature(self):
+        entry = {'pos': 'a', 'senses': [{'synset': 'adj1', 'rels': [('pertainym', 'tree-n')]}]}
+        self.assertEqual(_topic(entry, 'adj1', self.SYNSETS, self.SENSES), ['nature'])
+
+    def test_satellite_adjective_uses_its_head_adjective(self):
+        entry = {'pos': 's', 'senses': [{'synset': 'sat1', 'rels': []}]}
+        self.assertEqual(_topic(entry, 'sat1', self.SYNSETS, self.SENSES), ['feelings'])
+
+    def test_unlinked_adjective_has_no_topic(self):
+        entry = {'pos': 'a', 'senses': [{'synset': 'bare', 'rels': []}]}
+        self.assertEqual(_topic(entry, 'bare', self.SYNSETS, self.SENSES), [])

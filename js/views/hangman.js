@@ -1,8 +1,7 @@
 // Hangman: guess the word from its meaning.
 import { h, viewHeader } from '../ui.js';
-import { newHangman, guessLetter, hangmanStatus, maskedWord } from '../games.js';
+import { newHangman, guessLetter, hangmanStatus, maskedWord, pickHangmanWord } from '../games.js';
 import { wordPool } from '../daily.js';
-import { shuffleWith } from '../quiz.js';
 import { recordGame } from '../store.js';
 
 const PARTS = [
@@ -20,11 +19,9 @@ function figure(lives) {
     <path d="M20 140h70M40 140V14h64v18"/>${shown}</svg>`;
 }
 
-function pickWord(app) {
-  const fits = (w) => w && /^[a-z]{4,12}$/.test(w.w);
-  const fromHistory = shuffleWith(app.state.history.map((x) => app.byId.get(x.id)).filter(fits), Math.random);
-  if (fromHistory.length) return fromHistory[0];
-  return shuffleWith(wordPool(app.words, app.state.level, app.state.topics).filter(fits), Math.random)[0];
+function pickWord(app, previous) {
+  const seen = app.state.history.map((x) => app.byId.get(x.id));
+  return pickHangmanWord(seen, wordPool(app.words, app.state.level, app.state.topics), previous && previous.id);
 }
 
 export function render(app) {
@@ -34,7 +31,7 @@ export function render(app) {
   let recorded = false;
 
   function start() {
-    word = pickWord(app);
+    word = pickWord(app, word);
     game = newHangman(word);
     recorded = false;
     paint();

@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { TOPICS } from '../js/constants.js';
+import { wordPool } from '../js/daily.js';
 
 const data = JSON.parse(readFileSync(new URL('../data/words.json', import.meta.url), 'utf8'));
 const words = data.words;
@@ -55,4 +56,21 @@ test('credits name the data sources', () => {
   const text = data.credits.join(' ');
   assert.match(text, /Open English WordNet/);
   assert.match(text, /Etymological Wordnet/);
+});
+
+test('no rude words in synonyms, examples or origins', () => {
+  const rude = /\b(shitty|bitchy|bitch|spastic|penis|vagina|pussy|smut)\b/i;
+  const hits = data.words.filter((w) => rude.test(JSON.stringify([w.syn, w.senses.map((s) => s.ex), w.origin]))).map((w) => w.w);
+  assert.deepEqual(hits, []);
+});
+
+test('each topic on its own gives a pool of at least 60 with a fair share on topic', () => {
+  for (const level of [1, 2, 3]) {
+    for (const { id } of TOPICS) {
+      const pool = wordPool(data.words, level, [id]);
+      const share = pool.filter((w) => w.topics.includes(id)).length / pool.length;
+      assert.ok(pool.length >= 60, `${id} L${level}: ${pool.length}`);
+      assert.ok(share >= 0.2, `${id} L${level}: ${(share * 100).toFixed(0)}% on topic`);
+    }
+  }
 });

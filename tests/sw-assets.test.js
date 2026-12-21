@@ -48,3 +48,26 @@ test('every precached path exists and none repeat', () => {
   assert.equal(new Set(ASSETS).size, ASSETS.length);
   assert.ok(ASSETS.every((f) => !f.startsWith('/') && !/^https?:/.test(f)), 'paths are relative');
 });
+
+// sw.js ends with lines like "// lexi-3 1a2b3c4d5e6f": one per released version,
+// with a hash of every precached file. Changing any file changes the hash, so
+// this test fails until a new line and a matching VERSION are added.
+import { createHash } from 'node:crypto';
+
+function assetsHash(assets) {
+  const h = createHash('sha256');
+  for (const f of assets.filter((a) => a !== './').sort()) h.update(f).update('\0').update(readFileSync(join(ROOT, f))).update('\0');
+  return h.digest('hex').slice(0, 12);
+}
+
+test('VERSION was bumped for the current files', () => {
+  const { VERSION, ASSETS } = loadSw();
+  const lines = [...readFileSync(join(ROOT, 'sw.js'), 'utf8').matchAll(/^\/\/ (lexi-\d+) ([0-9a-f]{12})$/gm)];
+  const hash = assetsHash(ASSETS);
+  const next = `lexi-${Number(VERSION.split('-')[1]) + 1}`;
+  assert.ok(lines.length > 0, `add this line at the end of sw.js: // ${VERSION} ${hash}`);
+  const [, lastVersion, lastHash] = lines[lines.length - 1];
+  assert.equal(new Set(lines.map((m) => m[1])).size, lines.length, 'each version appears once');
+  assert.equal(lastVersion, VERSION, `the last version line must match VERSION (${VERSION})`);
+  assert.equal(lastHash, hash, `files changed: set VERSION to '${next}' and add the line: // ${next} ${hash}`);
+});

@@ -53,11 +53,19 @@ export function shuffled(items, seed) {
   return out;
 }
 
+// Words for a level and topics. With topics chosen, only words on those
+// topics are used; a small topic is topped up to 60 words with a fixed set
+// of other words, so the daily word doesn't repeat too soon.
 export function wordPool(words, level, topics) {
+  const MIN = 60;
   const atLevel = words.filter((w) => w.level === level);
   if (!topics || topics.length === 0 || topics.length >= 7) return atLevel;
-  const filtered = atLevel.filter((w) => w.topics.length === 0 || w.topics.some((t) => topics.includes(t)));
-  return filtered.length >= 60 ? filtered : atLevel;
+  const onTopic = atLevel.filter((w) => w.topics.some((t) => topics.includes(t)));
+  if (onTopic.length >= MIN) return onTopic;
+  const chosen = new Set(onTopic);
+  const seed = fnv1a('lexi-fill|' + level + '|' + topics.slice().sort().join(','));
+  const others = shuffled(atLevel.filter((w) => !chosen.has(w)), seed);
+  return onTopic.concat(others.slice(0, MIN - onTopic.length));
 }
 
 export function dailyWord(words, level, topics, date) {

@@ -1,5 +1,6 @@
 // App state: shape, persistence, and pure actions that return a new state.
 import { enroll, review } from './srs.js';
+import { LEVELS, TOPICS, ACCENTS } from './constants.js';
 
 export const STORAGE_KEY = 'lexi:v1';
 
@@ -45,8 +46,38 @@ function mergeTyped(base, src) {
   return out;
 }
 
+const isIso = (x) => typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x);
+const count = (x) => (Number.isFinite(x) && x >= 0 ? x : 0);
+const oneOf = (val, allowed, fallback) => (allowed.includes(val) ? val : fallback);
+const keepEntries = (obj, keep) => Object.fromEntries(Object.entries(obj).filter(([k, v]) => keep(k, v)));
+
+// Repair values inside the typed shape, so one bad entry can't break a screen.
+function repair(s) {
+  const d = defaultState();
+  const topicIds = TOPICS.map((t) => t.id);
+  return {
+    ...s,
+    level: oneOf(s.level, LEVELS.map((l) => l.id), d.level),
+    topics: [...new Set(s.topics.filter((t) => topicIds.includes(t)))],
+    theme: oneOf(s.theme, ['auto', 'light', 'dark'], d.theme),
+    accent: oneOf(s.accent, ACCENTS.map((a) => a.id), d.accent),
+    voice: oneOf(s.voice, ['us', 'gb'], d.voice),
+    reminder: {
+      on: s.reminder.on,
+      time: /^([01]\d|2[0-3]):[0-5]\d$/.test(s.reminder.time) ? s.reminder.time : d.reminder.time,
+    },
+    saved: keepEntries(s.saved, (_, date) => isIso(date)),
+    history: s.history.filter((h) => isObject(h) && typeof h.id === 'string' && isIso(h.date) && typeof h.kind === 'string'),
+    srs: Object.fromEntries(Object.entries(s.srs)
+      .filter(([, e]) => isObject(e) && Number.isInteger(e.box) && e.box >= 1 && e.box <= 6 && isIso(e.due))
+      .map(([id, e]) => [id, { box: e.box, due: e.due, right: count(e.right), wrong: count(e.wrong) }])),
+    activity: keepEntries(s.activity, (day, flags) => isIso(day) && isObject(flags)),
+    quiz: { answered: count(s.quiz.answered), correct: count(s.quiz.correct) },
+  };
+}
+
 export function normalizeState(raw) {
-  return mergeTyped(defaultState(), raw);
+  return repair(mergeTyped(defaultState(), raw));
 }
 
 export function loadState(storage) {

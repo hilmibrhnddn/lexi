@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  STORAGE_KEY, defaultState, loadState, saveState, recordView, toggleSaved,
+  STORAGE_KEY, defaultState, normalizeState, loadState, saveState, recordView, toggleSaved,
   recordQuizAnswer, markQuizDone, recordGame, updateSettings, exportBackup, importBackup,
 } from '../js/store.js';
 
@@ -85,10 +85,10 @@ test('toggleSaved adds then removes', () => {
 
 test('recordQuizAnswer reviews the word and counts answers', () => {
   let s = recordView(defaultState(), 'tacit', today, 'daily');
-  s = recordQuizAnswer(s, 'tacit', true, today);
+  s = recordQuizAnswer(s, 'tacit', true, '2026-12-22');
   assert.equal(s.srs.tacit.box, 2);
   assert.deepEqual(s.quiz, { answered: 1, correct: 1 });
-  s = recordQuizAnswer(s, 'tacit', false, today);
+  s = recordQuizAnswer(s, 'tacit', false, '2026-12-22');
   assert.deepEqual(s.quiz, { answered: 2, correct: 1 });
 });
 
@@ -126,4 +126,34 @@ test('backup export and import round-trip', () => {
 test('importing something else throws', () => {
   assert.throws(() => importBackup('{"foo":1}'), { message: 'Not a Lexi backup' });
   assert.throws(() => importBackup('not json'), { message: 'Not a Lexi backup' });
+});
+
+test('normalizeState repairs bad values inside saved data', () => {
+  const s = normalizeState({
+    level: 4, topics: ['bogus', 'mind', 'mind', 3], theme: 'neon', accent: 'gold', voice: 'fr',
+    reminder: { on: true, time: '25:99' },
+    saved: { tacit: true, candid: '2026-12-20', x: null },
+    history: [null, 'w', { id: 'tacit' }, { id: 'candid', date: '2026-12-20', kind: 'daily' }],
+    srs: { abc: null, bad: { box: 9, due: 'soon' }, ok: { box: 2, due: '2026-12-22', right: 1, wrong: 0 }, partial: { box: 3, due: '2026-12-23' } },
+    activity: { '2026-12-20': { viewed: true }, junk: { viewed: true }, '2026-12-19': 5 },
+  });
+  assert.equal(s.level, 1);
+  assert.deepEqual(s.topics, ['mind']);
+  assert.equal(s.theme, 'auto');
+  assert.equal(s.accent, 'indigo');
+  assert.equal(s.voice, 'us');
+  assert.deepEqual(s.reminder, { on: true, time: '08:30' });
+  assert.deepEqual(s.saved, { candid: '2026-12-20' });
+  assert.deepEqual(s.history, [{ id: 'candid', date: '2026-12-20', kind: 'daily' }]);
+  assert.deepEqual(s.srs, {
+    ok: { box: 2, due: '2026-12-22', right: 1, wrong: 0 },
+    partial: { box: 3, due: '2026-12-23', right: 0, wrong: 0 },
+  });
+  assert.deepEqual(s.activity, { '2026-12-20': { viewed: true } });
+});
+
+test('normalizeState keeps good settings as they are', () => {
+  const good = { level: 3, topics: ['nature', 'talk'], theme: 'dark', accent: 'teal', voice: 'gb', reminder: { on: false, time: '21:05' } };
+  const s = normalizeState(good);
+  for (const [k, v] of Object.entries(good)) assert.deepEqual(s[k], v, k);
 });

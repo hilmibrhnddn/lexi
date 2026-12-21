@@ -21,18 +21,37 @@ test('enrolling twice keeps the first entry', () => {
   assert.deepEqual(twice.a, once.a);
 });
 
-test('five correct reviews climb from box 1 to box 6', () => {
+test('correct answers on each due date climb from box 1 to box 6', () => {
   let srs = enroll({}, 'a', today);
-  for (let i = 0; i < 5; i++) srs = review(srs, 'a', true, today);
+  const days = [];
+  for (let i = 0; i < 5; i++) {
+    const day = srs.a.due;
+    days.push(day);
+    srs = review(srs, 'a', true, day);
+  }
+  assert.deepEqual(days, ['2026-12-22', '2026-12-24', '2026-12-28', '2027-01-05', '2027-01-21']);
   assert.equal(srs.a.box, 6);
   assert.equal(srs.a.right, 5);
-  assert.equal(srs.a.due, '2027-01-22');
+  assert.equal(srs.a.due, '2027-02-22');
 });
 
-test('a correct answer from box 1 schedules two days out', () => {
-  const srs = review(enroll({}, 'a', today), 'a', true, today);
+test('a correct answer when due moves box 1 to box 2, due two days later', () => {
+  const srs = review(enroll({}, 'a', today), 'a', true, '2026-12-22');
   assert.equal(srs.a.box, 2);
-  assert.equal(srs.a.due, '2026-12-23');
+  assert.equal(srs.a.due, '2026-12-24');
+});
+
+test('a correct answer before the word is due keeps its box and due date', () => {
+  const start = { a: { box: 3, due: '2026-12-25', right: 2, wrong: 0 } };
+  const srs = review(start, 'a', true, today);
+  assert.deepEqual(srs.a, { box: 3, due: '2026-12-25', right: 3, wrong: 0 });
+});
+
+test('quizzing a word over and over on day one does not mark it learned', () => {
+  let srs = enroll({}, 'a', today);
+  for (let i = 0; i < 6; i++) srs = review(srs, 'a', true, today);
+  assert.equal(srs.a.box, 1);
+  assert.equal(isLearned(srs.a), false);
 });
 
 test('a wrong answer resets to box 1 due tomorrow', () => {
@@ -44,7 +63,7 @@ test('a wrong answer resets to box 1 due tomorrow', () => {
 
 test('reviewing an unknown word enrolls it first', () => {
   const srs = review({}, 'new', true, today);
-  assert.equal(srs.new.box, 2);
+  assert.deepEqual(srs.new, { box: 1, due: '2026-12-22', right: 1, wrong: 0 });
 });
 
 test('dueIds lists due words oldest first, ties by id', () => {

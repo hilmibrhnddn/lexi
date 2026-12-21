@@ -25,7 +25,10 @@ createApp({
   root.textContent = '';
   const p = document.createElement('p');
   p.className = 'loading';
-  p.textContent = `Lexi couldn't start (${err.message}). Check your connection and reopen the app.`;
+  const offline = err instanceof TypeError || /HTTP/.test(err.message);
+  p.textContent = offline
+    ? `Lexi couldn't load its word list (${err.message}). Check your connection and reopen the app.`
+    : `Lexi couldn't start (${err.message}). Close and reopen the app.`;
   root.append(p);
 });
 

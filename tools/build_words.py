@@ -20,7 +20,7 @@ import os
 import re
 import xml.etree.ElementTree as ET
 
-VERSION = '2026-12-21'
+VERSION = '2026-12-21.2'
 PER_LEVEL = 700
 
 TOPIC_IDS = ['feelings', 'mind', 'talk', 'society', 'nature', 'action', 'everyday']
@@ -37,6 +37,11 @@ LEXFILE_TOPICS = {
     'everyday': ['noun.artifact', 'noun.food', 'noun.time', 'noun.quantity', 'verb.consumption'],
 }
 _LEXFILE_TO_TOPIC = {lf: topic for topic, lfs in LEXFILE_TOPICS.items() for lf in lfs}
+# Topics for adjectives and adverbs made from nouns whose own lexfile is left
+# out of the list (e.g. "arboreal" from "tree", "briny" from "brine").
+_DERIVED_TOPIC = {**_LEXFILE_TO_TOPIC, 'noun.plant': 'nature', 'noun.animal': 'nature',
+                  'noun.substance': 'nature', 'noun.object': 'nature', 'noun.shape': 'nature',
+                  'noun.body': 'everyday', 'noun.location': 'society'}
 
 EXCLUDED_LEXFILES = {'noun.plant', 'noun.animal', 'noun.body', 'noun.substance', 'noun.Tops',
                      'noun.location', 'noun.object', 'noun.shape'}
@@ -45,6 +50,49 @@ TECHNICAL = re.compile(
     r'slur|offensive|vulgar|obscene|derogatory|disparaging)\b', re.I)
 DOMAIN_LABEL = re.compile(
     r'^\((medicine|chemistry|physics|anatomy|biology|botany|zoology|pathology|biochemistry|slang)\)', re.I)
+
+# Rude words for scrubbing synonyms, examples and origins: the blocklist's
+# single words, plus a few slurs it misses, minus ordinary words that only
+# look rude out of context (kept so words like "chaste" keep their meaning).
+EXTRA_RUDE = {'shitty', 'bitchy', 'spastic', 'retard', 'retarded', 'boob'}
+NOT_RUDE = {'sex', 'sexual', 'sexually', 'sexuality', 'intercourse', 'nude', 'nudity', 'hardcore', 'sexy',
+            'suck', 'grope', 'bondage', 'butt', 'cocky'}
+_RUDE_SUFFIXES = ('iest', 'ier', 'ies', 'ty', 'y', 'es', 's', 'ed', 'ing')
+
+
+def rude_words(blocklist):
+    single = {b for b in blocklist if re.fullmatch(r'[a-z]+', b)}
+    return (single | EXTRA_RUDE) - NOT_RUDE
+
+
+def is_rude_text(text, rude):
+    for tok in re.findall(r'[a-z]+', text.lower()):
+        if tok in NOT_RUDE:
+            continue
+        if tok in rude:
+            return True
+        for suf in _RUDE_SUFFIXES:
+            stem = tok[:-len(suf)]
+            if tok.endswith(suf) and len(stem) >= 3 and stem in rude:
+                return True
+    return False
+
+
+def scrub(word, rude):
+    """Removes rude synonyms, examples, senses and origins; None if the word itself is rude."""
+    first = word['senses'][0]
+    if is_rude_text(word['w'], rude) or is_rude_text(first['def'], rude):
+        return None
+    senses = [first] + [s for s in word['senses'][1:] if not is_rude_text(s['def'], rude)]
+    senses = [{**s, 'ex': [e for e in s['ex'] if not is_rude_text(e, rude)]} for s in senses]
+    origin = word['origin']
+    return {
+        **word,
+        'senses': senses,
+        'syn': [y for y in word['syn'] if not is_rude_text(y, rude)],
+        'origin': None if origin and is_rude_text(origin, rude) else origin,
+    }
+
 
 POS_NAMES = {'a': 'adjective', 's': 'adjective', 'v': 'verb', 'n': 'noun', 'r': 'adverb'}
 POS_ORDER = ['a', 's', 'v', 'n', 'r']
@@ -197,6 +245,11 @@ def parse_oewn(path):
                 'similar': [r.get('target') for r in el.findall('SynsetRelation')
                             if r.get('relType') == 'similar'],
             }
+    for es in entries_by_word.values():
+        for e in es:
+            for sense in e['senses']:
+                if sense['synset'] in synsets:
+                    synsets[sense['synset']].setdefault('sense_rels', []).extend(sense['rels'])
     return entries_by_word, entry_forms, sense_synset, synsets
 
 
@@ -218,9 +271,12 @@ def _topic(entry, sid, synsets, sense_synset):
         return [topic]
     if entry['pos'] in ('a', 's', 'r'):
         first = next(s for s in entry['senses'] if s['synset'] == sid)
-        for rel, target in first['rels']:
+        rels = list(first['rels'])
+        for head in synsets[sid].get('similar', []):  # a satellite borrows its head adjective's links
+            rels += synsets.get(head, {}).get('sense_rels', [])
+        for rel, target in rels:
             if rel in ('derivation', 'pertainym') and target in sense_synset:
-                t = topic_for_lexfile(synsets[sense_synset[target]]['lexfile'])
+                t = _DERIVED_TOPIC.get(synsets[sense_synset[target]]['lexfile'])
                 if t:
                     return [t]
     return []
@@ -246,7 +302,7 @@ def _is_british_variant(entry, sid):
     return any(rel == 'exemplifies' and 'british_spelling' in target for rel, target in first['rels'])
 
 
-def build_word(word, entries, synsets, entry_forms, sense_synset, etym, langs, blocklist, freq):
+def build_word(word, entries, synsets, entry_forms, sense_synset, etym, langs, blocklist, freq, rude=None):
     if not re.fullmatch(r'[a-z]{4,15}', word):
         return None
     level = level_for_zipf(freq(word))
@@ -273,7 +329,7 @@ def build_word(word, entries, synsets, entry_forms, sense_synset, etym, langs, b
         if s['synset'] == sid or not other['def'] or is_excluded(word, other['def'], other['lexfile'], blocklist):
             continue
         senses.append({'def': other['def'], 'ex': _examples(word, other, 1)})
-    return {
+    return scrub({
         'id': word,
         'w': word,
         'pos': POS_NAMES[entry['pos']],
@@ -283,7 +339,7 @@ def build_word(word, entries, synsets, entry_forms, sense_synset, etym, langs, b
         'origin': format_origin(word, etym, langs),
         'level': level,
         'topics': _topic(entry, sid, synsets, sense_synset),
-    }
+    }, rude if rude is not None else rude_words(blocklist))
 
 
 def score(w):
@@ -328,6 +384,7 @@ def main():
     with open(os.path.join(args.ety_dir, 'etymologies.json'), encoding='utf-8') as f:
         etym = json.load(f)
     langs = load_langs(args.ety_dir)
+    rude = rude_words(blocklist)
     entries_by_word, entry_forms, sense_synset, synsets = parse_oewn(args.oewn)
 
     built = []
@@ -335,7 +392,7 @@ def main():
         if not re.fullmatch(r'[a-z]{4,15}', word):
             continue
         w = build_word(word, entries, synsets, entry_forms, sense_synset, etym, langs, blocklist,
-                       lambda x: zipf_frequency(x, 'en'))
+                       lambda x: zipf_frequency(x, 'en'), rude)
         if w:
             built.append(w)
     words = select(built)

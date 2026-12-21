@@ -31,7 +31,7 @@ export function render(app) {
     body.replaceChildren(h('div', { class: 'card stack quiz-result' },
       h('p', { class: 'eyebrow' }, 'Quiz complete'),
       h('p', { class: 'big-number' }, `${score}/${n}`),
-      h('p', {}, score === n ? 'Perfect! Those words will wait longer before coming back.'
+      h('p', {}, score === n ? 'Perfect! Words that were due for review will now wait longer.'
         : 'Missed words come back tomorrow so they stick.'),
       missed.length ? h('div', {},
         h('p', { class: 'block-title' }, 'Words to review'),

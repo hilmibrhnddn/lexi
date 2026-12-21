@@ -18,6 +18,10 @@ is tracked.
 Lexi now opens from your Home Screen like any other app, and it works offline
 after the first time you open it.
 
+Add Lexi to your Home Screen before you set it up. The Home Screen app keeps
+its own data, separate from Safari, so anything you do in Safari first won't
+carry over.
+
 ## Widget and reminders
 
 iPhone doesn't let web apps add widgets, so Lexi uses the free
@@ -54,8 +58,9 @@ npm run serve       # serve the site at http://127.0.0.1:8080/
 ```
 
 **Bump `VERSION` in `sw.js` whenever any file changes.** Phones only download
-new files when the version changes. When you add a file, add it to `ASSETS` in
-`sw.js` too; `tests/sw-assets.test.js` fails if one is missing.
+new files when the version changes. `npm test` fails until you do, and its
+message gives the new `VERSION` and the line to add at the end of `sw.js`. When
+you add a file, add it to `ASSETS` in `sw.js` too; the same test checks that.
 
 ### Rebuilding the word list
 

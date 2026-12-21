@@ -4,6 +4,7 @@ import { loadState, saveState } from './store.js';
 import { currentStreak } from './stats.js';
 import { ACCENTS } from './constants.js';
 import { ICONS } from './icons.js';
+import { h, viewHeader } from './ui.js';
 import * as onboarding from './views/onboarding.js';
 import * as today from './views/today.js';
 import * as word from './views/word.js';
@@ -47,6 +48,14 @@ function match(path) {
     }
   }
   return null;
+}
+
+// Shown when a screen throws: keeps the tab bar and offers a way out.
+function failedView(err) {
+  return h('section', { class: 'view' },
+    viewHeader('Something went wrong on this screen'),
+    h('p', { class: 'muted' }, `${err && err.message ? err.message : err}. Try another tab. If this keeps happening, Settings can restore a backup or reset Lexi.`),
+    h('a', { class: 'btn btn-soft btn-block', href: '#/settings' }, 'Open Settings'));
 }
 
 export async function createApp({ root, storage, fetchWords, now = () => new Date() }) {
@@ -123,7 +132,13 @@ export async function createApp({ root, storage, fetchWords, now = () => new Dat
     if (cleanup) { const fn = cleanup; cleanup = null; fn(); }
     const { route, params } = found;
     document.body.classList.toggle('no-chrome', route.chrome === false);
-    const node = route.view.render(app, { ...params, query });
+    let node;
+    try {
+      node = route.view.render(app, { ...params, query });
+    } catch (err) {
+      console.warn('Lexi view failed', err);
+      node = failedView(err);
+    }
     root.replaceChildren(node);
     root.dataset.route = path;
     if (path !== currentPath) window.scrollTo(0, 0);

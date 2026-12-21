@@ -8,14 +8,15 @@ export function enroll(srs, id, today) {
   return { ...srs, [id]: { box: 1, due: addDays(today, 1), right: 0, wrong: 0 } };
 }
 
+// A correct answer moves a word up a box only once it is due; answering it
+// early keeps its place, so a word can't be "learned" in one day.
 export function review(srs, id, correct, today) {
   const base = enroll(srs, id, today);
   const entry = base[id];
-  const next = correct
-    ? { ...entry, box: Math.min(entry.box + 1, 6), right: entry.right + 1 }
-    : { ...entry, box: 1, wrong: entry.wrong + 1 };
-  next.due = addDays(today, correct ? INTERVALS[next.box] : 1);
-  return { ...base, [id]: next };
+  if (!correct) return { ...base, [id]: { ...entry, box: 1, due: addDays(today, 1), wrong: entry.wrong + 1 } };
+  if (entry.due > today) return { ...base, [id]: { ...entry, right: entry.right + 1 } };
+  const box = Math.min(entry.box + 1, 6);
+  return { ...base, [id]: { ...entry, box, due: addDays(today, INTERVALS[box]), right: entry.right + 1 } };
 }
 
 export function dueIds(srs, today) {

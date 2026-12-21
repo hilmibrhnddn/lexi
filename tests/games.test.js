@@ -1,8 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  newHangman, guessLetter, hangmanStatus, maskedWord, RELAY, newRelay, relayAnswer, relayOver,
+  newHangman, guessLetter, hangmanStatus, maskedWord, RELAY, newRelay, relayAnswer, relayOver, pickHangmanWord,
 } from '../js/games.js';
+import { mulberry32 } from '../js/daily.js';
 
 const apple = { id: 'apple', w: 'apple' };
 
@@ -55,4 +56,29 @@ test('relay timing', () => {
   assert.deepEqual(r, { timeLeft: 0, score: 1 });
   assert.equal(relayOver(r), true);
   assert.equal(relayOver({ timeLeft: 1, score: 0 }), false);
+});
+
+test('pickHangmanWord mixes seen and new words and never repeats the last answer', () => {
+  const mk = (w) => ({ id: w, w });
+  const seen = [mk('tacit')];
+  const pool = ['candid', 'serene', 'brisk', 'vivid', 'ample', 'x', 'two words'].map(mk);
+  const rand = mulberry32(7);
+  let last = null;
+  const picked = new Set();
+  for (let i = 0; i < 60; i++) {
+    const w = pickHangmanWord(seen, pool, last && last.id, rand);
+    assert.ok(w, 'a word is picked');
+    assert.notEqual(w.id, last && last.id, 'no repeat of the previous answer');
+    assert.match(w.w, /^[a-z]{4,12}$/);
+    picked.add(w.id);
+    last = w;
+  }
+  assert.ok(picked.has('tacit'), 'seen words still come up');
+  assert.ok(picked.size >= 4, `variety: ${[...picked]}`);
+});
+
+test('pickHangmanWord falls back to the only word there is', () => {
+  const only = [{ id: 'tacit', w: 'tacit' }];
+  assert.equal(pickHangmanWord(only, [], 'tacit', () => 0.3).id, 'tacit');
+  assert.equal(pickHangmanWord([], [], null, () => 0.3), null);
 });

@@ -36,3 +36,15 @@ export function relayAnswer(run, correct) {
 export function relayOver(run) {
   return run.timeLeft <= 0;
 }
+
+// Picks a hangman answer: about half the time a word you've seen, otherwise a
+// new one from your level, and never the answer you just played.
+export function pickHangmanWord(seen, pool, avoidId, rand = Math.random) {
+  const fits = (w) => Boolean(w) && /^[a-z]{4,12}$/.test(w.w);
+  const fresh = (list) => list.filter((w) => fits(w) && w.id !== avoidId);
+  const a = fresh(seen);
+  const b = fresh(pool);
+  const from = a.length && (!b.length || rand() < 0.5) ? a : b;
+  if (from.length) return from[Math.floor(rand() * from.length)];
+  return [...seen, ...pool].find(fits) || null;
+}
