@@ -1,1 +1,2452 @@
-{}
+{
+  "intimidate": {
+    "use": [
+      "The huge dog behind the gate barked so loudly that it intimidated the mail carrier into leaving the package outside.",
+      "Don't let the long, complicated menu intimidate you; the waiter is happy to explain every dish."
+    ],
+    "checked": false
+  },
+  "intolerable": {
+    "use": [
+      "The noise from the construction site next door became intolerable, so Aisha started working at the library.",
+      "Waiting three hours at the clinic with a crying toddler felt almost intolerable to Jonas."
+    ],
+    "checked": false
+  },
+  "intravenous": {
+    "use": [
+      "Because the patient couldn't swallow, the nurse gave him fluids through an intravenous line in his arm.",
+      "The vet explained that intravenous antibiotics would work faster than the pills we had been giving our cat."
+    ],
+    "checked": false
+  },
+  "intrepid": {
+    "use": [
+      "Even as a child, Mateo was intrepid, climbing the tallest trees and exploring caves on his own.",
+      "Our intrepid guide led us across the swaying rope bridge without once looking down."
+    ],
+    "checked": false
+  },
+  "involuntary": {
+    "use": [
+      "When the doctor tapped just below my knee, my leg gave a small involuntary kick.",
+      "Yawning is largely involuntary, which is why it spreads so easily through a sleepy classroom."
+    ],
+    "checked": false
+  },
+  "inward": {
+    "use": [
+      "Despite her calm smile, Hana felt a rush of inward panic when the teacher called her name.",
+      "He showed no sign of his inward doubts as he signed the lease for the new restaurant."
+    ],
+    "checked": false
+  },
+  "ionic": {
+    "use": [
+      "Table salt is held together by ionic bonds between sodium and chlorine atoms.",
+      "During the experiment, Tomás showed that the bulb lights up only when the water contains dissolved ionic compounds."
+    ],
+    "checked": false
+  },
+  "irate": {
+    "use": [
+      "The customer grew irate when the airline lost his luggage for the second time in a month.",
+      "Dmitri left an irate message on the landlord's voicemail after the heating broke again in January."
+    ],
+    "checked": false
+  },
+  "irreducible": {
+    "use": [
+      "In math class, we learned that the fraction 7/9 is irreducible because 7 and 9 have no common factor except 1.",
+      "Some risk is irreducible: no matter how carefully you drive, an accident can still happen."
+    ],
+    "checked": false
+  },
+  "irrefutable": {
+    "use": [
+      "The security video was irrefutable proof that the neighbor's goat had eaten our flowers.",
+      "Her lab results were so clear that even her most skeptical colleagues found them irrefutable."
+    ],
+    "checked": false
+  },
+  "jaded": {
+    "use": [
+      "After three night shifts in a row, Fatima felt jaded and could barely keep her eyes open.",
+      "The jaded travelers dragged their suitcases into the hotel lobby after a twenty-hour journey."
+    ],
+    "checked": false
+  },
+  "jaundice": {
+    "use": [
+      "One bad experience with a dishonest mechanic can jaundice your opinion of every garage in town.",
+      "The critic admitted that his long feud with the director jaundiced every review he wrote of her films."
+    ],
+    "checked": false
+  },
+  "jest": {
+    "use": [
+      "I said it in jest, but my roommate actually believed I was moving to Antarctica.",
+      "The best man's opening jest about the groom's terrible cooking won over the whole wedding crowd."
+    ],
+    "checked": false
+  },
+  "journalistic": {
+    "use": [
+      "Nadia's journalistic training showed in her careful questions and her habit of checking every fact.",
+      "The editor reminded the interns that publishing rumors breaks basic journalistic standards."
+    ],
+    "checked": false
+  },
+  "jovial": {
+    "use": [
+      "The bus driver was always jovial, greeting every passenger with a joke and a big laugh.",
+      "Music, food, and jovial conversation filled the courtyard during the neighborhood's summer party."
+    ],
+    "checked": false
+  },
+  "joyous": {
+    "use": [
+      "The wedding was a joyous occasion, with dancing that lasted until well past midnight.",
+      "Seeing her brother walk through the airport gate after five years, Leila felt joyous and tearful at once."
+    ],
+    "checked": false
+  },
+  "jugular": {
+    "use": [
+      "The doctor looked closely at the side of the patient's neck to see whether the jugular veins were swollen.",
+      "In anatomy class, students found the jugular notch, the small dip at the base of the neck between the collarbones."
+    ],
+    "checked": false
+  },
+  "juxtaposition": {
+    "use": [
+      "Diners love the restaurant's playful juxtaposition of sweet mango and spicy chili in the same dish.",
+      "In the museum, an ancient vase sits right beside a neon sculpture, and the juxtaposition makes visitors stop and stare."
+    ],
+    "checked": false
+  },
+  "kayak": {
+    "use": [
+      "On our vacation in Alaska, we kayaked among floating chunks of ice near the glacier.",
+      "Kayaking across the calm bay at sunrise is Rosa's favorite way to start a summer Saturday."
+    ],
+    "checked": false
+  },
+  "kilogram": {
+    "use": [
+      "The recipe calls for half a kilogram of flour, so I weighed it carefully on the kitchen scale.",
+      "Airlines often charge extra for every kilogram your suitcase weighs over the limit."
+    ],
+    "checked": false
+  },
+  "kindred": {
+    "use": [
+      "Matteo sees music and cooking as kindred arts, because each one depends on perfect timing.",
+      "Within minutes of meeting, the two bakers discovered kindred tastes: both loved sourdough, dark chocolate, and cardamom."
+    ],
+    "checked": false
+  },
+  "kneel": {
+    "use": [
+      "Haruto had to kneel on the wet grass to tie his little sister's shoelaces.",
+      "The front row of soccer players kneeled for the team photo while the taller players stood behind them."
+    ],
+    "checked": false
+  },
+  "kosher": {
+    "use": [
+      "The caterer prepared a kosher menu for the wedding, keeping meat and dairy dishes completely separate.",
+      "Before buying cheese, Rachel checks the package for a symbol showing that it is kosher."
+    ],
+    "checked": false
+  },
+  "lactic": {
+    "use": [
+      "Yogurt gets its tangy taste from lactic bacteria that slowly turn the milk sour.",
+      "At the tasting, the judge described the fresh goat cheese as bright and lactic, with a hint of lemon."
+    ],
+    "checked": false
+  },
+  "lament": {
+    "use": [
+      "The old folk song is a lament for a fisherman who never came home from the sea.",
+      "Even years later, Grandpa's lament for his old dog, Max, could make the whole family tear up."
+    ],
+    "checked": false
+  },
+  "landlocked": {
+    "use": [
+      "Growing up in landlocked Bolivia, Diego saw the ocean for the first time at age twenty.",
+      "Because the lake is landlocked, the salmon living there never travel to the sea."
+    ],
+    "checked": false
+  },
+  "latent": {
+    "use": [
+      "The virus can stay latent in the body for years before causing any symptoms.",
+      "Climbing the lighthouse stairs brought out a latent fear of heights that Omar never knew he had."
+    ],
+    "checked": false
+  },
+  "laudable": {
+    "use": [
+      "Cleaning up the beach every weekend is laudable, but the town also needs to use fewer plastic bags.",
+      "The teenagers' laudable effort to raise money for the animal shelter earned them a mention in the local paper."
+    ],
+    "checked": false
+  },
+  "laughable": {
+    "use": [
+      "Jin's excuse for missing practice, that his goldfish needed him, was laughable, and the coach just shook his head.",
+      "Critics called the movie's ending laughable, since the hero survives a fall from a plane without a scratch."
+    ],
+    "checked": false
+  },
+  "laureate": {
+    "use": [
+      "As the city's poet laureate, Amara writes a new poem for each year's reopening of the public library.",
+      "The food festival named him its chef laureate, an honor given only to the region's most admired cook."
+    ],
+    "checked": false
+  },
+  "leafy": {
+    "use": [
+      "In spring the old fence disappears behind a leafy wall of climbing vines.",
+      "They bought a house in a quiet, leafy neighborhood where kids still ride their bikes to school."
+    ],
+    "checked": false
+  },
+  "leeward": {
+    "use": [
+      "The sailors anchored in a leeward cove, where the tall cliffs blocked the strong wind.",
+      "Rain falls mostly on the windward slopes, so the leeward valleys of the mountain range stay dry and sunny."
+    ],
+    "checked": false
+  },
+  "legible": {
+    "use": [
+      "The old gravestone was barely legible after two centuries of wind and rain.",
+      "Please print your name in capital letters so that it's legible on the form."
+    ],
+    "checked": false
+  },
+  "lethargic": {
+    "use": [
+      "Our usually playful puppy seemed lethargic all morning, so we took him to the vet.",
+      "A heavy lunch always makes me lethargic during the afternoon meetings."
+    ],
+    "checked": false
+  },
+  "lewd": {
+    "use": [
+      "The comedian's lewd jokes were out of place at a family show, and several parents left with their kids.",
+      "Archaeologists found lewd graffiti scratched into the walls of ancient Pompeii, much of it surprisingly funny."
+    ],
+    "checked": false
+  },
+  "lexical": {
+    "use": [
+      "Spanish and Italian share many lexical similarities, so learning one helps with the other.",
+      "My essay had some grammar problems, but my teacher praised its lexical range, the variety of words I used."
+    ],
+    "checked": false
+  },
+  "libel": {
+    "use": [
+      "The singer sued the magazine, saying it had libeled her by printing false stories about her past.",
+      "Before you post that angry review, make sure it's true, or the restaurant owner could sue you if you libel him."
+    ],
+    "checked": false
+  },
+  "liege": {
+    "use": [
+      "Our history teacher explained that liege vassals had to fight for their lord whenever he went to war.",
+      "In the fantasy series, the young knight kneels before the old queen and calls her his liege lady."
+    ],
+    "checked": false
+  },
+  "lifeless": {
+    "use": [
+      "Without water for a month, the tomato plants on the balcony were completely lifeless.",
+      "The cat proudly left a lifeless mouse on the doormat, clearly expecting praise."
+    ],
+    "checked": false
+  },
+  "livid": {
+    "use": [
+      "After the long fever, Elena's skin looked livid, almost gray, and the doctor ordered blood tests.",
+      "Sven came off the rough ferry ride livid and shaky, and he sat on the dock until his color returned."
+    ],
+    "checked": false
+  },
+  "loath": {
+    "use": [
+      "Marisa was loath to leave the warm café and walk home through the sleet.",
+      "Though loath to sell his grandfather's watch, Ken needed the money to pay his rent."
+    ],
+    "checked": false
+  },
+  "lonesome": {
+    "use": [
+      "A single lonesome cabin stood at the end of the dirt road, miles from any neighbor.",
+      "The lighthouse keeper's house is lonesome, perched on a rock far from the rest of the village."
+    ],
+    "checked": false
+  },
+  "loosen": {
+    "use": [
+      "After the big holiday dinner, Uncle Ray loosened his belt and fell asleep on the couch.",
+      "Spray a little oil on the rusty bolt to help loosen it before you use the wrench."
+    ],
+    "checked": false
+  },
+  "lousy": {
+    "use": [
+      "The weather was lousy all week, so we spent our beach vacation playing cards indoors.",
+      "Ming admitted he's a lousy cook and ordered pizza for the party instead."
+    ],
+    "checked": false
+  },
+  "lowly": {
+    "use": [
+      "She began in a lowly job in the mailroom and worked her way up to manager.",
+      "This cookbook turns the lowly cabbage into dishes worthy of a fancy restaurant."
+    ],
+    "checked": false
+  },
+  "lucid": {
+    "use": [
+      "Professor Adeyemi's lucid explanation finally helped me understand how vaccines work.",
+      "The report is written in lucid, simple English, so even readers without a science background can follow it."
+    ],
+    "checked": false
+  },
+  "lukewarm": {
+    "use": [
+      "The baby's bottle should be lukewarm, so test a few drops on your wrist first.",
+      "By the time the pizza arrived, it was only lukewarm, and the cheese had gone stiff."
+    ],
+    "checked": false
+  },
+  "luminous": {
+    "use": [
+      "The luminous hands of my old watch let me check the time in the dark tent.",
+      "In the painting, the bride's face looks almost luminous in the soft candlelight."
+    ],
+    "checked": false
+  },
+  "macabre": {
+    "use": [
+      "The museum's macabre display of old surgical tools made some visitors feel queasy.",
+      "Kids love the haunted house ride, though its dancing skeletons are a bit macabre for the youngest ones."
+    ],
+    "checked": false
+  },
+  "magnanimous": {
+    "use": [
+      "In a magnanimous gesture, the winning coach praised the losing team's courage in her speech.",
+      "It was magnanimous of Paolo to forgive his brother for crashing his car."
+    ],
+    "checked": false
+  },
+  "makeshift": {
+    "use": [
+      "When the power went out, we cooked dinner on a makeshift grill built from bricks and an oven rack.",
+      "The volunteers' makeshift clinic, just three tents and a few folding tables, treated hundreds of patients that week."
+    ],
+    "checked": false
+  },
+  "maniacal": {
+    "use": [
+      "The villain in the cartoon let out a maniacal laugh as his robot army marched toward the city.",
+      "Before the big sale opened, shoppers made a maniacal rush through the doors, grabbing anything within reach."
+    ],
+    "checked": false
+  },
+  "manic": {
+    "use": [
+      "The last hour before the restaurant opened was manic, with cooks shouting and plates flying everywhere.",
+      "Fueled by four cups of coffee, Ingrid cleaned the whole house at a manic pace."
+    ],
+    "checked": false
+  },
+  "marshy": {
+    "use": [
+      "Wear rubber boots, because the path near the lake gets marshy after heavy rain.",
+      "Cranberries grow well in marshy ground that stays wet for much of the year."
+    ],
+    "checked": false
+  },
+  "meager": {
+    "use": [
+      "On her meager student budget, Thandi could afford only rice, beans, and the occasional movie ticket.",
+      "Only a meager crowd showed up for the band's first concert, but they played as if the hall were full."
+    ],
+    "checked": false
+  },
+  "measly": {
+    "use": [
+      "The hotel gave us one measly towel to share among three people.",
+      "My raise was so measly that it barely covered the higher price of bus tickets."
+    ],
+    "checked": false
+  },
+  "meddle": {
+    "use": [
+      "Grandma loves to meddle in her grandchildren's love lives, always setting them up on blind dates.",
+      "Ravi learned the hard way that meddling with his sister's wedding plans only caused more arguments."
+    ],
+    "checked": false
+  },
+  "mediate": {
+    "use": [
+      "The storm was only the mediate cause of the crash; the immediate cause was the driver's failure to slow down.",
+      "Because the two companies never dealt with each other directly, all their contact was mediate, through a lawyer in Chicago."
+    ],
+    "checked": false
+  },
+  "meek": {
+    "use": [
+      "The meek new employee never spoke in meetings, even when she had the best idea in the room.",
+      "Our dog looks fierce, but he becomes quiet and meek whenever the neighbor's cat walks by."
+    ],
+    "checked": false
+  },
+  "melancholy": {
+    "use": [
+      "The violinist played a slow, melancholy tune that made several people in the café wipe their eyes.",
+      "Rainy Sunday evenings always make Joaquín feel a little melancholy about the week ahead."
+    ],
+    "checked": false
+  },
+  "mellow": {
+    "use": [
+      "After dinner, the party turned mellow, and everyone sat around the fire telling stories.",
+      "My uncle is so mellow that nothing, not even a flat tire in the rain, seems to bother him."
+    ],
+    "checked": false
+  },
+  "mend": {
+    "use": [
+      "If you look closely at the elbow of my favorite sweater, you can see a neat mend in blue thread.",
+      "The tailor's mend was so skillful that nobody could tell the jeans had ever been torn."
+    ],
+    "checked": false
+  },
+  "menstrual": {
+    "use": [
+      "Many women use a phone app to track their menstrual cycle and plan ahead.",
+      "The school nurse keeps heating pads in her office for students with menstrual cramps."
+    ],
+    "checked": false
+  },
+  "merciless": {
+    "use": [
+      "The merciless sun beat down on the hikers, and there wasn't a single tree for shade.",
+      "My big sister is merciless at chess, and she has never once let me win."
+    ],
+    "checked": false
+  },
+  "meticulous": {
+    "use": [
+      "Yuki is meticulous about her stamp collection, sorting each one by country and year.",
+      "Thanks to the carpenter's meticulous work, the cabinet doors close without a single gap."
+    ],
+    "checked": false
+  },
+  "mnemonic": {
+    "use": [
+      "Our science teacher taught us a mnemonic phrase to remember the order of the planets.",
+      "Memory champions rely on mnemonic techniques, like picturing each number as a vivid, silly object."
+    ],
+    "checked": false
+  },
+  "moan": {
+    "use": [
+      "The kids moaned when their mother announced it was time to turn off the TV and do homework.",
+      "Lying on the couch with the flu, Sam moaned every time he tried to sit up."
+    ],
+    "checked": false
+  },
+  "monotonous": {
+    "use": [
+      "Data entry is monotonous work, so Lena listens to podcasts to make the hours pass faster.",
+      "The speaker's monotonous voice put half the audience to sleep within ten minutes."
+    ],
+    "checked": false
+  },
+  "morbid": {
+    "use": [
+      "Hector has a morbid habit of reading about plane crashes right before he flies.",
+      "Isn't it a bit morbid to watch true crime documentaries every night before bed?"
+    ],
+    "checked": false
+  },
+  "motionless": {
+    "use": [
+      "The heron stood motionless in the shallow water, waiting for a fish to swim past.",
+      "A motionless crowd watched in silence as the tightrope walker took her first step."
+    ],
+    "checked": false
+  },
+  "mousse": {
+    "use": [
+      "The stylist moussed the model's curls to give them extra shine and bounce for the photo shoot.",
+      "If you mousse damp hair and let it dry naturally, you'll get soft, lasting waves."
+    ],
+    "checked": false
+  },
+  "mucous": {
+    "use": [
+      "Cold, dry winter air can irritate the mucous membranes inside your nose.",
+      "Snails leave a mucous trail that helps them glide smoothly over rough ground."
+    ],
+    "checked": false
+  },
+  "multicultural": {
+    "use": [
+      "Toronto is famously multicultural, with neighborhoods where you can hear dozens of languages.",
+      "Growing up in a multicultural family, Aiko celebrated both Lunar New Year and Christmas."
+    ],
+    "checked": false
+  },
+  "multilingual": {
+    "use": [
+      "The museum offers multilingual audio guides in English, Spanish, Korean, and Arabic.",
+      "Being multilingual helped Samir find a job at the airport information desk."
+    ],
+    "checked": false
+  },
+  "mythic": {
+    "use": [
+      "In our town, the snowstorm of 1985 has become mythic, and every grandparent has a story about it.",
+      "The film tells the mythic tale of a hero who steals fire from the gods."
+    ],
+    "checked": false
+  },
+  "nascent": {
+    "use": [
+      "The city's nascent bike-sharing program has only twenty stations, but it is growing fast.",
+      "Liang's nascent interest in astronomy began with a cheap telescope he got for his birthday."
+    ],
+    "checked": false
+  },
+  "nauseous": {
+    "use": [
+      "A nauseous smell drifted from the garbage bins after a week of summer heat.",
+      "The boat's nauseous rolling motion sent most of the passengers to the railing."
+    ],
+    "checked": false
+  },
+  "nefarious": {
+    "use": [
+      "In the comic book, the villain uses a giant magnet for nefarious purposes, like stealing every coin in the city.",
+      "The bank warned customers about nefarious emails pretending to come from its security team."
+    ],
+    "checked": false
+  },
+  "nimble": {
+    "use": [
+      "The nimble goat leaped from rock to rock up the steep cliff.",
+      "Despite her age, Grandma Rosa is still nimble enough to dance the salsa at every family party."
+    ],
+    "checked": false
+  },
+  "nomenclature": {
+    "use": [
+      "Chemistry students must learn the nomenclature for naming compounds, such as sodium chloride.",
+      "The café's coffee nomenclature confused me: what exactly is the difference between a \"cloud\" and a \"mist\"?"
+    ],
+    "checked": false
+  },
+  "nonchalant": {
+    "use": [
+      "Despite the huge crowd, the young pianist looked nonchalant as she walked onto the stage.",
+      "Kai gave a nonchalant shrug when his friends asked whether he was nervous about his exam results."
+    ],
+    "checked": false
+  },
+  "nondescript": {
+    "use": [
+      "The best dumplings in town come from a nondescript shop with no sign, tucked behind the bus station.",
+      "For the secret mission, the spy chose a deliberately nondescript car, a gray sedan nobody would look at twice."
+    ],
+    "checked": false
+  },
+  "normative": {
+    "use": [
+      "The study compares each child's height with normative data from thousands of kids the same age.",
+      "Old grammar books were often normative, telling readers how they should speak rather than describing how people actually talk."
+    ],
+    "checked": false
+  },
+  "northward": {
+    "use": [
+      "Birdwatchers gathered at the lake to count the geese during their northward migration in spring.",
+      "The storm's northward path means our town will probably get heavy rain by Thursday."
+    ],
+    "checked": false
+  },
+  "notional": {
+    "use": [
+      "The architect's drawing shows a notional park, which may never be built if the city runs out of money.",
+      "In the board game, players use notional money, so nobody actually loses anything by making a bad bet."
+    ],
+    "checked": false
+  },
+  "numeral": {
+    "use": [
+      "Ancient Romans used a numeral system based on letters, such as X for ten and C for one hundred.",
+      "The numeral markings on the old clock face are so small that I need my glasses to read them."
+    ],
+    "checked": false
+  },
+  "numeric": {
+    "use": [
+      "Your new password must include at least one numeric character, such as 4 or 7.",
+      "The numeric keypad on the right side of the keyboard makes typing phone numbers much faster."
+    ],
+    "checked": false
+  },
+  "nurture": {
+    "use": [
+      "Good teachers nurture curiosity by letting students ask as many questions as they want.",
+      "Kwame nurtured the tiny lemon tree on his balcony until it finally produced fruit."
+    ],
+    "checked": false
+  },
+  "obedient": {
+    "use": [
+      "After six weeks of training classes, our puppy became surprisingly obedient and now sits on command.",
+      "The robot vacuum is obedient to a fault, cleaning the same corner over and over if you tell it to."
+    ],
+    "checked": false
+  },
+  "oblivious": {
+    "use": [
+      "Wearing headphones, Tomás was oblivious to the fire alarm until a coworker tapped his shoulder.",
+      "The toddler sat happily in the mud, completely oblivious of the mess she was making."
+    ],
+    "checked": false
+  },
+  "occidental": {
+    "use": [
+      "The museum's new wing pairs Chinese ceramics with occidental paintings from the same century.",
+      "Marco Polo's book gave many occidental readers their first description of daily life in China."
+    ],
+    "checked": false
+  },
+  "occipital": {
+    "use": [
+      "The occipital lobe, at the back of the brain, processes most of what we see.",
+      "After the fall, the doctor checked the occipital area of Ana's head for any bump or swelling."
+    ],
+    "checked": false
+  },
+  "ocular": {
+    "use": [
+      "The optometrist checked the pressure inside my eyes as part of a routine ocular exam.",
+      "Some allergies cause ocular symptoms, such as itchy, watery, red eyes."
+    ],
+    "checked": false
+  },
+  "oeuvre": {
+    "use": [
+      "Toni Morrison's oeuvre includes novels, essays, and even a few children's books.",
+      "The exhibition brings together forty years of the photographer's oeuvre, from early street scenes to recent portraits."
+    ],
+    "checked": false
+  },
+  "omnibus": {
+    "use": [
+      "The publisher released an omnibus edition containing all seven books in the fantasy series.",
+      "Instead of five separate surveys, the school sent one omnibus questionnaire covering lunches, buses, and homework."
+    ],
+    "checked": false
+  },
+  "onerous": {
+    "use": [
+      "The loan came with onerous conditions, including a huge fee for paying it back early.",
+      "Caring for three dogs and a large garden alone became onerous for Grandpa after his knee surgery."
+    ],
+    "checked": false
+  },
+  "opaque": {
+    "use": [
+      "We bought opaque curtains for the baby's room so she can nap even on sunny afternoons.",
+      "After the storm, the river was so opaque and brown that we couldn't see our own feet in the water."
+    ],
+    "checked": false
+  },
+  "oppress": {
+    "use": [
+      "In the fairy tale, a greedy king oppresses the villagers with heavy taxes until they finally rise up.",
+      "A century ago, the mill owner oppressed his workers by paying them in coupons they could spend only at his store."
+    ],
+    "checked": false
+  },
+  "orchestral": {
+    "use": [
+      "The video game's sweeping orchestral music makes every battle feel like a scene from a movie.",
+      "Tonight's concert mixes rock songs with orchestral arrangements played by sixty musicians."
+    ],
+    "checked": false
+  },
+  "ordinal": {
+    "use": [
+      "Beetles share the ordinal name Coleoptera, which comes from Greek words meaning \"sheath wings.\"",
+      "Biologists debated the ordinal placement of the strange fossil, unsure whether it belonged with rodents or rabbits."
+    ],
+    "checked": false
+  },
+  "ornate": {
+    "use": [
+      "The old love letter was written in ornate language, full of flowery compliments and long, winding sentences.",
+      "Our editor cut the ornate descriptions from my short story and asked me to write more simply."
+    ],
+    "checked": false
+  },
+  "oust": {
+    "use": [
+      "After a string of losing seasons, the team's owners ousted the head coach and hired a younger one.",
+      "A twelve-year-old newcomer ousted the reigning champion from first place in the national spelling bee."
+    ],
+    "checked": false
+  },
+  "outdo": {
+    "use": [
+      "Every December, the two neighbors try to outdo each other with bigger and brighter holiday lights.",
+      "Outdoing her own personal best, Mai swam the 100 meters in under a minute."
+    ],
+    "checked": false
+  },
+  "outlandish": {
+    "use": [
+      "Uncle Felix told outlandish stories about wrestling a bear, and none of us believed a word.",
+      "The architect's design looked outlandish at first: a house shaped like a giant teapot."
+    ],
+    "checked": false
+  },
+  "outlive": {
+    "use": [
+      "Tortoises often outlive their owners, so some families pass them down to their grandchildren.",
+      "The little corner bakery has outlived three supermarkets that opened and closed across the street."
+    ],
+    "checked": false
+  },
+  "outsource": {
+    "use": [
+      "The small bakery outsources its deliveries to a local courier, so the bakers can focus on bread.",
+      "Busy parents increasingly outsource chores like grocery shopping and dog walking to apps."
+    ],
+    "checked": false
+  },
+  "overreact": {
+    "use": [
+      "Dad tends to overreact when the kids get a small scratch, rushing for the first-aid kit.",
+      "Looking back, Mia realized she had overreacted by quitting the team after one bad game."
+    ],
+    "checked": false
+  },
+  "overshadow": {
+    "use": [
+      "The striker's brilliant goal overshadowed the rest of the match, and nobody talked about anything else.",
+      "Liam's younger sister is a chess prodigy, and he sometimes feels overshadowed by her success."
+    ],
+    "checked": false
+  },
+  "overt": {
+    "use": [
+      "Her overt excitement, jumping and clapping at the arrivals gate, made it clear who she was waiting for.",
+      "The manager's support for the project was overt: she praised it in every meeting and funded it herself."
+    ],
+    "checked": false
+  },
+  "paltry": {
+    "use": [
+      "After a whole day of fishing, we had a paltry catch of three tiny sardines.",
+      "Compared with the cost of the repairs, the insurance payment was paltry."
+    ],
+    "checked": false
+  },
+  "pamper": {
+    "use": [
+      "For her birthday, Sofia pampered herself with a long bath, a face mask, and a good book.",
+      "Our cat is so pampered that she refuses to eat anything but fresh salmon."
+    ],
+    "checked": false
+  },
+  "parasitic": {
+    "use": [
+      "Mistletoe is a parasitic plant that steals water and food from the tree it grows on.",
+      "The vet said the dog's constant itching came from a parasitic mite, so she prescribed special drops."
+    ],
+    "checked": false
+  },
+  "pastime": {
+    "use": [
+      "During the long winter, Ingrid took up knitting as a pastime and made scarves for the whole family.",
+      "Bird watching, once a quiet pastime for retirees, has become popular with young people too."
+    ],
+    "checked": false
+  },
+  "paternal": {
+    "use": [
+      "In many countries, children traditionally take their paternal surname, though some families now combine both parents' names.",
+      "Scientists can trace a man's paternal ancestry through the Y chromosome, which passes from father to son."
+    ],
+    "checked": false
+  },
+  "pectoral": {
+    "use": [
+      "Push-ups strengthen the pectoral muscles, which is why Jamal's chest feels sore the next day.",
+      "The fish uses its pectoral fins, just behind its head, to steer and stop in the water."
+    ],
+    "checked": false
+  },
+  "penalize": {
+    "use": [
+      "The referee penalized the team for having too many players on the ice.",
+      "Some banks penalize customers who withdraw money from a savings account before the agreed date."
+    ],
+    "checked": false
+  },
+  "penitentiary": {
+    "use": [
+      "In the 1800s, reformers believed the penitentiary system could change prisoners through silence and hard work.",
+      "The old stone building on the hill was built for penitentiary use, but today it is a hotel with very thick walls."
+    ],
+    "checked": false
+  },
+  "perilous": {
+    "use": [
+      "The mountain road becomes perilous in winter, when ice covers the sharp curves.",
+      "Firefighters made a perilous climb up the crumbling stairs to rescue a trapped kitten."
+    ],
+    "checked": false
+  },
+  "perish": {
+    "use": [
+      "Most of the young trees perished during the long drought, so the town planted new ones in the fall.",
+      "Without the rescue team's quick work, the stranded whales would have perished on the beach."
+    ],
+    "checked": false
+  },
+  "perky": {
+    "use": [
+      "Even at six in the morning, the perky barista greeted every customer with a big smile.",
+      "After a nap and a snack, the tired toddler was perky again and ready to play."
+    ],
+    "checked": false
+  },
+  "permeable": {
+    "use": [
+      "The city replaced the parking lot with permeable pavement, so rainwater soaks into the ground instead of flooding the street.",
+      "This tent fabric is permeable to air but not to rain, so you stay dry without feeling stuffy."
+    ],
+    "checked": false
+  },
+  "permeate": {
+    "use": [
+      "The smell of fresh bread permeated the whole apartment building by seven in the morning.",
+      "Water had slowly permeated the old wooden floor, leaving dark stains under the sink."
+    ],
+    "checked": false
+  },
+  "perpendicular": {
+    "use": [
+      "Main Street is perpendicular to the river, so walk straight from the bridge and you'll reach the square.",
+      "The climbers faced an almost perpendicular wall of rock, rising straight up for two hundred feet."
+    ],
+    "checked": false
+  },
+  "persecute": {
+    "use": [
+      "The pop star said she felt persecuted by photographers who followed her car everywhere.",
+      "In the story, the wicked stepmother persecutes Cinderella, forcing her to do every chore in the house."
+    ],
+    "checked": false
+  },
+  "pertain": {
+    "use": [
+      "Please ask only questions that pertain to today's topic; we'll take other questions after class.",
+      "The new rules pertaining to pets mean that dogs over fifty pounds are no longer allowed in the building."
+    ],
+    "checked": false
+  },
+  "pervasive": {
+    "use": [
+      "Smartphones have become so pervasive that it's hard to find a café without people staring at screens.",
+      "There was a pervasive sense of excitement throughout the school in the week before the big trip."
+    ],
+    "checked": false
+  },
+  "pictorial": {
+    "use": [
+      "The bookshelf came with pictorial instructions, so we didn't need to read a single word.",
+      "Road signs in many countries are pictorial, so drivers understand them whatever language they speak."
+    ],
+    "checked": false
+  },
+  "piecemeal": {
+    "use": [
+      "Instead of buying all the furniture at once, they furnished the apartment piecemeal over two years.",
+      "The news reached us piecemeal, a text here and a phone call there, until we finally understood what had happened."
+    ],
+    "checked": false
+  },
+  "pious": {
+    "use": [
+      "Her pious grandmother prayed every morning and never missed a service at the temple.",
+      "The pilgrims walked in pious silence up the long path to the shrine."
+    ],
+    "checked": false
+  },
+  "pithy": {
+    "use": [
+      "The coach's pithy advice, \"Play the ball, not the crowd,\" stuck with the team all season.",
+      "Good slogans are pithy: just a few words that people remember for years."
+    ],
+    "checked": false
+  },
+  "pitiful": {
+    "use": [
+      "His excuse for missing his own sister's wedding was so pitiful that nobody even bothered to argue.",
+      "The old amusement park looked pitiful, with rusty rides and only a handful of bored visitors."
+    ],
+    "checked": false
+  },
+  "placid": {
+    "use": [
+      "We swam in the placid lake at dawn, before any boats came out to disturb the water.",
+      "After the storm passed, the sea turned placid again, and the fishing boats headed out."
+    ],
+    "checked": false
+  },
+  "plentiful": {
+    "use": [
+      "Strawberries are plentiful in June, so that's when Grandma makes her jam.",
+      "The hotel offered a plentiful breakfast buffet with eggs, fruit, pastries, and fresh juice."
+    ],
+    "checked": false
+  },
+  "pluck": {
+    "use": [
+      "Aunt Mei plucked a gray hair from her head and frowned at it in the mirror.",
+      "Plucking ripe figs straight from the tree is the best part of visiting my cousin's farm."
+    ],
+    "checked": false
+  },
+  "pneumatic": {
+    "use": [
+      "Old department stores used pneumatic tubes to send cash and receipts between floors.",
+      "The bus doors open with a pneumatic hiss whenever the driver pushes the button."
+    ],
+    "checked": false
+  },
+  "poignant": {
+    "use": [
+      "The film's most poignant scene shows an old man rereading the letters his late wife sent him.",
+      "Finding her childhood drawings in the attic was a poignant reminder of how fast the years had passed."
+    ],
+    "checked": false
+  },
+  "politic": {
+    "use": [
+      "A politic host, Sara seated the two arguing cousins at opposite ends of the table.",
+      "The new manager was politic enough to ask the senior staff for advice before changing anything."
+    ],
+    "checked": false
+  },
+  "pollute": {
+    "use": [
+      "Smoke from the wildfires polluted the air so badly that schools kept children indoors.",
+      "Please don't pour old paint down the sink, because it can pollute the drinking water."
+    ],
+    "checked": false
+  },
+  "populate": {
+    "use": [
+      "Students and young artists mostly populate this neighborhood, so the cafés stay open late.",
+      "The small island is populated by about two hundred people, most of whom fish for a living."
+    ],
+    "checked": false
+  },
+  "posit": {
+    "use": [
+      "The sculptor posited the heavy stone figure on its base and stepped back to check that it was straight.",
+      "Positing his boots firmly on the ledge, the climber reached up for the next handhold."
+    ],
+    "checked": false
+  },
+  "possessive": {
+    "use": [
+      "In English, you add an apostrophe and an s to form the possessive case, as in \"Maria's book.\"",
+      "Learners often confuse \"its\" and \"it's,\" but only \"its\" is possessive."
+    ],
+    "checked": false
+  },
+  "posthumous": {
+    "use": [
+      "The painter achieved only posthumous fame; during his lifetime, he sold just one painting.",
+      "Isaac Newton was a posthumous child, born about three months after his father died."
+    ],
+    "checked": false
+  },
+  "practicable": {
+    "use": [
+      "The old mountain road is practicable only in summer; snow closes it from October to May.",
+      "Building a bridge across the wide river wasn't practicable, so the town bought a ferry instead."
+    ],
+    "checked": false
+  },
+  "precipitate": {
+    "use": [
+      "Selling all his stocks after one bad day was a precipitate decision that Chen later regretted.",
+      "Don't be precipitate; sleep on the job offer before you say yes."
+    ],
+    "checked": false
+  },
+  "precocious": {
+    "use": [
+      "Mozart was famously precocious, writing his first pieces of music at the age of five.",
+      "My niece's precocious vocabulary surprises everyone; at four, she uses words like \"actually\" and \"ridiculous.\""
+    ],
+    "checked": false
+  },
+  "predatory": {
+    "use": [
+      "Coastal villages built tall stone towers to watch for predatory pirates who raided their harbors.",
+      "Some ants make predatory raids on other colonies, carrying off their young to raise as workers."
+    ],
+    "checked": false
+  },
+  "preemptive": {
+    "use": [
+      "Hospitals sent preemptive warnings about flu season, urging everyone to get vaccinated early.",
+      "As a preemptive measure, the gardener covered the young plants before the first frost arrived."
+    ],
+    "checked": false
+  },
+  "preposterous": {
+    "use": [
+      "The idea that the moon is made of cheese is preposterous, but my five-year-old believes it.",
+      "A hundred dollars for a sandwich? That's a preposterous price, even at an airport."
+    ],
+    "checked": false
+  },
+  "prescient": {
+    "use": [
+      "Grandma's prescient warning to bring umbrellas saved our picnic when the storm hit at noon.",
+      "Looking back, the author's 1990s novel about people glued to tiny screens seems remarkably prescient."
+    ],
+    "checked": false
+  },
+  "presumptuous": {
+    "use": [
+      "It was presumptuous of the new neighbor to borrow our ladder without asking first.",
+      "The job candidate seemed presumptuous when he asked for a corner office before the interview had even started."
+    ],
+    "checked": false
+  },
+  "pretentious": {
+    "use": [
+      "The restaurant's pretentious menu described a simple grilled cheese as an \"artisanal dairy experience.\"",
+      "Mateo worried that quoting French poets in his wedding speech would sound pretentious, so he told a funny story instead."
+    ],
+    "checked": false
+  },
+  "procrastinate": {
+    "use": [
+      "Students who procrastinate often end up writing their essays at three in the morning.",
+      "Instead of studying, I procrastinated by reorganizing my sock drawer and watching cooking videos."
+    ],
+    "checked": false
+  },
+  "prodigal": {
+    "use": [
+      "After winning the lottery, Uncle Bo became prodigal, buying three sports cars in a single month.",
+      "The hotel's prodigal use of water, with fountains running all day in the desert, shocked the visitors."
+    ],
+    "checked": false
+  },
+  "prodigious": {
+    "use": [
+      "The young chess player has a prodigious memory and can recall every move of games she played years ago.",
+      "Teenagers can eat prodigious amounts of food; my brother finished two whole pizzas by himself."
+    ],
+    "checked": false
+  },
+  "proficient": {
+    "use": [
+      "After two years of evening classes, Olga became proficient in Japanese.",
+      "You need to be proficient at spreadsheets for this job, since you'll track the budget every day."
+    ],
+    "checked": false
+  },
+  "projectile": {
+    "use": [
+      "Archerfish knock insects off leaves by shooting a projectile stream of water from their mouths.",
+      "When the baby started projectile vomiting after every feeding, his parents called the pediatrician."
+    ],
+    "checked": false
+  },
+  "promiscuous": {
+    "use": [
+      "Goats are promiscuous eaters, happily chewing on weeds, cardboard, and even the laundry on the line.",
+      "A promiscuous reader, Leila jumps from cookbooks to physics to poetry without any plan."
+    ],
+    "checked": false
+  },
+  "provident": {
+    "use": [
+      "Being provident, Aunt Lucía always keeps three months of savings in case she loses her job.",
+      "The provident farmers stored extra grain every year, so the village never went hungry after a bad harvest."
+    ],
+    "checked": false
+  },
+  "proximal": {
+    "use": [
+      "The X-ray showed a small crack in the proximal part of her thumb, close to the wrist.",
+      "In anatomy class, we learned that the elbow is proximal to the wrist, meaning closer to where the arm joins the body."
+    ],
+    "checked": false
+  },
+  "pubic": {
+    "use": [
+      "Pregnant women sometimes feel pain in the pubic area as the joints of the pelvis loosen.",
+      "Scientists can often tell whether a skeleton was male or female by measuring the pubic arch, which is wider in women."
+    ],
+    "checked": false
+  },
+  "pungent": {
+    "use": [
+      "When Hiro opened the jar of homemade kimchi, a pungent aroma filled the whole apartment.",
+      "Blue cheese is too pungent for my kids, but they love mild cheddar."
+    ],
+    "checked": false
+  },
+  "punitive": {
+    "use": [
+      "The airline's punitive fees for changing a flight made Kiran decide to keep his original date.",
+      "Some parents believe punitive measures, like taking away phones, work less well than rewards for good behavior."
+    ],
+    "checked": false
+  },
+  "puree": {
+    "use": [
+      "For the soup, roast the pumpkin, then puree it with a little cream until smooth.",
+      "Leila pureed frozen strawberries and bananas to make a thick breakfast smoothie."
+    ],
+    "checked": false
+  },
+  "quash": {
+    "use": [
+      "The teacher quickly quashed the food fight before it could spread across the cafeteria.",
+      "With a stern look and a yellow card, the referee quashed the players' argument."
+    ],
+    "checked": false
+  },
+  "quench": {
+    "use": [
+      "After the marathon, Abebe drank three bottles of water before he could quench his thirst.",
+      "Watermelon is so juicy that it can quench thirst almost as well as a drink."
+    ],
+    "checked": false
+  },
+  "quicksilver": {
+    "use": [
+      "The toddler's quicksilver moods changed from giggles to tears and back again in a single minute.",
+      "Mountain weather is quicksilver, so pack a raincoat even if the morning is sunny."
+    ],
+    "checked": false
+  },
+  "ratify": {
+    "use": [
+      "The members of the union voted to ratify the new contract, which included a raise for everyone.",
+      "Once the club's board ratifies the new rules, dogs will be allowed in the garden on weekends."
+    ],
+    "checked": false
+  },
+  "ravenous": {
+    "use": [
+      "After swimming all afternoon, the kids were ravenous and finished dinner in minutes.",
+      "Bears wake up ravenous in spring, so campers must lock their food away."
+    ],
+    "checked": false
+  },
+  "rebate": {
+    "use": [
+      "The power company will rebate part of the cost if you install solar panels this year.",
+      "If you bring back the empty bottles, the shop rebates ten cents on each one."
+    ],
+    "checked": false
+  },
+  "rebuke": {
+    "use": [
+      "The coach's sharp rebuke after the sloppy practice made the whole team work harder.",
+      "Akosua received a gentle rebuke from the librarian for talking on her phone."
+    ],
+    "checked": false
+  },
+  "reciprocal": {
+    "use": [
+      "The two schools have a reciprocal arrangement: students from each can use the other's library.",
+      "Friendship should be reciprocal; if you're always the one calling, something is wrong."
+    ],
+    "checked": false
+  },
+  "reciprocate": {
+    "use": [
+      "When Jun helped me move, I reciprocated by fixing his bike the following weekend.",
+      "She smiled at the shy new student, who reciprocated with a small wave."
+    ],
+    "checked": false
+  },
+  "recourse": {
+    "use": [
+      "When the airline refused to refund the ticket, Anil's only recourse was to complain to his credit card company.",
+      "Without recourse to a dictionary, the students had to guess the word's meaning from the story."
+    ],
+    "checked": false
+  },
+  "rectify": {
+    "use": [
+      "For centuries, mathematicians tried to rectify the circle, that is, to find its exact length using only straight lines.",
+      "To rectify the winding river on the map, the student laid a string along its curves and then measured the string."
+    ],
+    "checked": false
+  },
+  "recuperate": {
+    "use": [
+      "The theater hopes to recuperate the money it spent on new seats by selling more tickets this season.",
+      "After the rainy spring, the farmers worked long days to recuperate the time they had lost."
+    ],
+    "checked": false
+  },
+  "recur": {
+    "use": [
+      "If the headaches recur, call your doctor and keep a note of when they happen.",
+      "A strange dream about missing a train has recurred several times since Leila started her new job."
+    ],
+    "checked": false
+  },
+  "reflexive": {
+    "use": [
+      "When the ball flew toward his face, Omar threw up his hands in a reflexive movement.",
+      "Her reflexive \"sorry\" whenever someone else bumps into her makes her friends laugh."
+    ],
+    "checked": false
+  },
+  "refractory": {
+    "use": [
+      "The doctor said the infection was refractory to the first antibiotic, so she tried a stronger one.",
+      "Grandpa's refractory cough lasted all winter, despite three different medicines."
+    ],
+    "checked": false
+  },
+  "refute": {
+    "use": [
+      "The museum guide refuted the myth that Vikings wore horned helmets by showing us photos of real ones.",
+      "Mei's brother tried to refute her claim that she makes the best dumplings, but his empty plate said otherwise."
+    ],
+    "checked": false
+  },
+  "regenerate": {
+    "use": [
+      "By the end of the story, the selfish old miser has become a regenerate man, generous to everyone he meets.",
+      "The once-greedy businessman returned to his hometown regenerate, eager to pay for a new library."
+    ],
+    "checked": false
+  },
+  "reiterate": {
+    "use": [
+      "At the end of the meeting, the manager reiterated the main point: no one works on Sundays.",
+      "Let me reiterate that the bus leaves at seven sharp, with or without you."
+    ],
+    "checked": false
+  },
+  "relinquish": {
+    "use": [
+      "After forty years, the founder finally relinquished control of the bakery to her daughter.",
+      "The toddler refused to relinquish the TV remote, holding it tightly behind his back."
+    ],
+    "checked": false
+  },
+  "remedial": {
+    "use": [
+      "After inspectors found cracks in two of its supports, the bridge needed remedial work before it could reopen.",
+      "The physical therapist gave Hanna remedial exercises to fix her posture after years at a desk."
+    ],
+    "checked": false
+  },
+  "repel": {
+    "use": [
+      "Citronella candles help repel mosquitoes on warm summer evenings.",
+      "The goalie repelled shot after shot, keeping her team in the game until the final whistle."
+    ],
+    "checked": false
+  },
+  "repellent": {
+    "use": [
+      "My new jacket has a water-repellent coating, so the rain just rolls off it.",
+      "The plant's strong smell is repellent to deer, so gardeners grow it around their vegetables."
+    ],
+    "checked": false
+  },
+  "repute": {
+    "use": [
+      "The old inn, reputed to be haunted, is fully booked every Halloween.",
+      "This herbal tea is reputed to help with sleep, though Mina says it just makes her thirsty."
+    ],
+    "checked": false
+  },
+  "resent": {
+    "use": [
+      "Ana still resents the way her cousin laughed at her singing at the family party.",
+      "Many drivers resent the new toll, since the road was free for fifty years."
+    ],
+    "checked": false
+  },
+  "resentful": {
+    "use": [
+      "The cat seemed resentful after her bath and refused to come out from under the bed all day.",
+      "Being passed over for the lead role left Jamal resentful of the director for months."
+    ],
+    "checked": false
+  },
+  "resolute": {
+    "use": [
+      "Despite the rain and the blisters, Chloe remained resolute about finishing the marathon.",
+      "With a resolute look, the young lawyer walked into the courtroom for her first big case."
+    ],
+    "checked": false
+  },
+  "resonant": {
+    "use": [
+      "The old church bell has a deep, resonant tone that you can hear across the valley.",
+      "Sing a single note in the empty stairwell, and you will hear how resonant it is."
+    ],
+    "checked": false
+  },
+  "restful": {
+    "use": [
+      "The spa's restful garden, with its fountains and soft music, helped Hugo forget about work.",
+      "After a busy week, a slow Sunday with books and tea felt wonderfully restful."
+    ],
+    "checked": false
+  },
+  "retract": {
+    "use": [
+      "After other scientists found errors in his data, the researcher retracted his claim that coffee cures colds.",
+      "Facing hundreds of angry complaints, the company quickly retracted its promise of free shipping forever."
+    ],
+    "checked": false
+  },
+  "retrofit": {
+    "use": [
+      "The city retrofitted the old library with ramps and an elevator so that everyone could get in.",
+      "It's often cheaper to retrofit your windows with double glass than to replace the whole frame."
+    ],
+    "checked": false
+  },
+  "revamp": {
+    "use": [
+      "The new chef revamped the menu, replacing heavy dishes with fresh, seasonal ones.",
+      "Volunteers spent the summer revamping the old playground with new swings and fresh paint."
+    ],
+    "checked": false
+  },
+  "revert": {
+    "use": [
+      "After the holidays, the beach town reverts to its quiet, sleepy self.",
+      "Reverting to a childhood habit, Grandpa started biting his nails during the tense final minutes of the game."
+    ],
+    "checked": false
+  },
+  "revolve": {
+    "use": [
+      "The restaurant at the top of the tower slowly revolves, giving diners a full view of the city every hour.",
+      "Push gently on the revolving door, and it will turn smoothly around its center post."
+    ],
+    "checked": false
+  },
+  "rewind": {
+    "use": [
+      "Back in the 1990s, video stores asked customers to rewind each tape before returning it.",
+      "Rewinding the tangled fishing line onto the reel took Kofi most of the afternoon."
+    ],
+    "checked": false
+  },
+  "rout": {
+    "use": [
+      "Our dog routed the raccoons from the backyard with a single loud bark.",
+      "A swarm of angry bees routed the picnickers, who ran to their cars and left the sandwiches behind."
+    ],
+    "checked": false
+  },
+  "ruddy": {
+    "use": [
+      "After a day of skiing, the children came home with ruddy cheeks and huge appetites.",
+      "Months of farm work in the open air had left Lars looking strong and ruddy."
+    ],
+    "checked": false
+  },
+  "rustic": {
+    "use": [
+      "We stayed in a rustic cabin with a wood stove, an outdoor shower, and no Wi-Fi.",
+      "The restaurant serves rustic dishes like bean stew and homemade bread, just like a farmhouse kitchen."
+    ],
+    "checked": false
+  },
+  "satirical": {
+    "use": [
+      "The comedian's satirical song about airline fees had the whole audience laughing and nodding.",
+      "In her satirical novel, a town council spends ten years arguing about the color of a single bench."
+    ],
+    "checked": false
+  },
+  "scandalous": {
+    "use": [
+      "In 1913, a dancer's short skirt was considered so scandalous that the theater received dozens of angry letters.",
+      "The newspaper revealed the scandalous news that the charity's director had spent donations on a yacht."
+    ],
+    "checked": false
+  },
+  "scrutinize": {
+    "use": [
+      "Before signing the lease, Farah scrutinized every line, looking for hidden fees.",
+      "The jeweler scrutinized the ring through a small magnifying glass to check whether the diamond was real."
+    ],
+    "checked": false
+  },
+  "sedentary": {
+    "use": [
+      "Office work is mostly sedentary, so Pedro takes a short walk every hour.",
+      "Doctors warn that sedentary habits, like watching TV for hours, can harm your heart."
+    ],
+    "checked": false
+  },
+  "sedimentary": {
+    "use": [
+      "Sandstone is a sedimentary rock formed from layers of sand pressed together over millions of years.",
+      "On the canyon hike, our guide pointed out the sedimentary layers stacked like a giant cake."
+    ],
+    "checked": false
+  },
+  "senseless": {
+    "use": [
+      "Arguing about which way to hold the map was senseless, since we were already lost.",
+      "The senseless rule forced students to wear their coats indoors, even in heated classrooms."
+    ],
+    "checked": false
+  },
+  "sensual": {
+    "use": [
+      "Dancing the tango is a sensual experience, with close embraces and slow, deliberate steps.",
+      "Sinking into the hot spring after a long, cold hike was the most sensual moment of Akira's trip."
+    ],
+    "checked": false
+  },
+  "sentient": {
+    "use": [
+      "Many people stopped eating meat because they believe animals are sentient creatures that can feel pain.",
+      "In the science fiction film, the ship's computer becomes sentient and starts asking about its own feelings."
+    ],
+    "checked": false
+  },
+  "serenade": {
+    "use": [
+      "On their anniversary, Diego hired a mariachi band to serenade his wife at dinner.",
+      "Every summer evening, the frogs in the pond serenade the whole neighborhood with their croaking."
+    ],
+    "checked": false
+  },
+  "serpentine": {
+    "use": [
+      "The serpentine road twisted up the mountain in dozens of tight curves.",
+      "A long, serpentine line of fans wound through the parking lot, waiting for the stadium gates to open."
+    ],
+    "checked": false
+  },
+  "shaggy": {
+    "use": [
+      "The shaggy dog shook off the rain and soaked everyone in the hallway.",
+      "After a winter without a haircut, Ben's hair was so shaggy that it hung over his eyes."
+    ],
+    "checked": false
+  },
+  "shatter": {
+    "use": [
+      "The baseball shattered the kitchen window, and the kids ran off before anyone could catch them.",
+      "If you pour boiling water into a cold glass jar, it may shatter."
+    ],
+    "checked": false
+  },
+  "shorten": {
+    "use": [
+      "The tailor shortened my new pants by two inches so they wouldn't drag on the ground.",
+      "Shortening the meeting to thirty minutes gave everyone more time to actually work."
+    ],
+    "checked": false
+  },
+  "showy": {
+    "use": [
+      "The new neighbors drive a showy gold sports car that roars every time they leave the driveway.",
+      "Ms. Okafor prefers simple, elegant decorations and finds most wedding displays far too showy."
+    ],
+    "checked": false
+  },
+  "shrewd": {
+    "use": [
+      "A shrewd shopper, Grandma always waits for the end of the season to buy coats at half price.",
+      "Buying the empty lot next to the train station turned out to be a shrewd investment."
+    ],
+    "checked": false
+  },
+  "shrill": {
+    "use": [
+      "The shrill ring of the fire alarm sent everyone hurrying out of the building.",
+      "Every morning at six, a shrill parrot next door wakes up the whole street."
+    ],
+    "checked": false
+  },
+  "silken": {
+    "use": [
+      "The cat's silken fur gleamed in the afternoon sun.",
+      "Her famous chocolate mousse has a silken texture that melts on your tongue."
+    ],
+    "checked": false
+  },
+  "sinful": {
+    "use": [
+      "In the strict old village, dancing on Sundays was considered sinful by the elders.",
+      "Brother Thomas, a monk in the novel, worries that his pride in his beautiful garden is sinful."
+    ],
+    "checked": false
+  },
+  "sketchy": {
+    "use": [
+      "My memory of the trip is sketchy, since I was only four years old at the time.",
+      "The host gave us only sketchy directions, so we drove past the house three times."
+    ],
+    "checked": false
+  },
+  "skillful": {
+    "use": [
+      "With a few skillful cuts, the barber turned my messy hair into a neat style.",
+      "Kemal is a skillful negotiator who always gets a good price at the market."
+    ],
+    "checked": false
+  },
+  "skim": {
+    "use": [
+      "Can I get a latte with skim milk instead of whole, please?",
+      "Because Dad is watching his cholesterol, our fridge now holds only skim milk and low-fat yogurt."
+    ],
+    "checked": false
+  },
+  "skimpy": {
+    "use": [
+      "The airline's skimpy snack, just five pretzels, didn't help much on a six-hour flight.",
+      "I couldn't dry off with such a skimpy towel, so I used the hotel bathrobe instead."
+    ],
+    "checked": false
+  },
+  "skyrocket": {
+    "use": [
+      "After her video went viral, the singer's number of followers skyrocketed overnight.",
+      "Demand for umbrellas tends to skyrocket the moment a storm hits the city."
+    ],
+    "checked": false
+  },
+  "smug": {
+    "use": [
+      "After guessing the movie's ending, my brother sat there with a smug grin for the rest of the film.",
+      "Don't be so smug about winning; you only beat me because I let you."
+    ],
+    "checked": false
+  },
+  "sneeze": {
+    "use": [
+      "Every spring, Ahmed sneezes nonstop when the trees start releasing pollen.",
+      "Please cover your mouth when you sneeze so you don't spread germs."
+    ],
+    "checked": false
+  },
+  "snore": {
+    "use": [
+      "Our old dog snores so loudly that we can hear him from the kitchen.",
+      "Grandpa was snoring in his armchair before the movie even started."
+    ],
+    "checked": false
+  },
+  "soar": {
+    "use": [
+      "Temperatures soared to over a hundred degrees, so the city opened cooling centers.",
+      "When the kite caught the wind, it soared high above the beach in seconds."
+    ],
+    "checked": false
+  },
+  "sociable": {
+    "use": [
+      "Unlike his shy brother, Rafael is very sociable and talks to everyone at parties.",
+      "Parrots are sociable birds, so they get lonely if they're left alone all day."
+    ],
+    "checked": false
+  },
+  "somber": {
+    "use": [
+      "The old office was painted a somber gray, so we brightened it with yellow curtains and plants.",
+      "Under the somber winter sky, the whole town looked like an old black-and-white photo."
+    ],
+    "checked": false
+  },
+  "sordid": {
+    "use": [
+      "The novel's hero tries to escape a sordid life of gambling debts and bribes.",
+      "Investors were shocked by the sordid story of lies behind the company's sudden success."
+    ],
+    "checked": false
+  },
+  "sorrowful": {
+    "use": [
+      "The puppy gave us a sorrowful look as we left for work without him.",
+      "When the old bridge built by their great-grandparents washed away in the flood, the whole village was sorrowful."
+    ],
+    "checked": false
+  },
+  "sparse": {
+    "use": [
+      "The audience was sparse on that rainy Tuesday, with only a dozen people in the theater.",
+      "Grass grows sparse in the shade under the porch, so we planted ferns there instead."
+    ],
+    "checked": false
+  },
+  "spherical": {
+    "use": [
+      "Ancient Greek thinkers worked out that the earth is spherical by watching ships disappear over the horizon.",
+      "The chef uses a special spoon to scoop the melon into tiny spherical pieces."
+    ],
+    "checked": false
+  },
+  "spook": {
+    "use": [
+      "The empty, creaking house spooked the kids so much that they refused to go upstairs.",
+      "Don't make any sudden moves, or you'll spook the deer before we can take a picture."
+    ],
+    "checked": false
+  },
+  "spousal": {
+    "use": [
+      "The couple wrote their own spousal vows and read them aloud under the old oak tree.",
+      "In the village where my grandmother grew up, spousal celebrations lasted three days and included the whole town."
+    ],
+    "checked": false
+  },
+  "spurious": {
+    "use": [
+      "The website made spurious claims that its tea could cure every illness.",
+      "Experts discovered that the \"ancient\" coin in the museum was spurious, made only twenty years ago."
+    ],
+    "checked": false
+  },
+  "squalid": {
+    "use": [
+      "Fans were disappointed to learn the squalid truth behind the race: several riders had been paid to lose.",
+      "The actress quit reality TV, saying she was tired of its squalid gossip and fake friendships."
+    ],
+    "checked": false
+  },
+  "stagger": {
+    "use": [
+      "After a long spin on the merry-go-round, the kids staggered across the grass, laughing.",
+      "Exhausted, the marathon runner staggered over the finish line and into a volunteer's arms."
+    ],
+    "checked": false
+  },
+  "stagnant": {
+    "use": [
+      "The stagnant air in the windowless basement made everyone sleepy.",
+      "Old tires left in the yard collect rain that turns stagnant and attracts mosquitoes."
+    ],
+    "checked": false
+  },
+  "stagnation": {
+    "use": [
+      "After years of stagnation, the town's music scene came alive again when a new club opened.",
+      "To avoid stagnation, the band tries a completely new style on every album."
+    ],
+    "checked": false
+  },
+  "stalwart": {
+    "use": [
+      "Two stalwart movers carried the piano up three flights of stairs without a single break.",
+      "Years of farm work had made Ivan stalwart, able to lift hay bales that two of us couldn't move."
+    ],
+    "checked": false
+  },
+  "standardize": {
+    "use": [
+      "The school decided to standardize its uniforms, so every student now wears the same navy sweater.",
+      "Standardizing the recipe across all fifty restaurants means a burger tastes the same in Ohio and Texas."
+    ],
+    "checked": false
+  },
+  "startle": {
+    "use": [
+      "The sound of the doorbell startled Mina into action, and she rushed to hide the birthday presents.",
+      "A sudden splash startled the ducks, which flapped up off the pond all at once."
+    ],
+    "checked": false
+  },
+  "stately": {
+    "use": [
+      "A row of stately oak trees lines the driveway leading up to the old mansion.",
+      "The swans moved across the lake in a slow, stately procession."
+    ],
+    "checked": false
+  },
+  "staunch": {
+    "use": [
+      "Even after ten losing seasons, Uncle Raúl remains staunch in his support for the local baseball team.",
+      "Maya has been my staunchest friend since kindergarten, always taking my side in every argument."
+    ],
+    "checked": false
+  },
+  "stingy": {
+    "use": [
+      "My stingy roommate labels every egg in the fridge so nobody else can eat them.",
+      "Don't be stingy with the cheese; this lasagna needs at least three thick layers."
+    ],
+    "checked": false
+  },
+  "stipulate": {
+    "use": [
+      "Before agreeing to coach the team, Rosa stipulated that practices must end by six so she could pick up her kids.",
+      "The scholarship rules stipulate a minimum grade average, so Ben has to keep studying hard."
+    ],
+    "checked": false
+  },
+  "stoic": {
+    "use": [
+      "Stoic as always, Grandpa didn't complain once during the long wait at the hospital.",
+      "The goalkeeper's stoic face gave nothing away, even after the referee's terrible decision."
+    ],
+    "checked": false
+  },
+  "strangle": {
+    "use": [
+      "In the mystery board game, players try to guess which suspect strangled the victim with the rope in the library.",
+      "Archaeologists studying the ancient body found in the bog concluded that the man had been strangled."
+    ],
+    "checked": false
+  },
+  "strenuous": {
+    "use": [
+      "The hike to the waterfall is strenuous, with steep climbs and slippery rocks.",
+      "After his surgery, the doctor told Pablo to avoid strenuous work like lifting furniture for six weeks."
+    ],
+    "checked": false
+  },
+  "strident": {
+    "use": [
+      "The strident car alarm went off at 3 a.m. and woke up the entire street.",
+      "Her strident complaints about the slow service embarrassed everyone else at the table."
+    ],
+    "checked": false
+  },
+  "stun": {
+    "use": [
+      "The bird flew into the window and was stunned for a minute before it shook itself and flew away.",
+      "A low branch stunned the hiker for a moment when he walked into it in the dark."
+    ],
+    "checked": false
+  },
+  "subvert": {
+    "use": [
+      "In the fantasy novel, the king's own advisor secretly plots to subvert him and take the throne.",
+      "Our history teacher explained how ambitious generals tried to subvert the Roman emperors, sometimes successfully."
+    ],
+    "checked": false
+  },
+  "succinct": {
+    "use": [
+      "Please keep your answers succinct; we have twenty questions to get through in an hour.",
+      "Her succinct summary of the whole book fit on a single sticky note."
+    ],
+    "checked": false
+  },
+  "sullen": {
+    "use": [
+      "Grounded for the weekend, the teenager sat sullen at the dinner table and refused to speak.",
+      "After losing the final, the players walked off the field in sullen silence."
+    ],
+    "checked": false
+  },
+  "sully": {
+    "use": [
+      "Don't let one careless mistake sully your excellent record at the company.",
+      "Rumors that the winning cake was store-bought sullied Mrs. Patel's victory at the county fair."
+    ],
+    "checked": false
+  },
+  "sundry": {
+    "use": [
+      "The junk drawer is full of sundry items: batteries, rubber bands, old keys, and birthday candles.",
+      "Our book club talks about the novel for an hour and then about sundry other topics until midnight."
+    ],
+    "checked": false
+  },
+  "superstitious": {
+    "use": [
+      "Ricardo is so superstitious that he wears the same lucky socks to every soccer game.",
+      "Because of superstitious guests, many hotels skip the number 13 when they number their floors."
+    ],
+    "checked": false
+  },
+  "surrogate": {
+    "use": [
+      "The theater group became a surrogate family for Tomás after he moved to a new city alone.",
+      "At the shelter, a gentle old dog gave surrogate care to the orphaned kittens, licking them and keeping them warm."
+    ],
+    "checked": false
+  },
+  "sylvan": {
+    "use": [
+      "The wedding took place in a sylvan setting, surrounded by tall pines and ferns.",
+      "Leaving the city behind, the train passed through sylvan hills covered in oak and birch."
+    ],
+    "checked": false
+  },
+  "symbolize": {
+    "use": [
+      "In many cultures, a white dove symbolizes peace and hope.",
+      "The bride wore a red dress, which symbolizes good luck in her family's tradition."
+    ],
+    "checked": false
+  },
+  "symphonic": {
+    "use": [
+      "The band's new album has a symphonic sound, with strings and horns behind every song.",
+      "After the movie became a hit, its composer turned the music into a symphonic suite for the city orchestra."
+    ],
+    "checked": false
+  },
+  "tacit": {
+    "use": [
+      "When the teacher said nothing about our phones, we took her silence as tacit permission to use them.",
+      "Grandma's tacit approval of my new boyfriend came in the form of a second slice of cake."
+    ],
+    "checked": false
+  },
+  "tactile": {
+    "use": [
+      "Babies learn about the world through tactile exploration, touching and grabbing everything they can reach.",
+      "The museum's tactile exhibit lets blind visitors feel copies of famous sculptures."
+    ],
+    "checked": false
+  },
+  "takeaway": {
+    "use": [
+      "On our trip to London, we grabbed a curry takeaway and ate it in the hotel room.",
+      "Every Friday night in Sydney, Mia's family orders a takeaway, usually fish and chips."
+    ],
+    "checked": false
+  },
+  "tarnish": {
+    "use": [
+      "Grandma's copper pots tarnish quickly, so she cleans them with lemon and salt.",
+      "One rude post online can tarnish a company's good name for years."
+    ],
+    "checked": false
+  },
+  "tattered": {
+    "use": [
+      "Leo still sleeps with the tattered blanket he has had since he was a baby.",
+      "The old map was so tattered that whole villages had disappeared along its torn folds."
+    ],
+    "checked": false
+  },
+  "tearful": {
+    "use": [
+      "There was a tearful goodbye at the airport as Ana's family waved her off to college.",
+      "Watching that old movie always leaves my dad tearful, though he blames his allergies."
+    ],
+    "checked": false
+  },
+  "temperate": {
+    "use": [
+      "The island's temperate climate means you rarely need a heavy coat or an air conditioner.",
+      "Apples grow best where summers are temperate, neither too hot nor too cold."
+    ],
+    "checked": false
+  },
+  "tempt": {
+    "use": [
+      "The sunny weather tempted Jorge to skip work and go to the beach.",
+      "Online stores tempt shoppers with \"only two left\" messages and countdown clocks."
+    ],
+    "checked": false
+  },
+  "tenacious": {
+    "use": [
+      "Even at ninety, Grandpa's mind is tenacious, and he can still recite every poem he learned at school.",
+      "When it comes to trivia, Yara is tenacious: once she reads a fact, she never forgets it."
+    ],
+    "checked": false
+  },
+  "tenuous": {
+    "use": [
+      "At the top of the mountain, the air is so tenuous that climbers struggle to breathe.",
+      "A tenuous mist hung over the lake at dawn, so thin that the sun shone straight through it."
+    ],
+    "checked": false
+  },
+  "tepid": {
+    "use": [
+      "The tea had gone tepid while Hana was on the phone, so she put it back in the microwave.",
+      "A tepid breeze blew in from the bay, barely cooling the crowded room."
+    ],
+    "checked": false
+  },
+  "testicular": {
+    "use": [
+      "Baseball catchers wear a protective cup to prevent testicular injuries from fast pitches.",
+      "The vet checked the puppy's testicular development before scheduling him for neutering."
+    ],
+    "checked": false
+  },
+  "thud": {
+    "use": [
+      "Ripe apples thudded onto the grass every time the wind shook the tree.",
+      "Hearing something thud in the attic, we crept upstairs and found the cat beside a fallen box."
+    ],
+    "checked": false
+  },
+  "ticklish": {
+    "use": [
+      "My aunt handles ticklish family matters, like dividing Grandma's jewelry, with remarkable tact.",
+      "Choosing who sits next to whom at the wedding was ticklish, since half the cousins weren't speaking to each other."
+    ],
+    "checked": false
+  },
+  "tinge": {
+    "use": [
+      "Her excitement about the new job was tinged with worry about leaving her friends behind.",
+      "A little nervousness tinged Kai's voice as he gave his first toast at his sister's wedding."
+    ],
+    "checked": false
+  },
+  "tolerable": {
+    "use": [
+      "The pain after the dental surgery was tolerable, so I took only one pill.",
+      "A good podcast makes even a two-hour commute tolerable."
+    ],
+    "checked": false
+  },
+  "toothed": {
+    "use": [
+      "Use a toothed knife to cut the bread so you don't squash the soft loaf.",
+      "The toothed wheels inside the old clock turn together to move the hands."
+    ],
+    "checked": false
+  },
+  "torrential": {
+    "use": [
+      "The canyon's smooth, rounded boulders were shaped by torrential waters rushing down from the glacier.",
+      "Geologists study torrential deposits, thick layers of gravel left behind by ancient mountain floods."
+    ],
+    "checked": false
+  },
+  "torrid": {
+    "use": [
+      "The two rival chefs had a torrid feud that played out in angry interviews for years.",
+      "Readers loved the poet's torrid letters, each one full of longing and jealousy."
+    ],
+    "checked": false
+  },
+  "traceable": {
+    "use": [
+      "The strange smell in the car turned out to be traceable to a banana under the back seat.",
+      "Every package has a traceable number, so you can follow it online from the warehouse to your door."
+    ],
+    "checked": false
+  },
+  "tranquil": {
+    "use": [
+      "Inside the reef, the lagoon stays tranquil even when big waves crash on the outer rocks.",
+      "The river becomes tranquil below the rapids, so that's where the rafting guides let everyone swim."
+    ],
+    "checked": false
+  },
+  "transcribe": {
+    "use": [
+      "Akira transcribes interviews for a podcast, typing out every word the guests say.",
+      "Before printing existed, monks spent years transcribing books by hand, letter by letter."
+    ],
+    "checked": false
+  },
+  "transitory": {
+    "use": [
+      "The rainbow was transitory, gone before I could even grab my camera.",
+      "Every September, the town's transitory population of summer tourists disappears."
+    ],
+    "checked": false
+  },
+  "translucent": {
+    "use": [
+      "The bathroom window is made of translucent glass, so light comes in but nobody can see inside.",
+      "Paper-thin slices of cucumber look almost translucent when you hold them up to the light."
+    ],
+    "checked": false
+  },
+  "trashy": {
+    "use": [
+      "Gina reads trashy romance novels at the beach and serious history books at home.",
+      "Most of the prizes at the fair were trashy plastic trinkets, but my little brother loved them."
+    ],
+    "checked": false
+  },
+  "tripartite": {
+    "use": [
+      "The neighborhood garden is a tripartite project shared by the school, the library, and a local church.",
+      "Readers often praise the novel's tripartite structure, which follows the heroine through childhood, marriage, and old age."
+    ],
+    "checked": false
+  },
+  "triumphal": {
+    "use": [
+      "The marching band played a triumphal tune as the champions climbed onto the stage.",
+      "Back home, the returning astronauts received a triumphal welcome with flags and confetti."
+    ],
+    "checked": false
+  },
+  "ulterior": {
+    "use": [
+      "When my brother offered to wash my car, I suspected an ulterior motive, and sure enough, he wanted to borrow it.",
+      "The free cooking class had an ulterior aim: to sell everyone an expensive set of pans at the end."
+    ],
+    "checked": false
+  },
+  "unabashed": {
+    "use": [
+      "Unabashed, the little girl sang loudly in the grocery store while strangers smiled.",
+      "Kofi is an unabashed fan of cheesy 1980s music and will play it at any party."
+    ],
+    "checked": false
+  },
+  "unaccountable": {
+    "use": [
+      "For some unaccountable reason, the printer works perfectly for everyone except me.",
+      "Nobody understands Maya's unaccountable dislike of bananas; she has never even tasted one."
+    ],
+    "checked": false
+  },
+  "unassuming": {
+    "use": [
+      "Despite winning three gold medals, the swimmer stayed unassuming and still trains at her old local pool.",
+      "Our new neighbor is so unassuming that we learned he was a famous surgeon only by reading the newspaper."
+    ],
+    "checked": false
+  },
+  "unavoidable": {
+    "use": [
+      "Some delays are unavoidable when you travel during a snowstorm.",
+      "Hana apologized for the unavoidable change of plans; her flight had been canceled."
+    ],
+    "checked": false
+  },
+  "unbecoming": {
+    "use": [
+      "Grandma thought it unbecoming for guests to check their phones at the dinner table.",
+      "His unbecoming jokes at the funeral made several relatives leave the room."
+    ],
+    "checked": false
+  },
+  "uncanny": {
+    "use": [
+      "An uncanny silence fell over the forest, as if something invisible were listening.",
+      "Mia has an uncanny ability to know who is calling before she even looks at her phone."
+    ],
+    "checked": false
+  },
+  "unconscionable": {
+    "use": [
+      "Charging sick patients ten times the normal price for medicine is unconscionable.",
+      "The scammer was unconscionable, cheating elderly people out of their savings with fake prize letters."
+    ],
+    "checked": false
+  },
+  "undue": {
+    "use": [
+      "Since the rent was still undue, Marco used the money to fix his car and planned to pay on the first.",
+      "The accountant listed the undue invoices separately, since none of them had to be paid until next quarter."
+    ],
+    "checked": false
+  },
+  "unequivocal": {
+    "use": [
+      "When I asked my mom if I could get a tattoo, her answer was an unequivocal no.",
+      "The coach gave unequivocal instructions: no phones at practice, no exceptions."
+    ],
+    "checked": false
+  },
+  "ungrateful": {
+    "use": [
+      "I felt ungrateful complaining about the gift, so I thanked my aunt and wore the sweater anyway.",
+      "The ungrateful cat ignored his expensive new bed and slept in the cardboard box it came in."
+    ],
+    "checked": false
+  },
+  "unimportant": {
+    "use": [
+      "The teacher told us to skip the unimportant details and focus on the main events of the story.",
+      "As a child, Amir thought spelling was unimportant, until a typo cost him first prize in an essay contest."
+    ],
+    "checked": false
+  },
+  "uninitiated": {
+    "use": [
+      "Uninitiated hikers often underestimate how quickly the weather can change in the mountains.",
+      "Before the tour, the guide gave the uninitiated members of our group a quick lesson in paddling a canoe."
+    ],
+    "checked": false
+  },
+  "unintelligible": {
+    "use": [
+      "The announcement at the train station was unintelligible, so we asked a guard which platform to use.",
+      "With his mouth full of cake, my nephew gave an unintelligible answer and then burst out laughing."
+    ],
+    "checked": false
+  },
+  "unkind": {
+    "use": [
+      "It was unkind of the older kids to leave Sami out of the game.",
+      "An unkind neighbor kept every ball that bounced over his fence, so the children stopped playing outside."
+    ],
+    "checked": false
+  },
+  "unload": {
+    "use": [
+      "Can you help me unload the groceries from the car before the ice cream melts?",
+      "The movers unloaded the truck in less than an hour and had our beds set up by lunch."
+    ],
+    "checked": false
+  },
+  "unpack": {
+    "use": [
+      "Three months after the move, Daniela still hasn't unpacked the boxes of books in the garage.",
+      "The first thing I do in a hotel room is unpack my suitcase and hang up my shirts."
+    ],
+    "checked": false
+  },
+  "unplug": {
+    "use": [
+      "If the router stops working, unplug it for thirty seconds and then plug it back in.",
+      "Before we left for vacation, Dad unplugged the TV and the toaster to save electricity."
+    ],
+    "checked": false
+  },
+  "unprofitable": {
+    "use": [
+      "The small bookstore was unprofitable for three years, until a café inside finally brought in customers.",
+      "Selling lemonade for ten cents a cup turned out to be unprofitable, since the lemons alone cost more."
+    ],
+    "checked": false
+  },
+  "unprovoked": {
+    "use": [
+      "Swans can seem aggressive, but most of their apparently unprovoked hissing happens when they are guarding a nest.",
+      "Her unprovoked outburst at the meeting surprised everyone, since nobody had criticized her work."
+    ],
+    "checked": false
+  },
+  "unread": {
+    "use": [
+      "Though he loved movies, Paolo was largely unread and had never finished a novel.",
+      "The professor was surprised to find her bright student so unread, unable to name a single classic novel."
+    ],
+    "checked": false
+  },
+  "unruly": {
+    "use": [
+      "The unruly fans threw popcorn onto the court and had to be escorted out by security.",
+      "Our unruly puppy chewed two shoes, barked at the mail carrier, and knocked over a lamp before noon."
+    ],
+    "checked": false
+  },
+  "unsatisfactory": {
+    "use": [
+      "The hotel's reply to our complaint was unsatisfactory, so we wrote directly to the manager.",
+      "After two unsatisfactory haircuts at the new salon, Deepa went back to her old barber."
+    ],
+    "checked": false
+  },
+  "unscrupulous": {
+    "use": [
+      "An unscrupulous mechanic charged Ada for new brakes but never actually replaced them.",
+      "Fans were warned about unscrupulous resellers offering fake concert tickets outside the stadium."
+    ],
+    "checked": false
+  },
+  "unsound": {
+    "use": [
+      "The inspector declared the old pier unsound, so the town closed it to fishermen.",
+      "Several of the apples in the barrel were unsound, soft and brown inside."
+    ],
+    "checked": false
+  },
+  "unspecified": {
+    "use": [
+      "The flight was delayed for an unspecified amount of time, so we found a café in the terminal.",
+      "Beth left the party early for unspecified reasons, and her friends are still curious."
+    ],
+    "checked": false
+  },
+  "unspoken": {
+    "use": [
+      "There was an unspoken rule in our house that nobody touched Dad's coffee mug.",
+      "The two old friends shared an unspoken understanding; a single glance was enough."
+    ],
+    "checked": false
+  },
+  "unsung": {
+    "use": [
+      "Bass players are often the unsung members of a band, keeping the rhythm while the singer gets the applause.",
+      "Her unsung work in the hospital kitchen kept hundreds of patients well fed for thirty years."
+    ],
+    "checked": false
+  },
+  "untidy": {
+    "use": [
+      "My brother's untidy desk is covered in papers, cups, and old granola bar wrappers.",
+      "Her handwriting is so untidy that even she can't read her own shopping lists."
+    ],
+    "checked": false
+  },
+  "untold": {
+    "use": [
+      "The flood caused untold damage to the old library's collection of rare books.",
+      "Untold treasures lie on the ocean floor, from shipwrecks to creatures nobody has ever seen."
+    ],
+    "checked": false
+  },
+  "untoward": {
+    "use": [
+      "The teacher noticed nothing untoward during the exam, so she was surprised to hear about the cheating.",
+      "Accepting expensive gifts from clients is considered untoward at Kumar's company, so he returned the watch."
+    ],
+    "checked": false
+  },
+  "unwell": {
+    "use": [
+      "Grandma felt unwell after the long flight, so she rested for a day before sightseeing.",
+      "The teacher sent the unwell student to the nurse's office to lie down."
+    ],
+    "checked": false
+  },
+  "unwieldy": {
+    "use": [
+      "The old vacuum cleaner was so unwieldy that dragging it up the stairs took two people.",
+      "Carrying an unwieldy surfboard onto the crowded bus, Kai apologized to every passenger he bumped."
+    ],
+    "checked": false
+  },
+  "unwind": {
+    "use": [
+      "Before we could fly the kite, we had to unwind the string from its plastic handle.",
+      "Carefully unwinding the bandage from his ankle, Luis checked whether the swelling had gone down."
+    ],
+    "checked": false
+  },
+  "unwise": {
+    "use": [
+      "It's unwise to go swimming alone in the ocean, especially at night.",
+      "Pierre made the unwise choice of leaving his bike unlocked outside the station, and it vanished within an hour."
+    ],
+    "checked": false
+  },
+  "uppermost": {
+    "use": [
+      "The uppermost branches of the tree were full of ripe cherries that nobody could reach.",
+      "From the uppermost floor of the tower, you can see three different countries on a clear day."
+    ],
+    "checked": false
+  },
+  "usurp": {
+    "use": [
+      "In the play, the king's ambitious brother usurps the throne while the king is away at sea.",
+      "Our new cat quickly usurped the dog's favorite spot on the couch."
+    ],
+    "checked": false
+  },
+  "vagabond": {
+    "use": [
+      "After college, Rhea spent two vagabond years traveling across South America with just a backpack.",
+      "The circus performers in the novel are vagabond artists who never stay in one town for more than a week."
+    ],
+    "checked": false
+  },
+  "valiant": {
+    "use": [
+      "The valiant lifeguard swam out into the huge waves to rescue a tired swimmer.",
+      "Though she was the smallest player on the court, Mina was valiant on defense and never backed down."
+    ],
+    "checked": false
+  },
+  "vehement": {
+    "use": [
+      "Despite his vehement protests, the toddler was buckled into his car seat.",
+      "Residents were vehement in their opposition to the new highway through the park."
+    ],
+    "checked": false
+  },
+  "ventral": {
+    "use": [
+      "A shark's ventral side is pale, so fish swimming below can't easily see it against the bright surface.",
+      "The vet shaved a small patch of fur on the dog's ventral side, along its belly, before the ultrasound."
+    ],
+    "checked": false
+  },
+  "verifiable": {
+    "use": [
+      "Your résumé should list verifiable achievements, like awards or sales figures, rather than vague claims.",
+      "The scientist's results were verifiable, because she shared all her data with other labs."
+    ],
+    "checked": false
+  },
+  "veritable": {
+    "use": [
+      "Grandma's kitchen on Thanksgiving is a veritable factory of pies, stuffing, and rolls.",
+      "After the storm, the backyard became a veritable lake, and the ducks moved in."
+    ],
+    "checked": false
+  },
+  "verity": {
+    "use": [
+      "The detective doubted the verity of the witness's story, since the times didn't match.",
+      "Historians compare old diaries with other records to test their verity."
+    ],
+    "checked": false
+  },
+  "vernacular": {
+    "use": [
+      "The poet wrote in vernacular English, using the slang of her neighborhood instead of formal language.",
+      "Many vernacular plant names, like \"snapdragon,\" are easier to remember than the Latin ones."
+    ],
+    "checked": false
+  },
+  "vindictive": {
+    "use": [
+      "After losing the chess club election, Tom became vindictive and spread rumors about the winner.",
+      "The vindictive villain in the movie spends twenty years planning revenge on the family that fired him."
+    ],
+    "checked": false
+  },
+  "virulent": {
+    "use": [
+      "Some forest mushrooms are so virulent that eating just one can make a person seriously ill.",
+      "The box jellyfish carries a virulent venom, so swimmers on that beach wear full-body suits."
+    ],
+    "checked": false
+  },
+  "vivacious": {
+    "use": [
+      "Our vivacious tour guide kept everyone laughing, even during the long bus ride.",
+      "At eighty, Aunt Carmen is still vivacious, telling jokes and dancing at every family wedding."
+    ],
+    "checked": false
+  },
+  "voluptuous": {
+    "use": [
+      "The painter Rubens is famous for his voluptuous figures with soft, rounded curves.",
+      "For the 1950s film, the costume designer chose a fitted red gown to make the lead actress look voluptuous and glamorous."
+    ],
+    "checked": false
+  },
+  "voracious": {
+    "use": [
+      "Voracious developers bought up every empty lot along the beach, hoping to build more hotels.",
+      "The voracious collector tried to buy every painting the artist had ever made, outbidding museums for each one."
+    ],
+    "checked": false
+  },
+  "vouch": {
+    "use": [
+      "I can vouch for Mario; he has worked for me for five years and has never been late.",
+      "The club let Anya in after two longtime members vouched for her."
+    ],
+    "checked": false
+  },
+  "warlike": {
+    "use": [
+      "In the fantasy game, warlike mountain giants raid any village that refuses to pay them.",
+      "Ancient Sparta was a warlike city that trained its boys for battle from the age of seven."
+    ],
+    "checked": false
+  },
+  "wasteful": {
+    "use": [
+      "Leaving the lights on in empty rooms is wasteful and makes the electric bill higher.",
+      "The wasteful packaging, three layers of plastic for one small toy, annoyed every parent at the party."
+    ],
+    "checked": false
+  },
+  "watcher": {
+    "use": [
+      "As a longtime watcher of the stock market, Mr. Chen can usually sense a crash coming.",
+      "To the casual watcher, the chess game looked dull, but the experts were thrilled by every move."
+    ],
+    "checked": false
+  },
+  "wayward": {
+    "use": [
+      "The wayward goat kept escaping its pen and wandering into the neighbor's vegetable garden.",
+      "As a wayward teenager, Lucas skipped school, but a kind music teacher helped him find his path."
+    ],
+    "checked": false
+  },
+  "wean": {
+    "use": [
+      "Farmers usually wean calves from their mothers at around six months old.",
+      "The zookeepers slowly weaned the baby elephant onto solid food, starting with soft fruit."
+    ],
+    "checked": false
+  },
+  "whet": {
+    "use": [
+      "The movie trailer whetted my curiosity, so I bought tickets for opening night.",
+      "A single week in Tokyo was enough to whet Daniel's interest in learning Japanese."
+    ],
+    "checked": false
+  },
+  "whimsical": {
+    "use": [
+      "The manager's whimsical decisions, like changing the schedule every morning, drove the staff crazy.",
+      "Our cat's taste in food is whimsical: she loves chicken one day and refuses to touch it the next."
+    ],
+    "checked": false
+  },
+  "whoop": {
+    "use": [
+      "The fans whooped and cheered as the home team scored in the final second.",
+      "Grandma whooped with delight when she won the bingo jackpot at the community center."
+    ],
+    "checked": false
+  },
+  "wield": {
+    "use": [
+      "Online reviewers now wield huge influence over which restaurants succeed and which ones close.",
+      "As team captain, Ama wields real control over the lineup, including who takes the penalty kicks."
+    ],
+    "checked": false
+  },
+  "wrongful": {
+    "use": [
+      "The court ruled that the man living in the cottage was its wrongful occupant and ordered him to leave.",
+      "When the real owner of the painting came forward, the museum admitted it had been the wrongful possessor for decades."
+    ],
+    "checked": false
+  }
+}
