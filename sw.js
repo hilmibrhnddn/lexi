@@ -87,4 +87,4 @@ self.addEventListener('fetch', (event) => {
 
 // Released versions and a hash of their files (checked by tests/sw-assets.test.js):
 // lexi-1 025d68e09990
-// lexi-2 f11fb34bcd9c
+// lexi-2 7584ee3e47e2
