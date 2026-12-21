@@ -106,7 +106,7 @@
   },
   "jolly": {
     "use": [
-      "A jolly old baker greeted every customer with a joke and a free cookie.",
+      "The jolly bakery owner greeted every customer with a joke and a free cookie.",
       "Everyone at the harvest festival seemed jolly after a second helping of pie."
     ],
     "checked": false
@@ -169,7 +169,7 @@
   },
   "lesser": {
     "use": [
-      "Of the two bridges, the lesser one carries only foot traffic.",
+      "The lesser road through town carries only local traffic, while trucks use the highway.",
       "The company's lesser products sell mostly in small towns."
     ],
     "checked": false
@@ -183,7 +183,7 @@
   },
   "lick": {
     "use": [
-      "Our office team licked their rivals in the bowling tournament on Friday.",
+      "Our school's chess club licked every rival in the regional tournament this spring.",
       "The kids from Oak Street think they can lick any team in the neighborhood at kickball."
     ],
     "checked": false
@@ -239,7 +239,7 @@
   },
   "lump": {
     "use": [
-      "Don't lump all the students into one group, because each one needs different help.",
+      "The tax form lumps rent, food and travel under a single heading called expenses.",
       "The accountant lumped small purchases together under \"supplies.\""
     ],
     "checked": false
@@ -253,7 +253,7 @@
   },
   "lure": {
     "use": [
-      "Fishermen lure bass with brightly colored plastic worms every spring.",
+      "The ad lured shoppers into the store with a promise of free gifts for the first hundred customers.",
       "Don't be lured by emails that promise you easy money overnight."
     ],
     "checked": false
@@ -267,7 +267,7 @@
   },
   "lyric": {
     "use": [
-      "Pedro hummed the melody but forgot the lyric of the second verse.",
+      "Pedro hummed the melody but forgot the lyrics to the second verse.",
       "Nobody understood the lyrics because the singer mumbled."
     ],
     "checked": false
@@ -344,8 +344,8 @@
   },
   "mechanic": {
     "use": [
-      "Her mechanic movements, stiff and repeated, made the dancer look like a wind-up toy.",
-      "The robot's mechanic walk was slow and perfectly regular."
+      "The dancer's mechanic grace, every step identical, reminded the audience of a clock.",
+      "The workers' mechanic rhythm, lifting and turning without a pause, made them look like part of the machine."
     ],
     "checked": false
   },
@@ -435,7 +435,7 @@
   },
   "migrate": {
     "use": [
-      "Every autumn, geese migrate south for the winter.",
+      "Many families migrate from small villages to the capital and settle there for good.",
       "Many young people migrate to big cities to find work."
     ],
     "checked": false
@@ -450,7 +450,7 @@
   "militant": {
     "use": [
       "A few militant fans demanded that the team fire its coach and refused to hear any compromise.",
-      "The militant faction in the neighborhood association blocked every compromise about parking rules."
+      "The militant wing of the union voted to reject every offer and demanded a complete overhaul of the contract."
     ],
     "checked": false
   },
@@ -498,7 +498,7 @@
   },
   "moist": {
     "use": [
-      "Bake the cake until a toothpick comes out moist but not wet.",
+      "A good chocolate cake is moist inside, never dry or crumbly.",
       "After the rain, the soil in the garden was moist and dark."
     ],
     "checked": false
@@ -533,7 +533,7 @@
   },
   "multitude": {
     "use": [
-      "A multitude of stars appeared as the sky darkened.",
+      "Stars appeared in a multitude as the sky darkened over the lake.",
       "The market sells a multitude of spices from around the world."
     ],
     "checked": false
@@ -547,7 +547,7 @@
   },
   "mutant": {
     "use": [
-      "The scientist found a mutant gene in the fruit flies that made their eyes white.",
+      "The scientist noticed a mutant strain of fruit fly whose eyes were white instead of red.",
       "Farmers noticed a mutant variety of corn with purple kernels."
     ],
     "checked": false
@@ -597,7 +597,7 @@
   "naughty": {
     "use": [
       "The comedian's naughty jokes were not suitable for the family show, so the host asked him to tone them down.",
-      "Grandma blushed at the naughty wink the actor gave the camera."
+      "The comedian's naughty humor drew laughs from the adults, so the show started after the children's bedtime."
     ],
     "checked": false
   },
@@ -652,7 +652,7 @@
   },
   "nonsense": {
     "use": [
-      "The poet filled the verse with nonsense syllables like \"tra-la-lo\" that sing well but mean nothing.",
+      "The singer filled the chorus with nonsense words like \"doo-bee-doo\" that sound fun but mean nothing.",
       "Babies babble nonsense sounds long before they speak real words."
     ],
     "checked": false
@@ -681,7 +681,7 @@
   "null": {
     "use": [
       "The agreement is null if either side fails to sign it.",
-      "A contract made under pressure can be declared null by a court."
+      "A will that was never signed or witnessed may be declared null by the court."
     ],
     "checked": false
   },
@@ -758,7 +758,7 @@
   "oriental": {
     "use": [
       "The auction house sold an oriental carpet with a deep red pattern.",
-      "The museum's oriental art includes ink paintings and silk scrolls."
+      "A hand-knotted oriental rug in deep blue and gold lay under the dining table."
     ],
     "checked": false
   },
@@ -807,7 +807,7 @@
   "overlap": {
     "use": [
       "There is a lot of overlap between biology and chemistry.",
-      "The overlap between their two opinions is small."
+      "The two school buses run at the same hours, and the overlap wastes fuel."
     ],
     "checked": false
   },
@@ -820,7 +820,7 @@
   },
   "pandemic": {
     "use": [
-      "Health teams prepare plans for pandemic outbreaks of the flu.",
+      "A pandemic disease can cross many borders within weeks, so hospitals share information quickly.",
       "Scientists track pandemic disease as it spreads across continents."
     ],
     "checked": false
@@ -828,7 +828,7 @@
   "parade": {
     "use": [
       "Peacocks parade across the lawn with their tails spread wide.",
-      "He parades his new car down Main Street every Sunday."
+      "Every Friday, the rooster parades around the yard as if he owned the whole farm."
     ],
     "checked": false
   },
@@ -869,7 +869,7 @@
   },
   "pause": {
     "use": [
-      "The speaker paused to take a sip of water before the last question.",
+      "Halfway up the hill, we paused to catch our breath and look at the view.",
       "If you pause the video here, you can read the whole sign."
     ],
     "checked": false
@@ -898,7 +898,7 @@
   "penal": {
     "use": [
       "Students studied the penal code to learn which acts are crimes.",
-      "The city introduced penal fines for dumping garbage on the street."
+      "A fine is the mildest penal measure a judge can choose for a minor offense."
     ],
     "checked": false
   },
@@ -975,7 +975,7 @@
   "philosophical": {
     "use": [
       "Their philosophical debate about free will lasted all evening.",
-      "Ayaan took a philosophical view of the delay and read a book."
+      "Her library holds philosophical works from ancient Greece to the present day."
     ],
     "checked": false
   },
@@ -996,7 +996,7 @@
   "pity": {
     "use": [
       "Tess felt pity for the soaked stray cat.",
-      "It's a pity you can't come to the party."
+      "The villagers felt deep pity for the family whose home was lost in the flood."
     ],
     "checked": false
   },
@@ -1044,8 +1044,8 @@
   },
   "prank": {
     "use": [
-      "Before the carnival, the dancers pranked themselves up in sequins and feathers.",
-      "The shop windows were pranked with silver tinsel and red ribbons."
+      "For the carnival, Rosa pranked herself out in a feathered hat and gold gloves.",
+      "The old ballroom was pranked out with paper lanterns and gold streamers for the party."
     ],
     "checked": false
   },
@@ -1065,8 +1065,8 @@
   },
   "privy": {
     "use": [
-      "Behind the hedge was a privy nook where the poet liked to write.",
-      "The cottage sat in a privy valley, hidden from the road and from every neighbor."
+      "A privy garden, hidden behind high walls, lay at the back of the old palace.",
+      "The two friends found a privy spot among the rocks where nobody could see them."
     ],
     "checked": false
   },
@@ -1079,8 +1079,8 @@
   },
   "procession": {
     "use": [
-      "Theologians have debated the procession of the Holy Spirit for many centuries.",
-      "The seminar paper compared how two churches describe the procession."
+      "In this theology course, we learned how different churches explain the procession, meaning how the Holy Spirit originates.",
+      "The seminar paper compared how two churches describe the procession of the Holy Spirit, a teaching about its origin."
     ],
     "checked": false
   },
@@ -1150,14 +1150,14 @@
   "pursuit": {
     "use": [
       "The dog sprinted after the squirrel in hot pursuit.",
-      "The cat shot up the tree in pursuit of a bird."
+      "The children ran in pursuit of the ice cream truck down the whole block."
     ],
     "checked": false
   },
   "quasi": {
     "use": [
-      "The experiment was a quasi success: it worked in the lab but failed outdoors.",
-      "The club has quasi official status; it meets at school but isn't run by it."
+      "The meeting ended with a quasi agreement: both sides nodded, but nothing was written down.",
+      "The club has a quasi-official status; it meets at school but is not run by it."
     ],
     "checked": false
   },
@@ -1185,7 +1185,7 @@
   "realm": {
     "use": [
       "In the realm of cooking, Joseph is a master.",
-      "Few people can rival her in the realm of chess."
+      "Photography is a realm where patience matters more than expensive equipment."
     ],
     "checked": false
   },
@@ -1199,7 +1199,7 @@
   "recruit": {
     "use": [
       "The club is recruiting new volunteers this month.",
-      "She recruited five friends to help move the sofa."
+      "The school recruited three new teachers this spring to fill empty positions."
     ],
     "checked": false
   },
@@ -1345,15 +1345,15 @@
   },
   "retro": {
     "use": [
-      "The union won retro pay for the months before the new contract began.",
+      "Workers will receive retro wages for the months they were underpaid.",
       "The raise includes a retro adjustment covering January through March."
     ],
     "checked": false
   },
   "revive": {
     "use": [
-      "The nurse revived the fainted man with cool water and fresh air.",
-      "Cold air from the open window revived the sleepy student."
+      "The nurse revived the man who had fainted by moving him into fresh air.",
+      "The first-aid trainer showed us how to revive a person who has fainted in a hot room."
     ],
     "checked": false
   },
@@ -1387,7 +1387,7 @@
   },
   "roam": {
     "use": [
-      "Cows roam freely across the hills in summer.",
+      "Stray cats roam the alleys behind the market after dark.",
       "We roamed the old city for hours, looking for a quiet café."
     ],
     "checked": false
@@ -1465,7 +1465,7 @@
   "savage": {
     "use": [
       "The reviewer's savage remarks about the film left the director in tears.",
-      "It was a savage joke, meant only to hurt her feelings."
+      "The savage tone of the debate surprised viewers, who had expected a friendly conversation."
     ],
     "checked": false
   },
@@ -1479,7 +1479,7 @@
   "scotch": {
     "use": [
       "Her scotch approach to cooking meant every vegetable scrap went into the soup.",
-      "Tadeo's scotch habits include reusing tea bags and mending his old socks."
+      "Tadeo's scotch habits include reusing tea bags and mending his old socks instead of buying new ones."
     ],
     "checked": false
   },
@@ -1542,7 +1542,7 @@
   "sinister": {
     "use": [
       "A sinister fog crept across the moor at dusk.",
-      "A sinister shadow slid slowly across the wall of the old house."
+      "Nobody could explain the sinister silence that hung over the empty shop."
     ],
     "checked": false
   },
@@ -1556,7 +1556,7 @@
   "skirt": {
     "use": [
       "Rafael skirted the awkward topic by changing the subject to soccer.",
-      "Whenever I ask about her age, my aunt skirts the question with a joke."
+      "The manager skirted the issue of the late shipment by talking only about next month's plans."
     ],
     "checked": false
   },
@@ -1604,7 +1604,7 @@
   },
   "sonic": {
     "use": [
-      "The aircraft made a loud sonic bang as it crossed the desert.",
+      "The jet's sonic boom rattled the windows of every house in the valley.",
       "Planes flying at sonic speed travel as fast as sound."
     ],
     "checked": false
@@ -1612,7 +1612,7 @@
   "sovereign": {
     "use": [
       "Iceland has been a sovereign nation since 1944.",
-      "As a sovereign state, the island has its own currency and flag."
+      "A sovereign country can make its own laws without asking any other government."
     ],
     "checked": false
   },
@@ -1653,7 +1653,7 @@
   },
   "stain": {
     "use": [
-      "Coffee left a stain on my white shirt.",
+      "There is a faint stain on the tablecloth where the candle dripped.",
       "I scrubbed the stain on the rug with soap and warm water."
     ],
     "checked": false
@@ -1661,7 +1661,7 @@
   "starve": {
     "use": [
       "By noon, the hikers were starving and ate all the sandwiches.",
-      "Don't starve yourself before the match; eat a good breakfast."
+      "We skipped lunch, so by evening the whole family was starving."
     ],
     "checked": false
   },
@@ -1681,7 +1681,7 @@
   },
   "stellar": {
     "use": [
-      "Tom took the stellar role in the school play and learned every line.",
+      "As the stellar performer of the show, Maya earned the longest applause.",
       "The orchestra's stellar player, a young violinist, received a standing ovation."
     ],
     "checked": false
@@ -1730,8 +1730,8 @@
   },
   "submarine": {
     "use": [
-      "During the crash-test demonstration, the dummy submarined under the lap belt, showing why shoulder straps matter.",
-      "Small children can submarine under a loose lap belt, which is why a car seat needs a harness."
+      "The little boy submarined under the couch cushions to hide during the game.",
+      "The toddler submarined under the table to reach her ball."
     ],
     "checked": false
   },
@@ -1745,7 +1745,7 @@
   "substitute": {
     "use": [
       "You can substitute honey for sugar in this recipe.",
-      "The chef substitutes yogurt for cream to make the soup lighter."
+      "The school had to substitute a video for the live speaker, who had gotten sick."
     ],
     "checked": false
   },
@@ -1800,7 +1800,7 @@
   },
   "surplus": {
     "use": [
-      "Surplus bread from the bakery is given to a local shelter.",
+      "The hardware store sells surplus paint at half price every spring.",
       "The farm had surplus tomatoes, so Ines gave baskets to her neighbors."
     ],
     "checked": false
@@ -1821,7 +1821,7 @@
   },
   "swarm": {
     "use": [
-      "The garden swarms with butterflies every single summer.",
+      "Ants swarm over any crumb left on the picnic table.",
       "Tourists swarmed the plaza as soon as the cathedral bells began to ring."
     ],
     "checked": false
@@ -1829,7 +1829,7 @@
   "taboo": {
     "use": [
       "In their family, money is a taboo topic at dinner.",
-      "Talking about salary is taboo at many offices."
+      "Spoilers are taboo in our film club, so nobody mentions the ending."
     ],
     "checked": false
   },
@@ -1863,7 +1863,7 @@
   },
   "temper": {
     "use": [
-      "He has a quick temper, but he calms down fast.",
+      "His temper flared when he saw the broken window, but it passed within minutes.",
       "She lost her temper when the printer jammed again."
     ],
     "checked": false
@@ -1885,7 +1885,7 @@
   "terminate": {
     "use": [
       "The company terminated the contract after the third delay.",
-      "This train terminates at the central station, so all passengers must get off there."
+      "The principal terminated the meeting early because the power went out."
     ],
     "checked": false
   },
@@ -1898,7 +1898,7 @@
   },
   "textile": {
     "use": [
-      "Bangladesh has a large textile industry that makes clothes for many countries.",
+      "Many towns in the north grew up around the textile mills that once lined the river.",
       "The museum's textile collection includes silk scarves and woven rugs."
     ],
     "checked": false
@@ -2067,7 +2067,7 @@
   "tropical": {
     "use": [
       "Pineapples grow in tropical places with warm, wet weather.",
-      "Tropical fruit such as mango and papaya was cheap at the market."
+      "Tropical storms often form over warm ocean water in late summer."
     ],
     "checked": false
   },
@@ -2242,7 +2242,7 @@
   "upwards": {
     "use": [
       "Gray smoke drifted slowly upwards from the chimney.",
-      "Prices are moving upwards again this month, say shoppers."
+      "The balloon floated upwards until it was only a small dot in the sky."
     ],
     "checked": false
   },
@@ -2256,7 +2256,7 @@
   "urgent": {
     "use": [
       "She left an urgent message on his voicemail.",
-      "The old bridge needs urgent repairs before winter arrives."
+      "The doctor sent an urgent request for the test results by noon."
     ],
     "checked": false
   },
@@ -2354,7 +2354,7 @@
   "vomit": {
     "use": [
       "Feeling carsick, Dara vomited by the roadside, and her father handed her a bottle of water.",
-      "The little boy felt sick on the boat and vomited, so we cleaned up and went back to shore."
+      "The flu can make a child vomit several times in one night, so offer small sips of water."
     ],
     "checked": false
   },
