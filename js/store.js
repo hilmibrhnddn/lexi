@@ -19,7 +19,10 @@ export function defaultState() {
     srs: {},
     activity: {},
     quiz: { answered: 0, correct: 0 },
-    games: { hangman: { played: 0, won: 0 }, gaps: { best: 0 }, relay: { best: 0 } },
+    facts: { read: {}, saved: {} },
+    games: {
+      hangman: { played: 0, won: 0 }, gaps: { best: 0 }, relay: { best: 0 }, trivia: { played: 0, best: 0 },
+    },
   };
 }
 
@@ -73,6 +76,11 @@ function repair(s) {
       .map(([id, e]) => [id, { box: e.box, due: e.due, right: count(e.right), wrong: count(e.wrong) }])),
     activity: keepEntries(s.activity, (day, flags) => isIso(day) && isObject(flags)),
     quiz: { answered: count(s.quiz.answered), correct: count(s.quiz.correct) },
+    facts: {
+      read: keepEntries(s.facts.read, (_, date) => isIso(date)),
+      saved: keepEntries(s.facts.saved, (_, date) => isIso(date)),
+    },
+    games: { ...s.games, trivia: { played: count(s.games.trivia.played), best: count(s.games.trivia.best) } },
   };
 }
 
@@ -117,6 +125,18 @@ export function toggleSaved(state, id, today) {
   return { ...state, saved: { ...state.saved, [id]: today }, srs: enroll(state.srs, id, today) };
 }
 
+export function markFactRead(state, id, today) {
+  if (state.facts.read[id]) return state;
+  return { ...state, facts: { ...state.facts, read: { ...state.facts.read, [id]: today } } };
+}
+
+export function toggleFactSaved(state, id, today) {
+  const saved = { ...state.facts.saved };
+  if (saved[id]) delete saved[id];
+  else saved[id] = today;
+  return { ...state, facts: { ...state.facts, saved } };
+}
+
 export function recordQuizAnswer(state, id, correct, today) {
   return {
     ...state,
@@ -133,6 +153,8 @@ export function recordGame(state, game, result) {
   const games = { ...state.games };
   if (game === 'hangman') {
     games.hangman = { played: games.hangman.played + 1, won: games.hangman.won + (result.won ? 1 : 0) };
+  } else if (game === 'trivia') {
+    games.trivia = { played: games.trivia.played + 1, best: Math.max(games.trivia.best, result.score) };
   } else {
     games[game] = { best: Math.max(games[game].best, result.score) };
   }

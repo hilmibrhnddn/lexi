@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { currentStreak, bestStreak, summary } from '../js/stats.js';
-import { defaultState } from '../js/store.js';
+import { defaultState, markFactRead, toggleFactSaved } from '../js/store.js';
 
 const act = (...days) => Object.fromEntries(days.map((d) => [d, { viewed: true }]));
 
@@ -54,4 +54,22 @@ test('summary reports counts and accuracy', () => {
 
 test('accuracy is null before any quiz answer', () => {
   assert.equal(summary(defaultState(), '2026-12-21').accuracy, null);
+});
+
+test('summary counts read and saved facts, only known ids when given', () => {
+  let s = defaultState();
+  for (const id of ['a', 'b', 'gone']) s = markFactRead(s, id, '2026-12-21');
+  s = toggleFactSaved(s, 'b', '2026-12-21');
+  s = toggleFactSaved(s, 'gone', '2026-12-21');
+  assert.equal(summary(s, '2026-12-21').factsRead, 3);
+  assert.equal(summary(s, '2026-12-21').factsSaved, 2);
+  const known = summary(s, '2026-12-21', new Set(['b']));
+  assert.equal(known.factsRead, 1);
+  assert.equal(known.factsSaved, 1);
+});
+
+test('reading facts does not change the streak', () => {
+  const s = markFactRead(defaultState(), 'a', '2026-12-21');
+  assert.equal(currentStreak(s.activity, '2026-12-21'), 0);
+  assert.equal(summary(s, '2026-12-21').streak, 0);
 });

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   STORAGE_KEY, defaultState, normalizeState, loadState, saveState, recordView, toggleSaved,
-  recordQuizAnswer, markQuizDone, recordGame, updateSettings, exportBackup, importBackup,
+  recordQuizAnswer, markQuizDone, recordGame, markFactRead, toggleFactSaved, updateSettings, exportBackup, importBackup,
 } from '../js/store.js';
 
 function memoryStorage(initial) {
@@ -26,7 +26,7 @@ test('default state has the documented shape', () => {
   assert.equal(s.accent, 'indigo');
   assert.equal(s.voice, 'us');
   assert.deepEqual(s.reminder, { on: true, time: '08:30' });
-  assert.deepEqual(s.games, { hangman: { played: 0, won: 0 }, gaps: { best: 0 }, relay: { best: 0 } });
+  assert.deepEqual(s.games, { hangman: { played: 0, won: 0 }, gaps: { best: 0 }, relay: { best: 0 }, trivia: { played: 0, best: 0 } });
   assert.deepEqual(s.quiz, { answered: 0, correct: 0 });
 });
 
@@ -120,6 +120,9 @@ test('backup export and import round-trip', () => {
   let s = recordView(defaultState(), 'tacit', today, 'daily');
   s = toggleSaved(s, 'tacit', today);
   s = updateSettings(s, { onboarded: true, level: 3 });
+  s = markFactRead(s, 'f1', today);
+  s = toggleFactSaved(s, 'f2', today);
+  s = recordGame(s, 'trivia', { score: 6 });
   assert.deepEqual(importBackup(exportBackup(s)), s);
 });
 
@@ -156,4 +159,52 @@ test('normalizeState keeps good settings as they are', () => {
   const good = { level: 3, topics: ['nature', 'talk'], theme: 'dark', accent: 'teal', voice: 'gb', reminder: { on: false, time: '21:05' } };
   const s = normalizeState(good);
   for (const [k, v] of Object.entries(good)) assert.deepEqual(s[k], v, k);
+});
+
+test('default state has empty facts and Trivia scores', () => {
+  const s = defaultState();
+  assert.deepEqual(s.facts, { read: {}, saved: {} });
+  assert.deepEqual(s.games.trivia, { played: 0, best: 0 });
+});
+
+test('saved data from before facts loads with defaults and nothing lost', () => {
+  const old = defaultState();
+  delete old.facts;
+  delete old.games.trivia;
+  old.saved = { tacit: today };
+  old.games.relay.best = 4;
+  const s = normalizeState(old);
+  assert.deepEqual(s.facts, { read: {}, saved: {} });
+  assert.deepEqual(s.games.trivia, { played: 0, best: 0 });
+  assert.deepEqual(s.saved, { tacit: today });
+  assert.equal(s.games.relay.best, 4);
+});
+
+test('junk in facts and Trivia scores is repaired', () => {
+  const s = normalizeState({
+    ...defaultState(),
+    facts: { read: { a: true, b: '2026-12-20' }, saved: 5 },
+    games: { ...defaultState().games, trivia: { played: -1, best: 'x' } },
+  });
+  assert.deepEqual(s.facts, { read: { b: '2026-12-20' }, saved: {} });
+  assert.deepEqual(s.games.trivia, { played: 0, best: 0 });
+});
+
+test('markFactRead keeps the first read date', () => {
+  let s = markFactRead(defaultState(), 'f1', '2026-12-20');
+  s = markFactRead(s, 'f1', today);
+  assert.deepEqual(s.facts.read, { f1: '2026-12-20' });
+});
+
+test('toggleFactSaved adds then removes', () => {
+  let s = toggleFactSaved(defaultState(), 'f1', today);
+  assert.deepEqual(s.facts.saved, { f1: today });
+  s = toggleFactSaved(s, 'f1', today);
+  assert.deepEqual(s.facts.saved, {});
+});
+
+test('recordGame trivia counts plays and keeps the best score', () => {
+  let s = recordGame(defaultState(), 'trivia', { score: 7 });
+  s = recordGame(s, 'trivia', { score: 4 });
+  assert.deepEqual(s.games.trivia, { played: 2, best: 7 });
 });

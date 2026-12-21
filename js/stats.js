@@ -27,7 +27,9 @@ export function bestStreak(activity) {
   return best;
 }
 
-export function summary(state, today) {
+const countKnown = (ids, known) => Object.keys(ids).filter((id) => !known || known.has(id)).length;
+
+export function summary(state, today, factIds) {
   const last30 = [];
   for (let i = 29; i >= 0; i--) {
     const date = addDays(today, -i);
@@ -40,6 +42,8 @@ export function summary(state, today) {
     seen: new Set(state.history.map((h) => h.id)).size,
     learned: Object.values(state.srs).filter(isLearned).length,
     saved: Object.keys(state.saved).length,
+    factsRead: countKnown(state.facts.read, factIds),
+    factsSaved: countKnown(state.facts.saved, factIds),
     accuracy: answered ? Math.round((correct / answered) * 100) : null,
     last30,
   };
