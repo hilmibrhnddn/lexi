@@ -274,7 +274,7 @@
   },
   "anyhow": {
     "use": [
-      "I don't think he's home; anyhow, the lights are off, so there's no point knocking.",
+      "The shop looks closed. Anyhow, it's too late to buy anything, so let's go home.",
       "I know you're tired, but we have to leave early anyhow, so please go to bed."
     ],
     "checked": false
@@ -1079,7 +1079,7 @@
   },
   "creepy": {
     "use": [
-      "Some creepy men kept staring at the girls at the bus stop, so a teacher asked them to leave.",
+      "The creepy salesman stood far too close and kept laughing at his own jokes, so we left the store.",
       "She changed seats because the creepy man next to her kept asking personal questions."
     ],
     "checked": false
