@@ -43,7 +43,7 @@ test('the current tab is marked', async () => {
   const app = await openApp({ state: { onboarded: true } });
   try {
     await app.page.click('nav.tabbar a[data-tab="progress"]');
-    await app.page.waitForFunction(() => location.hash === '#/progress');
+    await app.page.waitForSelector('#app[data-route="/progress"]');
     assert.equal(await app.page.getAttribute('nav.tabbar a[data-tab="progress"]', 'aria-current'), 'page');
     assert.equal(await app.page.getAttribute('nav.tabbar a[data-tab="today"]', 'aria-current'), null);
   } finally { await app.close(); }
