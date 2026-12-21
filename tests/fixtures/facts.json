@@ -1,0 +1,646 @@
+{
+ "version": "fixture",
+ "credits": [
+  "Biology 2e, OpenStax, CC BY 4.0",
+  "Introduction to Philosophy, OpenStax, CC BY 4.0",
+  "Physics, OpenStax, CC BY 4.0",
+  "Principles of Economics 3e, OpenStax, CC BY 4.0",
+  "Psychology 2e, OpenStax, CC BY 4.0",
+  "Smarthistory, Smarthistory, CC BY-NC-SA 4.0",
+  "World History, Volume 1, OpenStax, CC BY 4.0",
+  "World History, Volume 2, OpenStax, CC BY 4.0",
+  "World Regional Geography, University of Minnesota Libraries, CC BY-NC-SA 4.0"
+ ],
+ "facts": [
+  {
+   "id": "history-printing-press",
+   "subject": "history",
+   "title": "The Printing Press Spreads Ideas",
+   "hook": "Movable type let books be made quickly and cheaply for the first time in Europe.",
+   "what": "Around 1450, Johannes Gutenberg built a press that used movable metal type. Before this, books were copied by hand and cost a fortune. Printing made books cheaper, faster to produce and far more common across Europe.",
+   "points": [
+    "Gutenberg worked in the German city of Mainz.",
+    "Printed books cost much less than hand copied ones.",
+    "Reading and new ideas spread quickly across towns."
+   ],
+   "example": "A merchant in the sixteenth century could now buy a printed almanac for a few coins, where a hand copied one would have cost months of wages.",
+   "didYouKnow": "The Gutenberg Bible was among the first major books printed in Europe with movable type.",
+   "source": {
+    "book": "World History, Volume 2",
+    "publisher": "OpenStax",
+    "chapter": "Chapter 1",
+    "heading": "Printing and the Reformation",
+    "section": "Printing and the Reformation",
+    "url": "https://openstax.org/books/world-history-volume-2/pages/1-1-printing-and-the-reformation",
+    "licence": "CC BY 4.0"
+   },
+   "questions": [
+    {
+     "q": "Who built the European printing press around 1450?",
+     "options": [
+      "Johannes Gutenberg",
+      "Martin Luther",
+      "Leonardo da Vinci",
+      "Marco Polo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the printing press make books become?",
+     "options": [
+      "Illegal to own",
+      "Rarer and more costly",
+      "Cheaper and more common",
+      "Only available to monks"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "history-silk-road",
+   "subject": "history",
+   "title": "The Silk Road",
+   "hook": "A web of trade routes joined China to the Mediterranean for centuries.",
+   "what": "The Silk Road was not one road but many linked trade routes crossing Asia. Merchants carried silk, spices and paper westward, and silver, glass and horses eastward. Ideas and religions travelled along with the goods.",
+   "points": [
+    "Routes crossed deserts, mountains and oasis towns.",
+    "Few traders travelled the whole distance themselves.",
+    "Religions such as Buddhism spread along these routes."
+   ],
+   "example": "A trader might carry silk from a Chinese city to Central Asia, sell it there, and never see the buyers who finally wore it in Rome.",
+   "didYouKnow": "The name Silk Road was only invented in the nineteenth century by a German geographer.",
+   "source": {
+    "book": "World History, Volume 1",
+    "publisher": "OpenStax",
+    "chapter": "Chapter 7",
+    "heading": "Trade Across Eurasia",
+    "section": "Trade Across Eurasia",
+    "url": "https://openstax.org/books/world-history-volume-1/pages/7-2-trade-across-eurasia",
+    "licence": "CC BY 4.0"
+   },
+   "questions": [
+    {
+     "q": "What was the Silk Road?",
+     "options": [
+      "A single paved highway",
+      "A network of trade routes",
+      "A river in China",
+      "A Roman war plan"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Besides goods, what travelled along the Silk Road?",
+     "options": [
+      "Telephone signals",
+      "Only soldiers",
+      "Railway engines",
+      "Ideas and religions"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "philosophy-socratic-method",
+   "subject": "philosophy",
+   "title": "The Socratic Method",
+   "hook": "Socrates taught by asking questions instead of giving answers.",
+   "what": "Socrates, an Athenian thinker, believed wisdom began with admitting how little we know. He questioned people about ideas such as justice and courage, pressing them until their weak assumptions showed. This style of careful questioning is still used in teaching today.",
+   "points": [
+    "He wrote nothing; his student Plato recorded his talks.",
+    "Questions expose hidden assumptions in an argument.",
+    "Admitting ignorance is the first step to knowledge."
+   ],
+   "example": "A teacher asks what fairness means, then asks whether a fair rule can ever hurt someone, and the class slowly refines its answer together.",
+   "didYouKnow": "Socrates was put on trial in Athens in 399 BCE and chose to accept the verdict.",
+   "source": {
+    "book": "Introduction to Philosophy",
+    "publisher": "OpenStax",
+    "chapter": "Chapter 2",
+    "heading": "Socrates and Questioning",
+    "section": "Socrates and Questioning",
+    "url": "https://openstax.org/books/introduction-philosophy/pages/2-1-socrates-and-questioning",
+    "licence": "CC BY 4.0"
+   },
+   "questions": [
+    {
+     "q": "How did Socrates mainly teach?",
+     "options": [
+      "By writing textbooks",
+      "By giving long speeches",
+      "By asking questions",
+      "By running experiments"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who recorded many of the talks of Socrates?",
+     "options": [
+      "Plato",
+      "Aristotle",
+      "Homer",
+      "Euclid"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "philosophy-trolley-problem",
+   "subject": "philosophy",
+   "title": "Trolley Problem: Right & Wrong?",
+   "hook": "A thought experiment tests how we weigh lives against rules.",
+   "what": "Imagine a runaway trolley about to hit five people. You can pull a lever to send it toward one person instead. Many people say pulling is fine, yet feel uneasy about pushing someone to stop it. The puzzle shows how rules and outcomes can conflict.",
+   "points": [
+    "Utilitarians judge actions by the results they bring.",
+    "Others hold that some acts are wrong whatever the result.",
+    "The puzzle separates intending harm from foreseeing it."
+   ],
+   "example": "A hospital with five patients needing organs seems like the same sum, but most people feel that taking one healthy patient is clearly wrong.",
+   "didYouKnow": "The puzzle was named by the philosopher Philippa Foot, then developed by Judith Jarvis Thomson.",
+   "source": {
+    "book": "Introduction to Philosophy",
+    "publisher": "OpenStax",
+    "chapter": "Chapter 8",
+    "heading": "Consequences and Duty",
+    "section": "Consequences and Duty",
+    "url": "https://openstax.org/books/introduction-philosophy/pages/8-2-consequences-and-duty",
+    "licence": "CC BY 4.0"
+   },
+   "questions": [
+    {
+     "q": "In the trolley problem, how many people are on the main track?",
+     "options": [
+      "Ten",
+      "One",
+      "Two",
+      "Five"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does the puzzle mainly test?",
+     "options": [
+      "How fast trains travel",
+      "How we weigh outcomes against rules",
+      "How to repair railways",
+      "How to count votes"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "science-photosynthesis",
+   "subject": "science",
+   "title": "How Photosynthesis Works",
+   "hook": "Plants turn light, water and air into sugar and oxygen.",
+   "what": "Photosynthesis is the process plants use to capture sunlight. Inside leaf cells, chlorophyll absorbs light energy and uses it to turn carbon dioxide and water into sugar. Oxygen is released as a by product, which animals then breathe.",
+   "points": [
+    "Chlorophyll gives leaves their green colour.",
+    "Carbon dioxide enters leaves through tiny pores.",
+    "The sugar made feeds the plant and many animals."
+   ],
+   "example": "A houseplant on a sunny windowsill grows towards the glass because its leaves are reaching for the light they need to build sugar.",
+   "didYouKnow": "Most of the oxygen in our air has been produced by photosynthesis over billions of years.",
+   "source": {
+    "book": "Biology 2e",
+    "publisher": "OpenStax",
+    "chapter": "Chapter 8",
+    "heading": "Overview of Photosynthesis",
+    "section": "Overview of Photosynthesis",
+    "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+    "licence": "CC BY 4.0"
+   },
+   "questions": [
+    {
+     "q": "Which pigment absorbs sunlight in plant leaves?",
+     "options": [
+      "Chlorophyll",
+      "Haemoglobin",
+      "Keratin",
+      "Melanin"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which gas is released by photosynthesis?",
+     "options": [
+      "Helium",
+      "Methane",
+      "Oxygen",
+      "Nitrogen"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "science-newton-third-law",
+   "subject": "science",
+   "title": "Newton's Third Law",
+   "hook": "Every force has an equal and opposite partner force.",
+   "what": "Newton's third law says that when one object pushes on another, the second pushes back with a force of the same size in the opposite direction. The two forces act on different objects, which is why they do not simply cancel out.",
+   "points": [
+    "Forces always come in pairs.",
+    "The pair acts on two different objects.",
+    "A rocket moves by pushing exhaust gas backward."
+   ],
+   "example": "When you step off a small boat onto a dock, you push the boat backward as you move forward, and the boat drifts away from the shore.",
+   "didYouKnow": "Astronauts floating in space can push off a wall and drift the other way.",
+   "source": {
+    "book": "Physics",
+    "publisher": "OpenStax",
+    "chapter": "Chapter 4",
+    "heading": "Newton's Third Law of Motion",
+    "section": "Newton's Third Law of Motion",
+    "url": "https://openstax.org/books/physics/pages/4-4-newtons-third-law-of-motion",
+    "licence": "CC BY 4.0"
+   },
+   "questions": [
+    {
+     "q": "What does the third law say about forces?",
+     "options": [
+      "They always cancel out",
+      "They come in equal and opposite pairs",
+      "They only act on moving objects",
+      "They disappear in space"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What pushes a rocket forward?",
+     "options": [
+      "The rocket's wings",
+      "Air pushing from behind",
+      "Gravity from the Moon",
+      "Exhaust gas pushed backward"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "psychology-classical-conditioning",
+   "subject": "psychology",
+   "title": "Classical Conditioning",
+   "hook": "Pavlov showed that learned links can trigger automatic reactions.",
+   "what": "Ivan Pavlov noticed that dogs began to drool at the sound of a bell once the bell had been paired with food. The bell was a neutral signal that became a trigger through repeated pairing. This simple form of learning shapes many human habits and feelings.",
+   "points": [
+    "A neutral signal is paired with something that matters.",
+    "After repeats, the signal alone brings the reaction.",
+    "Fears and cravings can be learned this way."
+   ],
+   "example": "If a person once felt ill after eating a certain meal, the smell of that dish alone may later make them feel sick.",
+   "didYouKnow": "Pavlov first studied digestion in dogs and won a Nobel Prize for that work.",
+   "source": {
+    "book": "Psychology 2e",
+    "publisher": "OpenStax",
+    "chapter": "Chapter 6",
+    "heading": "Classical Conditioning",
+    "section": "Classical Conditioning",
+    "url": "https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning",
+    "licence": "CC BY 4.0"
+   },
+   "questions": [
+    {
+     "q": "What did the dogs in Pavlov's work learn to link?",
+     "options": [
+      "A whistle and a walk",
+      "A light and water",
+      "A bell and food",
+      "A cage and a toy"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What kind of learning is classical conditioning?",
+     "options": [
+      "Learning by pairing signals",
+      "Learning by reading",
+      "Learning by copying a teacher",
+      "Learning by trial and reward only"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "psychology-confirmation-bias",
+   "subject": "psychology",
+   "title": "Confirmation Bias",
+   "hook": "We tend to notice facts that agree with what we already believe.",
+   "what": "Confirmation bias is the habit of searching for, remembering and favouring information that fits our existing beliefs. It works quietly, so people rarely notice it. It can make us overconfident and less willing to change our minds.",
+   "points": [
+    "People seek out news that agrees with them.",
+    "Disagreeing evidence is often ignored or explained away.",
+    "Asking what would prove me wrong helps reduce it."
+   ],
+   "example": "Someone who believes a lucky shirt wins matches will remember the wins while wearing it, and forget the losses in the same shirt.",
+   "didYouKnow": "Even trained scientists can show this bias, which is why experiments are checked by others.",
+   "source": {
+    "book": "Psychology 2e",
+    "publisher": "OpenStax",
+    "chapter": "Chapter 7",
+    "heading": "Cognitive Biases",
+    "section": "Cognitive Biases",
+    "url": "https://openstax.org/books/psychology-2e/pages/7-3-cognitive-biases",
+    "licence": "CC BY 4.0"
+   },
+   "questions": [
+    {
+     "q": "What does confirmation bias favour?",
+     "options": [
+      "Information that is newest",
+      "Information that surprises us",
+      "Information from strangers",
+      "Information that fits our beliefs"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Which habit helps reduce confirmation bias?",
+     "options": [
+      "Reading only one source",
+      "Looking for evidence against our view",
+      "Ignoring all data",
+      "Trusting first impressions"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "economics-opportunity-cost",
+   "subject": "economics",
+   "title": "Opportunity Cost",
+   "hook": "The real cost of a choice is the best option you give up.",
+   "what": "Every choice uses limited time or money, so choosing one thing means not choosing another. Economists call the value of the best alternative you give up the opportunity cost. It is often bigger than the price printed on a label.",
+   "points": [
+    "Resources such as time and money are limited.",
+    "The cost is the next best alternative, not all of them.",
+    "It applies to people, firms and governments alike."
+   ],
+   "example": "If you spend Saturday at a paid shift you could instead have spent studying, the lost study time is part of what that shift really cost.",
+   "didYouKnow": "The idea is sometimes summed up by the saying that there is no such thing as a free lunch.",
+   "source": {
+    "book": "Principles of Economics 3e",
+    "publisher": "OpenStax",
+    "chapter": "Chapter 2",
+    "heading": "Choice in a World of Scarcity",
+    "section": "Choice in a World of Scarcity",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraints",
+    "licence": "CC BY 4.0"
+   },
+   "questions": [
+    {
+     "q": "What is opportunity cost?",
+     "options": [
+      "The value of the best alternative given up",
+      "The price on the label",
+      "The tax on a purchase",
+      "The cost of making a product"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why do we face opportunity costs?",
+     "options": [
+      "Shops are often closed",
+      "Prices are always rising",
+      "Resources are limited",
+      "Money is printed too fast"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "economics-supply-demand",
+   "subject": "economics",
+   "title": "Supply and Demand",
+   "hook": "Prices tend to settle where buyers and sellers agree.",
+   "what": "Demand describes how much buyers want at each price, and supply describes how much sellers offer. When the price is too high, goods go unsold and sellers cut prices. When it is too low, shortages appear and prices rise. The balance point is called equilibrium.",
+   "points": [
+    "Higher prices usually lower the amount demanded.",
+    "Higher prices usually raise the amount supplied.",
+    "Equilibrium is where the two amounts match."
+   ],
+   "example": "When a cold spring ruins the orange harvest, fewer oranges reach shops, so the price of orange juice climbs until buyers buy less.",
+   "didYouKnow": "Real markets rarely sit exactly at equilibrium, but they keep moving towards it.",
+   "source": {
+    "book": "Principles of Economics 3e",
+    "publisher": "OpenStax",
+    "chapter": "Chapter 3",
+    "heading": "Demand and Supply at Work",
+    "section": "Demand and Supply at Work",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+    "licence": "CC BY 4.0"
+   },
+   "questions": [
+    {
+     "q": "What is the point where supply equals demand called?",
+     "options": [
+      "Inflation",
+      "Equilibrium",
+      "Surplus",
+      "Monopoly"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What usually happens to price when there is a shortage?",
+     "options": [
+      "It becomes illegal",
+      "It falls to zero",
+      "It stays fixed forever",
+      "It rises"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "arts-linear-perspective",
+   "subject": "arts",
+   "title": "Linear Perspective",
+   "hook": "Renaissance painters learned to make flat walls look deep.",
+   "what": "In early fifteenth century Florence, artists worked out a method for drawing space on a flat surface. Parallel lines are drawn so they meet at a single vanishing point on the horizon. Objects shrink as they move toward it, which creates a convincing sense of depth.",
+   "points": [
+    "Brunelleschi is credited with the first demonstrations.",
+    "Lines that are parallel in life meet at a vanishing point.",
+    "Alberti wrote the method down for other painters."
+   ],
+   "example": "A painter drawing a long hall makes the floor tiles smaller and closer together toward the far wall, so the room seems to stretch away.",
+   "didYouKnow": "Before this method, many medieval paintings placed figures by importance rather than by distance.",
+   "source": {
+    "book": "Smarthistory",
+    "publisher": "Smarthistory",
+    "chapter": "Renaissance",
+    "heading": "Linear perspective",
+    "section": "Linear perspective",
+    "url": "https://smarthistory.org/linear-perspective/",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "questions": [
+    {
+     "q": "Where do parallel lines meet in linear perspective?",
+     "options": [
+      "At the artist's signature",
+      "At the picture frame",
+      "At a vanishing point",
+      "They never meet"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In which city was linear perspective developed?",
+     "options": [
+      "Florence",
+      "Beijing",
+      "Cairo",
+      "Lisbon"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "arts-impressionism",
+   "subject": "arts",
+   "title": "Impressionism",
+   "hook": "Painters began to capture fleeting light with quick brushstrokes.",
+   "what": "In 1870s France, a group of painters left their studios to paint outdoors. They used short, visible brushstrokes and bright colour to record how light looked at a single moment. Critics mocked the loose style at first, and then the name Impressionism stuck.",
+   "points": [
+    "Claude Monet's Impression, Sunrise gave the group its name.",
+    "Painters often worked quickly outdoors.",
+    "Everyday scenes replaced grand historical subjects."
+   ],
+   "example": "A painter might paint the same haystack at dawn and at dusk to show how changing light turns its colours from pink to deep blue.",
+   "didYouKnow": "The first group show was held in 1874 in the studio of a Paris photographer.",
+   "source": {
+    "book": "Smarthistory",
+    "publisher": "Smarthistory",
+    "chapter": "Modern art",
+    "heading": "Impressionism",
+    "section": "Impressionism",
+    "url": "https://smarthistory.org/impressionism-an-introduction/",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "questions": [
+    {
+     "q": "Which painting gave Impressionism its name?",
+     "options": [
+      "Guernica",
+      "The Starry Night",
+      "The Scream",
+      "Impression, Sunrise"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What did Impressionists try to capture?",
+     "options": [
+      "Perfect royal portraits",
+      "The fleeting effects of light",
+      "Exact map details",
+      "Religious stories only"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "geography-plate-tectonics",
+   "subject": "geography",
+   "title": "Plate Tectonics",
+   "hook": "Earth's surface is a slowly moving jigsaw of rigid plates.",
+   "what": "Earth's outer shell is broken into large plates that drift a few centimetres each year. Where plates collide, pull apart or slide past each other, mountains rise, volcanoes erupt and earthquakes shake the ground. Most of these events happen along plate edges.",
+   "points": [
+    "Plates move about as fast as fingernails grow.",
+    "Colliding plates can build mountain ranges.",
+    "Many volcanoes lie along the Pacific Ring of Fire."
+   ],
+   "example": "The Himalayas keep rising because the Indian plate is still pushing into the Eurasian plate, crumpling the land between them upward.",
+   "didYouKnow": "The Atlantic Ocean is slowly widening as two plates move away from each other.",
+   "source": {
+    "book": "World Regional Geography",
+    "publisher": "University of Minnesota Libraries",
+    "chapter": "Physical geography",
+    "heading": "Plate tectonics",
+    "section": "Plate tectonics",
+    "url": "https://open.lib.umn.edu/worldgeography/chapter/1-2-plate-tectonics/",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "questions": [
+    {
+     "q": "Where do most earthquakes and volcanoes occur?",
+     "options": [
+      "Along plate edges",
+      "Only at the poles",
+      "Only in deserts",
+      "In the middle of plates"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which mountains are rising where two plates collide?",
+     "options": [
+      "The Amazon",
+      "The Sahara",
+      "The Himalayas",
+      "The Great Plains"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "geography-monsoon",
+   "subject": "geography",
+   "title": "The Monsoon",
+   "hook": "Seasonal wind shifts bring South Asia its heavy summer rain.",
+   "what": "In summer, land in South Asia heats faster than the ocean, so moist air is pulled in from the Indian Ocean. This brings heavy rain to the region between June and September. In winter the winds reverse and the weather turns dry.",
+   "points": [
+    "Land heats and cools faster than water.",
+    "Summer winds carry moisture from sea to land.",
+    "Farmers plan planting around the rains."
+   ],
+   "example": "A rice farmer in Bangladesh waits for the first monsoon downpour before flooding the fields and planting the young seedlings.",
+   "didYouKnow": "Mawsynram in India is often named one of the wettest places on Earth.",
+   "source": {
+    "book": "World Regional Geography",
+    "publisher": "University of Minnesota Libraries",
+    "chapter": "South Asia",
+    "heading": "Monsoon climate",
+    "section": "Monsoon climate",
+    "url": "https://open.lib.umn.edu/worldgeography/chapter/9-1-monsoon-climate/",
+    "licence": "CC BY-NC-SA 4.0"
+   },
+   "questions": [
+    {
+     "q": "When does the heavy South Asian monsoon rain mostly fall?",
+     "options": [
+      "Winter",
+      "Summer",
+      "Early spring only",
+      "It never rains"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why do the winds bring rain in summer?",
+     "options": [
+      "Mountains disappear",
+      "The ocean freezes",
+      "The Moon pulls clouds",
+      "Land heats faster than the ocean"
+     ],
+     "answer": 3
+    }
+   ]
+  }
+ ]
+}

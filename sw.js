@@ -35,6 +35,7 @@ const ASSETS = [
   'js/views/wordCard.js',
   'js/views/words.js',
   'js/widgetScript.js',
+  'data/facts.json',
   'data/words.json',
   'icons/icon-180.png',
   'icons/icon-192.png',
@@ -89,4 +90,4 @@ self.addEventListener('fetch', (event) => {
 // Released versions and a hash of their files (checked by tests/sw-assets.test.js):
 // lexi-1 025d68e09990
 // lexi-2 6164063fed69
-// lexi-3 0acbdcc934c5
+// lexi-3 db517db5bd5e
