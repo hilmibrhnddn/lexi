@@ -39,6 +39,7 @@ export function validateUsage(entries, wordsById) {
       if (!/[.!?]["'”’]?$/.test(s)) bad(`sentence ${i + 1} must end with . ! or ?`);
       const hits = (s.match(re) || []).length;
       if (hits !== 1) bad(`sentence ${i + 1} contains "${word.w}" ${hits} times (need exactly once)`);
+      if (s.replace(re, ' ').toLowerCase().includes(word.w.toLowerCase())) bad(`sentence ${i + 1} has "${word.w}" inside another word, which gives away Fill-the-Gap`);
       if (dict.includes(norm(s))) bad(`sentence ${i + 1} copies a dictionary example`);
     });
     if (norm(use[0]) === norm(use[1])) bad('the two sentences are the same');

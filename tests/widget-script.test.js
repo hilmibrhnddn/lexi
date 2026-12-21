@@ -148,10 +148,11 @@ const withoutUse = () => {
   return { ...DATA, words: WORDS.map((w) => { if (w.id !== target.id) return w; const { use, ...rest } = w; return rest; }) };
 };
 
-test('medium widget prefers the How to use it sentence, else the dictionary example', async () => {
+test('medium widget prefers the shorter How to use it sentence, else the dictionary example', async () => {
   const target = dailyWord(WORDS, 2, [], '2026-12-21');
   const r = await runScript(script(), { family: 'medium', now: NOON('2026-12-21'), cachedWords: withUse(USE), cacheAgeDays: 1 });
-  assert.ok(r.texts.includes(`“${USE[0]}”`), r.texts.join('|'));
+  assert.ok(r.texts.includes(`“${USE[1]}”`), r.texts.join('|'));
+  assert.ok(!r.texts.includes(`“${USE[0]}”`), r.texts.join('|'));
   const old = await runScript(script(), { family: 'medium', now: NOON('2026-12-21'), cachedWords: withoutUse(), cacheAgeDays: 1 });
   const ex = target.senses[0].ex[0];
   if (ex) assert.ok(old.texts.includes(`“${ex}”`), old.texts.join('|'));
@@ -165,4 +166,17 @@ test('the app view lists How to use it with escaped sentences', async () => {
   assert.ok(r.presentedHTML.includes('He is always candid with us.'));
   const old = await runScript(script(), { family: null, now: NOON('2026-12-21'), cachedWords: withoutUse(), cacheAgeDays: 1 });
   assert.doesNotMatch(old.presentedHTML, /How to use it/);
+});
+
+test('medium widget lets the definition and sentence shrink to fit; large keeps the first sentence', async () => {
+  const target = dailyWord(WORDS, 2, [], '2026-12-21');
+  const medium = await runScript(script(), { family: 'medium', now: NOON('2026-12-21'), cachedWords: withUse(USE), cacheAgeDays: 1 });
+  const nodes = medium.widget.children;
+  for (const text of [target.senses[0].def, `“${USE[1]}”`]) {
+    const node = nodes.find((c) => c.text === text);
+    assert.ok(node, text);
+    assert.ok(node.minimumScaleFactor > 0 && node.minimumScaleFactor < 1, `${text}: ${node.minimumScaleFactor}`);
+  }
+  const large = await runScript(script(), { family: 'large', now: NOON('2026-12-21'), cachedWords: withUse(USE), cacheAgeDays: 1 });
+  assert.ok(large.texts.includes(`“${USE[0]}”`), large.texts.join('|'));
 });

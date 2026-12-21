@@ -21,6 +21,7 @@ const bad = {
   'no final punctuation': { use: [S1.slice(0, -1), S2], checked: true },
   'word missing': { use: ['The thick smoke began to rise from the old kitchen window.', S2], checked: true },
   'word twice': { use: ['The smoke began to billow and billow from the old kitchen window.', S2], checked: true },
+  'word inside another word': { use: ['The smoke began to billow over the rooftops of Billowtown that night.', S2], checked: true },
   'same twice': { use: [S1, S1.toUpperCase()], checked: true },
   'dictionary copy': { use: ['the water billowed out', S2], checked: true },
   'three sentences': { use: [S1, S2, S1 + ' '], checked: true },
