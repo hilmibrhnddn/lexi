@@ -25,3 +25,13 @@ test('gapSentence gives a blank for every word with use', () => {
   const noBlank = words.filter((w) => w.use).filter((w) => !(gapSentence(w) || '').includes('_____')).map((w) => w.id);
   assert.deepEqual(noBlank, []);
 });
+
+test('every word in data/words.json has 2 use sentences (after a build_words.py rebuild, run `npm run usage`)', () => {
+  const missing = words.filter((w) => !Array.isArray(w.use) || w.use.length !== 2).map((w) => w.id);
+  assert.equal(
+    missing.length,
+    0,
+    `${missing.length} word(s) have no "use" sentences, e.g. ${missing.slice(0, 10).join(', ')}. ` +
+      'If you rebuilt data/words.json with build_words.py, run `npm run usage` to merge the checked sentences back in.',
+  );
+});

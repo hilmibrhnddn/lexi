@@ -4,6 +4,9 @@ Lexi gives you a new English word every day, with its pronunciation, meaning,
 examples, synonyms and origin. It also has a daily quiz that brings back words
 you miss, three word games, and Home Screen and Lock Screen widgets.
 
+Each word's page also has **How to use it**: two example sentences written
+for Lexi, so you see the word in everyday use.
+
 Everything is free and unlocked. There are no ads and no accounts, and nothing
 is tracked.
 
@@ -73,6 +76,31 @@ bash tools/fetch_sources.sh
 ```
 
 This writes `data/words.json`: 700 words for each of the three levels.
+
+### Example sentences
+
+The "How to use it" sentences are written by hand in
+`content/usage/<batch>.json`, one file per batch: `intermediate-1`,
+`intermediate-2`, `advanced-1`, `advanced-2`, `expert-1` and `expert-2`. Each
+file maps a word id to `{ "use": [sentence1, sentence2], "checked": false }`.
+
+```sh
+npm run usage                        # validate, merge, print coverage
+node tools/usage.mjs list <batch>    # the words of a batch
+node tools/usage.mjs packet <batch>  # the batch's sentences, for the checker
+```
+
+`npm run usage` validates every batch, merges only the entries with
+`checked: true` into `data/words.json` as `use`, and prints coverage per batch.
+
+To check a batch, an independent checker reads its packet against
+`tools/usage-check-prompt.md`. Fix whatever it flags and check those entries
+again. Only then set `checked` to `true`.
+
+Run `npm run usage` after every `build_words.py` rebuild, which drops `use`;
+the coverage test in `tests/usage-data.test.js` fails until you do. Any change
+to `data/words.json` also changes the hash on the `sw.js` `// lexi-` line,
+which `npm test` reports.
 
 ### Widget script
 
