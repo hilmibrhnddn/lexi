@@ -28,3 +28,9 @@ createApp({
   p.textContent = `Lexi couldn't start (${err.message}). Check your connection and reopen the app.`;
   root.append(p);
 });
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
+// Ask the browser to keep Lexi's saved data even when storage runs low.
+navigator.storage?.persist?.().catch(() => {});

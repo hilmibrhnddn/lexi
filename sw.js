@@ -1,0 +1,86 @@
+// Lexi offline cache. Bump VERSION whenever any file in ASSETS changes,
+// so phones download the new files the next time Lexi opens online.
+const VERSION = 'lexi-1';
+
+const ASSETS = [
+  './',
+  'index.html',
+  'manifest.webmanifest',
+  'css/app.css',
+  'js/app.js',
+  'js/constants.js',
+  'js/daily.js',
+  'js/games.js',
+  'js/icons.js',
+  'js/main.js',
+  'js/quiz.js',
+  'js/speech.js',
+  'js/srs.js',
+  'js/stats.js',
+  'js/store.js',
+  'js/ui.js',
+  'js/views/choice.js',
+  'js/views/gaps.js',
+  'js/views/hangman.js',
+  'js/views/onboarding.js',
+  'js/views/practice.js',
+  'js/views/progress.js',
+  'js/views/quiz.js',
+  'js/views/relay.js',
+  'js/views/settings.js',
+  'js/views/today.js',
+  'js/views/widget.js',
+  'js/views/word.js',
+  'js/views/wordCard.js',
+  'js/views/words.js',
+  'js/widgetScript.js',
+  'data/words.json',
+  'icons/icon-180.png',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+  'icons/icon-maskable-512.png',
+  'icons/icon.svg',
+  'widget/lexi-widget.js',
+];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(VERSION)
+      .then((cache) => cache.addAll(ASSETS.map((url) => new Request(url, { cache: 'reload' }))))
+      .then(() => self.skipWaiting()),
+  );
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys
+        .filter((key) => key.startsWith('lexi-') && key !== VERSION)
+        .map((key) => caches.delete(key))))
+      .then(() => self.clients.claim()),
+  );
+});
+
+async function respond(request) {
+  const cache = await caches.open(VERSION);
+  const isPage = request.mode === 'navigate';
+  const hit = await cache.match(request, { ignoreSearch: isPage });
+  if (hit) return hit;
+  try {
+    const response = await fetch(request);
+    if (response.ok && response.type === 'basic' && !isPage) cache.put(request, response.clone());
+    return response;
+  } catch (err) {
+    // Offline and not cached: send any page link to the app itself, so its
+    // relative css/ and js/ paths resolve against the app folder.
+    if (isPage) return Response.redirect(new URL('./', self.registration.scope).href, 302);
+    throw err;
+  }
+}
+
+self.addEventListener('fetch', (event) => {
+  const { request } = event;
+  if (request.method !== 'GET') return;
+  if (new URL(request.url).origin !== self.location.origin) return;
+  event.respondWith(respond(request));
+});
