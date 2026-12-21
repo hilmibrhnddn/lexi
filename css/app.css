@@ -284,11 +284,14 @@ button.chip { min-height: 44px; }
 .delta.bad { color: var(--bad); }
 
 .hangman-figure { display: flex; justify-content: center; color: var(--ink); }
-.hangman-figure svg { width: 150px; height: 150px; }
+.hangman-figure svg { width: 104px; height: 104px; }
+.hangman { gap: 10px; }
+.hint { text-align: center; display: flex; flex-direction: column; gap: 4px; }
 .masked { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; font: 700 30px/1 var(--serif); }
 .masked span { min-width: 26px; border-bottom: 3px solid var(--line); text-align: center; padding-bottom: 4px; text-transform: lowercase; }
-.keyboard { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
-.key { min-height: 46px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); font-weight: 700; font-size: 18px; cursor: pointer; text-transform: uppercase; }
+.keyboard { display: flex; flex-direction: column; gap: 7px; margin: 0 -10px; }
+.key-row { display: flex; justify-content: center; gap: 5px; }
+.key { flex: 0 1 34px; min-width: 0; min-height: 46px; padding: 0; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); font-weight: 700; font-size: 18px; cursor: pointer; text-transform: uppercase; }
 .key.hit { background: var(--good-bg); border-color: var(--good); }
 .key.miss { background: var(--surface-2); color: var(--muted); }
 
