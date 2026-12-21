@@ -1,0 +1,57 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { currentStreak, bestStreak, summary } from '../js/stats.js';
+import { defaultState } from '../js/store.js';
+
+const act = (...days) => Object.fromEntries(days.map((d) => [d, { viewed: true }]));
+
+test('streak counts consecutive days ending today', () => {
+  assert.equal(currentStreak(act('2026-12-19', '2026-12-20', '2026-12-21'), '2026-12-21'), 3);
+});
+
+test('streak stays alive until today is over', () => {
+  assert.equal(currentStreak(act('2026-12-19', '2026-12-20', '2026-12-21'), '2026-12-22'), 3);
+});
+
+test('streak breaks after a missed day', () => {
+  assert.equal(currentStreak(act('2026-12-19', '2026-12-20', '2026-12-21'), '2026-12-23'), 0);
+  assert.equal(currentStreak({}, '2026-12-23'), 0);
+});
+
+test('best streak finds the longest run', () => {
+  const a = act('2026-12-01', '2026-12-02', '2026-12-05', '2026-12-06', '2026-12-07', '2026-12-08');
+  assert.equal(bestStreak(a), 4);
+  assert.equal(bestStreak({}), 0);
+});
+
+test('summary reports counts and accuracy', () => {
+  const s = {
+    ...defaultState(),
+    history: [
+      { id: 'a', date: '2026-12-21', kind: 'daily' },
+      { id: 'b', date: '2026-12-21', kind: 'extra' },
+      { id: 'a', date: '2026-12-20', kind: 'extra' },
+    ],
+    srs: {
+      a: { box: 5, due: '2027-01-01', right: 4, wrong: 0 },
+      b: { box: 2, due: '2026-12-23', right: 1, wrong: 0 },
+    },
+    saved: { b: '2026-12-21' },
+    quiz: { answered: 3, correct: 2 },
+    activity: act('2026-12-20', '2026-12-21'),
+  };
+  const sum = summary(s, '2026-12-21');
+  assert.equal(sum.streak, 2);
+  assert.equal(sum.best, 2);
+  assert.equal(sum.seen, 2);
+  assert.equal(sum.learned, 1);
+  assert.equal(sum.saved, 1);
+  assert.equal(sum.accuracy, 67);
+  assert.equal(sum.last30.length, 30);
+  assert.deepEqual(sum.last30[29], { date: '2026-12-21', active: true });
+  assert.deepEqual(sum.last30[0], { date: '2026-11-22', active: false });
+});
+
+test('accuracy is null before any quiz answer', () => {
+  assert.equal(summary(defaultState(), '2026-12-21').accuracy, null);
+});
