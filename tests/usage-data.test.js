@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { batchWords, validateUsage } from '../tools/usage.mjs';
 import { gapSentence } from '../js/quiz.js';
 
-const SHIPPED = ['intermediate-1'];
+const SHIPPED = ['intermediate-1', 'intermediate-2'];
 
 const { words } = JSON.parse(readFileSync(new URL('../data/words.json', import.meta.url), 'utf8'));
 const byId = new Map(words.map((w) => [w.id, w]));
