@@ -73,6 +73,15 @@ export function dailyWord(words, level, topics, date) {
   return order[dayNumber(date) % order.length];
 }
 
+// The fact of the day: a fixed shuffle of all facts (sorted by id first, so
+// input order doesn't matter), indexed by the day number.
+export function dailyFact(facts, date) {
+  if (!facts.length) return null;
+  const sorted = facts.slice().sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  const order = shuffled(sorted, fnv1a('lexi-facts'));
+  return order[dayNumber(date) % order.length];
+}
+
 export function recentDailyWords(words, level, topics, date, n) {
   const start = typeof date === 'string' ? date : isoDate(date);
   const out = [];

@@ -14,6 +14,16 @@ export const TOPICS = [
   { id: 'everyday', label: 'Everyday Life' },
 ];
 
+export const SUBJECTS = [
+  { id: 'history', label: 'History' },
+  { id: 'philosophy', label: 'Philosophy' },
+  { id: 'science', label: 'Science' },
+  { id: 'psychology', label: 'Psychology' },
+  { id: 'economics', label: 'Economics' },
+  { id: 'arts', label: 'Arts' },
+  { id: 'geography', label: 'Geography' },
+];
+
 export const ACCENTS = [
   { id: 'indigo', label: 'Indigo', hex: '#4f46e5' },
   { id: 'teal', label: 'Teal', hex: '#0f766e' },
