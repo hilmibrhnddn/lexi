@@ -1,0 +1,30 @@
+import { createApp } from './app.js';
+
+function pickStorage() {
+  try {
+    const k = '__lexi_probe__';
+    localStorage.setItem(k, '1');
+    localStorage.removeItem(k);
+    return localStorage;
+  } catch {
+    const mem = new Map();
+    return { getItem: (k) => (mem.has(k) ? mem.get(k) : null), setItem: (k, v) => mem.set(k, String(v)) };
+  }
+}
+
+const root = document.getElementById('app');
+
+createApp({
+  root,
+  storage: pickStorage(),
+  fetchWords: () => fetch('data/words.json').then((r) => {
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return r.json();
+  }),
+}).catch((err) => {
+  root.textContent = '';
+  const p = document.createElement('p');
+  p.className = 'loading';
+  p.textContent = `Lexi couldn't start (${err.message}). Check your connection and reopen the app.`;
+  root.append(p);
+});

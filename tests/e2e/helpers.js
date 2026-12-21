@@ -1,0 +1,59 @@
+// Shared end-to-end helpers: serve the repo, open the app in an emulated iPhone.
+import { createRequire } from 'node:module';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { startServer } from '../../tools/serve.mjs';
+import { defaultState } from '../../js/store.js';
+
+const require = createRequire(import.meta.url);
+const { chromium, devices } = require('playwright');
+
+export const ROOT = fileURLToPath(new URL('../..', import.meta.url));
+export const WORDS = JSON.parse(readFileSync(new URL('../../data/words.json', import.meta.url), 'utf8')).words;
+
+const { defaultBrowserType, ...IPHONE } = devices['iPhone 13'];
+
+/**
+ * Opens Lexi. Options:
+ *  state: partial state merged onto defaultState() and seeded once per tab
+ *  date:  'YYYY-MM-DD' → clock fixed at 09:00 local that day
+ *  clock: Date → install a controllable clock at that time (page.clock.runFor etc.)
+ *  hash:  route to open, e.g. '#/settings'
+ *  contextOptions: extra Playwright context options
+ */
+export async function openApp({ state, date, clock, hash = '', contextOptions = {} } = {}) {
+  const server = process.env.LEXI_URL ? null : await startServer(ROOT);
+  const base = process.env.LEXI_URL ? process.env.LEXI_URL.replace(/\/$/, '') : server.url;
+  const browser = await chromium.launch();
+  const context = await browser.newContext({ ...IPHONE, ...contextOptions });
+  const page = await context.newPage();
+  page.setDefaultTimeout(10000);
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(String(e)));
+  page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+  if (clock) await page.clock.install({ time: clock });
+  else if (date) await page.clock.setFixedTime(new Date(`${date}T09:00:00`));
+  if (state) {
+    const seeded = JSON.stringify({ ...defaultState(), ...state });
+    await page.addInitScript((s) => {
+      if (!sessionStorage.getItem('lexi-seeded')) {
+        localStorage.setItem('lexi:v1', s);
+        sessionStorage.setItem('lexi-seeded', '1');
+      }
+    }, seeded);
+  }
+  const url = `${base}/index.html?test=1${hash}`;
+  const close = async () => { await browser.close(); if (server) await server.close(); };
+  try {
+    await page.goto(url);
+    await page.waitForSelector('#app[data-ready]');
+  } catch (err) {
+    await close();
+    throw err;
+  }
+  return {
+    page, context, browser, errors, base, url,
+    stored: () => page.evaluate(() => JSON.parse(localStorage.getItem('lexi:v1'))),
+    close,
+  };
+}

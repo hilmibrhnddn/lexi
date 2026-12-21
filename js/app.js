@@ -1,0 +1,148 @@
+// App context, hash router, theme and day rollover.
+import { isoDate } from './daily.js';
+import { loadState, saveState } from './store.js';
+import { currentStreak } from './stats.js';
+import { ACCENTS } from './constants.js';
+import { ICONS } from './icons.js';
+import * as onboarding from './views/onboarding.js';
+import * as today from './views/today.js';
+import * as word from './views/word.js';
+import * as words from './views/words.js';
+import * as practice from './views/practice.js';
+import * as quiz from './views/quiz.js';
+import * as hangman from './views/hangman.js';
+import * as gaps from './views/gaps.js';
+import * as relay from './views/relay.js';
+import * as progress from './views/progress.js';
+import * as settings from './views/settings.js';
+import * as widget from './views/widget.js';
+
+const ROUTES = [
+  { path: '/onboarding', view: onboarding, chrome: false },
+  { path: '/today', view: today, tab: 'today' },
+  { path: /^\/word\/(.+)$/, keys: ['id'], view: word, tab: 'today' },
+  { path: '/words', view: words, tab: 'words' },
+  { path: '/practice', view: practice, tab: 'practice' },
+  { path: '/practice/quiz', view: quiz, tab: 'practice' },
+  { path: '/practice/hangman', view: hangman, tab: 'practice' },
+  { path: '/practice/gaps', view: gaps, tab: 'practice' },
+  { path: '/practice/relay', view: relay, tab: 'practice' },
+  { path: '/progress', view: progress, tab: 'progress' },
+  { path: '/settings', view: settings },
+  { path: '/settings/widget', view: widget },
+];
+
+export function parseHash(hash) {
+  const raw = (hash || '').replace(/^#/, '') || '/today';
+  const [path, query = ''] = raw.split('?');
+  return { path, query: new URLSearchParams(query) };
+}
+
+function match(path) {
+  for (const r of ROUTES) {
+    if (typeof r.path === 'string' && r.path === path) return { route: r, params: {} };
+    if (r.path instanceof RegExp) {
+      const m = path.match(r.path);
+      if (m) return { route: r, params: Object.fromEntries(r.keys.map((k, i) => [k, decodeURIComponent(m[i + 1])])) };
+    }
+  }
+  return null;
+}
+
+export async function createApp({ root, storage, fetchWords, now = () => new Date() }) {
+  const data = await fetchWords();
+  const app = {
+    words: data.words,
+    byId: new Map(data.words.map((w) => [w.id, w])),
+    credits: data.credits || [],
+    dataVersion: data.version,
+    state: loadState(storage),
+    today: isoDate(now()),
+    testMode: /(^|[?&])test=1(&|$)/.test(location.search.slice(1)),
+    now,
+  };
+  let currentPath = null;
+  let cleanup = null;
+
+  app.setState = (next, { render: rerender = true } = {}) => {
+    app.state = next;
+    saveState(next, storage);
+    applyTheme();
+    updateChrome();
+    if (rerender) render();
+  };
+  app.go = (hash) => {
+    if (location.hash === hash) render();
+    else location.hash = hash;
+  };
+  app.refreshDay = () => {
+    const t = isoDate(now());
+    if (t !== app.today) {
+      app.today = t;
+      render();
+    }
+  };
+  // Views can register a function to run when they are replaced (timers etc.).
+  app.onLeave = (fn) => { cleanup = fn; };
+
+  function applyTheme() {
+    const html = document.documentElement;
+    html.dataset.theme = app.state.theme;
+    const accent = ACCENTS.find((a) => a.id === app.state.accent) || ACCENTS[0];
+    html.style.setProperty('--accent', accent.hex);
+  }
+
+  function updateChrome(tab) {
+    const chip = document.getElementById('streak-chip');
+    if (chip) {
+      const n = currentStreak(app.state.activity, app.today);
+      chip.hidden = n === 0;
+      chip.innerHTML = `${ICONS.flame}<span>${n}</span>`;
+      chip.setAttribute('aria-label', `${n} day streak`);
+    }
+    if (tab !== undefined) {
+      document.querySelectorAll('nav.tabbar a').forEach((a) => {
+        if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page');
+        else a.removeAttribute('aria-current');
+      });
+    }
+  }
+
+  function render() {
+    let { path, query } = parseHash(location.hash);
+    if (!app.state.onboarded && path !== '/onboarding') {
+      location.replace('#/onboarding');
+      path = '/onboarding';
+    }
+    let found = match(path);
+    if (!found) {
+      location.replace('#/today');
+      path = '/today';
+      found = match(path);
+    }
+    if (cleanup) { const fn = cleanup; cleanup = null; fn(); }
+    const { route, params } = found;
+    document.body.classList.toggle('no-chrome', route.chrome === false);
+    const node = route.view.render(app, { ...params, query });
+    root.replaceChildren(node);
+    root.dataset.route = path;
+    if (path !== currentPath) window.scrollTo(0, 0);
+    currentPath = path;
+    updateChrome(route.tab || null);
+  }
+
+  document.querySelectorAll('[data-icon]').forEach((el) => { el.innerHTML = ICONS[el.dataset.icon]; });
+  const settingsBtn = document.getElementById('settings-btn');
+  if (settingsBtn) settingsBtn.innerHTML = ICONS.settings;
+
+  window.addEventListener('hashchange', render);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') app.refreshDay();
+  });
+  setInterval(app.refreshDay, 60000);
+
+  applyTheme();
+  render();
+  root.dataset.ready = '';
+  return app;
+}
