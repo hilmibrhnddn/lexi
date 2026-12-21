@@ -1,1 +1,2452 @@
-{}
+{
+  "abnormal": {
+    "use": [
+      "The vet said the puppy's abnormal sleepiness might mean it was sick, so she booked a checkup.",
+      "Nobody in the village could remember such abnormal heat in early March."
+    ],
+    "checked": false
+  },
+  "absent": {
+    "use": [
+      "Tariq absented himself from the meeting by pretending he had a dentist appointment.",
+      "If you absent yourself from every family dinner, people will start to wonder why."
+    ],
+    "checked": false
+  },
+  "ache": {
+    "use": [
+      "Living abroad, Mei ached for her grandmother's cooking and the noisy market near her old home.",
+      "After months at sea, the sailors ached to see their families again."
+    ],
+    "checked": false
+  },
+  "acquire": {
+    "use": [
+      "Over the years, Hannah slowly acquired a collection of vintage cameras from flea markets.",
+      "You can acquire a new language faster if you practise speaking a little every day."
+    ],
+    "checked": false
+  },
+  "acute": {
+    "use": [
+      "After eating the shellfish, Omar suffered acute stomach pain and went straight to the hospital.",
+      "The doctor explained that an acute infection comes on suddenly and usually clears up quickly."
+    ],
+    "checked": false
+  },
+  "adapt": {
+    "use": [
+      "It took Lucas a few weeks to adapt to the long, dark winters after moving to Finland.",
+      "Chef Amara likes to adapt old family recipes so that they suit modern, healthier tastes."
+    ],
+    "checked": false
+  },
+  "adequate": {
+    "use": [
+      "The tent was small, but it was adequate for two people and a light backpack.",
+      "Is the lighting in this room adequate for reading, or should we bring a lamp?"
+    ],
+    "checked": false
+  },
+  "adjacent": {
+    "use": [
+      "We booked adjacent seats on the train so that we could chat the whole way to Lisbon.",
+      "The bakery is adjacent to the library, so the whole street smells of fresh bread."
+    ],
+    "checked": false
+  },
+  "adjust": {
+    "use": [
+      "Please adjust the mirror before you start driving, or you won't see the cars behind you.",
+      "Kofi had to adjust the volume on the radio because his neighbours were trying to sleep."
+    ],
+    "checked": false
+  },
+  "admirable": {
+    "use": [
+      "Ms. Petrova showed admirable patience when the children kept asking the same question.",
+      "It is admirable that Diego still volunteers at the shelter after working a full week."
+    ],
+    "checked": false
+  },
+  "adoption": {
+    "use": [
+      "The council's adoption of the new recycling plan was welcomed by almost every resident.",
+      "Wider adoption of electric bikes has made the city's streets much quieter in the mornings."
+    ],
+    "checked": false
+  },
+  "adventurous": {
+    "use": [
+      "Feeling adventurous on holiday, Priya tried grilled octopus for the first time.",
+      "My adventurous grandfather took up rock climbing when he turned seventy."
+    ],
+    "checked": false
+  },
+  "advisory": {
+    "use": [
+      "Harbor officials issued an advisory notice telling small boats to stay in port because of strong winds.",
+      "Lena joined the school's advisory committee, which gives the principal suggestions but makes no final decisions."
+    ],
+    "checked": false
+  },
+  "aerial": {
+    "use": [
+      "From the hilltop, Jonas took an aerial photograph of the whole valley using a small drone.",
+      "The film opens with an aerial shot of the city at sunrise, with mist over the rooftops."
+    ],
+    "checked": false
+  },
+  "affection": {
+    "use": [
+      "The old dog greeted every visitor with such affection that nobody could stay nervous for long.",
+      "Though he rarely said it aloud, Grandpa showed his affection by fixing everyone's bikes."
+    ],
+    "checked": false
+  },
+  "affiliation": {
+    "use": [
+      "Her affiliation with the local rowing club gave Sofia a ready-made group of friends in the new city.",
+      "The charity has no affiliation with any company, so all donations go directly to families."
+    ],
+    "checked": false
+  },
+  "affirmative": {
+    "use": [
+      "When I asked if the shop could deliver on Sunday, the manager gave an affirmative answer.",
+      "The committee needed five affirmative votes to approve the new playground."
+    ],
+    "checked": false
+  },
+  "aforementioned": {
+    "use": [
+      "Please bring the aforementioned documents to your interview, including your passport and two photographs.",
+      "The aforementioned café on Maple Street has closed, so we will meet at the library instead."
+    ],
+    "checked": false
+  },
+  "aftermath": {
+    "use": [
+      "In the aftermath of the storm, neighbours worked together to clear fallen branches from the road.",
+      "The team sat in silence in the aftermath of the final whistle, too tired to speak."
+    ],
+    "checked": false
+  },
+  "afterward": {
+    "use": [
+      "We watched the film together, and afterward we talked about the ending for an hour.",
+      "Rinse the rice well, and afterward leave it to soak for twenty minutes."
+    ],
+    "checked": false
+  },
+  "aggregate": {
+    "use": [
+      "The aggregate weight of all the boxes was too much for the small lift to carry.",
+      "Their aggregate score from the three rounds put Nadia's team in first place."
+    ],
+    "checked": false
+  },
+  "agile": {
+    "use": [
+      "Despite his age, the agile goalkeeper leapt across the goal to save the penalty.",
+      "A small, agile cat slipped through the fence and vanished into the neighbour's garden."
+    ],
+    "checked": false
+  },
+  "agony": {
+    "use": [
+      "Hana waited in agony for her exam results, checking her phone every few minutes.",
+      "The hiker cried out in agony when her ankle twisted on the loose rocks."
+    ],
+    "checked": false
+  },
+  "airplane": {
+    "use": [
+      "Leo pressed his face against the window as the airplane rose above the clouds.",
+      "A paper airplane sailed across the classroom and landed on the teacher's desk."
+    ],
+    "checked": false
+  },
+  "alias": {
+    "use": [
+      "The writer Mary Ann Evans, alias George Eliot, is still read all over the world today.",
+      "The old newspaper named the thief as Carlos Vega, alias \"the Fox\", though nobody knew his real name."
+    ],
+    "checked": false
+  },
+  "alien": {
+    "use": [
+      "The idea of leaving work early felt completely alien to a man who loved his job.",
+      "Living in a busy city was alien to Rosa, who had grown up on a quiet farm."
+    ],
+    "checked": false
+  },
+  "align": {
+    "use": [
+      "Please align the edges of the paper before you staple the pages together.",
+      "Ravi tried to align the picture frames so that they hung in a perfectly straight row."
+    ],
+    "checked": false
+  },
+  "alike": {
+    "use": [
+      "The twins look so alike that even their teachers sometimes mix them up.",
+      "My sister and I are alike in many ways, but she is much braver than I am."
+    ],
+    "checked": false
+  },
+  "alpine": {
+    "use": [
+      "We hiked through alpine meadows full of wildflowers, with snowy peaks rising in the distance.",
+      "Elena grew up in a small alpine village where the cows wore bells in summer."
+    ],
+    "checked": false
+  },
+  "alternate": {
+    "use": [
+      "Ines swims on alternate days so that her muscles have time to rest.",
+      "The two choirs sing on alternate Sundays, so the church is never quiet for long."
+    ],
+    "checked": false
+  },
+  "altogether": {
+    "use": [
+      "The baby giggled and ran across the garden in the altogether while her father chased after her with a towel.",
+      "The painter's model was happy to pose in the altogether, as long as the studio was warm."
+    ],
+    "checked": false
+  },
+  "amateur": {
+    "use": [
+      "The amateur choir has no professional singers, but their concerts are always warm and joyful.",
+      "Mateo takes amateur photographs of birds on weekends, just for the pleasure of it."
+    ],
+    "checked": false
+  },
+  "ambient": {
+    "use": [
+      "The café plays soft ambient music, so the room feels calm even when it is full.",
+      "In the darkened room, the ambient light from the street was just enough to find the door."
+    ],
+    "checked": false
+  },
+  "ambiguous": {
+    "use": [
+      "His reply was so ambiguous that I could not tell whether he was saying yes or no.",
+      "The sign was ambiguous: it could mean the road was closed or only that it was slippery."
+    ],
+    "checked": false
+  },
+  "ambition": {
+    "use": [
+      "Ever since she was ten, Naledi's ambition was to become a surgeon.",
+      "Tomas had one great ambition: to open a small bookshop by the sea."
+    ],
+    "checked": false
+  },
+  "ample": {
+    "use": [
+      "There was ample room in the boot for our suitcases and the folding chairs.",
+      "Arrive early, and you will have ample time to find a good seat before the show."
+    ],
+    "checked": false
+  },
+  "ancestral": {
+    "use": [
+      "Every summer, the family returns to their ancestral village in the mountains.",
+      "Grandmother still cooks on the ancestral stove that has stood in the family kitchen for a hundred and fifty years."
+    ],
+    "checked": false
+  },
+  "angular": {
+    "use": [
+      "In physics class, we calculated the angular speed of the wheel as it turned.",
+      "The telescope measures the angular distance between two stars, which is the angle between them as seen from Earth."
+    ],
+    "checked": false
+  },
+  "antique": {
+    "use": [
+      "Jin bought an antique clock from a market stall, and it still chimes every hour.",
+      "The shop is full of antique furniture, from carved chairs to heavy wooden desks."
+    ],
+    "checked": false
+  },
+  "anyhow": {
+    "use": [
+      "It was probably too late to call, but I phoned her anyhow.",
+      "I know you're tired, but we have to leave early anyhow, so please go to bed."
+    ],
+    "checked": false
+  },
+  "apologize": {
+    "use": [
+      "Dev had to apologize to his neighbour after his football broke a window.",
+      "If you are late again, remember to apologize to the whole team, not just the manager."
+    ],
+    "checked": false
+  },
+  "apparel": {
+    "use": [
+      "The store sells outdoor apparel such as waterproof jackets, hiking socks and warm hats.",
+      "Tourists are advised to wear modest apparel when visiting the old temples."
+    ],
+    "checked": false
+  },
+  "appetite": {
+    "use": [
+      "After the long swim, Karim had such an appetite that he ate three sandwiches.",
+      "A lost appetite can be a sign that you are coming down with a cold."
+    ],
+    "checked": false
+  },
+  "applicable": {
+    "use": [
+      "The discount is applicable only to orders placed before the end of the month.",
+      "Please skip any question on the form that is not applicable to you."
+    ],
+    "checked": false
+  },
+  "approximate": {
+    "use": [
+      "Give me an approximate time of arrival, and I will have dinner ready around then.",
+      "The guide told us the approximate height of the tower, though he wasn't sure of the exact number."
+    ],
+    "checked": false
+  },
+  "arbitrary": {
+    "use": [
+      "The rule seemed arbitrary to the children, since nobody could explain why it existed.",
+      "Choosing a number at random is an arbitrary decision, so don't read too much into it."
+    ],
+    "checked": false
+  },
+  "arctic": {
+    "use": [
+      "We stepped out of the plane into arctic air that stung our faces.",
+      "The office was so arctic that Beatriz kept her coat on all day."
+    ],
+    "checked": false
+  },
+  "arrange": {
+    "use": [
+      "The florist took a few minutes to arrange the roses in a tall glass vase.",
+      "Fatima likes to arrange the books on her shelf by colour rather than by title."
+    ],
+    "checked": false
+  },
+  "arrogant": {
+    "use": [
+      "Nobody enjoyed working with the arrogant manager, who never listened to anyone else's ideas.",
+      "He wasn't being arrogant; he had simply forgotten to thank the people who helped him."
+    ],
+    "checked": false
+  },
+  "articulate": {
+    "use": [
+      "Tunde is an articulate speaker who can explain complicated ideas in simple words.",
+      "Even as a child, Mira was so articulate that adults asked her to speak at family events."
+    ],
+    "checked": false
+  },
+  "artistic": {
+    "use": [
+      "Camila has an artistic eye, so she always knows which colours go well together.",
+      "The school offers artistic activities such as painting, pottery and drawing after class."
+    ],
+    "checked": false
+  },
+  "artwork": {
+    "use": [
+      "The children's artwork covered the classroom walls, from bright sunflowers to wobbly horses.",
+      "The designer sent the final artwork for the book cover to the printer on Friday."
+    ],
+    "checked": false
+  },
+  "assumption": {
+    "use": [
+      "It was a safe assumption that the shops would be closed on a public holiday.",
+      "You made the wrong assumption that I would drive, so I left my licence at home."
+    ],
+    "checked": false
+  },
+  "assurance": {
+    "use": [
+      "She spoke with such assurance that everyone in the room believed she knew the answer.",
+      "After years of practice, Gabriel played the piece with calm assurance in front of the audience."
+    ],
+    "checked": false
+  },
+  "atheist": {
+    "use": [
+      "Her atheist father still came to the church to hear her sing in the choir.",
+      "Amir grew up in an atheist household, so religious holidays were new to him until he met his wife."
+    ],
+    "checked": false
+  },
+  "atmospheric": {
+    "use": [
+      "Scientists use satellites to measure atmospheric pressure at different heights above the ground.",
+      "Heavy atmospheric pollution made the skyline hard to see during the summer months."
+    ],
+    "checked": false
+  },
+  "attire": {
+    "use": [
+      "The invitation said formal attire, so Jamal wore his dark suit and a tie.",
+      "Guests arrived in traditional attire, and the hall was a blaze of silk and gold."
+    ],
+    "checked": false
+  },
+  "attract": {
+    "use": [
+      "Bright flowers in the garden attract bees and butterflies all through the summer.",
+      "The festival's free music helps to attract visitors from nearby towns."
+    ],
+    "checked": false
+  },
+  "audit": {
+    "use": [
+      "Every spring, an accountant comes to audit the club's accounts and check that every payment is correct.",
+      "The school asked a specialist to audit its energy use and find ways to save electricity."
+    ],
+    "checked": false
+  },
+  "audition": {
+    "use": [
+      "Chloe will audition for the school play on Thursday, and she has been practising her lines all week.",
+      "Hundreds of young dancers travelled to the city to audition for a place in the ballet company."
+    ],
+    "checked": false
+  },
+  "authentic": {
+    "use": [
+      "The restaurant serves authentic Thai food, cooked by a chef who grew up in Chiang Mai.",
+      "Before buying the painting, Yusuf asked for a certificate to prove it was authentic."
+    ],
+    "checked": false
+  },
+  "auxiliary": {
+    "use": [
+      "The hospital has an auxiliary generator that switches on when the main power fails.",
+      "In English, \"have\" and \"will\" are auxiliary verbs that help to form different tenses."
+    ],
+    "checked": false
+  },
+  "avail": {
+    "use": [
+      "Bao shouted and waved at the departing bus, but it was all to no avail.",
+      "We searched the whole house for the missing keys, to little avail."
+    ],
+    "checked": false
+  },
+  "avid": {
+    "use": [
+      "Grandma is an avid gardener who spends every sunny morning among her tomatoes.",
+      "Nora became an avid reader after her teacher lent her a book about dragons."
+    ],
+    "checked": false
+  },
+  "backing": {
+    "use": [
+      "The new bakery succeeded thanks to the backing of local families who ordered bread every week.",
+      "Without the backing of her coach, Ayesha would never have entered the national competition."
+    ],
+    "checked": false
+  },
+  "backward": {
+    "use": [
+      "With one backward glance at the house, the children climbed into the car.",
+      "The sprinter took a quick backward step to avoid colliding with the referee."
+    ],
+    "checked": false
+  },
+  "bake": {
+    "use": [
+      "On rainy Sundays, Grandpa likes to bake bread and fill the whole house with warmth.",
+      "Bake the cake for forty minutes, until a knife comes out of the centre clean."
+    ],
+    "checked": false
+  },
+  "ballistic": {
+    "use": [
+      "Engineers studied the ballistic path of the rocket, which curved upward and then fell back to Earth.",
+      "In physics, a ballistic object moves only under the pull of gravity once it has been launched."
+    ],
+    "checked": false
+  },
+  "bankrupt": {
+    "use": [
+      "After three bad winters, the little ski resort went bankrupt and closed for good.",
+      "The family-run shop nearly went bankrupt when a large supermarket opened next door."
+    ],
+    "checked": false
+  },
+  "bass": {
+    "use": [
+      "Thabo has a deep bass voice, so the choir always asks him to sing the lowest part.",
+      "The song begins with a slow, rumbling bass guitar that you can feel in your chest."
+    ],
+    "checked": false
+  },
+  "beaten": {
+    "use": [
+      "The temple roof was covered with beaten gold that shone brightly in the afternoon sun.",
+      "The blacksmith showed us a thin plate of beaten copper that he had hammered flat by hand."
+    ],
+    "checked": false
+  },
+  "behold": {
+    "use": [
+      "Climb to the top of the hill, and you will behold the whole valley glowing in the evening light.",
+      "Visitors stood quietly to behold the enormous painting that had hung in the hall for centuries."
+    ],
+    "checked": false
+  },
+  "beneficial": {
+    "use": [
+      "A short walk after dinner is beneficial for your digestion and your mood.",
+      "Learning a second language can be beneficial to your career in many different ways."
+    ],
+    "checked": false
+  },
+  "beta": {
+    "use": [
+      "The software team released a beta version so that customers could test the app before the official launch.",
+      "The scientist ranked the wolves in the pack, calling the strongest one alpha and the next strongest beta."
+    ],
+    "checked": false
+  },
+  "betray": {
+    "use": [
+      "Her shaky voice betrayed how nervous she was, even though she was smiling.",
+      "A tiny smile betrayed Lucia's secret: she already knew about the surprise party."
+    ],
+    "checked": false
+  },
+  "beware": {
+    "use": [
+      "The sign on the gate says \"Beware of the dog\", so we rang the bell and waited outside.",
+      "Travellers should beware of pickpockets in crowded train stations."
+    ],
+    "checked": false
+  },
+  "bias": {
+    "use": [
+      "Mrs. Okafor sewed a strip of bias binding around the neckline so that it would curve smoothly.",
+      "The dressmaker chose a bias cut for the gown so that the silk would fall in soft folds."
+    ],
+    "checked": false
+  },
+  "binary": {
+    "use": [
+      "Computers store information in a binary code made only of zeros and ones.",
+      "Written in the binary system, the number three looks like 11."
+    ],
+    "checked": false
+  },
+  "biomedical": {
+    "use": [
+      "Tendai studies biomedical engineering because she wants to design better artificial limbs.",
+      "The university's biomedical research has led to new tests that catch diseases earlier."
+    ],
+    "checked": false
+  },
+  "bizarre": {
+    "use": [
+      "Something bizarre happened at the market: a goat wearing a tiny hat wandered between the stalls.",
+      "Jorge had a bizarre dream in which his bicycle could talk and give directions."
+    ],
+    "checked": false
+  },
+  "blanket": {
+    "use": [
+      "The school introduced a blanket rule against phones, which applied to every student in every class.",
+      "Saying that all teenagers are lazy is a blanket statement that ignores the many who work hard."
+    ],
+    "checked": false
+  },
+  "blend": {
+    "use": [
+      "Blend the bananas, milk and honey until the mixture is smooth.",
+      "Mina likes the way the old and new buildings blend together on her street."
+    ],
+    "checked": false
+  },
+  "blessing": {
+    "use": [
+      "The young couple asked for the blessing of both families before announcing their wedding date.",
+      "With the principal's blessing, the students started a gardening club behind the gym."
+    ],
+    "checked": false
+  },
+  "blink": {
+    "use": [
+      "The bright light made Sana blink several times before she could see clearly.",
+      "Try not to blink when the photographer takes the picture."
+    ],
+    "checked": false
+  },
+  "blown": {
+    "use": [
+      "We arrived with red cheeks and blown hair after cycling into the wind.",
+      "Blown leaves covered the garden path, and Hamid spent the morning sweeping them up."
+    ],
+    "checked": false
+  },
+  "blueprint": {
+    "use": [
+      "The builder studied the blueprint carefully before cutting the first piece of wood.",
+      "This simple recipe is a blueprint for dozens of different soups; just change the vegetables."
+    ],
+    "checked": false
+  },
+  "bodily": {
+    "use": [
+      "The doctor asked about my bodily health, including sleep, food and exercise.",
+      "Dancers must be aware of every bodily movement, from the tilt of the head to the point of the toes."
+    ],
+    "checked": false
+  },
+  "breadth": {
+    "use": [
+      "Professor Alvarez impressed us with the breadth of her knowledge, from music to marine biology.",
+      "The job needs someone with great breadth of experience, not just one narrow skill."
+    ],
+    "checked": false
+  },
+  "breathe": {
+    "use": [
+      "Close your eyes and breathe slowly in through your nose, then out through your mouth.",
+      "At the top of the mountain, it was hard to breathe because the air was so thin."
+    ],
+    "checked": false
+  },
+  "brunch": {
+    "use": [
+      "On Sundays, we like to brunch at a little café near the river.",
+      "Ayesha and her cousins plan to brunch on pancakes and fruit before heading to the beach."
+    ],
+    "checked": false
+  },
+  "brutal": {
+    "use": [
+      "The marathon runners faced brutal conditions: freezing rain and a wind that stung their faces.",
+      "It was a brutal training session, and by the end everyone was exhausted."
+    ],
+    "checked": false
+  },
+  "burden": {
+    "use": [
+      "Carrying the heavy shopping up five floors was a burden for the elderly woman.",
+      "Paying rent in a big city can be a heavy burden for students."
+    ],
+    "checked": false
+  },
+  "bypass": {
+    "use": [
+      "Take the ring road to bypass the traffic in the centre of town.",
+      "Some people bypass the long queue by buying their tickets online."
+    ],
+    "checked": false
+  },
+  "cancel": {
+    "use": [
+      "We had to cancel the picnic when the forecast promised rain all weekend.",
+      "Did you remember to cancel your gym membership before the new year?"
+    ],
+    "checked": false
+  },
+  "candid": {
+    "use": [
+      "Let me be candid with you: I think your first draft needs a lot more work.",
+      "Thank you for your candid answer, even though it was not what I had hoped to hear."
+    ],
+    "checked": false
+  },
+  "cardiac": {
+    "use": [
+      "The nurse in the cardiac ward checks every patient's heart rate each hour.",
+      "Regular exercise lowers your risk of cardiac problems later in life."
+    ],
+    "checked": false
+  },
+  "cardinal": {
+    "use": [
+      "Honesty is the cardinal rule in our family: you can say anything, as long as it's true.",
+      "The cardinal error in the recipe was adding the eggs while the butter was still hot."
+    ],
+    "checked": false
+  },
+  "careless": {
+    "use": [
+      "A careless mistake in the spreadsheet cost the team an entire afternoon of fixing.",
+      "Be careful with that vase; one careless step and it will smash."
+    ],
+    "checked": false
+  },
+  "cervical": {
+    "use": [
+      "Women are advised to have regular cervical screening tests as part of their health care.",
+      "The nurse explained that a cervical test is quick and can find problems early."
+    ],
+    "checked": false
+  },
+  "characteristic": {
+    "use": [
+      "The long legs and pointed beak are characteristic of a heron.",
+      "With her characteristic cheerfulness, Aunt Lola turned the cancelled flight into an adventure."
+    ],
+    "checked": false
+  },
+  "cheerful": {
+    "use": [
+      "The cheerful waiter greeted every customer by name and made the whole café feel friendly.",
+      "Even on grey mornings, Paolo stays cheerful, whistling as he walks to work."
+    ],
+    "checked": false
+  },
+  "childish": {
+    "use": [
+      "Sulking because you lost the game is a little childish, don't you think?",
+      "Arjun was embarrassed by his childish laughter in the quiet, serious meeting."
+    ],
+    "checked": false
+  },
+  "chronological": {
+    "use": [
+      "Please list your jobs in chronological order, starting with the earliest one.",
+      "The museum arranges its photographs in chronological sequence, so you can watch the town grow."
+    ],
+    "checked": false
+  },
+  "cinema": {
+    "use": [
+      "We stood in line at the cinema for an hour to see the new film.",
+      "Cinema was Ingrid's passion, and she watched a different film every Friday night."
+    ],
+    "checked": false
+  },
+  "civic": {
+    "use": [
+      "Voting and volunteering are part of your civic duty as a member of the community.",
+      "The new civic centre offers language classes, a gym and a small theatre for local residents."
+    ],
+    "checked": false
+  },
+  "clarify": {
+    "use": [
+      "Could you clarify what you mean by \"soon\"? Do you mean today or next week?",
+      "The teacher drew a diagram on the board to clarify how the water cycle works."
+    ],
+    "checked": false
+  },
+  "classy": {
+    "use": [
+      "Their wedding was a classy event, with soft lighting, live jazz and simple white flowers.",
+      "Leila wore a plain black dress and a single pearl necklace for a classy look."
+    ],
+    "checked": false
+  },
+  "climb": {
+    "use": [
+      "We decided to climb the hill behind the village to watch the sunrise.",
+      "Prices continued to climb all year, so many families began shopping more carefully."
+    ],
+    "checked": false
+  },
+  "clone": {
+    "use": [
+      "Scientists managed to clone a sheep named Dolly in 1996, which made headlines around the world.",
+      "If you want to clone a plant, cut a healthy stem and let it grow roots in water."
+    ],
+    "checked": false
+  },
+  "cloth": {
+    "use": [
+      "Wipe the table with a damp cloth before you set out the plates.",
+      "The market sells brightly coloured cloth, which local tailors turn into shirts and dresses."
+    ],
+    "checked": false
+  },
+  "cloudy": {
+    "use": [
+      "It was cloudy all morning, but the sun finally came out after lunch.",
+      "The water in the old fish tank turned cloudy, so Ben cleaned it on Saturday."
+    ],
+    "checked": false
+  },
+  "cluster": {
+    "use": [
+      "A cluster of tiny white flowers grew in the shade by the garden wall.",
+      "Around the food stall, a cluster of hungry tourists waited for their noodles."
+    ],
+    "checked": false
+  },
+  "cognitive": {
+    "use": [
+      "Puzzles and board games are good cognitive exercise for people of all ages.",
+      "A psychologist explained that children's cognitive skills, such as memory and attention, develop quickly in the early school years."
+    ],
+    "checked": false
+  },
+  "coherent": {
+    "use": [
+      "After a good night's sleep, Rafael could finally give a clear, coherent account of what had happened.",
+      "A good essay needs a coherent structure, so each paragraph should lead naturally to the next."
+    ],
+    "checked": false
+  },
+  "collapse": {
+    "use": [
+      "The old wooden bridge began to collapse when the river rose during the storm.",
+      "Exhausted after the marathon, Femi was ready to collapse on the sofa as soon as he got home."
+    ],
+    "checked": false
+  },
+  "collegiate": {
+    "use": [
+      "Diana played collegiate basketball for four years before joining a professional team.",
+      "The town fills with collegiate energy every September, when thousands of students return to campus."
+    ],
+    "checked": false
+  },
+  "colorful": {
+    "use": [
+      "The market stalls were colorful, piled with red peppers, yellow lemons and purple onions.",
+      "Sofia wore a colorful scarf that made her easy to spot in the crowd."
+    ],
+    "checked": false
+  },
+  "communicate": {
+    "use": [
+      "Tourists who don't share a language can still communicate by pointing and smiling.",
+      "It is important to communicate clearly with your team when plans change at the last minute."
+    ],
+    "checked": false
+  },
+  "companion": {
+    "use": [
+      "For years, the old dog was Mr. Chen's loyal companion on his daily walks.",
+      "Shira found a good travelling companion in Elif, whom she met at a hostel in Istanbul."
+    ],
+    "checked": false
+  },
+  "compatible": {
+    "use": [
+      "This charger is compatible with most phones, so you won't need to buy a different one.",
+      "Ana and her flatmate are very compatible; they both love quiet evenings and a clean kitchen."
+    ],
+    "checked": false
+  },
+  "compose": {
+    "use": [
+      "Flour, eggs and a little milk compose the basic mixture for these pancakes.",
+      "About twelve players compose the squad, and most of them are still in school."
+    ],
+    "checked": false
+  },
+  "compound": {
+    "use": [
+      "Compound words such as \"sunflower\" and \"toothbrush\" are made from two smaller words joined together.",
+      "A compound sentence joins two complete thoughts with a word such as \"and\" or \"but\"."
+    ],
+    "checked": false
+  },
+  "comprehend": {
+    "use": [
+      "Young children can't always comprehend why they must wait their turn.",
+      "It took me a while to comprehend the instructions, because they were printed in very small type."
+    ],
+    "checked": false
+  },
+  "compulsory": {
+    "use": [
+      "Wearing a helmet is compulsory for all cyclists on the school trip.",
+      "In many countries, maths is a compulsory subject until the age of sixteen."
+    ],
+    "checked": false
+  },
+  "conceive": {
+    "use": [
+      "Ravi was the first to conceive the idea of a street library, and the neighbours quickly joined in.",
+      "Maya hopes to conceive the plot of a short film that shows daily life in her hometown."
+    ],
+    "checked": false
+  },
+  "concentrate": {
+    "use": [
+      "If you boil the soup for another hour, it will concentrate the flavour.",
+      "Evaporation in the hot sun helps to concentrate the salt in the shallow pools."
+    ],
+    "checked": false
+  },
+  "conceptual": {
+    "use": [
+      "The designer showed us a conceptual drawing of the new park before any building began.",
+      "Maths becomes easier once you grasp the conceptual idea behind a formula, not just the steps."
+    ],
+    "checked": false
+  },
+  "concise": {
+    "use": [
+      "Please keep your email concise; a few clear sentences are better than three long paragraphs.",
+      "The guidebook gives a concise history of the town in just two pages."
+    ],
+    "checked": false
+  },
+  "concord": {
+    "use": [
+      "The witness's account concords with the photographs taken that afternoon.",
+      "Our travel plans concord nicely: you fly in on Friday, and I arrive that same evening."
+    ],
+    "checked": false
+  },
+  "condemn": {
+    "use": [
+      "Readers wrote to the newspaper to condemn the plan to cut down the old oak tree.",
+      "The mayor was quick to condemn the vandals who painted over the school's mural."
+    ],
+    "checked": false
+  },
+  "confirmation": {
+    "use": [
+      "The test results gave doctors confirmation that the new treatment was working.",
+      "Her calm smile was confirmation, if I needed any, that the interview had gone well."
+    ],
+    "checked": false
+  },
+  "confront": {
+    "use": [
+      "Hana decided to confront her fear of heights by climbing the lookout tower, one step at a time.",
+      "In the final, the home team will confront the defending champions."
+    ],
+    "checked": false
+  },
+  "conquer": {
+    "use": [
+      "Marta wants to conquer her fear of swimming before the family trip to Greece.",
+      "Alexander hoped to conquer the tallest mountain in the region before winter closed the pass."
+    ],
+    "checked": false
+  },
+  "conscious": {
+    "use": [
+      "Tomas made a conscious decision to walk to work instead of taking the bus.",
+      "It takes a conscious effort for Dalia to speak slowly when she is excited."
+    ],
+    "checked": false
+  },
+  "construct": {
+    "use": [
+      "The students will construct a small bridge from sticks and string for their science project.",
+      "The council will construct a new playground next to the library."
+    ],
+    "checked": false
+  },
+  "constructive": {
+    "use": [
+      "Zainab appreciated her teacher's constructive feedback, which showed exactly how to improve the essay.",
+      "Rather than just complaining, try making a constructive suggestion that the whole group can use."
+    ],
+    "checked": false
+  },
+  "consult": {
+    "use": [
+      "If the pain continues, consult a doctor before taking any more medicine.",
+      "Before buying the house, Ola and Femi decided to consult an expert about the roof."
+    ],
+    "checked": false
+  },
+  "contempt": {
+    "use": [
+      "The waiter looked at the rude customer with open contempt and then turned away.",
+      "She spoke of cheating in sport with contempt, saying it spoils the game for everyone."
+    ],
+    "checked": false
+  },
+  "contingent": {
+    "use": [
+      "Our picnic is contingent on the weather, so we will decide on Saturday morning.",
+      "The job offer was contingent upon a successful medical check."
+    ],
+    "checked": false
+  },
+  "contrary": {
+    "use": [
+      "Contrary to popular belief, bats are not blind; they see quite well.",
+      "The test results were contrary to what the doctor had expected."
+    ],
+    "checked": false
+  },
+  "convenient": {
+    "use": [
+      "The flat is convenient for commuters because the station is only two minutes away.",
+      "Is Thursday afternoon a convenient time for you to come by?"
+    ],
+    "checked": false
+  },
+  "converse": {
+    "use": [
+      "If all dogs are animals, the converse statement, that all animals are dogs, is clearly false.",
+      "In the converse case, lowering the temperature makes the metal shrink instead of expand."
+    ],
+    "checked": false
+  },
+  "convert": {
+    "use": [
+      "Julia needs to convert her savings from dollars to euros before the trip to Rome.",
+      "The couple plan to convert their garage into a small studio for painting."
+    ],
+    "checked": false
+  },
+  "convey": {
+    "use": [
+      "A single photograph can convey more emotion than a whole page of words.",
+      "Please convey my thanks to your parents for the lovely dinner."
+    ],
+    "checked": false
+  },
+  "convict": {
+    "use": [
+      "After a three-day trial, the jury voted to convict the thief of stealing the paintings.",
+      "Judges need strong evidence before they can convict anyone of a crime."
+    ],
+    "checked": false
+  },
+  "convince": {
+    "use": [
+      "It took an hour to convince Dad that we really did need a bigger table.",
+      "Her calm, honest answers helped to convince the interviewers that she was the right person for the job."
+    ],
+    "checked": false
+  },
+  "coronary": {
+    "use": [
+      "Doctors say a healthy diet lowers the risk of coronary heart disease.",
+      "The coronary arteries carry blood to the heart muscle, so a blockage there is serious."
+    ],
+    "checked": false
+  },
+  "counsel": {
+    "use": [
+      "A good teacher knows how to counsel students who feel nervous about their exams.",
+      "The old fisherman would counsel the young sailors to respect the sea."
+    ],
+    "checked": false
+  },
+  "countless": {
+    "use": [
+      "Countless stars were visible from the desert camp, far from any city lights.",
+      "Rita has made countless cups of tea for her visitors, and she has never once complained."
+    ],
+    "checked": false
+  },
+  "courageous": {
+    "use": [
+      "It was courageous of Emil to admit his mistake in front of the whole class.",
+      "A courageous young swimmer dived into the cold lake to rescue a dog."
+    ],
+    "checked": false
+  },
+  "covert": {
+    "use": [
+      "The two friends planned a covert party to surprise Jamal, hiding the invitations in a bookshelf.",
+      "A covert glance at his watch told Sam that the speech had already lasted forty minutes."
+    ],
+    "checked": false
+  },
+  "cowardly": {
+    "use": [
+      "Running away from the argument felt cowardly, so Ivy stayed and listened.",
+      "The knight in the story was cowardly, and he hid behind a tree at the first sign of the dragon."
+    ],
+    "checked": false
+  },
+  "cradle": {
+    "use": [
+      "She learned to cradle the newborn in the crook of her arm while he slept.",
+      "Anya used both hands to cradle the injured bird gently and carry it home."
+    ],
+    "checked": false
+  },
+  "credible": {
+    "use": [
+      "The detective found Maria's story credible because every detail matched the video.",
+      "Reviews from real customers are more credible than adverts."
+    ],
+    "checked": false
+  },
+  "creepy": {
+    "use": [
+      "The empty hallway was so creepy at night that Theo kept the lights on.",
+      "There was something creepy about the old doll's glassy eyes that seemed to follow us around the room."
+    ],
+    "checked": false
+  },
+  "crisp": {
+    "use": [
+      "The photo was so crisp that we could read the tiny sign in the distance.",
+      "On the new speakers, the sound was crisp, and every note of the violin was easy to hear."
+    ],
+    "checked": false
+  },
+  "critique": {
+    "use": [
+      "Each Friday, the art class gathers to critique one another's paintings kindly and honestly.",
+      "Professor Wu will critique our drafts next week, so please send them by Monday."
+    ],
+    "checked": false
+  },
+  "crooked": {
+    "use": [
+      "The old fence was crooked, and several of its posts leaned in different directions.",
+      "Alina hung the picture, stepped back, and saw that it was crooked, so she straightened it."
+    ],
+    "checked": false
+  },
+  "crude": {
+    "use": [
+      "The boys built a crude raft out of branches and old rope, and it floated for ten minutes.",
+      "His crude drawing of a horse looked more like a dog, but he was proud of it."
+    ],
+    "checked": false
+  },
+  "cruise": {
+    "use": [
+      "On warm evenings, teenagers cruise along the seafront in their parents' cars, playing loud music.",
+      "We like to cruise through the old part of town on Sundays with the windows down."
+    ],
+    "checked": false
+  },
+  "cultivate": {
+    "use": [
+      "The farmers cultivate the fields each spring, before the rains arrive.",
+      "Before planting, you need to cultivate the soil by breaking up the hard lumps."
+    ],
+    "checked": false
+  },
+  "curtain": {
+    "use": [
+      "They decided to curtain the large bedroom window with thick blue cloth to keep out the morning sun.",
+      "It took Mariam an afternoon to curtain all four windows of her new flat."
+    ],
+    "checked": false
+  },
+  "damaging": {
+    "use": [
+      "The damaging wind pulled tiles off the roof and knocked down the garden fence.",
+      "A single damaging review can hurt a small restaurant for months."
+    ],
+    "checked": false
+  },
+  "deadly": {
+    "use": [
+      "Some mushrooms in the forest are deadly, so never eat one unless an expert says it is safe.",
+      "The sea snake's venom is deadly, but the animal rarely bites people."
+    ],
+    "checked": false
+  },
+  "deceased": {
+    "use": [
+      "The deceased artist's paintings were displayed in the town hall for the first time.",
+      "Flowers were left outside the house of their deceased neighbour, who had been loved by everyone."
+    ],
+    "checked": false
+  },
+  "declare": {
+    "use": [
+      "Mrs. Adeyemi stood up and declared that this was the best harvest festival she had ever seen.",
+      "Ben declared loudly that he would never eat another slice of cake."
+    ],
+    "checked": false
+  },
+  "decrease": {
+    "use": [
+      "There has been a sharp decrease in the number of birds visiting our garden this year.",
+      "The shop owner noticed a small decrease in sales after the road works began."
+    ],
+    "checked": false
+  },
+  "deficiency": {
+    "use": [
+      "A vitamin deficiency can make you feel tired and weak.",
+      "The report found a serious deficiency in the school's supply of books, so the children had to share."
+    ],
+    "checked": false
+  },
+  "deficit": {
+    "use": [
+      "The club had a deficit of two thousand euros at the end of the year because the roof repairs cost so much.",
+      "Our team went into half-time with a deficit of three goals, but we still hoped to win."
+    ],
+    "checked": false
+  },
+  "defy": {
+    "use": [
+      "Teenagers sometimes defy their parents just to prove they can think for themselves.",
+      "The little tree seemed to defy the strong wind, standing firm on top of the cliff."
+    ],
+    "checked": false
+  },
+  "delete": {
+    "use": [
+      "Please delete the old photos from your phone so that there is room for new ones.",
+      "If you delete this file, you will not be able to get it back."
+    ],
+    "checked": false
+  },
+  "deliberate": {
+    "use": [
+      "The pianist made a deliberate pause before the final chord to build tension.",
+      "Leaving the door open was a deliberate choice, since we wanted the cat to come in."
+    ],
+    "checked": false
+  },
+  "delicate": {
+    "use": [
+      "Handle the glass ornaments with care, because they are very delicate.",
+      "The delicate pattern on the lace curtain took the weaver many months to finish."
+    ],
+    "checked": false
+  },
+  "demanding": {
+    "use": [
+      "Being a nurse is demanding work, with long shifts and little time to sit down.",
+      "Her demanding boss expects every report to be perfect and on time."
+    ],
+    "checked": false
+  },
+  "dental": {
+    "use": [
+      "Remember to book a dental checkup every six months, even if your teeth feel fine.",
+      "Dental floss is good for cleaning the small spaces between your teeth."
+    ],
+    "checked": false
+  },
+  "depart": {
+    "use": [
+      "The last train will depart from platform four at ten past midnight.",
+      "Guests began to depart as soon as the music stopped, thanking the host at the door."
+    ],
+    "checked": false
+  },
+  "depend": {
+    "use": [
+      "Whether we go hiking will depend on the weather this weekend.",
+      "Young birds depend on their parents for food until they learn to fly."
+    ],
+    "checked": false
+  },
+  "descriptive": {
+    "use": [
+      "Her letters were so descriptive that I could picture the market and smell the spices.",
+      "Add a descriptive paragraph to your essay, so that the reader can see the setting."
+    ],
+    "checked": false
+  },
+  "despise": {
+    "use": [
+      "Mia used to despise early mornings, but now she loves watching the sun rise.",
+      "He didn't despise his rivals; he simply wanted to beat them fairly."
+    ],
+    "checked": false
+  },
+  "destructive": {
+    "use": [
+      "The destructive floods washed away roads and bridges in several villages.",
+      "A puppy left alone can be surprisingly destructive, chewing shoes, cushions and even the sofa legs."
+    ],
+    "checked": false
+  },
+  "detect": {
+    "use": [
+      "Smoke alarms detect small amounts of smoke long before a fire spreads.",
+      "Dogs can detect smells that people would never notice."
+    ],
+    "checked": false
+  },
+  "dialect": {
+    "use": [
+      "In the north of the country, my grandmother speaks a dialect that people in the capital find hard to follow.",
+      "Linguists recorded the village's local dialect before it disappeared."
+    ],
+    "checked": false
+  },
+  "digest": {
+    "use": [
+      "It can take several hours for the body to digest a heavy meal.",
+      "Cows have a special stomach that helps them digest grass."
+    ],
+    "checked": false
+  },
+  "dire": {
+    "use": [
+      "The hikers were in dire need of water after two days without finding a stream.",
+      "Scientists issued a dire warning about the lack of rain in the region."
+    ],
+    "checked": false
+  },
+  "disappear": {
+    "use": [
+      "Socks seem to disappear in the washing machine, and nobody knows where they go.",
+      "The little boat began to disappear into the fog until we could see only its light."
+    ],
+    "checked": false
+  },
+  "disastrous": {
+    "use": [
+      "The picnic was disastrous: it rained, the sandwiches fell in the mud, and we lost the car keys.",
+      "Leaving the tent unzipped was a disastrous choice, because the rain soaked everything inside."
+    ],
+    "checked": false
+  },
+  "discharge": {
+    "use": [
+      "The new officer worked hard to discharge her duties at the town hall with care.",
+      "Mr. Singh did his best to discharge his responsibilities as treasurer, even when he was very busy."
+    ],
+    "checked": false
+  },
+  "disciplinary": {
+    "use": [
+      "The school held a disciplinary meeting with the students who had broken the lab equipment.",
+      "After repeated lateness, the company took disciplinary action and gave him a written warning."
+    ],
+    "checked": false
+  },
+  "discrete": {
+    "use": [
+      "The software divides the data into discrete groups, so each group can be checked on its own.",
+      "A pixel is a discrete unit of a digital image, separate from the pixels around it."
+    ],
+    "checked": false
+  },
+  "disgust": {
+    "use": [
+      "The smell of the rotten eggs began to disgust everyone in the kitchen.",
+      "Seeing food waste at the buffet used to disgust Ali, so he now takes only what he will eat."
+    ],
+    "checked": false
+  },
+  "disposable": {
+    "use": [
+      "Most of her disposable income goes to travel.",
+      "A rise in disposable income lets families spend more on holidays and restaurants."
+    ],
+    "checked": false
+  },
+  "dispose": {
+    "use": [
+      "Before moving abroad, Pavel had to dispose of his furniture; he sold the sofa and gave away the table.",
+      "The shop wants to dispose of its old stock by the end of the month, so everything is half price."
+    ],
+    "checked": false
+  },
+  "dispute": {
+    "use": [
+      "The two neighbours had a long dispute about where the fence should stand.",
+      "A dispute over the bill ended with the waiter laughing and the diners paying half."
+    ],
+    "checked": false
+  },
+  "distinguish": {
+    "use": [
+      "It is hard to distinguish the twins unless you look at the tiny mark on Lena's chin.",
+      "Bright stripes distinguish the male of this bird from the plain-coloured female."
+    ],
+    "checked": false
+  },
+  "distract": {
+    "use": [
+      "Please turn off your phone, so it doesn't distract you while you are studying.",
+      "A loud noise outside the window can distract the whole class from the lesson."
+    ],
+    "checked": false
+  },
+  "diverse": {
+    "use": [
+      "The neighbourhood is wonderfully diverse, with restaurants from Ethiopia, Peru, Korea and Poland.",
+      "Our book club reads very diverse books, from detective stories to poetry."
+    ],
+    "checked": false
+  },
+  "divide": {
+    "use": [
+      "Let's divide the pizza into eight slices so that everyone gets the same amount.",
+      "The teacher will divide the class into four groups for the experiment."
+    ],
+    "checked": false
+  },
+  "dizzy": {
+    "use": [
+      "After spinning in circles, the little girl felt so dizzy that she sat down on the grass.",
+      "I stood up too quickly and felt dizzy, so I held on to the chair."
+    ],
+    "checked": false
+  },
+  "dominant": {
+    "use": [
+      "The dominant colour in the painting is blue, which gives the whole room a calm mood.",
+      "In many bird colonies, one dominant male defends the best nesting spot."
+    ],
+    "checked": false
+  },
+  "dorsal": {
+    "use": [
+      "The shark's dorsal fin broke the surface of the water as it swam by.",
+      "Tanya noticed the dorsal stripe running down the lizard's back."
+    ],
+    "checked": false
+  },
+  "dose": {
+    "use": [
+      "The vet will dose the sick horse with medicine twice a day until it recovers.",
+      "Gardeners dose the soil with fertilizer every spring to help the roses grow."
+    ],
+    "checked": false
+  },
+  "doubtful": {
+    "use": [
+      "Aisha was doubtful that the old car would make it up the steep hill.",
+      "It is doubtful whether the shop will be open on a holiday, so call first."
+    ],
+    "checked": false
+  },
+  "downward": {
+    "use": [
+      "The path took a steep downward turn, and we walked carefully on the loose stones.",
+      "The balloon began a slow downward drift as the air inside it cooled."
+    ],
+    "checked": false
+  },
+  "drained": {
+    "use": [
+      "After the long night shift, Beatrice felt drained and could hardly keep her eyes open.",
+      "The drained pool looked strange without water, with dry leaves lying at the bottom."
+    ],
+    "checked": false
+  },
+  "drastic": {
+    "use": [
+      "When the old plan failed, the company had to take drastic action to save money.",
+      "A drastic change in temperature overnight killed all the flowers in the garden."
+    ],
+    "checked": false
+  },
+  "dreadful": {
+    "use": [
+      "We spent a dreadful night in a freezing tent while the wind howled outside.",
+      "The traffic on the motorway was dreadful, so we missed the start of the concert."
+    ],
+    "checked": false
+  },
+  "drift": {
+    "use": [
+      "A small paper boat began to drift slowly down the stream.",
+      "Smoke from the bonfire began to drift over the neighbours' fence."
+    ],
+    "checked": false
+  },
+  "dual": {
+    "use": [
+      "The room has a dual purpose: it is a study by day and a guest bedroom at night.",
+      "Haruto has dual citizenship, so he can live and work in both Japan and Canada."
+    ],
+    "checked": false
+  },
+  "dubious": {
+    "use": [
+      "I'm dubious about the new schedule, because it gives us less time than before.",
+      "The seller made a dubious claim that the watch was over two hundred years old."
+    ],
+    "checked": false
+  },
+  "dull": {
+    "use": [
+      "The lecture was so dull that half the class were secretly checking the clock.",
+      "Wanting to avoid a dull afternoon, we invited friends over to play board games."
+    ],
+    "checked": false
+  },
+  "duplicate": {
+    "use": [
+      "Please send a duplicate copy of your certificate along with the original form.",
+      "We found a duplicate invoice in the file, so we only paid the bill once."
+    ],
+    "checked": false
+  },
+  "eagle": {
+    "use": [
+      "On the fifth hole, Dina eagled with a long putt, and her friends cheered from the fairway.",
+      "If you eagle a par-five hole, you finish it two strokes under par."
+    ],
+    "checked": false
+  },
+  "eccentric": {
+    "use": [
+      "Our eccentric neighbour wears a top hat to feed the chickens every morning.",
+      "Everyone in town loved the eccentric professor, who rode a tricycle to work."
+    ],
+    "checked": false
+  },
+  "echo": {
+    "use": [
+      "Shout toward the canyon wall, and you will hear your voice come back as an echo.",
+      "In the empty tunnel, each clap produced a long echo that took seconds to fade."
+    ],
+    "checked": false
+  },
+  "ecological": {
+    "use": [
+      "The farmers worry about the ecological balance of the lake, where fish, plants and insects depend on each other.",
+      "The class took an ecological trip to the wetlands to see how animals and plants live together."
+    ],
+    "checked": false
+  },
+  "elastic": {
+    "use": [
+      "The waistband is elastic, so the trousers stretch and then return to their shape.",
+      "An elastic fabric is useful for sportswear because it moves with your body."
+    ],
+    "checked": false
+  },
+  "elderly": {
+    "use": [
+      "A young man stood up to offer his seat to an elderly woman on the bus.",
+      "The village is home to many elderly people, so the doctor visits twice a week."
+    ],
+    "checked": false
+  },
+  "elegant": {
+    "use": [
+      "Valentina walked into the room in an elegant green dress and simple silver earrings.",
+      "The solution to the puzzle was elegant: just two moves, and everything fell into place."
+    ],
+    "checked": false
+  },
+  "eligible": {
+    "use": [
+      "You are eligible for a student discount if you show a valid ID.",
+      "Only members who have paid their fees are eligible to enter the club's chess tournament."
+    ],
+    "checked": false
+  },
+  "eliminate": {
+    "use": [
+      "The team worked hard to eliminate every spelling mistake from the final report.",
+      "Simple habits can eliminate waste in the kitchen, such as freezing your leftovers."
+    ],
+    "checked": false
+  },
+  "empirical": {
+    "use": [
+      "The doctor's advice was based on empirical evidence from thousands of patients, not on guesswork.",
+      "Theory is useful, but we also need empirical data collected from careful experiments."
+    ],
+    "checked": false
+  },
+  "endeavor": {
+    "use": [
+      "Every day, Kira endeavors to learn ten new words, even when she is busy.",
+      "I will endeavor to arrive on time, but the roads may be crowded."
+    ],
+    "checked": false
+  },
+  "endless": {
+    "use": [
+      "The meeting felt endless, and Joan kept glancing at the clock.",
+      "We drove through endless fields of wheat that stretched to the horizon."
+    ],
+    "checked": false
+  },
+  "endure": {
+    "use": [
+      "The marathon runners had to endure heavy rain for the last ten kilometres.",
+      "Anna could not endure the loud music from next door any longer, so she knocked on the door."
+    ],
+    "checked": false
+  },
+  "energetic": {
+    "use": [
+      "The energetic puppy ran around the park for an hour and still wanted to play.",
+      "Mr. Kimura is an energetic teacher who leaps around the classroom while explaining."
+    ],
+    "checked": false
+  },
+  "enhance": {
+    "use": [
+      "A little lemon juice will enhance the flavour of the fish.",
+      "New speakers can enhance the sound quality of your old television."
+    ],
+    "checked": false
+  },
+  "enjoyable": {
+    "use": [
+      "We had an enjoyable evening, full of good food and stories.",
+      "Walking along the river is the most enjoyable part of my day."
+    ],
+    "checked": false
+  },
+  "enormous": {
+    "use": [
+      "An enormous tree blocked the road after the storm, and it took six men to move it.",
+      "Daniela ate an enormous breakfast before the long hike, with eggs, toast and fruit."
+    ],
+    "checked": false
+  },
+  "equip": {
+    "use": [
+      "The school hopes to equip every classroom with a projector by September.",
+      "Before the expedition, the team had to equip their boat with life jackets and extra food."
+    ],
+    "checked": false
+  },
+  "erase": {
+    "use": [
+      "Use a rubber to erase the pencil marks once the ink has dried.",
+      "Years later, Hana still could not erase the memory of that perfect summer from her mind."
+    ],
+    "checked": false
+  },
+  "essay": {
+    "use": [
+      "Seven months into her new job, Tia essayed a speech in front of the whole company.",
+      "Nervously, Oliver essayed a joke at the start of his talk, and the audience laughed."
+    ],
+    "checked": false
+  },
+  "estimate": {
+    "use": [
+      "The builder gave us an estimate of three thousand pounds to repair the roof.",
+      "At a rough estimate, about two hundred people came to the street party."
+    ],
+    "checked": false
+  },
+  "eternal": {
+    "use": [
+      "The poet wrote about eternal love that lasts beyond a single life.",
+      "To a little child waiting for a birthday, the week felt eternal."
+    ],
+    "checked": false
+  },
+  "ethic": {
+    "use": [
+      "Her strong work ethic meant she was the first to arrive and the last to leave.",
+      "The team's ethic of sharing credit made everyone enjoy working there."
+    ],
+    "checked": false
+  },
+  "evacuate": {
+    "use": [
+      "When the fire alarm rang, the staff calmly helped everyone evacuate the building.",
+      "Officials asked residents to evacuate the coastal village before the storm arrived."
+    ],
+    "checked": false
+  },
+  "everlasting": {
+    "use": [
+      "The couple promised each other everlasting friendship, even if they moved to different countries.",
+      "Her kindness left an everlasting impression on all of us."
+    ],
+    "checked": false
+  },
+  "evolutionary": {
+    "use": [
+      "Biologists study the evolutionary history of birds, tracing them back to small dinosaurs.",
+      "Camouflage is an evolutionary advantage, because animals that blend in are less likely to be seen."
+    ],
+    "checked": false
+  },
+  "exceed": {
+    "use": [
+      "Please do not exceed the speed limit when driving through the village.",
+      "The cost of the repairs will exceed our budget, so we must choose carefully."
+    ],
+    "checked": false
+  },
+  "exceeding": {
+    "use": [
+      "She spoke with exceeding kindness to the lost child until her parents arrived.",
+      "The exceeding generosity of the neighbours touched us all."
+    ],
+    "checked": false
+  },
+  "excel": {
+    "use": [
+      "Tomas wants to excel at chess, so he plays online every evening.",
+      "Students who excel in languages often enjoy travelling."
+    ],
+    "checked": false
+  },
+  "excerpt": {
+    "use": [
+      "The teacher read a short excerpt from the novel and asked us to guess what happened next.",
+      "A newspaper printed an excerpt from the author's new memoir."
+    ],
+    "checked": false
+  },
+  "excess": {
+    "use": [
+      "Cut off any excess fat from the meat before cooking it.",
+      "Airlines charge extra for excess baggage, so weigh your suitcase before you leave home."
+    ],
+    "checked": false
+  },
+  "exclude": {
+    "use": [
+      "Please do not exclude anyone from the game; everyone should get a turn.",
+      "Because he was allergic to nuts, Anil had to exclude them from the recipe."
+    ],
+    "checked": false
+  },
+  "execute": {
+    "use": [
+      "Historians explain that in medieval times, courts could execute people for crimes we now consider minor.",
+      "In the old story, the cruel king wanted to execute the clever prisoner, but the prisoner escaped."
+    ],
+    "checked": false
+  },
+  "exempt": {
+    "use": [
+      "Children under five are exempt from the entrance fee at the zoo.",
+      "Because of her injury, Zoe was exempt from running on school sports day."
+    ],
+    "checked": false
+  },
+  "exhaust": {
+    "use": [
+      "Long hours of digging in the sun began to exhaust the volunteers.",
+      "Playing with a toddler all day can exhaust even the most patient grandparent."
+    ],
+    "checked": false
+  },
+  "exhibit": {
+    "use": [
+      "Young children often exhibit great curiosity about insects and worms.",
+      "Puppies of this breed usually exhibit a calm, friendly temperament, even with strangers."
+    ],
+    "checked": false
+  },
+  "exile": {
+    "use": [
+      "In the old tale, the king decided to exile his brother to a distant island.",
+      "In ancient Rome, a person who broke certain laws could be exiled far from the city."
+    ],
+    "checked": false
+  },
+  "exotic": {
+    "use": [
+      "Mei's garden is full of exotic fruit trees from tropical countries.",
+      "The market sells exotic spices that I had never seen before moving here."
+    ],
+    "checked": false
+  },
+  "export": {
+    "use": [
+      "Costa Rica grows bananas and coffee to export to countries around the world.",
+      "Our small company hopes to export handmade candles to Europe next year."
+    ],
+    "checked": false
+  },
+  "exquisite": {
+    "use": [
+      "The first bite of the warm chocolate cake gave Mira exquisite pleasure.",
+      "The relief of finally sitting down after the long trip was exquisite."
+    ],
+    "checked": false
+  },
+  "extract": {
+    "use": [
+      "Scientists extract oil from olives by pressing them.",
+      "Try to extract the main ideas from the article before you write your summary."
+    ],
+    "checked": false
+  },
+  "fabric": {
+    "use": [
+      "This soft fabric is perfect for summer dresses because it keeps you cool.",
+      "Mrs. Mbeki chose a bright yellow fabric for the curtains in the kitchen."
+    ],
+    "checked": false
+  },
+  "faithful": {
+    "use": [
+      "The faithful old dog waited at the station every evening for his owner.",
+      "Segun was a faithful friend who never forgot a birthday."
+    ],
+    "checked": false
+  },
+  "fascist": {
+    "use": [
+      "The museum has an exhibit on the posters and slogans used by fascist governments in Europe in the twentieth century.",
+      "In history class, we read about fascist movements and how they gained power in the 1920s and 1930s."
+    ],
+    "checked": false
+  },
+  "fatigue": {
+    "use": [
+      "After the long flight, Naomi was overcome with fatigue and slept for twelve hours.",
+      "Fatigue can make drivers react slowly, so take a break every two hours."
+    ],
+    "checked": false
+  },
+  "fatty": {
+    "use": [
+      "Doctors suggest eating less fatty food, such as chips and fried chicken.",
+      "Tuna belly is a fatty cut of fish that almost melts in your mouth."
+    ],
+    "checked": false
+  },
+  "faux": {
+    "use": [
+      "The coat is made of faux fur, so no animals were harmed.",
+      "Her faux leather bag looks real, but it costs a quarter of the price."
+    ],
+    "checked": false
+  },
+  "fearful": {
+    "use": [
+      "The fearful child hid behind her mother whenever a dog walked past.",
+      "Many people are fearful of speaking in public, but practice makes it easier."
+    ],
+    "checked": false
+  },
+  "feminine": {
+    "use": [
+      "In French and Spanish, the word for \"table\" is feminine, which affects the words used with it.",
+      "The designer's feminine style includes flowing skirts and floral prints."
+    ],
+    "checked": false
+  },
+  "fetal": {
+    "use": [
+      "During the scan, the doctor pointed to the screen and described the fetal heartbeat.",
+      "Pregnant women are advised to eat well because fetal development depends on good nutrition."
+    ],
+    "checked": false
+  },
+  "fictional": {
+    "use": [
+      "Sherlock Holmes is a fictional detective who lives on Baker Street.",
+      "The town in the novel is fictional, though the author based it on her hometown."
+    ],
+    "checked": false
+  },
+  "fiery": {
+    "use": [
+      "The coach gave a fiery speech at half-time, and the players ran out full of energy.",
+      "Gabriela has a fiery personality, and she never keeps her opinions to herself."
+    ],
+    "checked": false
+  },
+  "flee": {
+    "use": [
+      "Birds flee from the cat as soon as it steps into the garden.",
+      "The crowd had to flee into the nearest shop when the sudden hailstorm began."
+    ],
+    "checked": false
+  },
+  "flexible": {
+    "use": [
+      "My new job is flexible, so I can start early or work late.",
+      "The plan is flexible; if it rains, we can move the party indoors."
+    ],
+    "checked": false
+  },
+  "flora": {
+    "use": [
+      "The island's flora includes rare orchids and enormous ferns.",
+      "Botanists are cataloguing the flora of the mountain range, from tiny mosses to tall pines."
+    ],
+    "checked": false
+  },
+  "fluid": {
+    "use": [
+      "Plans for the trip remained fluid until the last week, because the weather kept changing.",
+      "Because the rules of the game are fluid, we change them whenever new players join."
+    ],
+    "checked": false
+  },
+  "foolish": {
+    "use": [
+      "It would be foolish to go swimming right after the storm warning.",
+      "Leo felt foolish when he realised he had been wearing his shirt inside out all day."
+    ],
+    "checked": false
+  },
+  "forbid": {
+    "use": [
+      "Many libraries forbid food and drink in the reading room to protect the books.",
+      "My grandmother would forbid us from using phones at the dinner table."
+    ],
+    "checked": false
+  },
+  "foremost": {
+    "use": [
+      "Dr. Okoye is the foremost expert on tropical birds in the country.",
+      "Her foremost concern was keeping the children safe during the school trip."
+    ],
+    "checked": false
+  },
+  "formidable": {
+    "use": [
+      "Climbing the glacier would be a formidable task, even for experienced mountaineers.",
+      "With three world champions in the squad, the Brazilian team looked formidable."
+    ],
+    "checked": false
+  },
+  "fragile": {
+    "use": [
+      "Pack the glasses carefully; they are fragile, and the road is bumpy.",
+      "After her long illness, Grandma's fragile health meant that she had to rest a lot."
+    ],
+    "checked": false
+  },
+  "freak": {
+    "use": [
+      "Don't freak out about the exam; you have prepared well.",
+      "Sam began to freak when the lights went out in the lift."
+    ],
+    "checked": false
+  },
+  "frequent": {
+    "use": [
+      "The old man is a frequent visitor to the library, stopping by almost every day.",
+      "Frequent breaks will help you stay focused when you study for long hours."
+    ],
+    "checked": false
+  },
+  "fugitive": {
+    "use": [
+      "Fugitive moments of sunshine appeared between the clouds, and then vanished.",
+      "Poets often write about the fugitive beauty of cherry blossoms, which fall within a week."
+    ],
+    "checked": false
+  },
+  "functional": {
+    "use": [
+      "The kitchen was small but functional, with everything within easy reach.",
+      "This chair isn't beautiful, but it is functional and very comfortable."
+    ],
+    "checked": false
+  },
+  "furniture": {
+    "use": [
+      "We bought some second-hand furniture for our first flat, including a table and two chairs.",
+      "Moving the heavy furniture upstairs took four friends and a very long afternoon."
+    ],
+    "checked": false
+  },
+  "garland": {
+    "use": [
+      "The children will garland the doorway with ivy and ribbons for the winter party.",
+      "Every spring, Tia likes to garland her horse's neck with daisies for the village parade."
+    ],
+    "checked": false
+  },
+  "gather": {
+    "use": [
+      "Each autumn, we gather chestnuts in the park and roast them at home.",
+      "Please gather around the table so that everyone can see the map."
+    ],
+    "checked": false
+  },
+  "generate": {
+    "use": [
+      "Solar panels on the roof generate enough electricity to power the whole house.",
+      "Good questions in class can generate interesting discussions."
+    ],
+    "checked": false
+  },
+  "generous": {
+    "use": [
+      "A generous neighbour left a basket of apples on our doorstep.",
+      "Uncle Chidi was generous with his time, always happy to help students with their maths."
+    ],
+    "checked": false
+  },
+  "gentle": {
+    "use": [
+      "The nurse spoke in a gentle voice that calmed the frightened boy.",
+      "A gentle breeze moved the curtains and cooled the room."
+    ],
+    "checked": false
+  },
+  "gesture": {
+    "use": [
+      "The waiter gestured toward a table by the window and then handed us the menus.",
+      "From the stage, the conductor gestured to the violins to play more softly."
+    ],
+    "checked": false
+  },
+  "gigantic": {
+    "use": [
+      "The children stared at the gigantic pumpkin that had won first prize at the fair.",
+      "The elephants looked gigantic standing beside the small safari jeep."
+    ],
+    "checked": false
+  },
+  "governance": {
+    "use": [
+      "The governance of the club rests with a committee of seven members, who meet every month.",
+      "Parents are invited to join the school's governance, which decides how the budget is spent."
+    ],
+    "checked": false
+  },
+  "gradual": {
+    "use": [
+      "A gradual change in the weather meant that autumn arrived almost unnoticed.",
+      "Learning to play the guitar is a gradual process, so be patient with yourself."
+    ],
+    "checked": false
+  },
+  "graphic": {
+    "use": [
+      "The museum labels use graphic images, so even young children can follow the story.",
+      "Maps are graphic representations of places, drawn so that we can see where things are."
+    ],
+    "checked": false
+  },
+  "greedy": {
+    "use": [
+      "The greedy little boy ate all the sweets and left none for his sister.",
+      "Don't be greedy; the cake is for everyone at the party."
+    ],
+    "checked": false
+  },
+  "handsome": {
+    "use": [
+      "The handsome stranger in the old photograph was Grandpa, long before he lost his hair.",
+      "The handsome old building on the corner used to be a bank."
+    ],
+    "checked": false
+  },
+  "handwriting": {
+    "use": [
+      "Her neat handwriting made the notes easy to read, even a year later.",
+      "Doctors are famous for messy handwriting, and the pharmacist had to guess the name of the medicine."
+    ],
+    "checked": false
+  },
+  "hardship": {
+    "use": [
+      "The family faced real hardship when the factory closed, but their neighbours brought food.",
+      "Years of hardship taught Grandpa never to waste a crumb."
+    ],
+    "checked": false
+  },
+  "harmful": {
+    "use": [
+      "Too much screen time can be harmful to young children's sleep.",
+      "Some chemicals in old paint are harmful, so wear a mask when you sand it."
+    ],
+    "checked": false
+  },
+  "harmless": {
+    "use": [
+      "Don't be afraid of the spider; it is harmless and eats flies.",
+      "Her teasing was harmless, and everyone laughed, including Ben."
+    ],
+    "checked": false
+  },
+  "harvest": {
+    "use": [
+      "Farmers harvest rice in autumn, standing knee-deep in the golden fields.",
+      "We will harvest the tomatoes as soon as they turn red."
+    ],
+    "checked": false
+  },
+  "hateful": {
+    "use": [
+      "Lying to a friend who trusts you is a hateful thing to do.",
+      "The villain's hateful laugh in the film made the whole audience shiver."
+    ],
+    "checked": false
+  },
+  "haunt": {
+    "use": [
+      "The memory of that wrong turn on the mountain continued to haunt Pedro for years.",
+      "A silly song from childhood can haunt you for days, playing over and over in your head."
+    ],
+    "checked": false
+  },
+  "hazard": {
+    "use": [
+      "A loose wire on the floor is a serious hazard in a busy kitchen.",
+      "Ice on the road is a hazard for drivers and cyclists alike."
+    ],
+    "checked": false
+  },
+  "heap": {
+    "use": [
+      "Grandma would heap our plates with rice and vegetables until we begged her to stop.",
+      "Fans heap praise on the singer after every concert."
+    ],
+    "checked": false
+  },
+  "heavenly": {
+    "use": [
+      "The painter showed a group of heavenly angels floating among golden clouds above the altar.",
+      "In the story, a heavenly light shone down on the hero, and the storm stopped."
+    ],
+    "checked": false
+  },
+  "heed": {
+    "use": [
+      "If you pay heed to the weather forecast, you won't be caught in the rain.",
+      "The sailors took no heed of the warning flags and set out anyway."
+    ],
+    "checked": false
+  },
+  "helpless": {
+    "use": [
+      "The baby kittens were helpless without their mother, so we fed them every few hours.",
+      "Nia felt helpless as the bus pulled away with her suitcase still in the boot."
+    ],
+    "checked": false
+  },
+  "hesitate": {
+    "use": [
+      "Please don't hesitate to call me if you need anything.",
+      "Marco did not hesitate for a second before jumping in to help."
+    ],
+    "checked": false
+  },
+  "hilarious": {
+    "use": [
+      "Grandpa's hilarious story about the goat in the kitchen had the whole table roaring.",
+      "The comedian's hilarious impression of a nervous pilot made the crowd howl."
+    ],
+    "checked": false
+  },
+  "hive": {
+    "use": [
+      "Through the long summer, the bees hive enough honey to feed the colony all winter.",
+      "Grandpa would hive his pocket money in a tin under the bed."
+    ],
+    "checked": false
+  },
+  "hopeless": {
+    "use": [
+      "After three failed attempts, the student felt hopeless about passing the driving test.",
+      "The situation looked hopeless, but a stranger stopped and helped us push the car."
+    ],
+    "checked": false
+  },
+  "horrendous": {
+    "use": [
+      "A horrendous crash of thunder shook the windows and made the dog hide.",
+      "The hotel was horrendous, with dirty sheets and a broken lift."
+    ],
+    "checked": false
+  },
+  "hourly": {
+    "use": [
+      "A bus runs hourly between the village and the town, starting at six.",
+      "The café pays an hourly wage, so you earn more when you work longer shifts."
+    ],
+    "checked": false
+  },
+  "humid": {
+    "use": [
+      "It was so humid in the jungle that our clothes never dried.",
+      "A humid summer afternoon made everyone want to jump in the pool."
+    ],
+    "checked": false
+  },
+  "humorous": {
+    "use": [
+      "Her humorous speech at the wedding had everybody laughing.",
+      "Mr. Santos writes humorous poems about his cat."
+    ],
+    "checked": false
+  },
+  "hypothetical": {
+    "use": [
+      "Let's take a hypothetical case: what would you do if you won a million dollars?",
+      "The teacher gave us a hypothetical problem, so the answer depended on assumptions rather than facts."
+    ],
+    "checked": false
+  },
+  "hysterical": {
+    "use": [
+      "In the past, doctors sometimes called unexplained symptoms hysterical, a word they rarely use now.",
+      "The old medical book describes a hysterical paralysis that had no physical cause."
+    ],
+    "checked": false
+  },
+  "identical": {
+    "use": [
+      "The two houses are identical, so I always walk into the wrong one.",
+      "Their answers were identical, even down to the spelling mistakes, which made the teacher suspicious."
+    ],
+    "checked": false
+  },
+  "illicit": {
+    "use": [
+      "The two lovers in the novel had to keep their illicit romance a secret from both families.",
+      "Smuggling goods across the border is an illicit trade that the police try to stop."
+    ],
+    "checked": false
+  },
+  "imaginary": {
+    "use": [
+      "The map shows an imaginary island that exists only in the author's story.",
+      "The equator is an imaginary line that divides the Earth into northern and southern halves."
+    ],
+    "checked": false
+  },
+  "immense": {
+    "use": [
+      "The cathedral looked immense from the inside, with its ceiling lost in shadow.",
+      "He felt immense relief when the plane finally landed."
+    ],
+    "checked": false
+  },
+  "impending": {
+    "use": [
+      "Dark clouds warned of the impending storm, so we hurried to bring the washing inside.",
+      "Everyone was nervous about the impending visit of the school inspector."
+    ],
+    "checked": false
+  },
+  "imperative": {
+    "use": [
+      "It is imperative that you submit your form before Friday, because the office will not accept late ones.",
+      "When the fire alarm sounded, it was imperative to leave the building at once."
+    ],
+    "checked": false
+  },
+  "imperial": {
+    "use": [
+      "The museum displays the jewels and robes of the imperial family from the last dynasty.",
+      "We toured the imperial gardens, where emperors once walked among the lotus ponds."
+    ],
+    "checked": false
+  },
+  "implant": {
+    "use": [
+      "The surgeon will implant a tiny device in her ear to help her hear better.",
+      "Workers had to implant the metal posts deep in the concrete so the fence would not fall."
+    ],
+    "checked": false
+  },
+  "implement": {
+    "use": [
+      "The school plans to implement a new recycling programme in September.",
+      "It took the team six months to implement all the changes that the customers had requested."
+    ],
+    "checked": false
+  },
+  "implication": {
+    "use": [
+      "The implication of her silence was clear: she did not agree.",
+      "Nobody had thought about the implications of closing the only bridge in town."
+    ],
+    "checked": false
+  },
+  "impose": {
+    "use": [
+      "Parents shouldn't impose their own dreams on their children.",
+      "The city decided to impose a speed limit of thirty kilometres per hour on the narrow streets."
+    ],
+    "checked": false
+  },
+  "impress": {
+    "use": [
+      "Nothing could impress Grandma more than a handwritten thank-you letter.",
+      "Ivan wore a tie to impress the interviewers, and it worked."
+    ],
+    "checked": false
+  },
+  "improper": {
+    "use": [
+      "It is improper to answer your phone at the dinner table in many countries.",
+      "Using improper tools can damage the machine, so read the manual first."
+    ],
+    "checked": false
+  },
+  "inappropriate": {
+    "use": [
+      "Wearing a swimsuit to a job interview would be inappropriate.",
+      "The teacher said that loud jokes were inappropriate in a library."
+    ],
+    "checked": false
+  },
+  "incarnation": {
+    "use": [
+      "The film is the latest incarnation of the classic fairy tale, with new songs.",
+      "To the villagers, the kind doctor was the very incarnation of generosity."
+    ],
+    "checked": false
+  },
+  "incompatible": {
+    "use": [
+      "The old software is incompatible with the new computer, so it will not start.",
+      "Gina and her roommate turned out to be incompatible: one loved parties, and the other slept at eight."
+    ],
+    "checked": false
+  },
+  "incorrect": {
+    "use": [
+      "The answer you gave is incorrect; the capital of Australia is Canberra, not Sydney.",
+      "An incorrect password locks your account after three tries."
+    ],
+    "checked": false
+  },
+  "indicative": {
+    "use": [
+      "In \"She walks to school,\" the verb is in the indicative mood, because it states a fact.",
+      "Use indicative verb forms for facts, and a different mood for wishes and doubts."
+    ],
+    "checked": false
+  },
+  "indigenous": {
+    "use": [
+      "Kangaroos are indigenous to Australia and are found nowhere else in the wild.",
+      "Indigenous plants usually need less water than imported ones, because they have grown here for centuries."
+    ],
+    "checked": false
+  },
+  "indirect": {
+    "use": [
+      "We took an indirect route home along the coast, since the main road was closed.",
+      "She asked an indirect question to find out whether he was married, without asking outright."
+    ],
+    "checked": false
+  },
+  "induction": {
+    "use": [
+      "New employees attend an induction day, during which they meet the team and learn the rules.",
+      "Her induction into the choir took place in a short ceremony with candles."
+    ],
+    "checked": false
+  },
+  "inefficient": {
+    "use": [
+      "The old heating system was inefficient, wasting most of the energy it used.",
+      "Walking to the other building for each form made the process inefficient."
+    ],
+    "checked": false
+  },
+  "inevitable": {
+    "use": [
+      "With so many dark clouds overhead, rain seemed inevitable.",
+      "Change is inevitable, so it is better to learn to enjoy it."
+    ],
+    "checked": false
+  },
+  "infinite": {
+    "use": [
+      "As a child, Tara thought the sea was infinite and had no end.",
+      "Teachers need infinite patience when twenty small children speak at once."
+    ],
+    "checked": false
+  },
+  "inherit": {
+    "use": [
+      "Sofia hopes to inherit her grandmother's recipe book one day.",
+      "Many children inherit their parents' curly hair, brown eyes or even their sense of humour."
+    ],
+    "checked": false
+  },
+  "insensitive": {
+    "use": [
+      "After the injection, her arm felt insensitive and numb for an hour.",
+      "The skin on his heel was thick and insensitive, so he didn't feel the splinter."
+    ],
+    "checked": false
+  },
+  "insert": {
+    "use": [
+      "Insert the key into the lock and turn it gently to the left.",
+      "Ana had to insert a new paragraph between the second and the third."
+    ],
+    "checked": false
+  },
+  "inspect": {
+    "use": [
+      "The mechanic will inspect the brakes before you drive to the coast.",
+      "Before renting the flat, we decided to inspect every room closely for damp."
+    ],
+    "checked": false
+  },
+  "install": {
+    "use": [
+      "A technician will come on Tuesday to install the new dishwasher.",
+      "It took Raj ten minutes to install the app and create an account."
+    ],
+    "checked": false
+  },
+  "instinct": {
+    "use": [
+      "Her paintings are instinct with energy, as though the figures might leap off the canvas.",
+      "The old village was instinct with memories, and each house told a story about the families who had lived there."
+    ],
+    "checked": false
+  },
+  "institutional": {
+    "use": [
+      "The hospital's institutional rules say that visitors must sign in at the desk.",
+      "A big institutional kitchen can prepare thousands of meals a day."
+    ],
+    "checked": false
+  },
+  "insufficient": {
+    "use": [
+      "Insufficient sleep makes it hard to concentrate at school or at work.",
+      "The tent was insufficient protection against the freezing wind, so we moved into the hut."
+    ],
+    "checked": false
+  },
+  "insult": {
+    "use": [
+      "Calling my cooking terrible was a real insult, since I had worked all day on it.",
+      "The brothers traded friendly insults as they played cards, and neither one took offence."
+    ],
+    "checked": false
+  },
+  "integrity": {
+    "use": [
+      "Engineers tested the structural integrity of the bridge before opening it to traffic.",
+      "Wrapping the painting in thick plastic helps protect its physical integrity during transport."
+    ],
+    "checked": false
+  },
+  "intelligent": {
+    "use": [
+      "Crows are highly intelligent birds that can solve puzzles to get food.",
+      "Her intelligent questions showed that she had really thought about the topic."
+    ],
+    "checked": false
+  },
+  "interfere": {
+    "use": [
+      "Please don't interfere while I am explaining the rules to the children.",
+      "Thick walls interfere with the signal, so my phone doesn't work in the basement."
+    ],
+    "checked": false
+  },
+  "intermediate": {
+    "use": [
+      "Karim is taking an intermediate Spanish class, because he already knows the basics.",
+      "The trail has an intermediate stop at a small cabin, about halfway to the summit."
+    ],
+    "checked": false
+  },
+  "intern": {
+    "use": [
+      "In the novel, the authorities intern the foreign sailors in a quiet town until the war ends.",
+      "Some countries have chosen to intern enemy citizens during wartime, a practice that people now often criticise."
+    ],
+    "checked": false
+  },
+  "interpret": {
+    "use": [
+      "Different readers interpret the same poem in different ways.",
+      "Can you help me interpret this chart? I can't tell what the colours mean."
+    ],
+    "checked": false
+  }
+}
