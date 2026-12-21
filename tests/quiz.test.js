@@ -31,6 +31,12 @@ test('gapSentence blanks the word and its suffix', () => {
   assert.equal(gapSentence({ w: 'candid', senses: [{ ex: ['a candidate'] }] }), null);
 });
 
+test('gapSentence prefers the How to use it sentences', () => {
+  const word = { w: 'candid', use: ['Ana gave a candid answer about the plan.', 'He was candid with us.'], senses: [{ ex: ['a candid remark'] }] };
+  assert.equal(gapSentence(word), 'Ana gave a _____ answer about the plan.');
+  assert.equal(gapSentence({ ...word, use: undefined }), 'a _____ remark');
+});
+
 for (const type of ['meaning', 'word', 'gap']) {
   test(`${type} question has 4 unique options including the answer, distractors at the same level`, () => {
     const target = byId.get('word001');

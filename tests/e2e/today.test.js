@@ -101,7 +101,33 @@ test('a word with missing optional fields shows only what it has', async () => {
     assert.equal(await card.locator('.examples').count(), 0);
     assert.equal(await card.locator('.synonyms').count(), 0);
     assert.equal(await card.locator('.senses').count(), 0);
+    assert.equal(await card.locator('.usage').count(), 0);
     assert.ok((await card.locator('.pron').textContent()).includes('zɪks'));
+    assert.deepEqual(app.errors, []);
+  } finally { await app.close(); }
+});
+
+test('the word card shows How to use it', async () => {
+  const fixture = {
+    id: 'zzfixture', w: 'zzfixture', pos: 'noun', ipa: { gb: 'zɪks' },
+    senses: [{ def: 'a test word', ex: [] }], syn: [], origin: null, level: 1, topics: [],
+    use: ['She kept a zzfixture on her desk.', 'The zzfixture was easy to find.'],
+  };
+  const app = await openApp({
+    state: { onboarded: true }, date: DAY, hash: '#/word/zzfixture',
+    setup: (page) => page.route('**/data/words.json', async (route) => {
+      const res = await route.fetch();
+      const json = await res.json();
+      json.words.push(fixture);
+      await route.fulfill({ response: res, json });
+    }),
+  });
+  try {
+    const usage = app.page.locator('.word-card .usage');
+    assert.equal((await usage.locator('.block-title').textContent()).trim(), 'How to use it');
+    assert.equal(await usage.locator('li').count(), 2);
+    assert.equal(await usage.locator('li b').count(), 2);
+    assert.equal((await usage.locator('li b').first().textContent()), 'zzfixture');
     assert.deepEqual(app.errors, []);
   } finally { await app.close(); }
 });

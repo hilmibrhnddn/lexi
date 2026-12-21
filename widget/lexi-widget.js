@@ -96,7 +96,7 @@ function homeWidget(family, words, now) {
   addLine(w, big && ipa ? `/${ipa}/ · ${word.pos}` : word.pos, Font.italicSystemFont(12), soft, 1);
   w.addSpacer(6);
   addLine(w, word.senses[0].def, Font.systemFont(big ? 15 : 13), white, family === 'small' ? 3 : 3);
-  const example = word.senses[0].ex && word.senses[0].ex[0];
+  const example = word.use?.[0] ?? word.senses[0].ex?.[0];
   if (big && example) {
     w.addSpacer(4);
     addLine(w, `“${example}”`, Font.italicSystemFont(13), soft, 2);
@@ -208,6 +208,7 @@ ${ipa ? `<div class="ipa">/${esc(ipa)}/</div>` : ''}
 <div class="pos">${esc(word.pos)}</div>
 <p class="def">${esc(sense.def)}</p>
 ${(sense.ex || []).map((e) => `<blockquote>${esc(e)}</blockquote>`).join('')}
+${word.use && word.use.length ? `<h3>How to use it</h3><ol>${word.use.map((e) => `<li>${esc(e)}</li>`).join('')}</ol>` : ''}
 ${word.syn && word.syn.length ? block('Synonyms', `<div class="chips">${word.syn.map((s) => `<span>${esc(s)}</span>`).join('')}</div>`) : ''}
 ${word.origin ? block('Origin', `<div>${esc(word.origin)}</div>`) : ''}
 ${word.senses.length > 1 ? block('More meanings', `<ol>${word.senses.slice(1).map((s) => `<li>${esc(s.def)}</li>`).join('')}</ol>`) : ''}

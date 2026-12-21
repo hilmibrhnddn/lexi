@@ -16,7 +16,7 @@ export function wordRegex(w) {
 
 export function gapSentence(word) {
   const re = wordRegex(word.w);
-  const ex = word.senses[0].ex.find((e) => re.test(e));
+  const ex = (word.use || []).find((e) => re.test(e)) || word.senses[0].ex.find((e) => re.test(e));
   return ex ? ex.replace(re, '_____') : null;
 }
 

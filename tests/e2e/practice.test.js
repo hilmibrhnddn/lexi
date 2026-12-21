@@ -92,12 +92,22 @@ test('hangman: six misses lose and reveal the word', async () => {
 });
 
 test('fill the gap: ten rounds then a score', async () => {
-  const app = await openApp({ state: learning, date: DAY, hash: '#/practice/gaps' });
+  const app = await openApp({
+    state: learning, date: DAY, hash: '#/practice/gaps',
+    setup: (page) => page.route('**/data/words.json', async (route) => {
+      const res = await route.fetch();
+      const json = await res.json();
+      for (const w of json.words) w.use = [`Yesterday we talked about ${w.w} for a while.`, `Nobody expected ${w.w} to come up again.`];
+      await route.fulfill({ response: res, json });
+    }),
+  });
   try {
     const { page } = app;
     for (let i = 0; i < 10; i++) {
       await page.locator(`.question[data-index="${i}"]`).waitFor();
-      assert.match(await page.textContent('.question .prompt'), /_____/);
+      const prompt = await page.textContent('.question .prompt');
+      assert.match(prompt, /_____/);
+      assert.match(prompt.trim(), /[.!?]$/);
       await page.click('.option[data-answer="true"]');
       await page.getByRole('button', { name: i < 9 ? 'Next' : 'See results' }).click();
     }

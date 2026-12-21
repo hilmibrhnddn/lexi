@@ -1,6 +1,6 @@
 // Lexi offline cache. Bump VERSION whenever any file in ASSETS changes,
 // so phones download the new files the next time Lexi opens online.
-const VERSION = 'lexi-1';
+const VERSION = 'lexi-2';
 
 const ASSETS = [
   './',
@@ -87,3 +87,4 @@ self.addEventListener('fetch', (event) => {
 
 // Released versions and a hash of their files (checked by tests/sw-assets.test.js):
 // lexi-1 025d68e09990
+// lexi-2 1515b830ef47

@@ -136,3 +136,28 @@ test('running in the app with no words shows an alert', async () => {
   assert.equal(r.alerts.length, 1);
   assert.match(r.alerts[0].message, /internet/);
 });
+
+const USE = ['Her candid reply & answer surprised <everyone>.', 'He is always candid with us.'];
+const withUse = (use) => {
+  const target = dailyWord(WORDS, 2, [], '2026-12-21');
+  return { ...DATA, words: WORDS.map((w) => (w.id === target.id ? { ...w, use } : w)) };
+};
+
+test('medium widget prefers the How to use it sentence, else the dictionary example', async () => {
+  const target = dailyWord(WORDS, 2, [], '2026-12-21');
+  const r = await runScript(script(), { family: 'medium', now: NOON('2026-12-21'), cachedWords: withUse(USE), cacheAgeDays: 1 });
+  assert.ok(r.texts.includes(`“${USE[0]}”`), r.texts.join('|'));
+  const old = await runScript(script(), { family: 'medium', now: NOON('2026-12-21'), cachedWords: DATA, cacheAgeDays: 1 });
+  const ex = target.senses[0].ex[0];
+  if (ex) assert.ok(old.texts.includes(`“${ex}”`), old.texts.join('|'));
+  assert.ok(!old.texts.some((t) => t.includes('How to use')));
+});
+
+test('the app view lists How to use it with escaped sentences', async () => {
+  const r = await runScript(script(), { family: null, now: NOON('2026-12-21'), cachedWords: withUse(USE), cacheAgeDays: 1 });
+  assert.match(r.presentedHTML, /<h3>How to use it<\/h3>/);
+  assert.ok(r.presentedHTML.includes('Her candid reply &amp; answer surprised &lt;everyone&gt;.'));
+  assert.ok(r.presentedHTML.includes('He is always candid with us.'));
+  const old = await runScript(script(), { family: null, now: NOON('2026-12-21'), cachedWords: DATA, cacheAgeDays: 1 });
+  assert.doesNotMatch(old.presentedHTML, /How to use it/);
+});
