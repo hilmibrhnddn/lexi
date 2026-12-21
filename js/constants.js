@@ -21,3 +21,5 @@ export const ACCENTS = [
   { id: 'amber', label: 'Amber', hex: '#b45309' },
   { id: 'slate', label: 'Slate', hex: '#334155' },
 ];
+
+export const APP_VERSION = '1.0.0';
