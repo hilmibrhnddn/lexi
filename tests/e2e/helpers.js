@@ -20,8 +20,9 @@ const { defaultBrowserType, ...IPHONE } = devices['iPhone 13'];
  *  clock: Date → install a controllable clock at that time (page.clock.runFor etc.)
  *  hash:  route to open, e.g. '#/settings'
  *  contextOptions: extra Playwright context options
+ *  setup: async (page) => {} run before the first navigation (init scripts, routes)
  */
-export async function openApp({ state, date, clock, hash = '', contextOptions = {} } = {}) {
+export async function openApp({ state, date, clock, hash = '', contextOptions = {}, setup } = {}) {
   const server = process.env.LEXI_URL ? null : await startServer(ROOT);
   const base = process.env.LEXI_URL ? process.env.LEXI_URL.replace(/\/$/, '') : server.url;
   const browser = await chromium.launch();
@@ -42,6 +43,7 @@ export async function openApp({ state, date, clock, hash = '', contextOptions = 
       }
     }, seeded);
   }
+  if (setup) await setup(page);
   const url = `${base}/index.html?test=1${hash}`;
   const close = async () => { await browser.close(); if (server) await server.close(); };
   try {
