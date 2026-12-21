@@ -9,6 +9,7 @@ const require = createRequire(import.meta.url);
 const { chromium, devices } = require('playwright');
 
 export const ROOT = fileURLToPath(new URL('../..', import.meta.url));
+export const FIXTURE = JSON.parse(readFileSync(new URL('../fixtures/facts.json', import.meta.url), 'utf8'));
 export const WORDS = JSON.parse(readFileSync(new URL('../../data/words.json', import.meta.url), 'utf8')).words;
 
 const { defaultBrowserType, ...IPHONE } = devices['iPhone 13'];
@@ -20,14 +21,20 @@ const { defaultBrowserType, ...IPHONE } = devices['iPhone 13'];
  *  clock: Date → install a controllable clock at that time (page.clock.runFor etc.)
  *  hash:  route to open, e.g. '#/settings'
  *  contextOptions: extra Playwright context options
+ *  facts: object → data/facts.json answers with it; a number → that HTTP status
  *  setup: async (page) => {} run before the first navigation (init scripts, routes)
  */
-export async function openApp({ state, date, clock, hash = '', contextOptions = {}, setup } = {}) {
+export async function openApp({ state, date, clock, hash = '', contextOptions = {}, facts, setup } = {}) {
   const server = process.env.LEXI_URL ? null : await startServer(ROOT);
   const base = process.env.LEXI_URL ? process.env.LEXI_URL.replace(/\/$/, '') : server.url;
   const browser = await chromium.launch();
-  const context = await browser.newContext({ ...IPHONE, ...contextOptions });
+  const context = await browser.newContext({ ...IPHONE, ...(facts === undefined ? {} : { serviceWorkers: 'block' }), ...contextOptions });
   const page = await context.newPage();
+  if (facts !== undefined) {
+    await page.route('**/data/facts.json', (route) => (typeof facts === 'number'
+      ? route.fulfill({ status: facts, body: 'no' })
+      : route.fulfill({ json: facts })));
+  }
   page.setDefaultTimeout(10000);
   const errors = [];
   page.on('pageerror', (e) => errors.push(String(e)));

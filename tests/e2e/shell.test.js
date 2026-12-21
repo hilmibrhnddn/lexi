@@ -1,8 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { openApp } from './helpers.js';
+import { openApp, FIXTURE } from './helpers.js';
 
-const ROUTES = ['#/onboarding', '#/today', '#/words', '#/practice', '#/practice/quiz', '#/practice/hangman',
+const ROUTES = ['#/onboarding', '#/today', '#/facts', `#/fact/${FIXTURE.facts[0].id}`, '#/words', '#/practice', '#/practice/quiz', '#/practice/hangman',
   '#/practice/gaps', '#/practice/relay', '#/progress', '#/settings', '#/settings/widget'];
 
 test('a fresh visit goes to onboarding', async () => {
@@ -13,13 +13,13 @@ test('a fresh visit goes to onboarding', async () => {
   } finally { await app.close(); }
 });
 
-test('unknown routes land on Today with four tall tabs', async () => {
+test('unknown routes land on Today with five tall tabs', async () => {
   const app = await openApp({ state: { onboarded: true }, hash: '#/nowhere' });
   try {
     await app.page.waitForFunction(() => location.hash === '#/today');
     const tabs = app.page.locator('nav.tabbar a');
-    assert.equal(await tabs.count(), 4);
-    for (let i = 0; i < 4; i++) {
+    assert.equal(await tabs.count(), 5);
+    for (let i = 0; i < 5; i++) {
       assert.ok(await tabs.nth(i).isVisible());
       const box = await tabs.nth(i).boundingBox();
       assert.ok(box.height >= 44, `tab ${i} height ${box.height}`);
@@ -50,7 +50,7 @@ test('the current tab is marked', async () => {
 });
 
 test('every route renders without console errors', async () => {
-  const app = await openApp({ state: { onboarded: true } });
+  const app = await openApp({ state: { onboarded: true }, facts: FIXTURE });
   try {
     for (const r of ROUTES) {
       await app.page.evaluate((h) => { location.hash = h; }, r);

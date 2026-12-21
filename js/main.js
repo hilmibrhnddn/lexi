@@ -21,6 +21,10 @@ createApp({
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     return r.json();
   }),
+  fetchFacts: () => fetch('data/facts.json').then((r) => {
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return r.json();
+  }),
 }).catch((err) => {
   root.textContent = '';
   const p = document.createElement('p');

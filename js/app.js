@@ -9,6 +9,8 @@ import * as onboarding from './views/onboarding.js';
 import * as today from './views/today.js';
 import * as word from './views/word.js';
 import * as words from './views/words.js';
+import * as facts from './views/facts.js';
+import * as fact from './views/fact.js';
 import * as practice from './views/practice.js';
 import * as quiz from './views/quiz.js';
 import * as hangman from './views/hangman.js';
@@ -22,6 +24,8 @@ const ROUTES = [
   { path: '/onboarding', view: onboarding, chrome: false },
   { path: '/today', view: today, tab: 'today' },
   { path: /^\/word\/(.+)$/, keys: ['id'], view: word, tab: 'today' },
+  { path: '/facts', view: facts, tab: 'facts' },
+  { path: /^\/fact\/(.+)$/, keys: ['id'], view: fact, tab: 'facts' },
   { path: '/words', view: words, tab: 'words' },
   { path: '/practice', view: practice, tab: 'practice' },
   { path: '/practice/quiz', view: quiz, tab: 'practice' },
@@ -58,13 +62,28 @@ function failedView(err) {
     h('a', { class: 'btn btn-soft btn-block', href: '#/settings' }, 'Open Settings'));
 }
 
-export async function createApp({ root, storage, fetchWords, now = () => new Date() }) {
-  const data = await fetchWords();
+// Facts are optional: if they fail to load the app still starts with no facts.
+async function loadFacts(fetchFacts) {
+  try {
+    const data = await fetchFacts();
+    if (!data || !Array.isArray(data.facts)) throw new Error('bad facts file');
+    return { facts: data.facts, credits: data.credits || [], error: false };
+  } catch {
+    return { facts: [], credits: [], error: true };
+  }
+}
+
+export async function createApp({ root, storage, fetchWords, fetchFacts = () => Promise.reject(new Error('no facts')), now = () => new Date() }) {
+  const [data, factData] = await Promise.all([fetchWords(), loadFacts(fetchFacts)]);
   const app = {
     words: data.words,
     byId: new Map(data.words.map((w) => [w.id, w])),
     credits: data.credits || [],
     dataVersion: data.version,
+    facts: factData.facts,
+    factById: new Map(factData.facts.map((f) => [f.id, f])),
+    factCredits: factData.credits,
+    factsError: factData.error,
     state: loadState(storage),
     today: isoDate(now()),
     testMode: /(^|[?&])test=1(&|$)/.test(location.search.slice(1)),

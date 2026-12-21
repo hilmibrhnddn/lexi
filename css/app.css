@@ -322,3 +322,21 @@ button.chip { min-height: 44px; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* ---------- facts ---------- */
+.fact-chips { margin: 0 -4px; }
+.fact-card { padding: 20px 22px; display: flex; flex-direction: column; gap: 8px; }
+.fact-card h2 { font: 700 26px/1.2 var(--serif); letter-spacing: -0.01em; overflow-wrap: anywhere; }
+.fact-hook { color: var(--muted); font-size: 15px; line-height: 1.4; }
+.fact-item .eyebrow { font-size: 12px; }
+.fact-item .fact-hook { white-space: normal; display: -webkit-box !important; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.fact-item .read-tick { color: var(--accent-ink); flex: none; }
+.fact-item .read-tick svg { width: 20px; height: 20px; }
+.fact-sentinel { height: 1px; }
+.fact-page { padding: 24px 22px; display: flex; flex-direction: column; gap: 16px; }
+.fact-title { font: 700 30px/1.15 var(--serif); letter-spacing: -0.01em; overflow-wrap: anywhere; }
+.fact-text { font: 400 18px/1.5 var(--serif); }
+.fact-points { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font: 400 18px/1.45 var(--serif); }
+.fact-source { border-top: 1px solid var(--line); padding-top: 14px; display: flex; flex-direction: column; gap: 4px; font-size: 15px; }
+.fact-source .block-title { margin-bottom: 2px; }
+.source-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent-ink); font-weight: 600; text-decoration: underline; }

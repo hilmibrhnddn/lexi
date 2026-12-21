@@ -4,6 +4,7 @@ const svg = (body, extra = '') =>
 
 export const ICONS = {
   today: svg('<path d="M12 3.5l2.2 5.3 5.3 2.2-5.3 2.2L12 18.5l-2.2-5.3L4.5 11l5.3-2.2z"/>'),
+  facts: svg('<path d="M9 18h6M10 21h4M12 3.5a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V17h5v-.6c0-.8.4-1.5 1-2A6 6 0 0 0 12 3.5z"/>'),
   practice: svg('<rect x="3.5" y="4" width="17" height="16" rx="3"/><path d="M8 9.5h8M8 14h5"/>'),
   words: svg('<path d="M6 3.5h12v17l-6-4-6 4z"/>'),
   progress: svg('<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'),

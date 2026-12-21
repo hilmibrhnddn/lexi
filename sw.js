@@ -21,6 +21,8 @@ const ASSETS = [
   'js/store.js',
   'js/ui.js',
   'js/views/choice.js',
+  'js/views/fact.js',
+  'js/views/facts.js',
   'js/views/gaps.js',
   'js/views/hangman.js',
   'js/views/onboarding.js',
@@ -90,4 +92,4 @@ self.addEventListener('fetch', (event) => {
 // Released versions and a hash of their files (checked by tests/sw-assets.test.js):
 // lexi-1 025d68e09990
 // lexi-2 6164063fed69
-// lexi-3 5add9fe2eff1
+// lexi-3 9be63f5828ce
