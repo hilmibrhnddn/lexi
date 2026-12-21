@@ -5,7 +5,7 @@ import { dueIds } from '../srs.js';
 export function render(app) {
   const done = Boolean(app.state.activity[app.today] && app.state.activity[app.today].quiz);
   const due = dueIds(app.state.srs, app.today).filter((id) => app.byId.has(id)).length;
-  const { hangman, gaps, relay } = app.state.games;
+  const { hangman, gaps, relay, trivia } = app.state.games;
 
   const game = (href, badge, title, text, stat) => h('a', { class: 'card card-link game-card', href },
     h('span', { class: 'badge' }, badge),
@@ -30,5 +30,7 @@ export function render(app) {
       gaps.best ? `Best: ${gaps.best}/10` : null),
     game('#/practice/relay', '60', 'Word Relay', '60 seconds. Each right answer buys you 2 more; a miss costs 3.',
       relay.best ? `Best: ${relay.best}` : null),
+    game('#/practice/trivia', '?', 'Trivia', '10 questions about the facts. See how much you remember.',
+      trivia.played ? `Best: ${trivia.best}/10` : null),
   );
 }

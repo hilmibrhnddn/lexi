@@ -12,6 +12,7 @@ import * as words from './views/words.js';
 import * as facts from './views/facts.js';
 import * as fact from './views/fact.js';
 import * as practice from './views/practice.js';
+import * as trivia from './views/trivia.js';
 import * as quiz from './views/quiz.js';
 import * as hangman from './views/hangman.js';
 import * as gaps from './views/gaps.js';
@@ -32,6 +33,7 @@ const ROUTES = [
   { path: '/practice/hangman', view: hangman, tab: 'practice' },
   { path: '/practice/gaps', view: gaps, tab: 'practice' },
   { path: '/practice/relay', view: relay, tab: 'practice' },
+  { path: '/practice/trivia', view: trivia, tab: 'practice' },
   { path: '/progress', view: progress, tab: 'progress' },
   { path: '/settings', view: settings },
   { path: '/settings/widget', view: widget },

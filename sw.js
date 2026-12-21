@@ -19,6 +19,7 @@ const ASSETS = [
   'js/srs.js',
   'js/stats.js',
   'js/store.js',
+  'js/trivia.js',
   'js/ui.js',
   'js/views/choice.js',
   'js/views/fact.js',
@@ -33,6 +34,7 @@ const ASSETS = [
   'js/views/settings.js',
   'js/views/today.js',
   'js/views/widget.js',
+  'js/views/trivia.js',
   'js/views/word.js',
   'js/views/wordCard.js',
   'js/views/words.js',
@@ -92,4 +94,4 @@ self.addEventListener('fetch', (event) => {
 // Released versions and a hash of their files (checked by tests/sw-assets.test.js):
 // lexi-1 025d68e09990
 // lexi-2 6164063fed69
-// lexi-3 9be63f5828ce
+// lexi-3 85aa45f3b98b
