@@ -1181,5 +1181,1181 @@
       }
     ],
     "checked": false
+  },
+  {
+    "id": "economics-micro-and-macro",
+    "subject": "economics",
+    "title": "Microeconomics and Macroeconomics",
+    "hook": "Economists look at the same economy both up close and from far away.",
+    "what": "Economics is usually split into two views. Microeconomics studies the separate players, such as households (people who share a home), workers and businesses. Macroeconomics studies the whole economy at once. These are not two unrelated subjects. They are two ways of looking at one thing, and each helps to explain the other.",
+    "points": [
+      "Micro questions include how a family spends its money and how a business sets its prices.",
+      "Macro questions include what makes a country's production grow and why the number of jobs changes.",
+      "Big goals in macroeconomics include a rising standard of living (how well people live), low unemployment and low inflation (a general rise in prices).",
+      "Governments have two main macro tools: monetary policy, which affects bank lending and interest rates, and fiscal policy, meaning government spending and taxes. An interest rate is the price of borrowing money."
+    ],
+    "example": "Picture a town bakery that is thinking about hiring a helper. Studying the bakery's choice is microeconomics. Asking why many businesses across the country are hiring this year is macroeconomics. The two connect, because a healthy economy makes the bakery more likely to hire.",
+    "didYouKnow": "The book compares the two views to studying a lake. One researcher examines particular fish, snails or plants. Another looks at the whole system, including what eats what and how it stays in balance.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: Welcome to Economics!",
+      "section": "1.2 Microeconomics and Macroeconomics",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-2-microeconomics-and-macroeconomics",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63581"
+    },
+    "questions": [
+      {
+        "q": "Which question belongs to microeconomics?",
+        "options": [
+          "How a business decides what price to charge",
+          "Why prices are rising across the whole country",
+          "How fast the nation's production is growing",
+          "How many people in the nation are out of work"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is fiscal policy about?",
+        "options": [
+          "How banks decide which friends to hire",
+          "Government spending and taxes",
+          "How families plan their meals",
+          "The study of lakes and fish"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-economic-systems",
+    "subject": "economics",
+    "title": "Types of Economic Systems",
+    "hook": "Who decides what gets made? Societies have answered that in very different ways.",
+    "what": "An economic system is the way a society organizes making, selling and working. The book describes three basic kinds. In a traditional economy, people do things as they always have. In a command economy, a ruler or the government makes the main decisions. In a market economy, private people and businesses decide, guided by what buyers want. Most real economies mix these.",
+    "points": [
+      "In traditional economies, jobs usually pass down within families, most families farm, and there is little economic development.",
+      "Command systems put businesses and resources in government hands, and officials set prices and wages (pay).",
+      "In a market economy, a person's income depends on how much others value what that person can offer.",
+      "Even markets need rules, for example laws that protect property, enforce contracts and prevent fraud (cheating for money)."
+    ],
+    "example": "Imagine three villages that each need bread. In the first, a family bakes it because their grandparents did. In the second, an official orders how many loaves to make. In the third, someone opens a bakery because neighbors are willing to pay for bread.",
+    "didYouKnow": "When governments control heavily what is produced and what it costs, underground economies often appear. These are black markets, where people buy and sell without the government's approval.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: Welcome to Economics!",
+      "section": "1.4 How To Organize Economies: An Overview of Economic Systems",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-4-how-to-organize-economies-an-overview-of-economic-systems",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63584"
+    },
+    "questions": [
+      {
+        "q": "In which system does the government set prices and decide what to produce?",
+        "options": [
+          "A market economy",
+          "A traditional economy",
+          "A command economy",
+          "A private economy"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What do most real-world economies look like?",
+        "options": [
+          "A mix of different systems",
+          "Pure market systems with no rules",
+          "Pure traditional systems",
+          "Systems with no buying or selling"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-demand-supply-shifts",
+    "subject": "economics",
+    "title": "Shifts in Demand and Supply",
+    "hook": "Sometimes people buy more even though the price has not changed at all.",
+    "what": "Demand is how much buyers are willing and able to buy at each price. Supply is how much sellers offer at each price. A change in the product's own price only moves us along these curves (lines on a graph). Other changes move a whole curve, so that the amount bought or sold is different at every price. Economists call this a shift.",
+    "points": [
+      "Demand can shift with buyers' income, tastes, population, expectations about the future, or the prices of related products.",
+      "A substitute can replace another product; a complement is used together with it, like cereal and milk.",
+      "Supply can shift with the cost of materials, the weather, new technology, taxes, rules or subsidies (government help with costs).",
+      "Economists study one change at a time and assume everything else stays the same, an idea called ceteris paribus."
+    ],
+    "example": "Suppose steel becomes more expensive. Making a car now costs more, so car makers offer fewer cars at each possible price. The supply of cars has shifted, even before any buyer changes their mind.",
+    "didYouKnow": "Americans' tastes changed a lot between 1980 and 2021. Chicken eaten per person each year rose from 47 to 97 pounds, while beef fell from 76 to 59 pounds.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: Demand and Supply",
+      "section": "3.2 Shifts in Demand and Supply for Goods and Services",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/3-2-shifts-in-demand-and-supply-for-goods-and-services",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63602"
+    },
+    "questions": [
+      {
+        "q": "What does a change in a product's own price do?",
+        "options": [
+          "It shifts the whole demand curve",
+          "It moves along the curve without shifting it",
+          "It changes buyers' population",
+          "It removes the supply curve"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which pair is an example of complements?",
+        "options": [
+          "Tea and coffee",
+          "Printed books and electronic books",
+          "Laptops and tablet computers",
+          "Cereal and milk"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-consumer-producer-surplus",
+    "subject": "economics",
+    "title": "Consumer and Producer Surplus",
+    "hook": "When you pay less than you were ready to pay, you have gained something.",
+    "what": "Consumer surplus is what a buyer saves: the top price the buyer was ready to pay, minus the price actually paid. Producer surplus is the extra a seller gets above the lowest price the seller would have accepted. Added together, they are called social surplus. It measures the total benefit that buying and selling create in a market.",
+    "points": [
+      "Social surplus is largest at the equilibrium, the price where the amount buyers want equals the amount sellers offer.",
+      "A price ceiling is a legal maximum price, and a price floor is a legal minimum price.",
+      "Both limits block some trades that buyers and sellers wanted to make. The lost benefit is called deadweight loss.",
+      "A ceiling moves some benefit from sellers to buyers, while a floor moves some from buyers to sellers."
+    ],
+    "example": "You would happily pay $15 for a used lamp, and the seller would have let it go for $5. You agree on $9. Your consumer surplus is $6, the seller's producer surplus is $4, and together the trade created $10 of benefit.",
+    "didYouKnow": "Writing in 1890, the economist Alfred Marshall compared supply and demand to the two blades of scissors. You cannot say that only one blade does the cutting, and you cannot say only one side sets a price.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: Demand and Supply",
+      "section": "3.5 Demand, Supply, and Efficiency",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/3-5-demand-supply-and-efficiency",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63605"
+    },
+    "questions": [
+      {
+        "q": "What is consumer surplus?",
+        "options": [
+          "Money a buyer pays in tax",
+          "Goods a shop cannot sell",
+          "The gap between what a buyer would pay and what the buyer paid",
+          "The profit a government makes"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is deadweight loss?",
+        "options": [
+          "Benefit that is lost because some wanted trades do not happen",
+          "The weight of unsold goods",
+          "A fee paid to a bank",
+          "The extra benefit sellers enjoy"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-elasticity-total-revenue",
+    "subject": "economics",
+    "title": "Elasticity and Total Revenue",
+    "hook": "Raising a price does not always bring in more money. Sometimes it brings in less.",
+    "what": "Total revenue is the price times the number of items sold. Price elasticity of demand describes how strongly buyers react to a price change. Demand is elastic when the amount bought changes by a bigger percentage than the price. It is inelastic when the amount changes by a smaller percentage. This difference tells a seller which way to move the price.",
+    "points": [
+      "With elastic demand, lowering the price raises total revenue, because sales grow by a bigger percentage than the price falls.",
+      "With inelastic demand, raising the price increases total revenue, because only a few buyers stop buying.",
+      "When the two percentages are equal, called unitary elasticity, a moderate price change leaves total revenue the same.",
+      "Buyers usually react more over the long run, a period of years, than over the short run."
+    ],
+    "example": "A school theater sells 100 tickets at $10, earning $1,000. Suppose it raises the price to $11 and still sells 98. Revenue becomes $1,078. Demand was inelastic, so the higher price brought in more money.",
+    "didYouKnow": "Food demand is generally inelastic, so a very large harvest can push prices down so far that farmers earn less in total. A bad year can raise their total earnings.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Elasticity",
+      "section": "5.3 Elasticity and Pricing",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63925"
+    },
+    "questions": [
+      {
+        "q": "If demand is elastic, what usually happens to total revenue when the price is cut?",
+        "options": [
+          "It falls to zero",
+          "It rises",
+          "It stays exactly the same",
+          "It can no longer be counted"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How is total revenue worked out?",
+        "options": [
+          "Price minus the number sold",
+          "Costs plus taxes",
+          "Price times the number of items sold",
+          "Number of buyers divided by price"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-behavioral-economics",
+    "subject": "economics",
+    "title": "Behavioral Economics",
+    "hook": "Losing $10 and then gaining $10 may not leave you feeling even.",
+    "what": "Traditional economic models assume people are rational: they use the information they have and choose consistently in their own interest. Behavioral economics adds ideas from psychology, the study of the mind. Its supporters argue that feelings and situations affect choices, so actions that look illogical can often be predicted once we understand what is going on in a person's head.",
+    "points": [
+      "Loss aversion means a loss hurts more than an equal gain pleases.",
+      "Mental accounting is treating money differently depending on where it came from or what it is set aside for.",
+      "Some people limit themselves on purpose, for instance by buying cigarettes one pack at a time, although a carton saves money.",
+      "A nudge is a gentle push toward a better choice without forcing it, such as signing workers up for retirement savings unless they refuse."
+    ],
+    "example": "You find $25 on the sidewalk and happily spend it on a treat. You would have thought much harder about spending $25 earned from three hours at work, although both amounts buy exactly the same things.",
+    "didYouKnow": "In a well-known 1979 article, Daniel Kahneman and Amos Tversky estimated that losing one dollar hurts about 2.25 times as much as gaining one dollar helps.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 6: Consumer Choices",
+      "section": "6.3 Behavioral Economics: An Alternative Framework for Consumer Choice",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/6-3-behavioral-economics-an-alternative-framework-for-consumer-choice",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63892"
+    },
+    "questions": [
+      {
+        "q": "What is loss aversion?",
+        "options": [
+          "Never buying anything",
+          "Feeling a loss more strongly than an equal gain",
+          "Saving every coin that is found",
+          "Refusing to compare prices"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is a nudge?",
+        "options": [
+          "A law that punishes bad choices",
+          "A tax on savings",
+          "A loan with a high cost",
+          "A gentle push toward a better choice without forcing it"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-economies-of-scale",
+    "subject": "economics",
+    "title": "Economies of Scale",
+    "hook": "Why can a big factory often make each item more cheaply than a small one?",
+    "what": "Economies of scale happen when the cost of making each unit (one item) falls as a business produces more. Economists study this over the long run, a period long enough for every cost to change, including the size of the building and the number of machines. Growth does not help forever, though. Very large operations can become more expensive for each item.",
+    "points": [
+      "Constant returns to scale means the average cost per item stays about the same as output (the amount produced) grows.",
+      "Diseconomies of scale means the average cost rises, often because a huge organization is hard to manage.",
+      "If one firm can serve all buyers most cheaply, the market may end up with a monopoly (a single seller).",
+      "If the lowest cost is reached at a small size compared with total demand, many firms can compete."
+    ],
+    "example": "An alarm clock factory shows the pattern. In the book's example, a small plant making 1,000 clocks spends $12 on each one. A plant making 2,000 spends $8 each, and a plant making 5,000 spends only $4.",
+    "didYouKnow": "Pipes help explain why large chemical plants save money. Doubling the material used to build a pipe lets it carry four times the amount of chemicals.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Production, Costs, and Industry Structure",
+      "section": "7.5 Costs in the Long Run",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-5-costs-in-the-long-run",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63682"
+    },
+    "questions": [
+      {
+        "q": "What happens with economies of scale?",
+        "options": [
+          "The cost per item falls as more is produced",
+          "The price of every item doubles",
+          "The firm stops using machines",
+          "The number of buyers shrinks"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is a common cause of diseconomies of scale?",
+        "options": [
+          "Too few buildings",
+          "Workers being paid nothing",
+          "A huge organization being hard to manage",
+          "Pipes that are too small"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-competitive-firm-output",
+    "subject": "economics",
+    "title": "How Perfectly Competitive Firms Choose Output",
+    "hook": "Some firms cannot set their price at all. Their big choice is how much to make.",
+    "what": "In perfect competition, each firm is so small compared with the market that it must accept the going price. Economists call it a price taker. The firm's main decision is its output, meaning how much to produce. It earns the most by expanding until the extra cost of one more unit (marginal cost) equals the extra money from selling it (marginal revenue).",
+    "points": [
+      "For a price taker, marginal revenue is simply the market price.",
+      "Profit is positive when the price is above the average cost of each unit, and negative when it is below.",
+      "Fixed costs, such as rent already agreed, must be paid even if the firm makes nothing in the near term.",
+      "A losing firm should keep running for now if sales cover its variable costs, the costs that change with output."
+    ],
+    "example": "Imagine a small farm selling frozen raspberries at the market price of $4 a pack. If one more pack costs $2.50 to produce, making it adds to profit. If it would cost $6.60, the farm is better off not making it.",
+    "didYouKnow": "A firm losing money may still be right to stay open. In the book's raspberry example at $2 a pack, operating loses $47.45, but closing would lose $62.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: Perfect Competition",
+      "section": "8.2 How Perfectly Competitive Firms Make Output Decisions",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/8-2-how-perfectly-competitive-firms-make-output-decisions",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63906"
+    },
+    "questions": [
+      {
+        "q": "What is a price taker?",
+        "options": [
+          "A firm that must accept the market price",
+          "A firm that sets any price it likes",
+          "A buyer who never pays",
+          "A government that fixes prices"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which rule gives a competitive firm its best output?",
+        "options": [
+          "Make as much as the building can hold",
+          "Produce until rent is zero",
+          "Stop after the first sale",
+          "Produce until marginal cost equals marginal revenue"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-monopoly-price-output",
+    "subject": "economics",
+    "title": "How a Monopoly Chooses Price and Output",
+    "hook": "Even a company with no rivals cannot charge any price and still sell as much as it likes.",
+    "what": "When one company supplies almost the entire market for a product, it is called a monopoly. It faces the whole market's demand, so charging more means selling less. To earn the highest profit, it first picks the quantity where the extra revenue from one more unit (marginal revenue) equals the extra cost (marginal cost). Then it charges what buyers will pay for that quantity.",
+    "points": [
+      "To sell one more unit, a monopoly must lower its price, so its marginal revenue is below the price.",
+      "It can keep earning profits because barriers to entry, which are obstacles to new rivals, protect it.",
+      "Compared with a competitive market, a monopoly tends to sell less and charge more.",
+      "Without competition, a monopoly may have little reason to improve its products."
+    ],
+    "example": "Picture the only ferry to a small island. A very high fare would leave many seats empty, and a very low fare would fill the boat but bring in little. The owner looks for the fare and number of riders that leave the most profit.",
+    "didYouKnow": "In a case that began in 1947, DuPont made 75% of U.S. cellophane, a clear wrapping film. In 1956 the Supreme Court dismissed the case, counting all flexible packaging as the market. DuPont's share of that was under 20%.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Monopoly",
+      "section": "9.2 How a Profit-Maximizing Monopoly Chooses Output and Price",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63942"
+    },
+    "questions": [
+      {
+        "q": "What limits the price a monopoly can charge?",
+        "options": [
+          "A rule that all firms charge the same",
+          "The number of its rivals",
+          "Buyers' demand for the product",
+          "The cost of advertising by others"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Compared with a competitive market, a monopoly tends to do what?",
+        "options": [
+          "Sell more at a lower price",
+          "Sell less at a higher price",
+          "Give products away",
+          "Sell the same amount at no profit"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-monopolistic-competition",
+    "subject": "economics",
+    "title": "Monopolistic Competition",
+    "hook": "Many restaurants compete for your dinner, yet each one is a little different.",
+    "what": "Monopolistic competition is a market with many firms whose products are similar but not identical. The difference may be real, such as a feature or a handy location, or it may exist mostly in buyers' minds. Each firm is a little like a monopoly (a sole seller) for its own version, while still facing many close rivals.",
+    "points": [
+      "Differentiated products, meaning products that stand out, can differ in quality, location, service or image.",
+      "If one firm charges more, some customers switch to a similar product, but others stay loyal.",
+      "Profits attract new firms, and losses push some out, so in the long run (after several years) economic profit (profit beyond what resources could earn elsewhere) tends toward zero.",
+      "Buyers gain variety, but people disagree about whether all that variety is worth its cost."
+    ],
+    "example": "A street has five coffee shops. One is closest to the train, one has soft chairs and one is known for its cakes. The cake shop can charge a bit more, but if it charges too much, people will walk next door.",
+    "didYouKnow": "Golf balls are an example. Because every legal ball must pass the U.S. Golf Association's strict tests, brands differ only a little. Companies still work hard to convince players that their ball is special.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 10: Monopolistic Competition and Oligopoly",
+      "section": "10.1 Monopolistic Competition",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/10-1-monopolistic-competition",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63857"
+    },
+    "questions": [
+      {
+        "q": "What makes monopolistic competition different from a monopoly?",
+        "options": [
+          "There is only one product in the world",
+          "Many firms sell similar but not identical products",
+          "The government sets every price",
+          "No firm may advertise"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What tends to happen when firms in such a market earn economic profits?",
+        "options": [
+          "Buyers stop shopping",
+          "All firms must close",
+          "New firms enter",
+          "Prices are frozen by law"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-antitrust-policy",
+    "subject": "economics",
+    "title": "Antitrust Policy",
+    "hook": "Being a monopoly is not against U.S. law, but some ways of fighting rivals are.",
+    "what": "Antitrust laws are rules that protect competition between businesses. They forbid rivals from forming a cartel, a group that agrees on prices or output (how much to make) as if it were one company. They also cover restrictive practices: contracts or habits that do not fix prices openly but may still shut out competitors.",
+    "points": [
+      "Winning a big share of customers with a cheaper, better product is perfectly legal.",
+      "A tying sale forces a customer to take a second product in order to get the first.",
+      "Bundling, selling several things together as one, can give buyers a better price, but in some cases it can harm competition.",
+      "Predatory pricing means cutting prices very low to drive out a newcomer, then raising them again. Proving it is often difficult."
+    ],
+    "example": "Imagine the only three ice cream sellers on a beach meeting and agreeing that none will charge less than $5. That is price fixing. If one of them simply wins more customers with tastier ice cream, that is ordinary competition.",
+    "didYouKnow": "In the late 1990s, U.S. regulators prosecuted an international group of vitamin makers. In 1999 the Swiss company Hoffmann-La Roche pleaded guilty and agreed to pay a $500 million fine.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 11: Monopoly and Antitrust Policy",
+      "section": "11.2 Regulating Anticompetitive Behavior",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/11-2-regulating-anticompetitive-behavior",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63888"
+    },
+    "questions": [
+      {
+        "q": "What is a cartel?",
+        "options": [
+          "A store that sells only one item",
+          "A law against advertising",
+          "A group of firms that agree on prices or output",
+          "A discount for loyal buyers"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which of these is predatory pricing?",
+        "options": [
+          "Very low prices meant to drive out a new rival, then raised again",
+          "Offering cable and internet together",
+          "Making a better product",
+          "Selling season tickets"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-economics-of-pollution",
+    "subject": "economics",
+    "title": "The Economics of Pollution",
+    "hook": "Some costs of a product are paid by people who never bought or sold it.",
+    "what": "Sometimes a sale affects a person who took no part in it. Economists call this effect an externality. Pollution is a negative, or harmful, one. A factory counts what it pays for materials and workers, but not the harm its waste does to others. As a result, economists argue, more gets made than would be best for society.",
+    "points": [
+      "Externalities are also called spillovers, and they can be helpful or harmful.",
+      "Social cost means the firm's own costs plus the costs that fall on everyone else.",
+      "If firms had to pay for the harm, the price would rise, and both output and pollution would fall.",
+      "Economists call this market failure: buying and selling alone do not lead to the best use of resources."
+    ],
+    "example": "In the book's example, each new refrigerator causes $100 of pollution harm. If makers must pay it, the market price rises from $650 to $700, and sales fall from 45,000 to 40,000 refrigerators.",
+    "didYouKnow": "According to U.S. government energy data, carbon dioxide released directly by American industry from burning coal fell by 66% between 1990 and 2023.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 12: Environmental Protection and Negative Externalities",
+      "section": "12.1 The Economics of Pollution",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63689"
+    },
+    "questions": [
+      {
+        "q": "What is an externality?",
+        "options": [
+          "A tax paid only by buyers",
+          "An effect on someone outside a market deal",
+          "A product made in another country",
+          "The profit a factory keeps"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "If firms must pay the cost of their pollution, what happens to output?",
+        "options": [
+          "It rises",
+          "It stays exactly the same",
+          "It doubles",
+          "It falls"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-government-and-innovation",
+    "subject": "economics",
+    "title": "Governments and Innovation",
+    "hook": "Rivals can copy a good idea, so governments try to make inventing worth the effort.",
+    "what": "Innovation means bringing in new products or new ways of doing things. An inventor often does not receive all the benefit, so there may be too little reason to try. Governments can help. They can give legal rights over ideas, pay for research, offer tax breaks, and support cooperation between universities and companies.",
+    "points": [
+      "With a patent, only the inventor may produce or sell the invention, usually for 20 years.",
+      "A copyright gives similar control over writing, music, film and pictures.",
+      "Patents are imperfect: many new ideas cannot be patented, and some patents may be too broad.",
+      "A tax credit for research lowers a company's tax bill when it spends on research and development."
+    ],
+    "example": "Suppose a company spends years developing a new medicine. Without a patent, rivals could copy it at once. With one, the company can charge more for a while and earn back its research costs.",
+    "didYouKnow": "Mickey Mouse's copyright was due to run out in 2003. Congress changed the law in 1998, giving the cartoon mouse 20 more years. The same change reached roughly 400,000 other works.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 13: Positive Externalities and Public Goods",
+      "section": "13.2 How Governments Can Encourage Innovation",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-2-how-governments-can-encourage-innovation",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63699"
+    },
+    "questions": [
+      {
+        "q": "What does a patent give an inventor?",
+        "options": [
+          "A sole right to the invention for a limited time",
+          "A permanent right to every idea",
+          "A free factory",
+          "A guaranteed number of customers"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which works does a copyright protect?",
+        "options": [
+          "Factory layouts",
+          "Ways of training workers",
+          "Writing, music, film and pictures",
+          "Prices of medicines"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-labor-unions",
+    "subject": "economics",
+    "title": "Labor Unions",
+    "hook": "One worker asking for a raise has little power. Thousands asking together have more.",
+    "what": "In a labor union, workers join together and negotiate with their employer about pay and working conditions. This group bargaining is called collective bargaining. Unions are debated. Supporters see them as workers' main protection against low pay. Critics argue that they can push for so much that firms, and in time workers, are harmed.",
+    "points": [
+      "The book reports a U.S. union pay advantage of roughly 20%, comparing people with similar schooling and experience.",
+      "Higher pay can lead firms to hire fewer people or to use more machines.",
+      "Union workers may also be more productive (get more done), partly because they tend to stay in their jobs longer.",
+      "Possible causes of falling U.S. membership include fewer factory jobs, foreign competition, new worker protection laws and rules that make organizing harder."
+    ],
+    "example": "Forty workers at a warehouse want safer equipment. Each one alone might be ignored. If they form a union, the company must deal with them as a group, and they could threaten to strike, which means stopping work.",
+    "didYouKnow": "Forming a union works differently in neighboring countries. U.S. workers hold a secret vote. In Canada, a union is formed once enough workers, usually about 60%, sign a card saying they want one.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 14: Labor Markets and Income",
+      "section": "14.3 Market Power on the Supply Side of Labor Markets: Unions",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/14-3-market-power-on-the-supply-side-of-labor-markets-unions",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63939"
+    },
+    "questions": [
+      {
+        "q": "What is collective bargaining?",
+        "options": [
+          "Buying goods in large amounts",
+          "Negotiating with an employer as a group",
+          "Lending money to coworkers",
+          "Choosing a new manager by lottery"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What do critics of unions argue?",
+        "options": [
+          "Unions never ask for higher pay",
+          "Unions are against all laws",
+          "Unions only help customers",
+          "Unions can demand so much that firms and workers are harmed"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-employment-discrimination",
+    "subject": "economics",
+    "title": "Employment Discrimination",
+    "hook": "Economists ask whether people with equal skills get equal pay and equal chances.",
+    "what": "Job discrimination happens when workers with the same skills get different pay or job chances because of things like race or gender. A gap in average pay does not prove it alone. Education and experience can differ too, sometimes because of unfair treatment earlier in life, such as weaker schools.",
+    "points": [
+      "A 1963 law, the Equal Pay Act, says men and women must be paid the same for equal work.",
+      "Under the Civil Rights Act of 1964, employers may not treat people unfairly because of race, religion, sex or other listed traits.",
+      "Economist Gary Becker argued that competition can give profit-seeking firms a reason to hire fairly.",
+      "Yet prejudice among customers, coworkers or managers can keep it going, and economist William Darity argues that markets alone are unlikely to end it."
+    ],
+    "example": "Two applicants have the same degree and the same years of experience. An employer offers one of them lower pay only because of her gender. That is discrimination, because nothing about their ability to do the job differs.",
+    "didYouKnow": "In a 2012 study of renting, Hispanic testers asking about rentals heard of about 12% fewer homes than White testers did, and saw 7% fewer. The book links housing discrimination to unequal job outcomes.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 14: Labor Markets and Income",
+      "section": "14.5 Employment Discrimination",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/14-5-employment-discrimination",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m64067"
+    },
+    "questions": [
+      {
+        "q": "Does an average pay gap between two groups prove discrimination by itself?",
+        "options": [
+          "No, other differences such as experience must also be compared",
+          "Yes, in every case",
+          "Yes, if the gap is small",
+          "No, because pay is never unequal"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What did the Equal Pay Act of 1963 require?",
+        "options": [
+          "The same pay for every job",
+          "Equal pay for men and women doing equal work",
+          "A college degree for all workers",
+          "Retirement at a set age"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-poverty-line",
+    "subject": "economics",
+    "title": "Drawing the Poverty Line",
+    "hook": "The official U.S. measure of poverty began with the price of a healthy diet.",
+    "what": "A poverty line is a dollar amount meant to cover life's basic needs. Households with less income than that are counted as poor. The U.S. version goes back to Mollie Orshansky, a researcher at the agency that runs Social Security. In 1963 she proposed taking the cost of a nutritious diet for a family and multiplying it by three.",
+    "points": [
+      "Why three? Back then, food took about a third of a typical family's budget.",
+      "The government has kept essentially the same method, updating the dollar amounts to keep the same buying power.",
+      "For 2021, the figure was $12,880 for a person living alone and $26,500 for four people.",
+      "It counts only cash income, so help such as food aid or health coverage is left out.",
+      "Where to draw the line is debated, partly because prices differ widely between states."
+    ],
+    "example": "Using Orshansky's method with made-up numbers, if a healthy diet for a family cost $8,000 a year, the poverty line would be three times that, or $24,000. A family earning $22,000 in cash would be counted as poor.",
+    "didYouKnow": "Split among three family members and 365 days, the 2015 U.S. line came to $18.35 a day each. That is far above the lines the World Bank uses for low-income countries.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 15: Poverty and Economic Inequality",
+      "section": "15.1 Drawing the Poverty Line",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/15-1-drawing-the-poverty-line",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63907"
+    },
+    "questions": [
+      {
+        "q": "How did Orshansky build the poverty line?",
+        "options": [
+          "She used the cost of a house",
+          "She multiplied the cost of a healthy diet by three",
+          "She took the average salary",
+          "She asked families to vote"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which of these is left out when the line is compared with income?",
+        "options": [
+          "Cash from a job",
+          "Any money at all",
+          "Non-cash help such as food aid",
+          "The size of the family"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-measuring-income-inequality",
+    "subject": "economics",
+    "title": "Measuring Income Inequality",
+    "hook": "Split all households into five equal groups and see how much income each one gets.",
+    "what": "Income inequality describes how unevenly income is shared among people with high, middle and low incomes. It is not the same as poverty. A common measure ranks households from lowest to highest income and cuts them into five equal groups, called quintiles. Then it compares the share of all income that each group receives.",
+    "points": [
+      "A Lorenz curve is a graph of these shares; the farther it bends from a straight line of perfect equality, the more unequal incomes are.",
+      "In 2020 the top fifth of U.S. households received 52.2% of income, compared with 44.1% back in 1980.",
+      "Suppose everyone lost a tenth of their income: more people would be poor, yet the shares would not change.",
+      "Economists link the rise partly to changes in households and partly to growing differences in pay."
+    ],
+    "example": "Imagine five neighbors whose yearly incomes together make 100 coins. In perfect equality each gets 20 coins. If one gets 52 coins and the other four split the remaining 48, incomes are far more unequal.",
+    "didYouKnow": "About half of the recent growth in U.S. household inequality comes from changing families, such as more single parents and more couples where both earn a lot.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 15: Poverty and Economic Inequality",
+      "section": "15.4 Income Inequality: Measurement and Causes",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/15-4-income-inequality-measurement-and-causes",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63904"
+    },
+    "questions": [
+      {
+        "q": "What is a quintile?",
+        "options": [
+          "One of five equal groups of households",
+          "A tax on high incomes",
+          "The line that marks poverty",
+          "A yearly pay raise"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "On a Lorenz curve graph, what shows greater inequality?",
+        "options": [
+          "A curve that lies on the equality line",
+          "A shorter graph",
+          "A curve farther from the line of perfect equality",
+          "A curve drawn in a darker color"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-special-interest-politics",
+    "subject": "economics",
+    "title": "Special Interest Politics",
+    "hook": "A small, organized group can sometimes beat a much larger one that barely notices.",
+    "what": "A special interest group is a fairly small, well organized group that cares intensely about one issue. Each member has a lot to win or lose, so members work hard to influence lawmakers, which is called lobbying. Most other people have only a little at stake and pay little attention. The result can be a law that helps the group but not the country overall.",
+    "points": [
+      "Winners of a policy are often easy to identify, while those who pay for it may be hard to see.",
+      "Pork-barrel spending is public money aimed mainly at one lawmaker's home area, with costs spread across the whole country.",
+      "Logrolling means lawmakers agree to support one another's projects.",
+      "Over time, elections and shifting parties also create ways to push back against special interests."
+    ],
+    "example": "Suppose a rule would save each of a million people $2 a year but cost three companies $400,000 each. The people gain more in total, yet the companies have a far stronger reason to spend time and money fighting it.",
+    "didYouKnow": "A watchdog group that tracks spending requested for local projects counted 285 such items, costing $16.8 billion, in the 2021 U.S. budget year. Whether a particular item is wasteful can be disputed.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 18: Public Economy",
+      "section": "18.2 Special Interest Politics",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/18-2-special-interest-politics",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63902"
+    },
+    "questions": [
+      {
+        "q": "Why can a small group have large influence?",
+        "options": [
+          "It has more voters than everyone else",
+          "Each member has a lot at stake and is motivated to act",
+          "It is run by the courts",
+          "Its members pay no costs"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is logrolling?",
+        "options": [
+          "Cutting down forests for money",
+          "Refusing to vote on any law",
+          "A tax on wood products",
+          "Lawmakers agreeing to back one another's projects"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-arrival-of-economic-growth",
+    "subject": "economics",
+    "title": "The Arrival of Economic Growth",
+    "hook": "For most of history, the average person lived much as earlier generations had.",
+    "what": "Steady, fast economic growth is new. Over roughly the last two centuries, some countries began to produce far more for each person. The turning point was the Industrial Revolution, when power-driven machines spread, starting in Great Britain. Profits paid for new inventions and investment, which created chances for still more profit.",
+    "points": [
+      "Economists often measure living standards with GDP per capita, the value of a country's yearly output divided by its population.",
+      "In leading industrial countries, it grew by about 2% a year on average over the last two centuries.",
+      "Growth has not reached every country equally.",
+      "A strong rule of law, with property rights (the right to own and use things) and enforced contracts, helps growth."
+    ],
+    "example": "A weaver working by hand can make only so much cloth in a day. With a power loom, one worker can produce far more. The extra value can raise pay and fund still better machines.",
+    "didYouKnow": "Economies can shrink as well as grow. Before modern growth, incomes sometimes fell because of epidemics, natural disasters, the difficulty of governing large empires and very slow progress in technology.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 20: Economic Growth",
+      "section": "20.1 The Relatively Recent Arrival of Economic Growth",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/20-1-the-relatively-recent-arrival-of-economic-growth",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m64111"
+    },
+    "questions": [
+      {
+        "q": "Where did the Industrial Revolution begin?",
+        "options": [
+          "In Japan",
+          "In Brazil",
+          "In Great Britain",
+          "In China"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does GDP per capita measure?",
+        "options": [
+          "A country's yearly output divided by its population",
+          "The number of machines in a factory",
+          "The size of a country's land",
+          "The price of one loom"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-economic-convergence",
+    "subject": "economics",
+    "title": "Economic Convergence",
+    "hook": "Poorer countries can grow faster than rich ones, but closing the gap takes decades.",
+    "what": "Convergence means that countries with lower incomes catch up with richer ones by growing faster. One reason it can happen is diminishing returns: each extra machine or year of schooling adds less where there is already plenty. Poorer countries can also borrow technology that others have already invented. Economists disagree about whether the pattern will last.",
+    "points": [
+      "New technology can let rich countries keep growing despite diminishing returns.",
+      "Copying technology is not automatic; a country also needs supportive schools, policies and institutions (rules and organizations).",
+      "China and India are prominent examples of fast-growing economies.",
+      "Small differences in yearly growth rates add up to very large differences over time."
+    ],
+    "example": "In the book's example, one country starts with $40,000 of output per person and grows 2% a year. Another starts with $4,000 and grows 7%. After 30 years the gap shrinks from ten times to about 2.4 times.",
+    "didYouKnow": "Not all calories cost the same. According to University of Washington researchers, getting energy from lettuce or zucchini in America is 100 times as expensive as getting it from butter, oil or sugar.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 20: Economic Growth",
+      "section": "20.4 Economic Convergence",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/20-4-economic-convergence",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m64102"
+    },
+    "questions": [
+      {
+        "q": "What does convergence mean?",
+        "options": [
+          "Rich countries stop producing",
+          "Lower-income countries catch up by growing faster",
+          "All prices become equal",
+          "Two countries merge into one"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Why might extra machines add more in a poorer country?",
+        "options": [
+          "Machines there never break",
+          "Poorer countries have no workers",
+          "There are fewer of them to start with, so returns have diminished less",
+          "Rich countries are not allowed to buy machines"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-indexing",
+    "subject": "economics",
+    "title": "Indexing",
+    "hook": "Some paychecks and benefits rise by themselves when prices do.",
+    "what": "Inflation is a general rise in prices. Indexing means that a payment, wage or interest rate (the charge for borrowing) is adjusted automatically to match it. The goal is to keep the money's buying power from being eaten away, especially when inflation is higher than people expected.",
+    "points": [
+      "A cost-of-living adjustment in a work contract raises pay as prices rise.",
+      "An adjustable-rate mortgage is a home loan whose interest rate moves with inflation.",
+      "A 1972 law made U.S. Social Security benefits rise each year along with consumer prices.",
+      "Indexing is only partial, and some critics worry it weakens public pressure to control inflation."
+    ],
+    "example": "A contract promises a worker inflation plus 3%. If prices rise 5% this year, pay goes up 8%. If prices rise 9%, pay goes up 12%. Either way, the worker stays about 3% ahead.",
+    "didYouKnow": "Until the late 1970s, raises that merely matched inflation could push Americans into higher tax rates even though they could not buy more. This was called bracket creep, and the government ended it in 1981.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 22: Inflation",
+      "section": "22.5 Indexing and Its Limitations",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/22-5-indexing-and-its-limitations",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m64138"
+    },
+    "questions": [
+      {
+        "q": "What does indexing do?",
+        "options": [
+          "Lists prices in a book",
+          "Adjusts payments automatically for inflation",
+          "Stops all price changes",
+          "Removes taxes"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A contract pays inflation plus 3%. Prices rise 5%. How much does pay rise?",
+        "options": [
+          "3%",
+          "5%",
+          "2%",
+          "8%"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-central-bank-monetary-policy",
+    "subject": "economics",
+    "title": "How a Central Bank Carries Out Monetary Policy",
+    "hook": "America's central bank can make borrowing cheaper or more expensive across the whole economy.",
+    "what": "A central bank is a bank for banks, run for the whole country. In the United States it is the Federal Reserve, or the Fed. Monetary policy means managing interest rates (the price of borrowing) and how easy credit is to get. This affects how much economic activity takes place.",
+    "points": [
+      "In open market operations, the Fed buys government bonds (loans to the government) to add money to banks, or sells them to take money out.",
+      "Banks keep reserves, which are funds they hold back and do not lend.",
+      "Ever since the money crisis of 2008 and 2009, banks have held very large reserves, and the Fed now mainly steers by changing the interest it pays on them.",
+      "The federal funds rate, which banks charge each other for overnight loans, is the Fed's target; other interest rates tend to follow it."
+    ],
+    "example": "Suppose the Fed pays banks less interest on the money they park with it. Lending that money to other banks now looks more attractive. More money is offered for loan, so the overnight rate falls, and other borrowing costs tend to follow.",
+    "didYouKnow": "Where does the Fed find the money to buy bonds? It has the power to create it, simply by entering numbers into a computer.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 28: Monetary Policy and Bank Regulation",
+      "section": "28.3 How a Central Bank Executes Monetary Policy",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/28-3-how-a-central-bank-executes-monetary-policy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63944"
+    },
+    "questions": [
+      {
+        "q": "What does monetary policy manage?",
+        "options": [
+          "Interest rates and credit conditions",
+          "The price of every food item",
+          "Which jobs people choose",
+          "The number of political parties"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What happens when the Fed buys government bonds?",
+        "options": [
+          "Money leaves the banks",
+          "Money is added to the banks",
+          "Taxes go up at once",
+          "All loans are cancelled"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-foreign-exchange-market",
+    "subject": "economics",
+    "title": "The Foreign Exchange Market",
+    "hook": "Money itself has a price, and it moves up and down every day.",
+    "what": "A currency is a country's money. In the foreign exchange market, people and businesses swap one kind for another. The exchange rate tells you how much of one currency it takes to buy another. Like other prices, it depends on supply and demand. No single building hosts this trading; banks and other dealers do much of the trading.",
+    "points": [
+      "Traders include firms that sell abroad, tourists and investors who buy foreign businesses or put money into foreign bonds (loans) or banks.",
+      "A currency appreciates, or gets stronger, when it buys more of another currency; it depreciates when it buys less.",
+      "A stronger dollar helps Americans traveling abroad but makes life harder for U.S. exporters (sellers to other countries).",
+      "Hedging means paying for a contract that protects against a change in exchange rates."
+    ],
+    "example": "You are flying from the United States to another country with $100. If the dollar has grown stronger since you planned the trip, your $100 turns into more local money, so meals and hotels feel cheaper. A visitor coming the other way gets fewer dollars.",
+    "didYouKnow": "Not every country has its own money. Some smaller economies, such as Ecuador and Panama, simply adopted America's dollar as their own. This is called dollarizing.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 29: Exchange Rates and International Capital Flows",
+      "section": "29.1 How the Foreign Exchange Market Works",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/29-1-how-the-foreign-exchange-market-works",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m64200"
+    },
+    "questions": [
+      {
+        "q": "What is an exchange rate?",
+        "options": [
+          "A tax on travelers",
+          "The price of one currency in terms of another",
+          "The interest on a home loan",
+          "The fee for opening a bank account"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Who benefits from a stronger U.S. dollar?",
+        "options": [
+          "U.S. firms selling abroad",
+          "Foreign tourists visiting the United States",
+          "No one at all",
+          "Americans traveling abroad"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-deficits-and-national-debt",
+    "subject": "economics",
+    "title": "Federal Deficits and the National Debt",
+    "hook": "A deficit is one year of borrowing. The debt is what has piled up over time.",
+    "what": "A budget deficit happens when the government spends more than it collects in taxes during one year. A surplus is the opposite. The national debt is everything the government has borrowed through the years and not yet paid back. To cover a deficit, the U.S. government sells Treasury bonds, which are promises to repay with interest.",
+    "points": [
+      "Economists often compare debt with GDP, the value of everything a country produces in a year.",
+      "The largest U.S. deficits, compared with the economy's size, paid for World War II.",
+      "From 1998 through 2001 the budget ran a surplus, helped by strong growth, higher tax collections and lower spending.",
+      "Forecasts expect large future deficits, partly because more Americans are reaching retirement age."
+    ],
+    "example": "Think of a household that earns $50,000 but spends $53,000 in one year. The $3,000 gap is like a deficit. Everything it still owes from all years together is like the debt.",
+    "didYouKnow": "The U.S. population is aging. People older than 65 made up only one of every 13 Americans in 1946, but one of every eight in 2000. The forecast for 2030 is one of every five.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 30: Government Budgets and Fiscal Policy",
+      "section": "30.3 Federal Deficits and the National Debt",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/30-3-federal-deficits-and-the-national-debt",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63972"
+    },
+    "questions": [
+      {
+        "q": "What is the national debt?",
+        "options": [
+          "The total the government has borrowed over time and still owes",
+          "The taxes collected in one year",
+          "The money families owe to shops",
+          "The value of all goods produced"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What happens in a budget surplus?",
+        "options": [
+          "The government stops all spending",
+          "Taxes collected are more than spending",
+          "Spending is more than taxes",
+          "The debt doubles in one year"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "economics-arguments-for-restricting-imports",
+    "subject": "economics",
+    "title": "Arguments for Restricting Imports",
+    "hook": "Why would a country block foreign goods that its own people would like to buy?",
+    "what": "Protectionism means limiting imports (goods bought from other countries) to help producers at home. The book notes that it makes local buyers pay more. Supporters still offer several reasons for it. Many economists question how well those reasons work in practice.",
+    "points": [
+      "The infant industry argument says a young industry needs temporary shelter until it can compete.",
+      "Dumping means selling abroad for less than production cost, and some laws try to block it.",
+      "Others point to weaker environmental rules or unsafe products abroad.",
+      "The national interest argument warns against relying on foreigners for key supplies, though stockpiles (stored reserves) may be a better answer."
+    ],
+    "example": "A country wants its own computer makers, so it keeps foreign computers out for a while. Local firms gain sales. But if they never catch up, families and businesses are left paying more for older machines.",
+    "didYouKnow": "Washington declared wool and mohair (a fiber from goats) strategic in 1954, meaning vital to security, and began paying farmers. Wool left the list in 1960, but mohair payments lasted until 1993 and were restored in 2002.",
+    "source": {
+      "book": "Principles of Economics 3e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 34: Globalization and Protectionism",
+      "section": "34.3 Arguments in Support of Restricting Imports",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/34-3-arguments-in-support-of-restricting-imports",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-principles-economics-bundle:m63833"
+    },
+    "questions": [
+      {
+        "q": "What is the infant industry argument?",
+        "options": [
+          "Children should not be allowed to work",
+          "A young industry needs temporary protection to grow",
+          "Old industries should close",
+          "Babies' goods should not be taxed"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is dumping?",
+        "options": [
+          "Throwing away unsold goods",
+          "Buying too much at once",
+          "Selling goods below the cost of making them",
+          "Closing a border to tourists"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
   }
 ]
