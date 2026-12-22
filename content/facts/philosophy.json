@@ -392,7 +392,7 @@
     "points": [
       "One cycle was the solar year. Another, the calendar round, lasted 52 years.",
       "The Maya had many gods. Yet they also saw one sacred power in the sun's energy, which they named K'in, and they thought time showed it at work.",
-      "Because rulers and priests could foretell spring and eclipses (when the sun or moon is hidden), they seemed to have power over time. This supported their right to rule.",
+      "Because rulers and priests could predict spring and eclipses (when the sun or moon is hidden), they seemed to have power over time. This supported their right to rule.",
       "They also noticed that boredom or concentration can make time seem longer or shorter."
     ],
     "example": "Think of waiting in a slow line compared with being lost in a hobby. The clock moves the same way, yet the time feels very different, something the Maya recognized.",
@@ -584,7 +584,7 @@
     "points": [
       "Mohists judged things against \"models,\" such as a rule, a role model or a measuring tool.",
       "To judge something, they looked at its root (what was done in the past) and its source (what experience shows).",
-      "They gave the most weight to a third test, use: whether something brings benefit.",
+      "They also tested a thing by its use: whether it brings benefit. This test mattered most.",
       "Students used these models as guides to the dao, the right way to act."
     ],
     "example": "A child who can reliably choose the ripe bananas from a bunch knows \"ripe\" in this practical sense, even without being able to explain what ripeness is.",
@@ -1020,7 +1020,7 @@
       "One imaginable case in which every premise holds but the conclusion fails is enough to prove an argument invalid."
     ],
     "example": "Your keys are either in your coat or on the table. You check, and they are not in the coat. So they must be on the table. If both starting claims are right, the ending cannot be wrong.",
-    "didYouKnow": "One tempting mistake is called affirming the consequent, the part after \"then.\" Example: if it rains, the grass gets wet; the grass is wet; so it rained. A sprinkler could have wet it instead.",
+    "didYouKnow": "One tempting mistake is called affirming the consequent. The \"consequent\" is the part after \"then.\" Example: if it rains, the grass gets wet; the grass is wet; so it rained. A sprinkler could have wet it instead.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -1060,7 +1060,7 @@
     "subject": "philosophy",
     "title": "Inference to the Best Explanation",
     "hook": "Detectives and doctors reason backward from clues to the story that explains them best.",
-    "what": "This is also called abductive reasoning. You begin with some evidence and look for the explanation that most likely accounts for it. The result is probable, not certain. People usually agree on the facts at the start. The puzzle is what those facts add up to.",
+    "what": "This is also called abductive reasoning. You begin with some evidence and look for the explanation that most likely accounts for it. The result is probable, not certain. People usually agree on the facts at the start. The question is how to explain those facts.",
     "points": [
       "A good explanation accounts for all the evidence.",
       "It is simple and does not add ideas or causes that are not needed.",
