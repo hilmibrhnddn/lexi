@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { validateFact } from '../tools/build_facts.mjs';
 import { dailyFact } from '../js/daily.js';
 
-const SHIPPED = ['psychology'];
+const SHIPPED = ['psychology', 'economics'];
 
 const { credits, facts } = JSON.parse(readFileSync(new URL('../data/facts.json', import.meta.url), 'utf8'));
 

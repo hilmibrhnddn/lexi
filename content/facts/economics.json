@@ -44,7 +44,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-production-possibilities-frontier",
@@ -91,7 +91,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-equilibrium-price",
@@ -139,7 +139,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-price-ceilings",
@@ -187,7 +187,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-price-elasticity-of-demand",
@@ -234,7 +234,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-diminishing-marginal-utility",
@@ -281,7 +281,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-explicit-and-implicit-costs",
@@ -329,7 +329,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-diminishing-marginal-product",
@@ -377,7 +377,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-barriers-to-entry",
@@ -424,7 +424,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-oligopoly-prisoners-dilemma",
@@ -471,7 +471,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-tradable-pollution-permits",
@@ -519,7 +519,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-public-goods",
@@ -567,7 +567,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-asymmetric-information",
@@ -614,7 +614,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-gross-domestic-product",
@@ -662,7 +662,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-nominal-and-real-values",
@@ -709,7 +709,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-unemployment-rate",
@@ -756,7 +756,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-consumer-price-index",
@@ -803,7 +803,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-trade-balances",
@@ -850,7 +850,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-aggregate-demand-and-supply",
@@ -897,7 +897,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-phillips-curve",
@@ -945,7 +945,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-functions-of-money",
@@ -992,7 +992,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-how-banks-create-money",
@@ -1039,7 +1039,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-comparative-advantage",
@@ -1086,7 +1086,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-accumulating-personal-wealth",
@@ -1133,7 +1133,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-automatic-stabilizers",
@@ -1180,7 +1180,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-micro-and-macro",
@@ -1227,7 +1227,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-economic-systems",
@@ -1274,7 +1274,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-demand-supply-shifts",
@@ -1321,7 +1321,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-consumer-producer-surplus",
@@ -1368,7 +1368,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-elasticity-total-revenue",
@@ -1415,7 +1415,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-behavioral-economics",
@@ -1462,7 +1462,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-economies-of-scale",
@@ -1509,7 +1509,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-competitive-firm-output",
@@ -1556,7 +1556,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-monopoly-price-output",
@@ -1603,7 +1603,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-monopolistic-competition",
@@ -1650,7 +1650,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-antitrust-policy",
@@ -1697,7 +1697,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-economics-of-pollution",
@@ -1744,7 +1744,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-government-and-innovation",
@@ -1791,7 +1791,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-labor-unions",
@@ -1838,7 +1838,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-employment-discrimination",
@@ -1885,7 +1885,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-poverty-line",
@@ -1933,7 +1933,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-measuring-income-inequality",
@@ -1980,7 +1980,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-special-interest-politics",
@@ -2027,7 +2027,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-arrival-of-economic-growth",
@@ -2074,7 +2074,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-economic-convergence",
@@ -2121,7 +2121,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-indexing",
@@ -2168,7 +2168,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-central-bank-monetary-policy",
@@ -2215,7 +2215,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-foreign-exchange-market",
@@ -2262,7 +2262,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-deficits-and-national-debt",
@@ -2309,7 +2309,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "economics-arguments-for-restricting-imports",
@@ -2356,6 +2356,6 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   }
 ]
