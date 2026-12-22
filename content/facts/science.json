@@ -1200,7 +1200,7 @@
     "points": [
       "A change in speed or in direction always needs a cause, and that cause is a force from outside.",
       "Friction, the rubbing force between surfaces, is why a sliding object slows down and stops.",
-      "Heavier things have more of it, so starting a boulder moving takes far more effort than starting a basketball.",
+      "Heavier things have more inertia, so getting a boulder moving takes far more effort than getting a basketball moving.",
       "Inertia is measured by mass, which is roughly the amount of matter, or stuff, in an object."
     ],
     "example": "Slide a coin across a rough blanket and it stops almost at once. Flick it across a smooth, polished table and it travels much farther. With no friction at all, it would keep going in a straight line and never slow down.",
@@ -1251,7 +1251,7 @@
       "A rocket throws gas out backward, and the gas pushes the rocket forward. This push is called thrust."
     ],
     "example": "When you stub your toe on a table leg, the pain shows the third law at work. Your toe pushed on the table, and the table pushed back on your toe with the same strength.",
-    "didYouKnow": "Rockets do not move by pushing against the ground or the air behind them. A vacuum, meaning empty space with no air, actually suits them better, because their exhaust gas can rush out more freely.",
+    "didYouKnow": "Many people think a rocket needs ground or air to push against, but it does not. In a vacuum (space with no air) it works even better, because the gases it shoots out can leave more easily.",
     "source": {
       "book": "College Physics 2e",
       "publisher": "OpenStax",
@@ -1290,11 +1290,11 @@
     "subject": "science",
     "title": "Falling Objects",
     "hook": "Take away the air, and a heavy object and a light one fall side by side.",
-    "what": "Gravity pulls objects toward the center of Earth. If air resistance (the drag of the air) and friction are too small to matter, all objects at the same place fall with the same acceleration. Acceleration means how quickly speed or direction changes. How much mass an object has, meaning how much matter is in it, makes no difference. This kind of motion is called free fall.",
+    "what": "Gravity pulls objects toward the center of Earth. Picture a feather and a hammer dropped together with no air or rubbing to slow them: they speed up in exactly the same way. Their mass, meaning how much matter is in them, makes no difference. Scientists say they have the same acceleration (rate of change in speed or direction). This is called free fall.",
     "points": [
-      "On average, a falling object's speed grows by 9.8 meters per second during every second of free fall.",
+      "Near Earth's surface, free fall changes speed by about 9.8 meters per second every second: faster on the way down, slower on the way up.",
       "Scientists call this rate g, the acceleration due to gravity.",
-      "In daily life, air resistance can make a lighter object fall more slowly than a heavier one of the same size.",
+      "Air resistance gets in the way in daily life. Of two objects the same size, the lighter one may reach the ground later.",
       "A ball thrown upward is in free fall too: gravity slows it, stops it for an instant and brings it down."
     ],
     "example": "Ignoring the air, a stone dropped from a high bridge is moving at 9.8 meters per second after one second and 29.4 meters per second after three. By then it has fallen about 44 meters.",
@@ -1432,15 +1432,15 @@
     "subject": "science",
     "title": "Entropy and Disorder",
     "hook": "Heat flows from hot to cold on its own, never the other way. One idea explains why: entropy.",
-    "what": "Entropy is a measure of how disordered something is, and of how much of its energy can no longer be used to do work (such as driving an engine). The second law of thermodynamics, the science of heat and energy, says that the total entropy of a system, meaning the thing or group of things being studied, never goes down. It stays the same or rises.",
+    "what": "Entropy is a measure of how disordered something is, and of how much of its energy can no longer be used to do work (such as driving an engine). The second law of thermodynamics, the science of heat and energy, says that if you add up the entropy of everything involved in a process, including the surroundings, the total never goes down. It stays the same or rises.",
     "points": [
       "In every real process, the total entropy goes up; only an ideal, perfectly reversible process would leave it unchanged.",
-      "When entropy rises, the energy is not destroyed, but some of it can never again be turned into work.",
+      "When entropy rises, no energy goes missing. Instead, part of it becomes useless for getting work done, and stays that way.",
       "Melting ice raises entropy, because neatly arranged water molecules (tiny particles of water) become a jumbled liquid.",
       "One part of the universe can become more ordered, as living things do, if entropy elsewhere rises even more."
     ],
     "example": "Mix equal amounts of water at 10 °C and at 50 °C and you get water at 30 °C. No energy has vanished, but you no longer have a hot and a cold side that could drive an engine.",
-    "didYouKnow": "The universe is likely to end in \"heat death\", when temperatures even out and nothing more can happen. There is no rush: studies of black holes suggest this is at least a 1 followed by 100 zeros years away.",
+    "didYouKnow": "The universe is likely to end in \"heat death\", when temperatures even out and nothing more can happen. That is extremely far off. Calculations about black holes suggest at least a number of years written as 1 followed by 100 zeros.",
     "source": {
       "book": "College Physics 2e",
       "publisher": "OpenStax",
@@ -1478,7 +1478,7 @@
     "id": "science-resonance",
     "subject": "science",
     "title": "Resonance",
-    "hook": "Sing a note at a piano with its strings left free, and it sings the same note back to you.",
+    "hook": "A piano can answer your voice: if its strings are free to move, they ring with the note you sing.",
     "what": "Many things, such as a guitar string or a swing, like to vibrate or sway at one particular rate, called the natural frequency. (Frequency means how many times something repeats each second.) If a regular push arrives at that same rate, the motion grows larger and larger. This effect is called resonance.",
     "points": [
       "Energy passes from the push into the moving object most effectively when their rates match.",
@@ -1525,7 +1525,7 @@
     "id": "science-doppler-effect",
     "subject": "science",
     "title": "The Doppler Effect and Sonic Booms",
-    "hook": "Why does a passing motorcycle drop from a high whine to a low roar? The waves get squeezed.",
+    "hook": "Why does a passing motorcycle's high whine suddenly drop to a low roar as it goes by?",
     "what": "The Doppler effect is a change in the frequency of a wave (how many waves arrive each second) when the source or the listener is moving. For sound, frequency is heard as pitch, meaning how high or low a note is. Moving toward each other makes the pitch higher. Moving apart makes it lower.",
     "points": [
       "A moving source bunches up the sound waves ahead of it and stretches them out behind.",
@@ -1581,7 +1581,7 @@
       "Rubbing does not create charge; it only moves it around. The total stays the same, a rule called conservation of charge."
     ],
     "example": "Walk across a wool carpet on a dry day and you may get a small spark. Clothes that tumble together in a dryer cling for a similar reason: rubbing has separated their charges.",
-    "didYouKnow": "The word \"electric\" comes from the Greek word for amber, a material that the ancient Greeks noticed could attract bits of straw after being polished.",
+    "didYouKnow": "The word \"electric\" comes from the Greek word for amber, a hard yellow-brown material formed from very old tree sap, which the ancient Greeks noticed could attract bits of straw after being polished.",
     "source": {
       "book": "College Physics 2e",
       "publisher": "OpenStax",
@@ -1619,10 +1619,10 @@
     "id": "science-electromagnets",
     "subject": "science",
     "title": "Electromagnets",
-    "hook": "An electric current can turn a coil of wire into a magnet. That link changed technology.",
+    "hook": "Send an electric current through a coil of wire, and the coil starts to act like a magnet.",
     "what": "An electromagnet is a temporary magnet made by sending an electric current (a flow of electric charge) through wire, often wound in a coil. It behaves much like an ordinary bar magnet, with a north end and a south end, called poles. Using current to make magnets is called electromagnetism.",
     "points": [
-      "Like poles push each other away, and unlike poles attract.",
+      "Two poles of the same kind push each other away, and opposite kinds attract.",
       "You cannot cut a north pole off from its south pole; they always come as a pair.",
       "Adding iron or a similar strongly magnetic material makes an electromagnet much stronger.",
       "Electromagnets lift scrap cars in wrecking yards and work inside medical scanning machines.",
@@ -1668,7 +1668,7 @@
     "subject": "science",
     "title": "Rainbows",
     "hook": "Every raindrop in a rainbow is quietly taking sunlight apart into its colors.",
-    "what": "Sunlight looks white, but it is a mixture of colors, each with its own wavelength (the distance from one wave crest to the next). Light bends when it passes between air and water, which is called refraction. Each color bends by a slightly different amount, so the colors spread apart. This spreading is called dispersion.",
+    "what": "Sunlight looks white, but it is a mixture of colors, each with its own wavelength (the distance from the top of one wave to the next). Light bends when it passes between air and water, which is called refraction. Each color bends by a slightly different amount, so the colors spread apart. This spreading is called dispersion.",
     "points": [
       "In a raindrop, light bends going in, reflects off the back of the drop and bends again coming out.",
       "Violet light bends more than red light.",
@@ -1676,7 +1676,7 @@
       "Two reflections inside the drops can make a second, rarer rainbow arching above the first."
     ],
     "example": "On a sunny day, stand with your back to the sun and look into the spray from a lawn sprinkler. You may spot a small rainbow, made the same way as the big ones after a storm.",
-    "didYouKnow": "Around 700 years ago, the scholar al-Farisi, working in what is now Iran, studied rainbows by making a giant \"drop\": a large glass vessel filled with water.",
+    "didYouKnow": "Around 700 years ago, the scholar al-Farisi, working in what is now Iran, studied rainbows by making a giant \"drop\": a large glass container filled with water.",
     "source": {
       "book": "College Physics 2e",
       "publisher": "OpenStax",
@@ -1717,12 +1717,12 @@
     "hook": "A clock racing past you ticks more slowly than yours. This is not a fault in the clock.",
     "what": "Time dilation is an effect in Einstein's theory of relativity: time passes more slowly for someone moving relative to you, as you measure it. It follows from the fact that light travels at the same speed for everyone. So two people in motion past each other can measure different lengths of time for the same event.",
     "points": [
-      "All moving clocks are seen to run slow, including the body's own clock that governs aging.",
+      "This affects every way of keeping time in something moving past you, even how fast its passengers seem to age.",
       "At everyday speeds the effect is far too small to notice.",
       "It becomes large only near the speed of light, which nothing can exceed.",
       "Experiments confirm it: in 1971, very accurate clocks flown around Earth on airliners matched the predictions of relativity."
     ],
-    "example": "Imagine an astronaut flying past Earth at 95% of the speed of light. Watched from Earth, one minute of her life takes about 3.2 minutes. She notices nothing odd, since her watch and heartbeat slow together.",
+    "example": "Imagine an astronaut flying past Earth at 95% of the speed of light. Watched from Earth, one minute of her life takes about 3.2 minutes. She notices nothing odd, because her watch and heartbeat still keep pace with each other.",
     "didYouKnow": "The satellite navigation system GPS has to correct for time dilation. Without those corrections, it would fail within minutes.",
     "source": {
       "book": "College Physics 2e",
@@ -1761,8 +1761,8 @@
     "id": "science-looking-back-in-time",
     "subject": "science",
     "title": "Looking Back in Time",
-    "hook": "When you look at a star, you are not seeing it as it is now. You are seeing old news.",
-    "what": "Light is fast, but it still takes time to travel. A light-year is the distance light covers in one year. Say a star is 100 light-years from us. What you see tonight is a picture that set out a century ago. The farther away something is, the older the view we get of it.",
+    "hook": "The stars you see tonight show you the past, not what is happening up there right now.",
+    "what": "Light is fast, but it still takes time to travel. A light-year is the distance light covers in one year. Say a star is 100 light-years from us. The light you see tonight left the star a century ago, so you see the star as it was back then. The farther away something is, the older the view we get of it.",
     "points": [
       "Almost everything we know about the universe arrives as some form of light.",
       "Nothing about a distant object can be known until its light reaches Earth.",
@@ -1770,7 +1770,7 @@
       "Astronomers use this to piece together how the universe has changed over its history."
     ],
     "example": "Suppose a star 500 light-years away changed tonight. Nobody on Earth could find out for 500 years, because the light carrying the news would still be on its way.",
-    "didYouKnow": "Bigger telescopes help astronomers reach further into the past. They gather more light, so they can pick out fainter objects, which on average are farther away.",
+    "didYouKnow": "Telescopes that collect more light help astronomers reach further into the past. They can pick out fainter objects, which on average are farther away.",
     "source": {
       "book": "Astronomy 2e",
       "publisher": "OpenStax",
@@ -1861,10 +1861,10 @@
       "The half leaning toward the Sun gets sunlight more directly, which heats the ground more strongly.",
       "That half also has longer days, so the Sun has more time to warm it.",
       "North and south have opposite seasons: June is summer in the north and winter in the south.",
-      "Near the equator, the imaginary circle around Earth's middle, days stay about 12 hours long and seasons differ little."
+      "Near the equator, the imaginary circle around Earth's middle, there are about 12 hours of daylight all year, and seasons differ little."
     ],
     "example": "Shine a flashlight straight at a wall and you get a small, bright spot. Tip it at an angle and the light spreads out and looks weaker. Winter sunlight is like the slanted beam.",
-    "didYouKnow": "The longest day is not usually the hottest. In the north, July and August are warmer than late June, because land, sea and air take time to heat up.",
+    "didYouKnow": "The longest day is not usually the hottest. In the north, July and August are warmer than late June, because the air and water take time to heat up.",
     "source": {
       "book": "Astronomy 2e",
       "publisher": "OpenStax",
@@ -1903,7 +1903,7 @@
     "subject": "science",
     "title": "Ocean Tides",
     "hook": "Twice a day the sea creeps up the beach and slides back. The main cause hangs in the sky.",
-    "what": "Tides come mostly from the Moon's gravity (its pull). The Moon pulls harder on the side of Earth near it than on the middle, and harder on the middle than on the far side. This stretches things, and ocean water flows into two bulges, one facing the Moon and one on the opposite side.",
+    "what": "Tides come mostly from the Moon's gravity (its pull). The Moon pulls harder on the side of Earth near it than on the middle, and harder on the middle than on the far side. This stretches Earth slightly, and ocean water flows into two bulges (raised humps of water), one facing the Moon and one on the opposite side.",
     "points": [
       "As Earth turns, a coast passes through both bulges, giving two high tides and two low tides a day.",
       "The Sun raises tides too, but less than half as strongly as the Moon.",
@@ -1911,8 +1911,8 @@
       "When they sit at right angles, they partly cancel, giving smaller \"neap tides\".",
       "Coastlines, winds and ocean depth make real tides differ widely from place to place."
     ],
-    "example": "A family planning a day of looking in rock pools would check the local tide table. Times and heights calculated for one beach do not work for the whole world.",
-    "didYouKnow": "The solid ground bulges as well. It rises and falls too, by at most about 20 centimeters, far too little for us to notice as we stand on it.",
+    "example": "A family that wants to explore a beach at low tide would look up the tide times for that exact spot. Times worked out for one place may be wrong for another.",
+    "didYouKnow": "The ground under your feet is stretched too. The solid Earth changes shape by at most about 20 centimeters, only about a third as much as if it were made of water.",
     "source": {
       "book": "Astronomy 2e",
       "publisher": "OpenStax",
@@ -1949,16 +1949,16 @@
   {
     "id": "science-origin-of-the-moon",
     "subject": "science",
-    "title": "How the Moon Was Born",
+    "title": "How the Moon May Have Formed",
     "hook": "A leading idea says our Moon began with a crash between young Earth and another world.",
-    "what": "The giant impact hypothesis (a hypothesis is an explanation still being tested) says that about 4.5 billion years ago, a body about the size of Mars struck Earth at a slant. The blow threw a huge amount of rock into space. This material formed a ring around Earth, and the ring later gathered into the Moon.",
+    "what": "The giant impact hypothesis (a hypothesis is an explanation still being tested) says that about 4.5 billion years ago, a body about the size of Mars struck Earth at a slant. In this view, the blow threw a huge amount of rock into space. That material formed a ring around Earth, which later gathered into the Moon.",
     "points": [
       "The impact would have been nearly the largest Earth could take without breaking apart.",
-      "Most of the thrown material came from the rocky layers of the two bodies, not their metal centers, which fits the Moon's lack of metals.",
+      "The rock thrown out would have been mostly from outer, rocky layers rather than metal centers. That could explain why the Moon lacks metals.",
       "It can also explain why Moon rocks resemble Earth's in some ways and differ in others.",
-      "Scientists cannot yet show that it is correct, but it solves most of the problems older ideas had."
+      "Nobody can yet show that the idea is right, but it offers possible answers to most of the puzzles about what the Moon is made of."
     ],
-    "example": "Picture flicking the edge of a ball of wet clay so hard that bits spray off. In this idea, such a glancing blow, on a planet-sized scale, supplied the stuff the Moon is made of.",
+    "example": "Picture flicking the edge of a ball of wet clay so hard that bits spray off. In this idea, a hit at a slant, on a planet-sized scale, supplied the stuff the Moon is made of.",
     "didYouKnow": "An older idea held that Earth captured a passing Moon. One trouble is that a passing body must lose a lot of energy to go into orbit, which is why spacecraft use braking rockets.",
     "source": {
       "book": "Astronomy 2e",
@@ -1985,7 +1985,7 @@
         "options": [
           "It was watched as it happened",
           "It has been completely proven",
-          "It is the best fit but not yet shown to be correct",
+          "It answers many puzzles but is not yet shown to be right",
           "It has been rejected for a much older idea"
         ],
         "answer": 2
@@ -1997,17 +1997,17 @@
     "id": "science-runaway-greenhouse",
     "subject": "science",
     "title": "Venus and the Runaway Greenhouse",
-    "hook": "Venus is closer to the Sun than we are, but that is nowhere near enough to explain its fierce heat.",
+    "hook": "Venus is closer to the Sun than we are, but that alone cannot explain its extreme heat.",
     "what": "Venus has a very thick atmosphere (the layer of gas around a planet) that is 96% carbon dioxide. This gas lets the planet be warmed by the Sun but makes it very hard for heat from the ground to escape. That trapping is called the greenhouse effect. It keeps the surface above 400 °C.",
     "points": [
       "Thick clouds of sulfuric acid, a strong acid, hang high above the surface.",
       "Scientists think Venus may once have had mild temperatures and oceans, much like Earth.",
-      "In this view, a little extra heat released more water vapor and carbon dioxide, which trapped still more heat, in a runaway cycle.",
-      "The water was then lost for good, so the change could not be reversed.",
+      "In this view, a little extra heat released more water vapor and carbon dioxide, which trapped still more heat. A \"runaway\" cycle like this keeps feeding itself.",
+      "Evidence suggests Venus then lost its water forever, so it could not go back to its earlier state.",
       "Nobody knows whether Earth could one day go the same way."
     ],
     "example": "A blanket on your bed holds in your body's warmth. The carbon dioxide on Venus does something similar for the whole planet, so heat builds up beneath it.",
-    "didYouKnow": "Despite its heavy clouds, the surface of Venus is not dark. It is lit about as well as Earth on a very overcast day, in a constant reddish twilight.",
+    "didYouKnow": "Despite its thick clouds, the surface of Venus is not dark. It gets about as much light as Earth on a very cloudy day, and the sky there always glows a dim red.",
     "source": {
       "book": "Astronomy 2e",
       "publisher": "OpenStax",
@@ -2053,7 +2053,7 @@
       "For most comets, one trip around the Sun lasts thousands of years, and some never come back.",
       "Halley's Comet returns about every 76 years; it last appeared in 1986 and is due again in 2061."
     ],
-    "example": "A comet is easy to confuse with a shooting star in photos. In the sky they behave differently: a shooting star is gone in seconds, while a comet may hang in nearly the same area for weeks.",
+    "example": "In a photo, a comet can seem to be rushing along like a shooting star. The real sky shows the difference. A shooting star is over in a few seconds. A comet shifts so slowly that you may find it in much the same place for weeks.",
     "didYouKnow": "The nucleus is tiny, but the cloud of gas and dust around it is often as wide as Jupiter, the giant planet.",
     "source": {
       "book": "Astronomy 2e",
@@ -2076,12 +2076,12 @@
         "answer": 1
       },
       {
-        "q": "What is the nucleus of a comet mainly like?",
+        "q": "What is a comet's nucleus made of?",
         "options": [
-          "A ball of burning gas",
-          "A lump of pure iron",
-          "A dirty snowball of ice and dust",
-          "A loose cloud with nothing solid"
+          "Burning gas",
+          "Pure iron",
+          "Ice mixed with rock and dust",
+          "Nothing solid, only loose cloud"
         ],
         "answer": 2
       }
@@ -2101,8 +2101,8 @@
       "Only the region around the Sun's center is hot enough.",
       "The Sun has so much hydrogen that it can keep shining for billions of years."
     ],
-    "example": "Turning just 1 gram of matter fully into energy, about the mass of a paperclip, would give as much energy as burning 15,000 barrels of oil.",
-    "didYouKnow": "The energy takes a very long time to get out. Estimates suggest that 100,000 to 1,000,000 years can pass between its creation in the core and its escape from the surface.",
+    "example": "Think about a paperclip, which has a mass of about 1 gram. If all of it became energy, you would get what 15,000 barrels of oil give off when they burn.",
+    "didYouKnow": "The energy takes a very long time to get out. Estimates suggest that 100,000 to 1,000,000 years can pass between its creation in the center and its escape from the surface.",
     "source": {
       "book": "Astronomy 2e",
       "publisher": "OpenStax",
@@ -2141,15 +2141,15 @@
     "subject": "science",
     "title": "Supernovae",
     "hook": "The heaviest stars end with a bang that scatters the ingredients of planets into space.",
-    "what": "A supernova is the explosion of a dying star. In a very massive star (one with far more matter than the Sun), fusion, the joining of the centers of atoms (tiny building blocks of matter) into bigger ones, builds up heavier and heavier elements until the middle is mostly iron. Fusing iron gives no energy, so nothing can hold up the core, and it collapses.",
+    "what": "A supernova is the explosion of a dying star. In a very massive star (one with far more matter than the Sun), fusion, the joining of the centers of atoms (tiny building blocks of matter) into bigger ones, builds up heavier and heavier elements until the middle, called the core, is mostly iron. Fusing iron gives no energy. As more material piles onto the core, it grows too heavy to hold itself up, and it collapses.",
     "points": [
       "The core shrinks from about the size of Earth to less than 20 kilometers across in under a second.",
       "It can become a neutron star, a crushed ball made mainly of neutrons, which are tiny particles found inside atoms.",
       "A flood of neutrinos, ghostly particles that rarely touch anything, drives the outer layers violently outward.",
       "The blast spreads elements into space, where they can end up in new stars and planets."
     ],
-    "example": "If you wear gold jewelry, think of this. Scientists consider exploding stars, and collisions between neutron stars, the only known candidates for places where atoms as heavy as gold could be made.",
-    "didYouKnow": "To match how tightly a neutron star is packed, you would have to squeeze every person in the world into the space of one sugar cube.",
+    "example": "Look at a gold ring. Its atoms may have been made long ago in an exploding star, or in a crash between two neutron stars. Scientists know of nowhere else that atoms so heavy could form.",
+    "didYouKnow": "Imagine all the people on Earth pressed together until they fit inside one sugar cube. Matter in a neutron star is packed about that tightly.",
     "source": {
       "book": "Astronomy 2e",
       "publisher": "OpenStax",
@@ -2163,7 +2163,7 @@
       {
         "q": "Why does the core of a massive star collapse?",
         "options": [
-          "Fusing iron gives no energy to hold it up",
+          "It grows too heavy to hold itself up",
           "A planet crashes into it",
           "The star runs into a cloud of cold gas",
           "Its light is blocked from escaping"
@@ -2187,7 +2187,7 @@
     "id": "science-black-holes",
     "subject": "science",
     "title": "Black Holes",
-    "hook": "Squeeze enough mass into a small enough space, and not even light can get out.",
+    "hook": "Squeeze enough matter into a small enough space, and not even light can get out.",
     "what": "A black hole is a place where matter is packed so tightly that its gravity traps everything, light included. In theory, it forms when the core of a very massive star collapses with nothing able to stop it. The boundary of no return is called the event horizon. Anything that crosses it is cut off from the rest of the universe.",
     "points": [
       "Einstein's theory of general relativity describes gravity as a bending of space and time.",
@@ -2196,7 +2196,7 @@
       "Seen from far away, clocks near a black hole run slow, and a falling object seems to freeze at the edge."
     ],
     "example": "Suppose an astronaut fell in feet first. Gravity would pull harder on her feet than on her head, stretching her and squeezing her sides. Some scientists call this \"spaghettification\".",
-    "didYouKnow": "To become a black hole, Earth would have to be squeezed until its radius (the distance from center to edge) was only about 1 centimeter.",
+    "didYouKnow": "A black hole made from the whole Earth would be smaller than a grape: only about 1 centimeter from its center to its edge.",
     "source": {
       "book": "Astronomy 2e",
       "publisher": "OpenStax",
@@ -2234,7 +2234,7 @@
     "id": "science-types-of-galaxies",
     "subject": "science",
     "title": "Types of Galaxies",
-    "hook": "Some galaxies are pinwheels, some are smooth blobs, and some have no clear shape at all.",
+    "hook": "Some galaxies look like swirls, some like smooth balls, and some have no clear shape at all.",
     "what": "A galaxy is a huge collection of stars held together by gravity, such as our own Milky Way. Astronomers sort galaxies by their shape. The main kinds are spirals, which are flat with curving arms; ellipticals, which are round or oval; and irregulars, which look disorganized.",
     "points": [
       "Spiral galaxies contain both young and old stars, and new stars are still forming, especially in their arms.",
@@ -2243,7 +2243,7 @@
       "Many irregular galaxies are busy forming new stars.",
       "Galaxies can change type: when spirals collide and merge, the result may be an elliptical."
     ],
-    "example": "Picture a pinwheel firework seen face on. The bright young stars and glowing gas clouds make a spiral's arms stand out in much the same way.",
+    "example": "Imagine looking straight at a spinning firework wheel. A spiral galaxy seen from that angle looks similar: bright young stars and glowing gas trace out its curving arms.",
     "didYouKnow": "The most common kind of galaxy in our part of the universe is probably the dwarf elliptical, a small, faint type that long went unnoticed.",
     "source": {
       "book": "Astronomy 2e",
@@ -2261,7 +2261,7 @@
           "Spiral",
           "Irregular",
           "Elliptical",
-          "Barred spiral"
+          "None of them"
         ],
         "answer": 2
       },
@@ -2283,7 +2283,7 @@
     "subject": "science",
     "title": "The Expanding Universe",
     "hook": "Almost every galaxy is moving away from us, and the farther it is, the faster it goes.",
-    "what": "The universe is expanding: space itself is stretching, carrying galaxies (huge families of stars) apart. Astronomers can tell that distant galaxies are moving away because their light is shifted toward longer, redder waves, called a redshift. The link between distance and speed is known as Hubble's law.",
+    "what": "The universe is expanding: space itself is stretching, carrying galaxies (huge groups of stars) apart. Astronomers can tell that distant galaxies are moving away because their light is shifted toward longer, redder waves, called a redshift. The link between distance and speed is known as Hubble's law.",
     "points": [
       "A galaxy twice as far away is moving away about twice as fast.",
       "This does not put us in the middle: viewed from another galaxy, everything else would seem to be rushing off too.",
@@ -2292,7 +2292,7 @@
       "Since 1998, evidence from exploding stars has shown that the expansion is speeding up."
     ],
     "example": "Think of raisin bread rising. As the dough swells, every raisin moves away from every other one, and raisins that started farther apart separate faster. Unlike the loaf, though, the universe has no edge or center.",
-    "didYouKnow": "Milton Humason, who helped Edwin Hubble make this discovery, left school in the eighth grade and started out driving teams of mules that carried supplies up the mountain to the observatory.",
+    "didYouKnow": "Milton Humason, who worked with Hubble, never went past the eighth grade. He first worked on the mountain leading mules loaded with supplies, then became a janitor at the observatory, and in the end a full astronomer there.",
     "source": {
       "book": "Astronomy 2e",
       "publisher": "OpenStax",
@@ -2339,7 +2339,7 @@
       "Tiny differences in its temperature, about 1 part in 100,000, mark the slightly uneven matter from which galaxies could grow."
     ],
     "example": "Imagine standing in thick fog that suddenly clears, so you can see far away for the first time. The early universe went through a similar change when it became see-through.",
-    "didYouKnow": "Arno Penzias and Robert Wilson found the glow by accident in the 1960s. Trying to remove a mystery hiss from their antenna, they even cleared out the mess left by pigeons roosting inside it.",
+    "didYouKnow": "Arno Penzias and Robert Wilson found the glow by accident in the 1960s. While hunting for the cause of a mystery noise in their antenna, they even discovered that pigeons had been resting inside it and had left a mess.",
     "source": {
       "book": "Astronomy 2e",
       "publisher": "OpenStax",
