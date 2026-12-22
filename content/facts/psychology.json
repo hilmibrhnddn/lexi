@@ -102,12 +102,12 @@
     "hook": "Your brain keeps changing and adapting, even after an injury.",
     "what": "Neuroplasticity is the ability of the nervous system to change and adapt. It can happen through personal experiences, normal development, or damage such as an injury. The brain is most flexible when we are very young, but it can still change in remarkable ways later in life.",
     "points": [
-      "Changes can include creating new synapses, which are the connections between neurons.",
+      "Changes can include creating new synapses, which are the connections between nerve cells (neurons).",
       "Synapses that are no longer used can be pruned, or removed.",
       "Other brain cells can change, and new neurons can even be born.",
       "Reporter Bob Woodruff had memory and language problems after a brain injury, and intensive therapy helped him recover."
     ],
-    "example": "Suppose a person has a stroke and loses some speech. With months of speech therapy, the brain can change and adapt, and the person slowly speaks more clearly again.",
+    "example": "Suppose a person has a stroke, which is damage to part of the brain, and loses some speech. With months of speech therapy, the brain can change and adapt, and the person slowly speaks more clearly again.",
     "didYouKnow": "Woodruff was working as a news reporter in Iraq when a bomb blast beside his vehicle caused his injury.",
     "source": {
       "book": "Psychology 2e",
@@ -153,10 +153,10 @@
       "A menstrual cycle lasts about 28 days, but many biological cycles are much shorter.",
       "Body temperature rises and falls over each day. Higher temperature goes with alertness, and lower temperature goes with sleepiness.",
       "Heart rate, blood pressure and blood sugar also change on a daily cycle.",
-      "Light-sensitive neurons in the retina tell the clock how much light is present, so it matches the outside world."
+      "Light-sensing nerve cells at the back of the eye tell the clock how much light is present, so it matches the outside world."
     ],
     "example": "A traveler flies far to the east and feels sleepy at noon. The inner clock still follows home time, while the light outside shows a different time.",
-    "didYouKnow": "Melatonin, a hormone released by the pineal gland in the brain, helps control sleep. Darkness starts its release, and light stops it.",
+    "didYouKnow": "Melatonin, a body chemical made by a small gland deep in the brain, helps control sleep. Darkness starts its release, and light stops it.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -635,7 +635,7 @@
       "Some people criticize the theory because it is hard to measure and does not explain everything that happens in real life."
     ],
     "example": "A family has no steady supply of food this month. The parents focus on getting meals, and they are unlikely to worry about how other people see them.",
-    "didYouKnow": "Maslow later suggested a level above self-actualization, called self-transcendence, which means seeking meaning and purpose beyond yourself. One example of such higher motives is Gandhi's hunger strikes.",
+    "didYouKnow": "Maslow later suggested a level above self-actualization, called self-transcendence, which means seeking meaning and purpose beyond yourself. One example is Gandhi, who sometimes refused food to protest a problem.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -651,7 +651,7 @@
         "q": "What is at the top of Maslow's pyramid?",
         "options": [
           "Belonging",
-          "Physiological needs",
+          "Money and wealth",
           "Safety",
           "Self-actualization"
         ],
@@ -730,7 +730,7 @@
       "In regression, a person goes back to the behavior of a younger child.",
       "In projection, a person denies their own feelings and sees them in someone else. Freud thought that overusing these tools may cause problems."
     ],
-    "example": "A student feels very anxious before a big exam. Without noticing, she starts to suck her thumb like a small child. A follower of Freud would call this regression, an unconscious way to feel safer.",
+    "example": "A student feels very anxious before a big exam. Without noticing, she starts to suck her thumb like a small child. A follower of Freud would call this regression, an automatic way, outside her awareness, to feel safer.",
     "didYouKnow": "The textbook compares repression to turning up the car radio so you no longer hear a strange noise you cannot afford to fix. Eventually you forget about it.",
     "source": {
       "book": "Psychology 2e",
@@ -759,7 +759,7 @@
           "Projection",
           "Regression",
           "Repression",
-          "Rationalization"
+          "Exercise"
         ],
         "answer": 2
       }
@@ -963,15 +963,15 @@
     "subject": "psychology",
     "title": "Human Factors Psychology",
     "hook": "Psychologists help design machines and workplaces that fit human needs.",
-    "what": "Human factors psychology, also called ergonomics, is a part of industrial and organizational psychology, the study of people at work. It looks at how one worker uses machines, a work station, screens and lighting. Its goal is to design machines that fit what people need. In the United States, it grew from both psychology and engineering.",
+    "what": "Human factors psychology, also called ergonomics, is a part of industrial and organizational psychology, the study of people at work. It looks at how one worker uses machines, a work station (a desk or place where a worker uses equipment), screens and lighting. Its goal is to design machines that fit what people need. In the United States, it grew from both psychology and engineering.",
     "points": [
       "A hard-to-use remote control or a confusing new program shows why this field is needed.",
       "Safety is a big concern, and a checklist is one tool that helps prevent accidents.",
       "Pilots go through a checklist before takeoff, and so do astronauts. The World Health Organization made a surgical safety checklist that many hospitals build on.",
-      "Experts also help write safety rules, such as a rule that pilots must rest overnight between long flights."
+      "Experts also help write safety rules, such as a limit on how many hours a pilot may fly before resting overnight."
     ],
     "example": "A hospital uses a checklist before each operation. Staff confirm each step, so a tired worker is less likely to miss something important.",
-    "didYouKnow": "In a study of about 45,000 decisions in a bank's security center in Brazil, operators made more false alarms as their number of daily decisions rose.",
+    "didYouKnow": "In a study of about 45,000 decisions in a bank's security center in Brazil, security workers made more false alarms as their number of daily decisions rose.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
