@@ -1,1 +1,1200 @@
-[]
+[
+  {
+    "id": "psychology-wundt-structuralism",
+    "subject": "psychology",
+    "title": "Wundt and Structuralism",
+    "hook": "The first person called a psychologist opened a lab to measure the mind.",
+    "what": "Wilhelm Wundt was a German scientist. He saw psychology as the scientific study of conscious experience, meaning what a person is aware of. He wanted to find the parts of consciousness and show how they combine. His student Edward Titchener later developed structuralism, which studied the contents of the mind instead of what the mind is for.",
+    "points": [
+      "Wundt opened his psychology laboratory at the University of Leipzig in 1879.",
+      "He used introspection, where a person examines their own conscious experience as objectively as possible.",
+      "His experiments measured reaction times, such as how fast a person pressed a button after a light or sound.",
+      "Introspection stayed very subjective, and people rarely agreed with each other."
+    ],
+    "example": "Imagine a volunteer in Wundt's lab who hears a sound and presses a button as soon as they notice it. A machine records how long the reaction takes, and the scientist compares results across many trials.",
+    "didYouKnow": "Wundt could measure reaction time to one-thousandth of a second, and he was the first person to be called a psychologist.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: Introduction to Psychology",
+      "section": "1.2 History of Psychology",
+      "heading": "Wundt and Structuralism",
+      "url": "https://openstax.org/books/psychology-2e/pages/1-2-history-of-psychology",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82163"
+    },
+    "questions": [
+      {
+        "q": "Where did Wundt set up his psychology laboratory in 1879?",
+        "options": [
+          "Paris",
+          "Vienna",
+          "Leipzig",
+          "Boston"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why was introspection a weak method?",
+        "options": [
+          "It was very subjective, so people rarely agreed",
+          "It needed very costly machines",
+          "It could only be used on animals",
+          "It took many years to finish one trial"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-correlation-not-causation",
+    "subject": "psychology",
+    "title": "Correlation Does Not Indicate Causation",
+    "hook": "Two things can move together without one causing the other.",
+    "what": "A correlation shows the strength and direction of a relationship between two variables, which are things that can change. It does not show that one causes the other. A third factor, called a confounding variable, may cause both. Psychologists say that only an experiment can show cause and effect.",
+    "points": [
+      "Correlational research is useful for finding relationships between two variables.",
+      "A confounding variable is another factor that may explain why two variables move together.",
+      "Claims of causation based on correlations are common in advertisements and news stories.",
+      "Experiments control for other explanations, so they can test cause and effect."
+    ],
+    "example": "Ice cream sales and crime rates may rise together in summer. Buying ice cream does not cause crime. The hot temperature is the confounding variable that could explain both.",
+    "didYouKnow": "Research found that people who eat certain breakfast cereal may have a lower risk of heart disease, yet that alone does not show that the cereal causes better health.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Psychological Research",
+      "section": "2.3 Analyzing Findings",
+      "heading": "Correlation Does Not Indicate Causation",
+      "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82169"
+    },
+    "questions": [
+      {
+        "q": "What is a confounding variable?",
+        "options": [
+          "A survey question with no answer",
+          "A variable that is always false",
+          "The result of an experiment",
+          "Another factor that may cause the link between two variables"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is the only way psychologists can make statements about cause and effect?",
+        "options": [
+          "Ask friends for opinions",
+          "Conduct an experiment",
+          "Read news stories",
+          "Count the correlations"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-neuroplasticity",
+    "subject": "psychology",
+    "title": "Neuroplasticity",
+    "hook": "Your brain keeps changing and adapting, even after an injury.",
+    "what": "Neuroplasticity is the ability of the nervous system to change and adapt. It can happen through personal experiences, normal development, or damage such as an injury. The brain is most flexible when we are very young, but it can still change in remarkable ways later in life.",
+    "points": [
+      "Changes can include creating new synapses, which are the connections between neurons.",
+      "Synapses that are no longer used can be pruned, or removed.",
+      "Glial cells can change, and new neurons can even be born.",
+      "Reporter Bob Woodruff recovered much of his memory and language after a brain injury, helped by intensive therapy."
+    ],
+    "example": "Suppose a person has a stroke and loses some speech. With months of speech therapy, nearby brain areas may adapt, and the person slowly speaks more clearly again.",
+    "didYouKnow": "Bob Woodruff, an ABC reporter, suffered a traumatic brain injury when a bomb exploded next to his vehicle in Iraq, yet he later showed an incredible recovery of function.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: Biopsychology",
+      "section": "3.4 The Brain and Spinal Cord",
+      "heading": "Neuroplasticity",
+      "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82175"
+    },
+    "questions": [
+      {
+        "q": "What does neuroplasticity mean?",
+        "options": [
+          "The brain stops growing after childhood",
+          "The nervous system can change and adapt",
+          "Neurons never repair themselves",
+          "The spinal cord replaces the brain"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "When is the nervous system most plastic, according to the section?",
+        "options": [
+          "Only after an injury",
+          "In old age",
+          "Only during sleep",
+          "When we are very young"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-biological-rhythms",
+    "subject": "psychology",
+    "title": "Biological Rhythms",
+    "hook": "A tiny clock in your brain keeps your body on a 24-hour schedule.",
+    "what": "Biological rhythms are repeating patterns of activity inside the body. A circadian rhythm is one that lasts about 24 hours, such as the sleep-wake cycle. The brain has a clock for these rhythms. It sits in a part of the hypothalamus called the suprachiasmatic nucleus, and it uses information about light from the eyes.",
+    "points": [
+      "A menstrual cycle lasts about 28 days, but many biological cycles are much shorter.",
+      "Body temperature rises and falls over each day. Higher temperature goes with alertness, and lower temperature goes with sleepiness.",
+      "Heart rate, blood pressure and blood sugar also change on a daily cycle.",
+      "Light-sensitive neurons in the retina tell the clock how much light is present, so it matches the outside world."
+    ],
+    "example": "A traveler flies far to the east and feels sleepy at noon. The inner clock still follows home time, while the light outside shows a different time.",
+    "didYouKnow": "The brain's clock sits in the suprachiasmatic nucleus of the hypothalamus, which also is a main center of homeostasis, the tendency to keep a balance.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: States of Consciousness",
+      "section": "4.1 What Is Consciousness?",
+      "heading": "Biological Rhythms",
+      "url": "https://openstax.org/books/psychology-2e/pages/4-1-what-is-consciousness",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82180"
+    },
+    "questions": [
+      {
+        "q": "About how long is a circadian rhythm?",
+        "options": [
+          "24 hours",
+          "28 days",
+          "1 hour",
+          "1 week"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Where is the brain's clock located?",
+        "options": [
+          "The spinal cord",
+          "The cerebellum",
+          "The suprachiasmatic nucleus of the hypothalamus",
+          "The retina"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-color-vision-theories",
+    "subject": "psychology",
+    "title": "Color Vision",
+    "hook": "Two different theories together explain how you see color.",
+    "what": "Normal-sighted people have three types of cones, the eye cells for color. Each type responds best to a different wavelength of light. The trichromatic theory says all colors come from combining red, green and blue signals. The opponent-process theory says color is coded in pairs: black-white, yellow-blue and green-red.",
+    "points": [
+      "Under the trichromatic theory, the three cone types are each sensitive to one of three colors.",
+      "Under the opponent-process theory, a cell excited by green is inhibited by red, and the reverse.",
+      "This is why we do not see greenish-reds or yellowish-blues, and why negative afterimages happen.",
+      "Both theories are correct. Trichromatic theory applies in the retina, and opponent-process theory applies after the signal leaves the retina."
+    ],
+    "example": "Stare at a bright red shape for half a minute, then look at a white wall. You may see a green copy of the shape, which is a negative afterimage.",
+    "didYouKnow": "Red-green color deficiency affects about 8% of males of White European descent, but only about 0.4% of females of the same descent.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Sensation and Perception",
+      "section": "5.3 Vision",
+      "heading": "Color Vision",
+      "url": "https://openstax.org/books/psychology-2e/pages/5-3-vision",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82194"
+    },
+    "questions": [
+      {
+        "q": "How many types of cones do people with normal vision have?",
+        "options": [
+          "One",
+          "Two",
+          "Four",
+          "Three"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "According to the opponent-process theory, which colors form a pair?",
+        "options": [
+          "Red and orange",
+          "Green and red",
+          "Blue and green",
+          "Yellow and white"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-gestalt-principles",
+    "subject": "psychology",
+    "title": "Gestalt Principles of Perception",
+    "hook": "Your brain sees whole shapes, not just separate dots and lines.",
+    "what": "Gestalt psychology began with Max Wertheimer and his partners Wolfgang Köhler and Kurt Koffka. The word gestalt means form or pattern. The main idea is that the whole is different from the sum of its parts. The brain organizes sensory information in predictable ways, which psychologists describe as principles.",
+    "points": [
+      "Figure-ground: we split a scene into the main object, the figure, and the background, the ground.",
+      "Proximity: things that are close together are grouped together.",
+      "Similarity: things that are alike are grouped together, such as players in the same uniform color.",
+      "Continuity prefers smooth lines to broken ones, and closure makes us see complete objects."
+    ],
+    "example": "In a football game, you quickly tell the two teams apart by uniform color. You group the players by similarity without thinking about it.",
+    "didYouKnow": "Wertheimer first showed that people see motion in rapidly flickering still images, an insight that came to him while using a child's toy tachistoscope.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Sensation and Perception",
+      "section": "5.6 Gestalt Principles of Perception",
+      "url": "https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82197"
+    },
+    "questions": [
+      {
+        "q": "What does the principle of proximity say?",
+        "options": [
+          "Things close together are grouped together",
+          "Things of the same color are grouped",
+          "We prefer broken lines",
+          "We see only the background"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does the word gestalt literally mean?",
+        "options": [
+          "Light or sound",
+          "Mind or brain",
+          "Form or pattern",
+          "Memory or habit"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-classical-conditioning-pavlov",
+    "subject": "psychology",
+    "title": "Classical Conditioning and Pavlov's Dogs",
+    "hook": "A physiologist studying digestion discovered how we learn by association.",
+    "what": "Classical conditioning is a process in which we learn to link two stimuli and so expect an event. Ivan Pavlov, a Russian physiologist, found it by accident while studying how dogs produce saliva. A neutral stimulus, such as a tone, is paired again and again with food. Soon the tone alone makes the dogs salivate.",
+    "points": [
+      "The meat powder is the unconditioned stimulus, and salivating to it is the unconditioned response, an unlearned reflex.",
+      "The tone is a neutral stimulus until it is paired with the food.",
+      "After many pairings, the tone becomes the conditioned stimulus.",
+      "Salivating to the tone alone is the conditioned response, which is learned."
+    ],
+    "example": "Suppose a phone always plays the same chime just before your favorite show starts. After a while, you feel excited when you hear the chime, even before the show begins.",
+    "didYouKnow": "Pavlov noticed that his dogs salivated even at the sight of an empty food bowl and at the sound of the assistants' footsteps. He called these reactions \"psychic secretions.\"",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 6: Learning",
+      "section": "6.2 Classical Conditioning",
+      "heading": "Classical Conditioning",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82200"
+    },
+    "questions": [
+      {
+        "q": "In Pavlov's experiments, what was the unconditioned stimulus?",
+        "options": [
+          "The empty bowl",
+          "The tone",
+          "Meat powder",
+          "The assistants' footsteps"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What was Pavlov's main area of interest at first?",
+        "options": [
+          "The digestive system",
+          "Memory",
+          "Sleep",
+          "Language"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-reinforcement-schedules",
+    "subject": "psychology",
+    "title": "Reinforcement Schedules",
+    "hook": "How often a reward arrives changes how hard people keep trying.",
+    "what": "A reinforcement schedule is the pattern by which a behavior gets rewarded. With continuous reinforcement, every correct behavior is rewarded, which is the quickest way to teach a new behavior. With partial reinforcement, only some are rewarded. Partial schedules are fixed or variable, and based on time (interval) or on number of responses (ratio).",
+    "points": [
+      "Fixed interval: a reward after a set time. This is the least productive schedule and the easiest to extinguish.",
+      "Variable interval: a reward after unpredictable time, which gives a steady, moderate response.",
+      "Fixed ratio: a reward after a set number of responses. It suits a high quantity of output.",
+      "Variable ratio: a reward after an unpredictable number of responses. It is the most productive and resistant to extinction."
+    ],
+    "example": "A slot machine pays out after an unpredictable number of plays. Because the next win could come at any time, a player keeps playing even through long periods without any prize.",
+    "didYouKnow": "Skinner claimed he could turn a pigeon into a pathological gambler, although recent research in rats did not support the idea that this schedule alone causes gambling problems.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 6: Learning",
+      "section": "6.3 Operant Conditioning",
+      "heading": "Reinforcement Schedules",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82201"
+    },
+    "questions": [
+      {
+        "q": "Which schedule is the most resistant to extinction?",
+        "options": [
+          "Fixed ratio",
+          "Fixed interval",
+          "Continuous reinforcement only",
+          "Variable ratio"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does \"ratio\" mean in a reinforcement schedule?",
+        "options": [
+          "The schedule depends on time",
+          "The schedule depends on the number of responses",
+          "The reward is never given",
+          "The reward is always the same size"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-schemata",
+    "subject": "psychology",
+    "title": "Schemata",
+    "hook": "Your brain uses mental shortcuts that fill in gaps and make habits hard to break.",
+    "what": "A schema is a mental cluster of related concepts. Schemata organize information so the brain can work more efficiently. When one is activated, the brain makes quick assumptions about a person or object. They also help fill gaps in the information we receive, but they can cause problems, even when the assumptions are accurate.",
+    "points": [
+      "A role schema makes assumptions about how people in certain roles behave, such as a firefighter.",
+      "An event schema, also called a cognitive script, is a routine set of behaviors, such as how we enter an elevator.",
+      "Event schemata are automatic, so they are hard to change.",
+      "Event schemata are one reason why many habits are difficult to break."
+    ],
+    "example": "When you step into an elevator, you turn to face the doors without thinking. If the elevator is crowded and you cannot face the front, you feel uncomfortable, because the script has been broken.",
+    "didYouKnow": "Event schemata differ between cultures. People in the United States greet with a handshake, people in Tibet stick out the tongue, and people in Belize bump fists.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Thinking and Intelligence",
+      "section": "7.1 What Is Cognition?",
+      "heading": "Schemata",
+      "url": "https://openstax.org/books/psychology-2e/pages/7-1-what-is-cognition",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82205"
+    },
+    "questions": [
+      {
+        "q": "What is a role schema?",
+        "options": [
+          "A routine set of behaviors",
+          "Assumptions about how people in certain roles behave",
+          "A test of memory",
+          "A type of brain scan"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Why is it hard to stop reaching for a ringing phone while driving?",
+        "options": [
+          "It is a role schema",
+          "Phones are very loud",
+          "Drivers have poor eyesight",
+          "It is a powerful automatic event schema"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-short-term-memory",
+    "subject": "psychology",
+    "title": "Short-Term Memory",
+    "hook": "Information stays in your short-term memory for only a few seconds.",
+    "what": "Short-term memory is a temporary storage system. It takes in information from sensory memory and sometimes links it to something in long-term memory. Storage lasts about 15 to 30 seconds. Information then moves to long-term memory, or it is lost. Psychologists compare it to what is open on a computer screen.",
+    "points": [
+      "Active rehearsal means repeating information, such as children singing the alphabet song.",
+      "Elaborative rehearsal links new information to what you already know.",
+      "George Miller reported in 1956 that people hold 5 to 9 items, the \"magic number\" 7 plus or minus 2. Newer research suggests 4 plus or minus 1.",
+      "Memory trace decay and proactive interference both affect short-term memory."
+    ],
+    "example": "You meet someone at a party and want to remember a phone number that starts with area code 203. You link it to your uncle in Connecticut, who has the same area code, and the link helps you remember.",
+    "didYouKnow": "In a 1959 study, people remembered about 80% of three-letter sequences after 3 seconds, but only about 10% after 18 seconds.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: Memory",
+      "section": "8.1 How Memory Functions",
+      "heading": "Short-Term Memory",
+      "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82213"
+    },
+    "questions": [
+      {
+        "q": "About how long does short-term memory storage last?",
+        "options": [
+          "15 to 30 seconds",
+          "15 to 30 minutes",
+          "About 3 hours",
+          "About 3 days"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is elaborative rehearsal?",
+        "options": [
+          "Forgetting information on purpose",
+          "Repeating information many times",
+          "Linking new information to what you already know",
+          "Writing information down"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-misinformation-effect",
+    "subject": "psychology",
+    "title": "The Misinformation Effect",
+    "hook": "A single word in a question can change what a witness remembers.",
+    "what": "Psychologist Elizabeth Loftus developed the misinformation effect idea. It holds that after a person hears extra and possibly wrong information, they may misremember the original event. Loftus argued that an eyewitness's memory of an event is very flexible. She and John Palmer tested this in 1974 with films of car accidents.",
+    "points": [
+      "Forty-five college students watched films of car accidents and estimated the speed of the cars.",
+      "The questions used different verbs, from \"smashed\" to \"contacted.\"",
+      "Students who heard \"smashed\" guessed a much higher speed than students who heard \"contacted.\"",
+      "A week later, the \"smashed\" group was more than twice as likely to say they saw broken glass."
+    ],
+    "example": "A witness is asked, \"How fast was the car going when it crashed into the fence?\" Later, they may recall the crash as more violent than it was, because of the word used.",
+    "didYouKnow": "No broken glass was shown in the accident pictures, yet many people who heard the word \"smashed\" later said they remembered seeing glass.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: Memory",
+      "section": "8.3 Problems with Memory",
+      "heading": "The Misinformation Effect",
+      "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82215"
+    },
+    "questions": [
+      {
+        "q": "What did the word \"smashed\" cause students to do?",
+        "options": [
+          "Refuse to answer",
+          "Estimate a lower speed",
+          "Forget the accident",
+          "Estimate a higher speed"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Who developed the misinformation effect idea?",
+        "options": [
+          "Ivan Pavlov",
+          "Elizabeth Loftus",
+          "George Miller",
+          "Erik Erikson"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-erikson-psychosocial-theory",
+    "subject": "psychology",
+    "title": "Erikson's Psychosocial Theory",
+    "hook": "Erikson said that we face a new life task at eight stages from birth to old age.",
+    "what": "Erik Erikson changed Freud's theory into psychosocial theory. It stresses the social side of development, not the sexual side. Freud believed personality is shaped in childhood, but Erikson said it develops across the whole lifespan. Each of eight stages has a conflict, or task. Mastering it brings competence, and failing it brings feelings of inadequacy.",
+    "points": [
+      "Infants face trust versus mistrust. Responsive caregivers help a baby see the world as safe and predictable.",
+      "Toddlers face autonomy versus shame and doubt, the \"me do it\" stage of independence.",
+      "Teenagers face identity versus role confusion, asking \"Who am I?\"",
+      "Older adults face integrity versus despair, looking back on life with satisfaction or regret."
+    ],
+    "example": "A two-year-old insists on choosing her own clothes and dressing herself. Her outfit may not suit the weather, but making the choice helps build a sense of independence.",
+    "didYouKnow": "In middle adulthood, from age 30 to 64, the task is generativity versus stagnation. Generativity means finding your life's work and helping others develop, such as by mentoring.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Lifespan Development",
+      "section": "9.2 Lifespan Theories",
+      "heading": "Psychosocial Theory of Development",
+      "url": "https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82219"
+    },
+    "questions": [
+      {
+        "q": "According to Erikson, what is the task of adolescence?",
+        "options": [
+          "Identity versus role confusion",
+          "Trust versus mistrust",
+          "Industry versus inferiority",
+          "Integrity versus despair"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How many stages are in Erikson's theory?",
+        "options": [
+          "Five",
+          "Three",
+          "Eight",
+          "Twelve"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-attachment",
+    "subject": "psychology",
+    "title": "Attachment",
+    "hook": "Baby monkeys showed that comfort matters more than food for bonding.",
+    "what": "Attachment is a long-standing bond with others, and forming healthy attachments is the major social milestone of infancy. In the 1950s Harry Harlow studied baby monkeys with two artificial mothers, one of wire that gave milk and one of soft cloth. The babies clung to the cloth mother. Harlow concluded that comfort and security are critical to bonding.",
+    "points": [
+      "Before Harlow, many scientists thought babies attach to whoever provides food.",
+      "John Bowlby said a baby needs a bond with a primary caregiver, who acts as a secure base for exploring.",
+      "Mary Ainsworth's Strange Situation test found secure, avoidant and resistant attachment. A fourth style, disorganized, was added later.",
+      "Secure attachment is the most common and healthiest style. Critics note that temperament and culture may also matter."
+    ],
+    "example": "A toddler in a play room explores the toys while her mother is nearby. She is upset when the mother leaves, but she is happy when the mother returns. This is a sign of secure attachment.",
+    "didYouKnow": "Harlow's baby monkeys went to the wire mother only to be fed, and today his experiments are widely considered unethical and even cruel.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Lifespan Development",
+      "section": "9.3 Stages of Development",
+      "heading": "Attachment",
+      "url": "https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82220"
+    },
+    "questions": [
+      {
+        "q": "Which surrogate mother did Harlow's baby monkeys prefer?",
+        "options": [
+          "Neither of them",
+          "The wire mesh mother with milk",
+          "The soft cloth mother",
+          "They chose both equally"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is a secure base, according to Bowlby?",
+        "options": [
+          "A parent's presence that gives a child a sense of safety to explore",
+          "A safe room in a house",
+          "A type of toy",
+          "A strict daily routine"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-maslows-hierarchy",
+    "subject": "psychology",
+    "title": "Maslow's Hierarchy of Needs",
+    "hook": "Maslow said some needs must be met before we can work on others.",
+    "what": "In 1943 Abraham Maslow proposed a hierarchy of needs, often drawn as a pyramid. It ranges from biological needs to individual and social needs. Maslow said people must satisfy lower-level needs before they turn to higher ones. The top of the pyramid is self-actualization, which means reaching one's full potential.",
+    "points": [
+      "The base holds physiological needs, which are needed for survival.",
+      "Next come safety and security, then love and belonging, then self-worth and confidence.",
+      "Self-actualization is a lifelong process, and Maslow said only a small percentage of people reach it.",
+      "Critics say the theory is subjective and cannot explain some real-world events."
+    ],
+    "example": "Someone who struggles to find enough food will spend all their energy on getting a meal. They are unlikely to spend much time wondering whether other people think they are a good person.",
+    "didYouKnow": "Late in life, Maslow is said to have added self-transcendence above self-actualization, which means striving for meaning and purpose beyond oneself.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 10: Motivation and Emotion",
+      "section": "10.1 Motivation",
+      "heading": "Maslow’s Hierarchy of Needs",
+      "url": "https://openstax.org/books/psychology-2e/pages/10-1-motivation",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82225"
+    },
+    "questions": [
+      {
+        "q": "What is at the top of Maslow's pyramid?",
+        "options": [
+          "Belonging",
+          "Physiological needs",
+          "Safety",
+          "Self-actualization"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does the base of the pyramid contain?",
+        "options": [
+          "Self-worth",
+          "Physiological needs needed for survival",
+          "Love and belonging",
+          "Creativity"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-facial-expressions-of-emotion",
+    "subject": "psychology",
+    "title": "Facial Expressions of Emotion",
+    "hook": "People around the world make and read the same basic facial expressions.",
+    "what": "Cultures have display rules, which are standards for which emotions are acceptable to show and how often. Even so, the ability to make and recognize facial expressions of emotion appears to be universal. Paul Ekman studied this, and there is strong evidence for seven universal emotions, each with its own facial expression.",
+    "points": [
+      "The seven emotions are happiness, surprise, sadness, fright, disgust, contempt and anger.",
+      "Research found that people from the United States show fear, anger and disgust alone and with others, while Japanese people did so only when alone.",
+      "Even people who were blind from birth make the same facial expressions.",
+      "We also communicate emotion through tone of voice and body language."
+    ],
+    "example": "Two travelers who share no language can still tell when a stranger is happy or angry, because the basic expressions on the face look much the same everywhere.",
+    "didYouKnow": "Ekman asked a man in a preliterate culture in New Guinea, who had never seen outsiders, to show how his face would look in several situations, such as stepping on a smelly dead pig.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 10: Motivation and Emotion",
+      "section": "10.4 Emotion",
+      "heading": "Facial Expression and Recognition of Emotions",
+      "url": "https://openstax.org/books/psychology-2e/pages/10-4-emotion",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82229"
+    },
+    "questions": [
+      {
+        "q": "Which of these is one of the seven universal emotions?",
+        "options": [
+          "Pride",
+          "Contempt",
+          "Boredom",
+          "Jealousy"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What are cultural display rules?",
+        "options": [
+          "Rules for how to cook",
+          "Rules for which language to speak",
+          "Laws about public meetings",
+          "Standards for which emotions are acceptable to show"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-defense-mechanisms",
+    "subject": "psychology",
+    "title": "Defense Mechanisms",
+    "hook": "Freud said the mind has hidden ways to protect us from anxiety.",
+    "what": "Freud believed anxiety arises when the ego cannot settle the conflict between the id and the superego. The ego then uses defense mechanisms, which are unconscious protective behaviors that reduce anxiety. We are unaware of using them, and they distort reality. Freud said everyone uses them, but he thought overuse may cause problems.",
+    "points": [
+      "In repression, anxiety-causing memories are blocked from consciousness.",
+      "In reaction formation, a person shows feelings and behavior opposite to their inclinations.",
+      "In regression, a person acts much younger than their age.",
+      "In projection, a person will not accept their own feelings and sees them in someone else."
+    ],
+    "example": "A four-year-old resents the arrival of a new baby sister. He starts to drink from a bottle and talks like a baby again. This is regression, which Freud saw as a way to cope with anxiety.",
+    "didYouKnow": "Freud compared repression to turning up the car radio so that you no longer hear a strange noise you cannot afford to fix. The problem is hidden, not solved.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 11: Personality",
+      "section": "11.2 Freud and the Psychodynamic Perspective",
+      "heading": "Defense Mechanisms",
+      "url": "https://openstax.org/books/psychology-2e/pages/11-2-freud-and-the-psychodynamic-perspective",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82234"
+    },
+    "questions": [
+      {
+        "q": "What is the aim of a defense mechanism?",
+        "options": [
+          "To reduce anxiety",
+          "To improve memory",
+          "To increase sleep",
+          "To build muscle"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which mechanism blocks anxiety-causing memories from consciousness?",
+        "options": [
+          "Regression",
+          "Projection",
+          "Repression",
+          "Rationalization"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-locus-of-control",
+    "subject": "psychology",
+    "title": "Locus of Control",
+    "hook": "Do you believe your results come from your own effort or from luck?",
+    "what": "Julian Rotter proposed locus of control in 1966. It is about how much power we believe we have over our lives. This differs from self-efficacy, which is belief in our own abilities. People with an internal locus of control think outcomes result from their effort. People with an external locus think outcomes are controlled by other people, luck or chance.",
+    "points": [
+      "\"Internals\" believe most outcomes are the direct result of their efforts.",
+      "\"Externals\" believe outcomes are outside their control.",
+      "Internals tend to perform better academically and achieve more in their careers.",
+      "Internals are also more independent, healthier, better able to cope and less depressed."
+    ],
+    "example": "Two students get a D on a test after skipping study time. One admits they did not study enough and plans to study more. The other says the test was too hard and does not bother, since a bad grade seems certain.",
+    "didYouKnow": "Researchers found that people with an internal locus of control are healthier and less depressed than people with an external locus of control.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 11: Personality",
+      "section": "11.4 Learning Approaches",
+      "heading": "Julian Rotter and Locus of Control",
+      "url": "https://openstax.org/books/psychology-2e/pages/11-4-learning-approaches",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82236"
+    },
+    "questions": [
+      {
+        "q": "Who proposed the concept of locus of control?",
+        "options": [
+          "Albert Bandura",
+          "Walter Mischel",
+          "Sigmund Freud",
+          "Julian Rotter"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What do people with an external locus of control believe?",
+        "options": [
+          "Outcomes come from their own effort",
+          "Outcomes are outside their control",
+          "They should never study",
+          "Luck does not exist"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-fundamental-attribution-error",
+    "subject": "psychology",
+    "title": "The Fundamental Attribution Error",
+    "hook": "We often blame a person's character when the real cause is the situation.",
+    "what": "The fundamental attribution error is the tendency to overemphasize internal factors, such as personality, when explaining other people's behavior. We assume the behavior shows a trait of the person, and we underestimate the power of the situation. Some social psychologists say that the predominant culture in the United States favors this kind of explanation.",
+    "points": [
+      "An internal, or dispositional, explanation points to traits. An external, or situational, explanation points to the circumstances.",
+      "In the quizmaster study, students were randomly made questioners or contestants. Contestants answered correctly only 4 out of 10 times.",
+      "Contestants and observers still judged the questioners as more intelligent, though the questioners just had the advantage of writing the questions.",
+      "A review of more than 173 studies suggests that the error may be less powerful than often described."
+    ],
+    "example": "A coworker snaps at you in the morning. You think he is unfriendly. Later you learn he was just told that he will lose his job, so his mood came from the situation and not from his character.",
+    "didYouKnow": "The halo effect is related. It means that an overall impression, such as someone looking attractive, colors how we judge their character.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 12: Social Psychology",
+      "section": "12.1 What Is Social Psychology?",
+      "heading": "Fundamental Attribution Error",
+      "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82273"
+    },
+    "questions": [
+      {
+        "q": "What does the fundamental attribution error overemphasize?",
+        "options": [
+          "Internal factors such as personality",
+          "The weather",
+          "Luck",
+          "Group size"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In the quizmaster study, why did the questioners seem more knowledgeable?",
+        "options": [
+          "They were older",
+          "They had studied longer",
+          "They had written the questions themselves",
+          "They had better grades"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-milgram-obedience-experiment",
+    "subject": "psychology",
+    "title": "Milgram's Obedience Experiment",
+    "hook": "Most volunteers obeyed an authority to the end of a harmful test.",
+    "what": "Obedience means changing your behavior to comply with a demand from an authority figure. Stanley Milgram, a professor at Yale, wanted to test the defense \"just following orders.\" In 1963, volunteers were told to give shocks to a learner for wrong answers. The shocks were not real, but the volunteers believed they were.",
+    "points": [
+      "The shocks rose in 15-volt steps, up to 450 volts.",
+      "The actors playing the learners cried out for help and even complained of heart trouble.",
+      "65% of participants continued to the maximum voltage when the researcher told them to continue.",
+      "Obedience fell when the learner was close by or when the authority of the experimenter was lower."
+    ],
+    "example": "A junior nurse is told by a senior colleague to do something she privately thinks is wrong. Like many participants in later studies, she may obey, even though it goes against her own beliefs.",
+    "didYouKnow": "When the researcher gave orders by phone, only 23% gave the highest shock. When the learner was in the same room, it was 40%.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 12: Social Psychology",
+      "section": "12.4 Conformity, Compliance, and Obedience",
+      "heading": "Stanley Milgram’s Experiment",
+      "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82249"
+    },
+    "questions": [
+      {
+        "q": "What percentage of participants went to the maximum voltage in the original experiment?",
+        "options": [
+          "10%",
+          "23%",
+          "65%",
+          "95%"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Did the learners really receive shocks?",
+        "options": [
+          "No, they were confederates who acted",
+          "Yes, but only small ones",
+          "Yes, at the highest level",
+          "Only in some trials"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-bystander-effect",
+    "subject": "psychology",
+    "title": "The Bystander Effect",
+    "hook": "The more people who watch an emergency, the less likely anyone is to help.",
+    "what": "The bystander effect is when a witness to a person in distress does not offer help and just watches. Researchers Latané and Darley described it in 1968. Social psychologists say the choice depends on the social situation and not on personality. A key cause is diffusion of responsibility, which is the spreading of the duty to help across a group.",
+    "points": [
+      "The idea grew from the 1964 case of Kitty Genovese, which was first reported as one in which no neighbors helped.",
+      "Later work found that some bystanders did take action, so parts of the story were reported inaccurately.",
+      "Many witnesses led people to assume someone else had already called the police.",
+      "In general, the more bystanders there are, the less likely any one person is to help."
+    ],
+    "example": "You pass a car crash on the freeway. Many drivers are slowing down, so you assume someone else has already called for help. Everyone thinks the same, and no one calls.",
+    "didYouKnow": "Kassin (2017) noted that, in the Genovese case, a man shouted at the attacker and a woman said she called the police, so some bystanders did act.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 12: Social Psychology",
+      "section": "12.6 Aggression",
+      "heading": "The Bystander Effect",
+      "url": "https://openstax.org/books/psychology-2e/pages/12-6-aggression",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82251"
+    },
+    "questions": [
+      {
+        "q": "What is diffusion of responsibility?",
+        "options": [
+          "Police arrive more quickly",
+          "A person takes all the blame",
+          "People rush to help",
+          "The duty to help is spread across the group"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does the bystander effect predict about large crowds?",
+        "options": [
+          "Everyone will help",
+          "Any one person is less likely to help",
+          "Nobody will watch",
+          "Only police will arrive"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-human-factors-psychology",
+    "subject": "psychology",
+    "title": "Human Factors Psychology",
+    "hook": "Psychologists help design machines and workplaces that fit human needs.",
+    "what": "Human factors psychology, also called ergonomics, is a part of industrial and organizational psychology. It studies how an individual worker interacts with a machine, a work station, information displays and the local environment, such as lighting. Its goal is to design machines that fit human requirements. In the United States, it has roots in both psychology and engineering.",
+    "points": [
+      "Anyone who has used an unfamiliar television remote or new software has seen why this field is needed.",
+      "Many concerns relate to workplace safety, and checklists are one method of reducing accidents.",
+      "Pilots and astronauts use detailed checklists before takeoff, and a surgical safety checklist was developed by the World Health Organization.",
+      "Experts help develop safety rules, such as limits on how long a pilot may fly without an overnight break."
+    ],
+    "example": "A hospital uses a checklist before each operation. Staff confirm each step, so a tired worker is less likely to miss something important.",
+    "didYouKnow": "In a study of about 45,000 decisions in a bank's security center in Brazil, operators made more false alarms as their number of daily decisions rose.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 13: Industrial-Organizational Psychology",
+      "section": "13.4 Human Factors Psychology and Workplace Design",
+      "url": "https://openstax.org/books/psychology-2e/pages/13-4-human-factors-psychology-and-workplace-design",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82257"
+    },
+    "questions": [
+      {
+        "q": "Which other word is used for human factors psychology?",
+        "options": [
+          "Economics",
+          "Ergonomics",
+          "Astronomy",
+          "Anatomy"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is one tool used to reduce accidents?",
+        "options": [
+          "A new uniform",
+          "A longer workday",
+          "A louder alarm only",
+          "A checklist"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-fight-or-flight",
+    "subject": "psychology",
+    "title": "The Fight-or-Flight Response",
+    "hook": "Your body prepares in seconds to fight a threat or run from it.",
+    "what": "Cannon proposed the fight-or-flight response in 1932. It happens when a person feels a very strong emotion, especially one linked to a perceived threat. The sympathetic nervous system and the endocrine system quickly arouse the body. This prepares the person to either fight or flee.",
+    "points": [
+      "The adrenal glands release epinephrine (adrenaline) and norepinephrine (noradrenaline).",
+      "The pupils widen, the heart pounds, breathing gets heavy and muscles tense.",
+      "Cannon saw it as a built-in mechanism that helps keep homeostasis, an internal balance good for survival.",
+      "He viewed it as adaptive because it helps people overcome threats in their environment."
+    ],
+    "example": "You are hiking and see a large bear walking toward you. Your heart races, you breathe fast and your muscles tighten, so you are ready to act at once.",
+    "didYouKnow": "A flood of epinephrine and norepinephrine from the adrenal glands prompts these changes, and it also makes the pupils dilate, or widen.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 14: Stress, Lifestyle, and Health",
+      "section": "14.1 What Is Stress?",
+      "heading": "Cannon and the Fight-or-Flight Response",
+      "url": "https://openstax.org/books/psychology-2e/pages/14-1-what-is-stress",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82259"
+    },
+    "questions": [
+      {
+        "q": "Which two systems produce the fight-or-flight response?",
+        "options": [
+          "Sympathetic nervous system and endocrine system",
+          "Digestive and skeletal systems",
+          "Immune and visual systems",
+          "Language and memory systems"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does homeostasis mean?",
+        "options": [
+          "A type of memory",
+          "A fear of animals",
+          "An internal balance that is good for survival",
+          "A sleep stage"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-flow",
+    "subject": "psychology",
+    "title": "Flow",
+    "hook": "Some activities are so absorbing that time seems to fly past.",
+    "what": "Flow is an experience that is so engaging that it is worth doing for its own sake. The idea comes from Csikszentmihalyi. It is usually linked to creative work and leisure, but workers who like their jobs and students who love studying can feel it too. People lose themselves in the activity, and it is considered a pleasurable experience.",
+    "points": [
+      "In flow, people keep their concentration and focus without effort.",
+      "They feel in complete control of their actions, and time seems to pass faster than usual.",
+      "Flow usually occurs in challenging activities that use skills and knowledge a person knows they have.",
+      "Flow suggests that wealth and possessions are not required for a happy and fulfilling life."
+    ],
+    "example": "A woman starts cooking a complex meal for friends. She is so absorbed that she does not notice that three hours have passed. This is a flow experience.",
+    "didYouKnow": "About 20% of Americans and Europeans say they have flow-like experiences regularly, according to Csikszentmihalyi (1997).",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 14: Stress, Lifestyle, and Health",
+      "section": "14.5 The Pursuit of Happiness",
+      "heading": "Flow",
+      "url": "https://openstax.org/books/psychology-2e/pages/14-5-the-pursuit-of-happiness",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82263"
+    },
+    "questions": [
+      {
+        "q": "According to the section, when does flow usually occur?",
+        "options": [
+          "During boring tasks",
+          "While sleeping",
+          "While eating",
+          "During challenging activities that use skills one has"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What happens to time during flow?",
+        "options": [
+          "It seems to stop",
+          "It seems to pass more quickly",
+          "It seems to repeat",
+          "It is measured exactly"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-diathesis-stress-model",
+    "subject": "psychology",
+    "title": "The Diathesis-Stress Model",
+    "hook": "Disorders often come from a mix of an inner weak point and outside stress.",
+    "what": "Many psychological disorders do not have a single cause. The diathesis-stress model says that a person with an underlying predisposition, or diathesis, is more likely to develop a disorder when faced with stress. Stress can be an adverse event such as childhood maltreatment, trauma or negative life events. The model joins biological and psychosocial factors.",
+    "points": [
+      "A diathesis is a built-in tendency toward a disorder.",
+      "A diathesis is not always biological. It can be psychological, such as a habit of thinking in a pessimistic way.",
+      "The key assumption is that both diathesis and stress are needed for a disorder to develop.",
+      "The amount of stress needed is inversely related to the level of diathesis."
+    ],
+    "example": "Two people face the same job loss. One has a strong tendency toward depression, so the stress may tip them into an illness. The other has little tendency, so they cope without becoming ill.",
+    "didYouKnow": "A diathesis is not always an inherited weakness. A tendency to see life events in a pessimistic, self-defeating way can also be a diathesis.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 15: Psychological Disorders",
+      "section": "15.3 Perspectives on Psychological Disorders",
+      "heading": "The Diathesis-Stress Model of Psychological Disorders",
+      "url": "https://openstax.org/books/psychology-2e/pages/15-3-perspectives-on-psychological-disorders",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82267"
+    },
+    "questions": [
+      {
+        "q": "What is a diathesis?",
+        "options": [
+          "An underlying predisposition for a disorder",
+          "An outside event that causes stress",
+          "A type of therapy",
+          "A medicine for anxiety"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "According to the model, which factors are needed?",
+        "options": [
+          "Diathesis only",
+          "Stress only",
+          "Both diathesis and stress",
+          "Neither"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "psychology-cognitive-behavioral-therapy",
+    "subject": "psychology",
+    "title": "Cognitive-Behavioral Therapy",
+    "hook": "This treatment changes how people think so that they feel and act better.",
+    "what": "Cognitive-behavioral therapy (CBT) helps clients see how their thoughts affect their behavior. It tries to change cognitive distortions, which are faulty thinking patterns, and self-defeating behaviors. Therapists focus on present issues much more than on the past. CBT teaches people to replace irrational, negative thoughts with more positive ones and to practice healthier habits.",
+    "points": [
+      "One early form was rational emotive therapy, founded by Albert Ellis, who disliked Freudian psychoanalysis.",
+      "The ABC model links an Action, a Belief about it and the Consequences of that belief.",
+      "Distortions include all-or-nothing thinking, overgeneralization and jumping to conclusions.",
+      "Hundreds of studies show that CBT helps with depression, PTSD, anxiety disorders, eating disorders, bipolar disorder and substance abuse."
+    ],
+    "example": "A woman leaves a message for a new friend and gets no reply. She decides the friend dislikes her. A therapist helps her see that she is jumping to conclusions, since the friend may simply be busy.",
+    "didYouKnow": "CBT has been found to reduce hopelessness and suicidal thoughts in teenagers who were previously suicidal, and to reduce PTSD in groups such as transit workers.",
+    "source": {
+      "book": "Psychology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 16: Therapy and Treatment",
+      "section": "16.2 Types of Treatment",
+      "heading": "Psychotherapy: Cognitive-Behavioral Therapy",
+      "url": "https://openstax.org/books/psychology-2e/pages/16-2-types-of-treatment",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-psychology:m82282"
+    },
+    "questions": [
+      {
+        "q": "What does the ABC model include?",
+        "options": [
+          "Attitude, Balance, Courage",
+          "Anxiety, Behavior, Control",
+          "Action, Belief, Consequences",
+          "Attention, Bias, Choice"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which is an example of a cognitive distortion?",
+        "options": [
+          "All-or-nothing thinking",
+          "Writing a list",
+          "Taking a walk",
+          "Listening to music"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  }
+]
