@@ -1190,5 +1190,1187 @@
       }
     ],
     "checked": false
+  },
+  {
+    "id": "science-inertia",
+    "subject": "science",
+    "title": "Inertia: Newton's First Law",
+    "hook": "Why does a moving thing ever stop? Newton's answer: only because something makes it stop.",
+    "what": "Newton's first law says that an object keeps doing what it is already doing. If it is still, it stays still. If it is moving, it keeps the same speed and direction. Only a net external force, meaning an overall push or pull from outside, can change this. The tendency to resist a change in motion is called inertia.",
+    "points": [
+      "A change in speed or in direction always needs a cause, and that cause is a force from outside.",
+      "Friction, the rubbing force between surfaces, is why a sliding object slows down and stops.",
+      "Heavier things have more of it, so starting a boulder moving takes far more effort than starting a basketball.",
+      "Inertia is measured by mass, which is roughly the amount of matter, or stuff, in an object."
+    ],
+    "example": "Slide a coin across a rough blanket and it stops almost at once. Flick it across a smooth, polished table and it travels much farther. With no friction at all, it would keep going in a straight line and never slow down.",
+    "didYouKnow": "Your weight can change from place to place, but your mass cannot. An object has the same mass on Earth, in orbit and on the Moon.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: Dynamics: Force and Newton's Laws of Motion",
+      "section": "4.2 Newton’s First Law of Motion: Inertia",
+      "url": "https://openstax.org/books/college-physics-2e/pages/4-2-newtons-first-law-of-motion-inertia",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42130"
+    },
+    "questions": [
+      {
+        "q": "According to the first law, what can change an object's speed or direction?",
+        "options": [
+          "Its own inertia wearing out",
+          "A net force from outside",
+          "The passing of time",
+          "The color of its surface"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What measures how much inertia an object has?",
+        "options": [
+          "Its mass",
+          "Its speed",
+          "Its height",
+          "Its temperature"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-third-law",
+    "subject": "science",
+    "title": "Newton's Third Law",
+    "hook": "Push on a wall and the wall pushes back just as hard. That is how swimmers get moving.",
+    "what": "Newton's third law says that forces (pushes and pulls) come in pairs. Whenever one object pushes on a second, the second pushes back on the first. The two pushes are equal in strength and point in opposite directions. Nothing can push on something else without being pushed itself.",
+    "points": [
+      "The two forces do not cancel each other out, because each one acts on a different object.",
+      "When you walk, your foot pushes backward on the floor, and the floor pushes you forward.",
+      "A car moves because its wheels push backward on the road and the road pushes the car forward.",
+      "A rocket throws gas out backward, and the gas pushes the rocket forward. This push is called thrust."
+    ],
+    "example": "When you stub your toe on a table leg, the pain shows the third law at work. Your toe pushed on the table, and the table pushed back on your toe with the same strength.",
+    "didYouKnow": "Rockets do not move by pushing against the ground or the air behind them. A vacuum, meaning empty space with no air, actually suits them better, because their exhaust gas can rush out more freely.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: Dynamics: Force and Newton's Laws of Motion",
+      "section": "4.4 Newton’s Third Law of Motion: Symmetry in Forces",
+      "url": "https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42074"
+    },
+    "questions": [
+      {
+        "q": "How does the second object's push compare with the first object's push?",
+        "options": [
+          "Weaker, in the same direction",
+          "Stronger, in the opposite direction",
+          "Equal, in the opposite direction",
+          "Equal, in the same direction"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why don't the two forces in a pair cancel out?",
+        "options": [
+          "They happen at different times",
+          "One is always a little weaker",
+          "Only one of them is a real force",
+          "They act on different objects"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-falling-objects",
+    "subject": "science",
+    "title": "Falling Objects",
+    "hook": "Take away the air, and a heavy object and a light one fall side by side.",
+    "what": "Gravity pulls objects toward the center of Earth. If air resistance (the drag of the air) and friction are too small to matter, all objects at the same place fall with the same acceleration. Acceleration means how quickly speed or direction changes. How much mass an object has, meaning how much matter is in it, makes no difference. This kind of motion is called free fall.",
+    "points": [
+      "On average, a falling object's speed grows by 9.8 meters per second during every second of free fall.",
+      "Scientists call this rate g, the acceleration due to gravity.",
+      "In daily life, air resistance can make a lighter object fall more slowly than a heavier one of the same size.",
+      "A ball thrown upward is in free fall too: gravity slows it, stops it for an instant and brings it down."
+    ],
+    "example": "Ignoring the air, a stone dropped from a high bridge is moving at 9.8 meters per second after one second and 29.4 meters per second after three. By then it has fallen about 44 meters.",
+    "didYouKnow": "Gravity's strength changes a little from place to place. The height of the land matters, and so does what lies underground: heavy iron ore and light salt do not pull alike.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Kinematics",
+      "section": "2.7 Falling Objects",
+      "url": "https://openstax.org/books/college-physics-2e/pages/2-7-falling-objects",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42102"
+    },
+    "questions": [
+      {
+        "q": "Without air resistance, how do a heavy object and a light one fall?",
+        "options": [
+          "The heavy one falls much faster",
+          "With the same acceleration",
+          "The light one falls much faster",
+          "Neither one speeds up"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What can make a light object fall more slowly in daily life?",
+        "options": [
+          "Its lack of gravity",
+          "The time of day",
+          "Air resistance",
+          "The color of the object"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-conservation-of-energy",
+    "subject": "science",
+    "title": "Conservation of Energy",
+    "hook": "Energy is never used up. It only changes form or moves somewhere else.",
+    "what": "The law of conservation of energy says that the total amount of energy stays the same in any process. Energy is what lets things do work, such as moving or lifting an object. It can switch from one form to another, or pass from one thing to another, but when you add it all up, none has appeared or vanished.",
+    "points": [
+      "Forms of energy include chemical (in food and fuel), electrical, nuclear, thermal (linked to temperature) and the energy of motion.",
+      "Plants turn light energy into chemical energy through photosynthesis, the process they use to make food.",
+      "Burning coal can boil water into steam, which spins a turbine (a kind of wheel) to make electricity.",
+      "Machines and bodies never turn all the energy they take in into useful work. Some ends up in other forms, often heat."
+    ],
+    "example": "When you climb a flight of stairs, chemical energy from your food is turned into motion, into stored energy from being higher up, and into warmth. That warmth is why you may feel hot at the top.",
+    "didYouKnow": "Efficiency is the share of energy that comes out as useful work. An electric motor reaches about 98%, while a person swimming at the surface manages only about 2%.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Work, Energy, and Energy Resources",
+      "section": "7.6 Conservation of Energy",
+      "url": "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42151"
+    },
+    "questions": [
+      {
+        "q": "What happens to the total amount of energy in a process?",
+        "options": [
+          "It slowly runs out",
+          "It grows with each change",
+          "It stays the same",
+          "It halves at every step"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What happens to the energy a machine does not turn into useful work?",
+        "options": [
+          "It ends up in other forms, often heat",
+          "It is destroyed for good",
+          "It goes back to being unused fuel",
+          "It turns into extra mass you can see"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-angular-momentum",
+    "subject": "science",
+    "title": "Why a Spinning Skater Speeds Up",
+    "hook": "A skater pulls in her arms and suddenly whirls much faster, with no one pushing her.",
+    "what": "Spinning things have angular momentum, a measure of how much spinning motion they carry. It depends on how fast they turn and on how their mass (the matter in them) is spread out. Unless a torque, meaning a twisting force, acts from outside, the total stays the same. This rule is called the conservation of angular momentum.",
+    "points": [
+      "A skater's arms held wide put more of her mass far from the center of the spin.",
+      "Pulling them in moves mass closer to the center, so she must turn faster to keep the same angular momentum.",
+      "Friction from the ice twists her very little, so she can keep spinning for quite some time.",
+      "Earth keeps turning for the same kind of reason: changing its large angular momentum takes a large torque over a long time."
+    ],
+    "example": "In the textbook's example, a skater turns less than once a second (0.8 turns) with her arms out. With her arms held close, she spins at a little over 5 turns a second.",
+    "didYouKnow": "Earth's spin is slowly being braked by friction from the tides. Research indicates that about 900 million years ago, a day lasted only 18 hours.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 10: Rotational Motion and Angular Momentum",
+      "section": "10.5 Angular Momentum and Its Conservation",
+      "heading": "Conservation of Angular Momentum",
+      "url": "https://openstax.org/books/college-physics-2e/pages/10-5-angular-momentum-and-its-conservation",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42182"
+    },
+    "questions": [
+      {
+        "q": "Why does a skater spin faster when she pulls in her arms?",
+        "options": [
+          "The ice pushes her around harder",
+          "Her mass moves closer to the center of the spin",
+          "Her body loses weight",
+          "Air starts to pull her along"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What can change the total angular momentum of an object?",
+        "options": [
+          "A twisting force from outside",
+          "Moving its own parts around",
+          "Waiting a few seconds",
+          "Changing its color"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-entropy",
+    "subject": "science",
+    "title": "Entropy and Disorder",
+    "hook": "Heat flows from hot to cold on its own, never the other way. One idea explains why: entropy.",
+    "what": "Entropy is a measure of how disordered something is, and of how much of its energy can no longer be used to do work (such as driving an engine). The second law of thermodynamics, the science of heat and energy, says that the total entropy of a system, meaning the thing or group of things being studied, never goes down. It stays the same or rises.",
+    "points": [
+      "In every real process, the total entropy goes up; only an ideal, perfectly reversible process would leave it unchanged.",
+      "When entropy rises, the energy is not destroyed, but some of it can never again be turned into work.",
+      "Melting ice raises entropy, because neatly arranged water molecules (tiny particles of water) become a jumbled liquid.",
+      "One part of the universe can become more ordered, as living things do, if entropy elsewhere rises even more."
+    ],
+    "example": "Mix equal amounts of water at 10 °C and at 50 °C and you get water at 30 °C. No energy has vanished, but you no longer have a hot and a cold side that could drive an engine.",
+    "didYouKnow": "The universe is likely to end in \"heat death\", when temperatures even out and nothing more can happen. There is no rush: studies of black holes suggest this is at least a 1 followed by 100 zeros years away.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 15: Thermodynamics",
+      "section": "15.6 Entropy and the Second Law of Thermodynamics: Disorder and the Unavailability of Energy",
+      "url": "https://openstax.org/books/college-physics-2e/pages/15-6-entropy-and-the-second-law-of-thermodynamics-disorder-and-the-unavailability-of-energy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42237"
+    },
+    "questions": [
+      {
+        "q": "According to the second law, what can total entropy never do?",
+        "options": [
+          "Increase",
+          "Stay the same",
+          "Decrease",
+          "Be measured"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What happens to energy when entropy rises?",
+        "options": [
+          "Some can no longer be used for work",
+          "Some of it is destroyed",
+          "All of it turns into matter",
+          "It becomes easier to use"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-resonance",
+    "subject": "science",
+    "title": "Resonance",
+    "hook": "Sing a note at a piano with its strings left free, and it sings the same note back to you.",
+    "what": "Many things, such as a guitar string or a swing, like to vibrate or sway at one particular rate, called the natural frequency. (Frequency means how many times something repeats each second.) If a regular push arrives at that same rate, the motion grows larger and larger. This effect is called resonance.",
+    "points": [
+      "Energy passes from the push into the moving object most effectively when their rates match.",
+      "Damping is anything that drains away the motion. The less damping there is, the bigger the swings at resonance.",
+      "Musical instruments such as pianos have little damping, so they respond strongly to very specific frequencies.",
+      "Car suspensions, the springy parts above the wheels, use heavy damping to keep bouncing small."
+    ],
+    "example": "Pushing a child on a swing is resonance in action. Time your pushes to match the swing's own rhythm and the child goes higher and higher. Push at a much faster rate and very little happens.",
+    "didYouKnow": "An MRI scanner, used by doctors to see inside the body, relies on resonance: radio waves make the tiny centers of atoms (building blocks of matter), mostly hydrogen atoms, resonate.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 16: Oscillatory Motion and Waves",
+      "section": "16.8 Forced Oscillations and Resonance",
+      "url": "https://openstax.org/books/college-physics-2e/pages/16-8-forced-oscillations-and-resonance",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42247"
+    },
+    "questions": [
+      {
+        "q": "When does resonance happen?",
+        "options": [
+          "When the push matches the natural frequency",
+          "When the push is far faster than the natural rate",
+          "When the object is held completely still",
+          "When damping removes all of the motion"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does heavy damping do to the motion at resonance?",
+        "options": [
+          "Makes it much larger",
+          "Makes it smaller",
+          "Makes it last forever",
+          "Turns it into sound only"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-doppler-effect",
+    "subject": "science",
+    "title": "The Doppler Effect and Sonic Booms",
+    "hook": "Why does a passing motorcycle drop from a high whine to a low roar? The waves get squeezed.",
+    "what": "The Doppler effect is a change in the frequency of a wave (how many waves arrive each second) when the source or the listener is moving. For sound, frequency is heard as pitch, meaning how high or low a note is. Moving toward each other makes the pitch higher. Moving apart makes it lower.",
+    "points": [
+      "A moving source bunches up the sound waves ahead of it and stretches them out behind.",
+      "The faster the source and listener close in or draw apart, the bigger the change.",
+      "If the source and listener travel together, such as two people on one motorcycle, there is no change.",
+      "An object moving faster than sound creates a sonic boom, a sharp bang made by many sound waves arriving together."
+    ],
+    "example": "A train sounds a horn with a frequency of 150 waves a second while moving at 35 meters per second. If sound travels at 340 meters per second, you beside the track hear about 167 as it approaches and 136 after it passes.",
+    "didYouKnow": "When the space shuttle came in to land, people could often hear two separate booms, because an aircraft makes one from its nose and another from its tail.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 17: Physics of Hearing",
+      "section": "17.4 Doppler Effect and Sonic Booms",
+      "url": "https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42712"
+    },
+    "questions": [
+      {
+        "q": "What do you hear as a sound source comes toward you?",
+        "options": [
+          "A lower pitch than it gives off",
+          "Complete silence",
+          "A higher pitch than it gives off",
+          "Exactly the same pitch"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What creates a sonic boom?",
+        "options": [
+          "An object moving faster than sound",
+          "A very loud engine that is standing still",
+          "Two people riding on one motorcycle",
+          "A sound echoing inside a small room"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-static-electricity",
+    "subject": "science",
+    "title": "Static Electricity",
+    "hook": "Rub a balloon on your hair and it will cling to a wall. What is holding it there?",
+    "what": "Static electricity is explained by electric charge, a property of matter that comes in two kinds, called positive and negative. Matter is made of atoms (tiny building blocks) that usually hold equal amounts of both. Rubbing two materials together can move charge from one to the other, leaving one positive and the other negative.",
+    "points": [
+      "Two charges of the same kind push each other away, while opposite kinds pull toward each other.",
+      "The pull or push gets weaker as the charges get farther apart.",
+      "Electrons, tiny particles in atoms, carry negative charge; protons, in the center of atoms, carry positive charge.",
+      "Rubbing does not create charge; it only moves it around. The total stays the same, a rule called conservation of charge."
+    ],
+    "example": "Walk across a wool carpet on a dry day and you may get a small spark. Clothes that tumble together in a dryer cling for a similar reason: rubbing has separated their charges.",
+    "didYouKnow": "The word \"electric\" comes from the Greek word for amber, a material that the ancient Greeks noticed could attract bits of straw after being polished.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 18: Electric Charge and Electric Field",
+      "section": "18.1 Static Electricity and Charge: Conservation of Charge",
+      "url": "https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42300"
+    },
+    "questions": [
+      {
+        "q": "What do two charges of the same kind do?",
+        "options": [
+          "Pull toward each other",
+          "Cancel out and vanish",
+          "Push each other away",
+          "Have no effect at all"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does rubbing two materials together do to charge?",
+        "options": [
+          "Creates new charge from nothing",
+          "Moves it from one to the other",
+          "Destroys the negative charge",
+          "Turns protons into electrons"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-electromagnets",
+    "subject": "science",
+    "title": "Electromagnets",
+    "hook": "An electric current can turn a coil of wire into a magnet. That link changed technology.",
+    "what": "An electromagnet is a temporary magnet made by sending an electric current (a flow of electric charge) through wire, often wound in a coil. It behaves much like an ordinary bar magnet, with a north end and a south end, called poles. Using current to make magnets is called electromagnetism.",
+    "points": [
+      "Like poles push each other away, and unlike poles attract.",
+      "You cannot cut a north pole off from its south pole; they always come as a pair.",
+      "Adding iron or a similar strongly magnetic material makes an electromagnet much stronger.",
+      "Electromagnets lift scrap cars in wrecking yards and work inside medical scanning machines.",
+      "Physicists explain all magnetism, even in a fridge magnet, as coming from tiny electric currents."
+    ],
+    "example": "Picture a crane in a scrap yard with a large electromagnet hanging from it. Current flows, the magnet grabs a heap of steel, and the crane swings the load across the yard.",
+    "didYouKnow": "Heat can stop iron from being a magnet: above 770 °C it cannot be magnetized at all, because the heat jumbles the tiny magnetic regions inside it.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 22: Magnetism",
+      "section": "22.2 Ferromagnets and Electromagnets",
+      "url": "https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42368"
+    },
+    "questions": [
+      {
+        "q": "What is used to make an electromagnet?",
+        "options": [
+          "A beam of sunlight",
+          "An electric current",
+          "A block of ice",
+          "A loud sound"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What can you never do with a magnet's two poles?",
+        "options": [
+          "Tell them apart",
+          "Make them attract another magnet",
+          "Separate one from the other",
+          "Find them on a coil of wire"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-rainbows",
+    "subject": "science",
+    "title": "Rainbows",
+    "hook": "Every raindrop in a rainbow is quietly taking sunlight apart into its colors.",
+    "what": "Sunlight looks white, but it is a mixture of colors, each with its own wavelength (the distance from one wave crest to the next). Light bends when it passes between air and water, which is called refraction. Each color bends by a slightly different amount, so the colors spread apart. This spreading is called dispersion.",
+    "points": [
+      "In a raindrop, light bends going in, reflects off the back of the drop and bends again coming out.",
+      "Violet light bends more than red light.",
+      "To spot a rainbow, you need the sun at your back.",
+      "Two reflections inside the drops can make a second, rarer rainbow arching above the first."
+    ],
+    "example": "On a sunny day, stand with your back to the sun and look into the spray from a lawn sprinkler. You may spot a small rainbow, made the same way as the big ones after a storm.",
+    "didYouKnow": "Around 700 years ago, the scholar al-Farisi, working in what is now Iran, studied rainbows by making a giant \"drop\": a large glass vessel filled with water.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 25: Geometric Optics",
+      "section": "25.5 Dispersion: The Rainbow and Prisms",
+      "url": "https://openstax.org/books/college-physics-2e/pages/25-5-dispersion-the-rainbow-and-prisms",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42466"
+    },
+    "questions": [
+      {
+        "q": "Why do the colors in sunlight spread apart in a raindrop?",
+        "options": [
+          "Each color bends by a different amount",
+          "The water adds paint-like color to the light",
+          "Some colors are heavier and fall faster",
+          "The drop creates brand new light"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Where is the sun when you see a rainbow?",
+        "options": [
+          "Directly in front of you",
+          "Behind you",
+          "Below your feet",
+          "Hidden inside the rainbow"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-time-dilation",
+    "subject": "science",
+    "title": "Time Dilation",
+    "hook": "A clock racing past you ticks more slowly than yours. This is not a fault in the clock.",
+    "what": "Time dilation is an effect in Einstein's theory of relativity: time passes more slowly for someone moving relative to you, as you measure it. It follows from the fact that light travels at the same speed for everyone. So two people in motion past each other can measure different lengths of time for the same event.",
+    "points": [
+      "All moving clocks are seen to run slow, including the body's own clock that governs aging.",
+      "At everyday speeds the effect is far too small to notice.",
+      "It becomes large only near the speed of light, which nothing can exceed.",
+      "Experiments confirm it: in 1971, very accurate clocks flown around Earth on airliners matched the predictions of relativity."
+    ],
+    "example": "Imagine an astronaut flying past Earth at 95% of the speed of light. Watched from Earth, one minute of her life takes about 3.2 minutes. She notices nothing odd, since her watch and heartbeat slow together.",
+    "didYouKnow": "The satellite navigation system GPS has to correct for time dilation. Without those corrections, it would fail within minutes.",
+    "source": {
+      "book": "College Physics 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 28: Special Relativity",
+      "section": "28.2 Simultaneity And Time Dilation",
+      "url": "https://openstax.org/books/college-physics-2e/pages/28-2-simultaneity-and-time-dilation",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-college-physics-bundle:m42531"
+    },
+    "questions": [
+      {
+        "q": "How does a fast-moving clock appear to someone it passes?",
+        "options": [
+          "It runs faster",
+          "It runs slower",
+          "It stops at any speed",
+          "It runs backward"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "When does time dilation become large?",
+        "options": [
+          "When a clock is very old",
+          "When walking at a normal pace",
+          "Near the speed of light",
+          "Only when a clock is standing still"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-looking-back-in-time",
+    "subject": "science",
+    "title": "Looking Back in Time",
+    "hook": "When you look at a star, you are not seeing it as it is now. You are seeing old news.",
+    "what": "Light is fast, but it still takes time to travel. A light-year is the distance light covers in one year. Say a star is 100 light-years from us. What you see tonight is a picture that set out a century ago. The farther away something is, the older the view we get of it.",
+    "points": [
+      "Almost everything we know about the universe arrives as some form of light.",
+      "Nothing about a distant object can be known until its light reaches Earth.",
+      "The deepest views, across billions of light-years, show the universe as it was billions of years ago.",
+      "Astronomers use this to piece together how the universe has changed over its history."
+    ],
+    "example": "Suppose a star 500 light-years away changed tonight. Nobody on Earth could find out for 500 years, because the light carrying the news would still be on its way.",
+    "didYouKnow": "Bigger telescopes help astronomers reach further into the past. They gather more light, so they can pick out fainter objects, which on average are farther away.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: Science and the Universe: A Brief Tour",
+      "section": "1.5 Consequences of Light Travel Time",
+      "url": "https://openstax.org/books/astronomy-2e/pages/1-5-consequences-of-light-travel-time",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59752"
+    },
+    "questions": [
+      {
+        "q": "What is a light-year?",
+        "options": [
+          "The time a star takes to form",
+          "The distance light travels in one year",
+          "The brightness of a star in one year",
+          "The time Earth takes to circle the Sun"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A star is 100 light-years away. When did the light we see tonight leave it?",
+        "options": [
+          "Tonight",
+          "One year ago",
+          "100 years ago",
+          "A billion years ago"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-universal-gravitation",
+    "subject": "science",
+    "title": "Universal Gravitation",
+    "hook": "The pull that makes an apple drop is the same one that holds the Moon in its orbit.",
+    "what": "Isaac Newton's law of universal gravitation says that any two things that have mass (matter in them) pull on each other. This pull, gravity, is at work on apples, on the Moon and on whole galaxies (huge families of stars). It also holds the planets on their paths around the Sun.",
+    "points": [
+      "The more mass two objects have, the stronger the pull between them.",
+      "The pull weakens quickly with distance: twice as far apart means only a quarter of the force.",
+      "Gravity never fades to exactly zero, however far away you go.",
+      "On the Moon you would weigh less, because its gravity tugs you more weakly, yet your body would contain just as much matter."
+    ],
+    "example": "Imagine two planets feeling a certain pull from each other. Move them three times as far apart, and the pull drops to one ninth of what it was.",
+    "didYouKnow": "Astronauts in orbit seem weightless, but gravity has not switched off. They and their spacecraft are falling together, forever falling around Earth instead of down onto it.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: Orbits and Gravity",
+      "section": "3.3 Newton’s Universal Law of Gravitation",
+      "url": "https://openstax.org/books/astronomy-2e/pages/3-3-newtons-universal-law-of-gravitation",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59777"
+    },
+    "questions": [
+      {
+        "q": "What happens to gravity between two objects when their distance doubles?",
+        "options": [
+          "It doubles",
+          "It falls to half",
+          "It falls to a quarter",
+          "It vanishes"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why do astronauts in orbit seem weightless?",
+        "options": [
+          "They are falling around Earth with their craft",
+          "There is no gravity at all above the air",
+          "Their mass disappears in space",
+          "The Moon cancels all of Earth's pull"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-seasons",
+    "subject": "science",
+    "title": "Why We Have Seasons",
+    "hook": "It is not about how close we are to the Sun. Earth is nearest to it in January.",
+    "what": "Seasons happen because Earth's axis, the imaginary line it spins around, is tilted by 23.5 degrees. The axis keeps pointing the same way as Earth circles the Sun. So for part of the year the northern half of the world leans toward the Sun, and for another part the southern half does.",
+    "points": [
+      "The half leaning toward the Sun gets sunlight more directly, which heats the ground more strongly.",
+      "That half also has longer days, so the Sun has more time to warm it.",
+      "North and south have opposite seasons: June is summer in the north and winter in the south.",
+      "Near the equator, the imaginary circle around Earth's middle, days stay about 12 hours long and seasons differ little."
+    ],
+    "example": "Shine a flashlight straight at a wall and you get a small, bright spot. Tip it at an angle and the light spreads out and looks weaker. Winter sunlight is like the slanted beam.",
+    "didYouKnow": "The longest day is not usually the hottest. In the north, July and August are warmer than late June, because land, sea and air take time to heat up.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: Earth, Moon, and Sky",
+      "section": "4.2 The Seasons",
+      "url": "https://openstax.org/books/astronomy-2e/pages/4-2-the-seasons",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59785"
+    },
+    "questions": [
+      {
+        "q": "What causes the seasons?",
+        "options": [
+          "Changes in our distance from the Sun",
+          "The tilt of Earth's axis",
+          "The pull of the Moon",
+          "Clouds that cover half the world"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "When it is summer in the north, what is it in the south?",
+        "options": [
+          "Also summer",
+          "Spring",
+          "Fall",
+          "Winter"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-tides",
+    "subject": "science",
+    "title": "Ocean Tides",
+    "hook": "Twice a day the sea creeps up the beach and slides back. The main cause hangs in the sky.",
+    "what": "Tides come mostly from the Moon's gravity (its pull). The Moon pulls harder on the side of Earth near it than on the middle, and harder on the middle than on the far side. This stretches things, and ocean water flows into two bulges, one facing the Moon and one on the opposite side.",
+    "points": [
+      "As Earth turns, a coast passes through both bulges, giving two high tides and two low tides a day.",
+      "The Sun raises tides too, but less than half as strongly as the Moon.",
+      "When Sun and Moon line up, at new or full moon, their effects add and make bigger \"spring tides\".",
+      "When they sit at right angles, they partly cancel, giving smaller \"neap tides\".",
+      "Coastlines, winds and ocean depth make real tides differ widely from place to place."
+    ],
+    "example": "A family planning a day of looking in rock pools would check the local tide table. Times and heights calculated for one beach do not work for the whole world.",
+    "didYouKnow": "The solid ground bulges as well. It rises and falls too, by at most about 20 centimeters, far too little for us to notice as we stand on it.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: Earth, Moon, and Sky",
+      "section": "4.6 Ocean Tides and the Moon",
+      "url": "https://openstax.org/books/astronomy-2e/pages/4-6-ocean-tides-and-the-moon",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59789"
+    },
+    "questions": [
+      {
+        "q": "How many high tides does a coast usually get in a day?",
+        "options": [
+          "One",
+          "Two",
+          "Four",
+          "None"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "When are spring tides produced?",
+        "options": [
+          "Only in the season of spring",
+          "When the Moon is at right angles to the Sun",
+          "When the Sun and Moon are lined up",
+          "When there is no wind"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-origin-of-the-moon",
+    "subject": "science",
+    "title": "How the Moon Was Born",
+    "hook": "A leading idea says our Moon began with a crash between young Earth and another world.",
+    "what": "The giant impact hypothesis (a hypothesis is an explanation still being tested) says that about 4.5 billion years ago, a body about the size of Mars struck Earth at a slant. The blow threw a huge amount of rock into space. This material formed a ring around Earth, and the ring later gathered into the Moon.",
+    "points": [
+      "The impact would have been nearly the largest Earth could take without breaking apart.",
+      "Most of the thrown material came from the rocky layers of the two bodies, not their metal centers, which fits the Moon's lack of metals.",
+      "It can also explain why Moon rocks resemble Earth's in some ways and differ in others.",
+      "Scientists cannot yet show that it is correct, but it solves most of the problems older ideas had."
+    ],
+    "example": "Picture flicking the edge of a ball of wet clay so hard that bits spray off. In this idea, such a glancing blow, on a planet-sized scale, supplied the stuff the Moon is made of.",
+    "didYouKnow": "An older idea held that Earth captured a passing Moon. One trouble is that a passing body must lose a lot of energy to go into orbit, which is why spacecraft use braking rockets.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Cratered Worlds",
+      "section": "9.4 The Origin of the Moon",
+      "url": "https://openstax.org/books/astronomy-2e/pages/9-4-the-origin-of-the-moon",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59834"
+    },
+    "questions": [
+      {
+        "q": "What struck Earth, according to the giant impact hypothesis?",
+        "options": [
+          "A small comet made of ice",
+          "A body about the size of Mars",
+          "A shower of tiny pebbles",
+          "A star larger than the Sun"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How sure are scientists about this explanation?",
+        "options": [
+          "It was watched as it happened",
+          "It has been completely proven",
+          "It is the best fit but not yet shown to be correct",
+          "It has been rejected for a much older idea"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-runaway-greenhouse",
+    "subject": "science",
+    "title": "Venus and the Runaway Greenhouse",
+    "hook": "Venus is closer to the Sun than we are, but that is nowhere near enough to explain its fierce heat.",
+    "what": "Venus has a very thick atmosphere (the layer of gas around a planet) that is 96% carbon dioxide. This gas lets the planet be warmed by the Sun but makes it very hard for heat from the ground to escape. That trapping is called the greenhouse effect. It keeps the surface above 400 °C.",
+    "points": [
+      "Thick clouds of sulfuric acid, a strong acid, hang high above the surface.",
+      "Scientists think Venus may once have had mild temperatures and oceans, much like Earth.",
+      "In this view, a little extra heat released more water vapor and carbon dioxide, which trapped still more heat, in a runaway cycle.",
+      "The water was then lost for good, so the change could not be reversed.",
+      "Nobody knows whether Earth could one day go the same way."
+    ],
+    "example": "A blanket on your bed holds in your body's warmth. The carbon dioxide on Venus does something similar for the whole planet, so heat builds up beneath it.",
+    "didYouKnow": "Despite its heavy clouds, the surface of Venus is not dark. It is lit about as well as Earth on a very overcast day, in a constant reddish twilight.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 10: Earthlike Planets: Venus and Mars",
+      "section": "10.3 The Massive Atmosphere of Venus",
+      "url": "https://openstax.org/books/astronomy-2e/pages/10-3-the-massive-atmosphere-of-venus",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59840"
+    },
+    "questions": [
+      {
+        "q": "What is the main gas in the atmosphere of Venus?",
+        "options": [
+          "Oxygen",
+          "Nitrogen",
+          "Carbon dioxide",
+          "Neon"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does the greenhouse effect do on Venus?",
+        "options": [
+          "Makes it hard for heat to escape",
+          "Blocks all light from reaching the planet",
+          "Cools the ground with acid rain",
+          "Pushes the planet closer to the Sun"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-comets",
+    "subject": "science",
+    "title": "Comets",
+    "hook": "A comet is a dirty snowball that can grow a long tail when it gets near the Sun.",
+    "what": "A comet is a fairly small body of ice mixed with rocky grains and dust, usually a few kilometers across. This solid heart is called the nucleus. Far from the Sun it stays frozen. As it comes closer, the warmth turns ice into gas, which carries dust out with it and forms a temporary cloud called the coma.",
+    "points": [
+      "The comet's gravity is too weak to hold on to the gas and dust, so they keep escaping into space.",
+      "Many comets also grow tails. These stream off on the side facing away from the Sun, not simply behind the moving comet.",
+      "For most comets, one trip around the Sun lasts thousands of years, and some never come back.",
+      "Halley's Comet returns about every 76 years; it last appeared in 1986 and is due again in 2061."
+    ],
+    "example": "A comet is easy to confuse with a shooting star in photos. In the sky they behave differently: a shooting star is gone in seconds, while a comet may hang in nearly the same area for weeks.",
+    "didYouKnow": "The nucleus is tiny, but the cloud of gas and dust around it is often as wide as Jupiter, the giant planet.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 13: Comets and Asteroids: Debris of the Solar System",
+      "section": "13.3 The “Long-Haired” Comets",
+      "url": "https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59868"
+    },
+    "questions": [
+      {
+        "q": "Which way does a comet's tail point?",
+        "options": [
+          "Toward the Sun",
+          "Away from the Sun",
+          "Always straight down toward Earth",
+          "Toward the nearest planet"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is the nucleus of a comet mainly like?",
+        "options": [
+          "A ball of burning gas",
+          "A lump of pure iron",
+          "A dirty snowball of ice and dust",
+          "A loose cloud with nothing solid"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-how-the-sun-shines",
+    "subject": "science",
+    "title": "How the Sun Shines",
+    "hook": "The Sun turns about 4 million tons of its matter into energy every second.",
+    "what": "Deep in the Sun, the centers of hydrogen atoms (atoms are tiny building blocks of matter) are joined together to make helium, a heavier element. This joining is called nuclear fusion. The helium ends up with slightly less mass, or amount of matter, than the hydrogen that went in. The missing mass has become energy.",
+    "points": [
+      "Einstein's equation E=mc² links energy (E) to mass (m); c, the speed of light, is so large that a little mass gives a lot of energy.",
+      "About 0.7% of the hydrogen's mass is turned into energy in the process.",
+      "Fusion needs enormous heat, so that the particles move fast enough to overcome their push against each other.",
+      "Only the region around the Sun's center is hot enough.",
+      "The Sun has so much hydrogen that it can keep shining for billions of years."
+    ],
+    "example": "Turning just 1 gram of matter fully into energy, about the mass of a paperclip, would give as much energy as burning 15,000 barrels of oil.",
+    "didYouKnow": "The energy takes a very long time to get out. Estimates suggest that 100,000 to 1,000,000 years can pass between its creation in the core and its escape from the surface.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 16: The Sun: A Nuclear Powerhouse",
+      "section": "16.2 Mass, Energy, and the Theory of Relativity",
+      "url": "https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59886"
+    },
+    "questions": [
+      {
+        "q": "What is nuclear fusion in the Sun?",
+        "options": [
+          "Heavy atoms splitting apart",
+          "Wood and oil burning",
+          "Hydrogen centers joining to make helium",
+          "The Sun shrinking into a solid ball"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Where does the Sun's energy come from in this process?",
+        "options": [
+          "A small amount of mass that turns into energy",
+          "Light collected from other stars",
+          "Friction with the planets",
+          "Gas burning in oxygen"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-supernovae",
+    "subject": "science",
+    "title": "Supernovae",
+    "hook": "The heaviest stars end with a bang that scatters the ingredients of planets into space.",
+    "what": "A supernova is the explosion of a dying star. In a very massive star (one with far more matter than the Sun), fusion, the joining of the centers of atoms (tiny building blocks of matter) into bigger ones, builds up heavier and heavier elements until the middle is mostly iron. Fusing iron gives no energy, so nothing can hold up the core, and it collapses.",
+    "points": [
+      "The core shrinks from about the size of Earth to less than 20 kilometers across in under a second.",
+      "It can become a neutron star, a crushed ball made mainly of neutrons, which are tiny particles found inside atoms.",
+      "A flood of neutrinos, ghostly particles that rarely touch anything, drives the outer layers violently outward.",
+      "The blast spreads elements into space, where they can end up in new stars and planets."
+    ],
+    "example": "If you wear gold jewelry, think of this. Scientists consider exploding stars, and collisions between neutron stars, the only known candidates for places where atoms as heavy as gold could be made.",
+    "didYouKnow": "To match how tightly a neutron star is packed, you would have to squeeze every person in the world into the space of one sugar cube.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 23: The Death of Stars",
+      "section": "23.2 Evolution of Massive Stars: An Explosive Finish",
+      "url": "https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59933"
+    },
+    "questions": [
+      {
+        "q": "Why does the core of a massive star collapse?",
+        "options": [
+          "Fusing iron gives no energy to hold it up",
+          "A planet crashes into it",
+          "The star runs into a cloud of cold gas",
+          "Its light is blocked from escaping"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What can the crushed core become?",
+        "options": [
+          "A comet",
+          "A neutron star",
+          "A new planet like Earth",
+          "A cloud of pure hydrogen"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-black-holes",
+    "subject": "science",
+    "title": "Black Holes",
+    "hook": "Squeeze enough mass into a small enough space, and not even light can get out.",
+    "what": "A black hole is a place where matter is packed so tightly that its gravity traps everything, light included. In theory, it forms when the core of a very massive star collapses with nothing able to stop it. The boundary of no return is called the event horizon. Anything that crosses it is cut off from the rest of the universe.",
+    "points": [
+      "Einstein's theory of general relativity describes gravity as a bending of space and time.",
+      "The more mass (amount of matter) a black hole has, the wider its event horizon.",
+      "Black holes do not suck in everything around them; from far away, their pull is like that of the star that formed them.",
+      "Seen from far away, clocks near a black hole run slow, and a falling object seems to freeze at the edge."
+    ],
+    "example": "Suppose an astronaut fell in feet first. Gravity would pull harder on her feet than on her head, stretching her and squeezing her sides. Some scientists call this \"spaghettification\".",
+    "didYouKnow": "To become a black hole, Earth would have to be squeezed until its radius (the distance from center to edge) was only about 1 centimeter.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 24: Black Holes and Curved Spacetime",
+      "section": "24.5 Black Holes",
+      "url": "https://openstax.org/books/astronomy-2e/pages/24-5-black-holes",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59943"
+    },
+    "questions": [
+      {
+        "q": "What is the event horizon?",
+        "options": [
+          "The bright center of a star",
+          "The boundary from which nothing can escape",
+          "The path a planet follows",
+          "The moment a star begins to shine"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Far from a black hole, what is its pull like?",
+        "options": [
+          "Endlessly stronger than anything",
+          "Zero, because light cannot leave",
+          "Like that of the star that formed it",
+          "A push that drives objects away"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-types-of-galaxies",
+    "subject": "science",
+    "title": "Types of Galaxies",
+    "hook": "Some galaxies are pinwheels, some are smooth blobs, and some have no clear shape at all.",
+    "what": "A galaxy is a huge collection of stars held together by gravity, such as our own Milky Way. Astronomers sort galaxies by their shape. The main kinds are spirals, which are flat with curving arms; ellipticals, which are round or oval; and irregulars, which look disorganized.",
+    "points": [
+      "Spiral galaxies contain both young and old stars, and new stars are still forming, especially in their arms.",
+      "Many spirals, including our own, have a bar of stars across the middle.",
+      "Elliptical galaxies are made almost entirely of old, reddish stars and have no spiral arms.",
+      "Many irregular galaxies are busy forming new stars.",
+      "Galaxies can change type: when spirals collide and merge, the result may be an elliptical."
+    ],
+    "example": "Picture a pinwheel firework seen face on. The bright young stars and glowing gas clouds make a spiral's arms stand out in much the same way.",
+    "didYouKnow": "The most common kind of galaxy in our part of the universe is probably the dwarf elliptical, a small, faint type that long went unnoticed.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 26: Galaxies",
+      "section": "26.2 Types of Galaxies",
+      "url": "https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59958"
+    },
+    "questions": [
+      {
+        "q": "Which kind of galaxy is made almost entirely of old stars?",
+        "options": [
+          "Spiral",
+          "Irregular",
+          "Elliptical",
+          "Barred spiral"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What shape is our own galaxy, the Milky Way?",
+        "options": [
+          "A spiral",
+          "A smooth ball",
+          "No clear shape",
+          "A thin ring"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-expanding-universe",
+    "subject": "science",
+    "title": "The Expanding Universe",
+    "hook": "Almost every galaxy is moving away from us, and the farther it is, the faster it goes.",
+    "what": "The universe is expanding: space itself is stretching, carrying galaxies (huge families of stars) apart. Astronomers can tell that distant galaxies are moving away because their light is shifted toward longer, redder waves, called a redshift. The link between distance and speed is known as Hubble's law.",
+    "points": [
+      "A galaxy twice as far away is moving away about twice as fast.",
+      "This does not put us in the middle: viewed from another galaxy, everything else would seem to be rushing off too.",
+      "Galaxies themselves do not grow, because gravity holds each one together.",
+      "A few nearby galaxies, such as Andromeda, are actually coming toward us.",
+      "Since 1998, evidence from exploding stars has shown that the expansion is speeding up."
+    ],
+    "example": "Think of raisin bread rising. As the dough swells, every raisin moves away from every other one, and raisins that started farther apart separate faster. Unlike the loaf, though, the universe has no edge or center.",
+    "didYouKnow": "Milton Humason, who helped Edwin Hubble make this discovery, left school in the eighth grade and started out driving teams of mules that carried supplies up the mountain to the observatory.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 26: Galaxies",
+      "section": "26.5 The Expanding Universe",
+      "url": "https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m62195"
+    },
+    "questions": [
+      {
+        "q": "How does a distant galaxy's speed relate to its distance?",
+        "options": [
+          "The farther it is, the slower it moves",
+          "The farther it is, the faster it moves away",
+          "All galaxies move at one speed",
+          "Speed and distance are unrelated"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Where is the center of the expansion, according to the page?",
+        "options": [
+          "At our galaxy",
+          "At the Sun",
+          "At the Andromeda galaxy",
+          "The universe has no center"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-cosmic-microwave-background",
+    "subject": "science",
+    "title": "The Glow Left by the Big Bang",
+    "hook": "A faint glow from the young universe still reaches us from every direction in the sky.",
+    "what": "The Big Bang theory says the universe began hot and dense and has been expanding ever since. At first it was so hot that light could not travel far. About 380,000 years in, it cooled enough for atoms (tiny building blocks of matter) to form, and light could travel freely. That light is still arriving, stretched into microwaves, a kind of radio wave.",
+    "points": [
+      "This glow is called the cosmic microwave background.",
+      "Its temperature today is only 2.73 degrees above absolute zero, the coldest temperature possible.",
+      "It is strong support for the idea that the universe grew out of a hot, evenly spread state.",
+      "Tiny differences in its temperature, about 1 part in 100,000, mark the slightly uneven matter from which galaxies could grow."
+    ],
+    "example": "Imagine standing in thick fog that suddenly clears, so you can see far away for the first time. The early universe went through a similar change when it became see-through.",
+    "didYouKnow": "Arno Penzias and Robert Wilson found the glow by accident in the 1960s. Trying to remove a mystery hiss from their antenna, they even cleared out the mess left by pigeons roosting inside it.",
+    "source": {
+      "book": "Astronomy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 29: The Big Bang",
+      "section": "29.4 The Cosmic Microwave Background",
+      "url": "https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-astronomy:m59979"
+    },
+    "questions": [
+      {
+        "q": "What is the cosmic microwave background?",
+        "options": [
+          "Sunlight bouncing off dust",
+          "Radio signals sent from Earth",
+          "A faint glow left from the early universe",
+          "Light from a single nearby star"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How was this glow first detected?",
+        "options": [
+          "By accident, while studying an unwanted noise",
+          "By sending a spacecraft to the edge of space",
+          "By looking through an ordinary pair of binoculars",
+          "By digging up very old rocks"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
   }
 ]
