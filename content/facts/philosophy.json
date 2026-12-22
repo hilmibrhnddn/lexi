@@ -1198,5 +1198,1205 @@
       }
     ],
     "checked": false
+  },
+  {
+    "id": "philosophy-indian-atomism",
+    "subject": "philosophy",
+    "title": "Atomism in Indian Philosophy",
+    "hook": "Some ancient Indian thinkers reasoned that everything is built from tiny pieces that cannot be split.",
+    "what": "Atomism is the view that everything is made of atoms, meaning tiny parts that cannot be divided. Several Indian thinkers and schools developed it. They held that atoms last forever, while the things built from them can change. This helped explain how something like an acorn could turn into an oak.",
+    "points": [
+      "Kanad lived in the sixth century BCE and proposed one of the earliest atomic models.",
+      "A school called Nyāya-Vaiśeṣika said atoms carry qualities our senses can pick up, such as smell or color.",
+      "In that school, two matching atoms join into a pair, then into a group of three, and these groups build larger objects.",
+      "The argument rested on pure reason, not observation: cutting things into parts has to stop somewhere."
+    ],
+    "example": "Imagine breaking a biscuit into crumbs, then breaking each crumb again and again. An Indian atomist would argue that this cannot go on forever. At some point you must reach a piece that has no smaller parts.",
+    "didYouKnow": "A legend says the idea came to Kanad at a temple, where visitors were tossing rice and grain. One grain alone seemed worth little, yet a heap of them could become a meal.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 6: Metaphysics",
+      "section": "6.1 Substance",
+      "heading": "Atomism in Indian Philosophy",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/6-1-substance",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00032"
+    },
+    "questions": [
+      {
+        "q": "What did Indian atomists say about atoms?",
+        "options": [
+          "They last forever and cannot be divided",
+          "They wear away and vanish over time",
+          "They can always be cut in half again",
+          "They exist only inside living things"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In the Nyāya-Vaiśeṣika view, what happens first when atoms build an object?",
+        "options": [
+          "They bump into each other at random",
+          "Two matching atoms join as a pair",
+          "One large atom splits into many",
+          "They turn into pure thought"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-ship-of-theseus",
+    "subject": "philosophy",
+    "title": "The Ship of Theseus",
+    "hook": "If every plank of a ship gets replaced over time, is it still the same ship?",
+    "what": "The Ship of Theseus is a thought experiment, which is an imagined case used to test an idea. A hero named Theseus owns a wooden ship. As parts wear out, they are swapped for new ones. In the end, none of the original material is left. The puzzle asks whether it is still the same ship.",
+    "points": [
+      "The ship keeps the same name the whole time, even though its wood changes completely.",
+      "It challenges the common feeling that identity, or being the very same thing, is just a matter of lasting through time.",
+      "Our bodies raise a similar puzzle: food and water supply new material as old cells die off.",
+      "This leads to a deeper question about what our essence is: the core that makes us who we are."
+    ],
+    "example": "Think of a neighborhood soccer club founded decades ago. Every original player has left, and the uniforms and field have changed. People still call it the same club. The puzzle asks what, if anything, makes that true.",
+    "didYouKnow": "The story is often told as stretching over a thousand years. Repairs are needed for ordinary reasons, such as accidents and salty sea water that eats away at materials.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 6: Metaphysics",
+      "section": "6.2 Self and Identity",
+      "heading": "The Ship of Theseus",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00033"
+    },
+    "questions": [
+      {
+        "q": "What happens to the ship in the puzzle?",
+        "options": [
+          "It sinks and is never found",
+          "It is sold and given a new name",
+          "All of its material is gradually replaced",
+          "It is kept unused in a museum"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What similar case does the page compare with the ship?",
+        "options": [
+          "A book being copied by hand",
+          "A river drying up in summer",
+          "A coin passing between owners",
+          "The human body replacing its cells"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-buddhist-no-self",
+    "subject": "philosophy",
+    "title": "The Buddhist Teaching of No Self",
+    "hook": "Buddhism questions something that seems obvious: that there is a lasting \"me\" inside you.",
+    "what": "Anatman is the Buddhist denial of the self. It rejects the idea that a person has a permanent core, such as an eternal soul, that stands apart from everything else. In this view, what we call \"me\" is short-lived and always changing. This differs from Hindu thought, which speaks of an eternal self called atman.",
+    "points": [
+      "Buddhist philosophy holds that all things depend on other things and cause one another, with no first cause.",
+      "A person deals with the world through five bundles of activity: body, feelings, perception, mental habits and awareness.",
+      "These bundles keep changing, and no fixed substance is thought to sit underneath them.",
+      "Buddhists teach that craving and clinging make us lose sight of how nothing lasts, including the self."
+    ],
+    "example": "Picture a whirlpool in a stream. You can point to it and name it, yet new water flows through it at every moment. This image can help you imagine a \"me\" that is a changing process instead of a solid thing.",
+    "didYouKnow": "The Buddhist word often translated as \"suffering\", dukkha, has more than one sense. Besides ordinary pain, it covers the trouble that comes from things not lasting and from everything depending on everything else.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 6: Metaphysics",
+      "section": "6.2 Self and Identity",
+      "heading": "The Buddhist Doctrine of No Self",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/6-2-self-and-identity",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00033"
+    },
+    "questions": [
+      {
+        "q": "What does the teaching of anatman deny?",
+        "options": [
+          "That people can feel pain",
+          "A permanent self or soul",
+          "That actions have causes",
+          "That the body exists at all"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "According to Buddhist philosophy, how are things related to one another?",
+        "options": [
+          "Each thing stands entirely alone",
+          "All come from one creator who began the chain",
+          "They depend on and cause one another",
+          "Only living things affect each other"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-ontological-argument",
+    "subject": "philosophy",
+    "title": "Anselm's Ontological Argument",
+    "hook": "An eleventh-century monk tried to prove that God exists just by thinking about what the word means.",
+    "what": "Anselm (1033–1109), an Italian monk who became Archbishop of Canterbury, offered an ontological argument. This is an argument for God that relies on reason alone, not on anything seen or measured. He defined God as a being so great that nothing greater can be imagined, and built his proof on that definition.",
+    "points": [
+      "Even a person who denies God can understand the definition, so the idea exists in that person's mind.",
+      "Anselm held that being real as well as imagined makes a thing greater than being only imagined.",
+      "So if God existed only as an idea, a greater being could be imagined, which would clash with the definition.",
+      "Anselm therefore concluded that God must exist in reality as well as in the mind."
+    ],
+    "example": "Anselm's own comparison is a painter. A picture that the artist only imagines is one thing. A picture that the artist imagines and has also actually painted is greater, because it is real as well.",
+    "didYouKnow": "Anselm lived when belief in God was often taken for granted, yet he had still seen and experienced doubt. He wanted a proof so strong that reason would force even firm nonbelievers to accept it.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 6: Metaphysics",
+      "section": "6.3 Cosmology and the Existence of God",
+      "heading": "The Ontological Argument for God",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/6-3-cosmology-and-the-existence-of-god",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00034"
+    },
+    "questions": [
+      {
+        "q": "What does Anselm's argument rely on?",
+        "options": [
+          "Observations of the night sky",
+          "Reports of miracles",
+          "Reason alone, starting from a definition",
+          "A vote among scholars"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "According to Anselm, which is greater?",
+        "options": [
+          "Something existing in the mind and in reality",
+          "Something existing only in the mind",
+          "Something that nobody can think about",
+          "Something that once existed but is gone"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-libertarian-free-will",
+    "subject": "philosophy",
+    "title": "Libertarian Free Will",
+    "hook": "In philosophy, a \"libertarian\" may have nothing to do with politics: it can be a belief about free will.",
+    "what": "In the debate about free will, a libertarian is someone who believes that our actions really are free. This means they are not caused by outside forces, so we can steer our own course. The word here is about the nature of human action, not about government.",
+    "points": [
+      "Many libertarians say you are free only if you could have done something else at that moment.",
+      "This test is called the Principle of Alternative Possibilities.",
+      "One challenge is that laws of nature or social upbringing may limit what we are able to do.",
+      "Experiments by the scientist Benjamin Libet have been used to argue that the brain causes many acts that feel free."
+    ],
+    "example": "You stop at a bakery and choose a bagel over a muffin. A libertarian would say that, with everything just as it was, you really could have picked the muffin. That open choice is what makes the act free.",
+    "didYouKnow": "The philosopher Harry Frankfurt proposed a different test. For him, freedom is less about being able to act otherwise and more about being able to do what you want.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 6: Metaphysics",
+      "section": "6.4 Free Will",
+      "heading": "Libertarianism",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/6-4-free-will",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00035"
+    },
+    "questions": [
+      {
+        "q": "In this debate, what does a libertarian believe?",
+        "options": [
+          "Every act is fixed by outside forces",
+          "Our actions are free",
+          "Governments should be very small",
+          "Only animals can choose freely"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "According to many libertarians, when is a person free?",
+        "options": [
+          "When nobody is watching",
+          "When the choice turns out well",
+          "When they could have done otherwise",
+          "When they follow a rule"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-dharmakirtis-mirage",
+    "subject": "philosophy",
+    "title": "Dharmakīrti's Mirage",
+    "hook": "A thirsty traveler believes there is water nearby and is right. So why is that not knowledge?",
+    "what": "Plato proposed that knowledge is a belief that is true and justified, meaning you have a good reason for it. Dharmakīrti, an Indian Buddhist philosopher of the eighth century, imagined a case that causes trouble for this idea, long before such puzzles had a name.",
+    "points": [
+      "A tired traveler in the desert sees what looks like an oasis in a valley.",
+      "The oasis is only a mirage, a trick of the eyes, but real water does lie hidden just under the ground there.",
+      "The traveler's belief is true, and seeing the \"oasis\" gives a reason for it.",
+      "Dharmakīrti concluded that the traveler still does not know, because the reason rests on an illusion."
+    ],
+    "example": "You glance out of a window, see what looks like your friend's red car, and believe she has arrived. The car is actually a stranger's, yet your friend has just walked up to your back door. You were right, but by luck.",
+    "didYouKnow": "Puzzles like this are now called Gettier cases, after the American Edmund Gettier, whose short paper of 1963 made them famous. They are named for him even though earlier thinkers, such as Dharmakīrti, had thought of them.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Epistemology",
+      "section": "7.2 Knowledge",
+      "heading": "Dharmakīrti’s Mirage",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/7-2-knowledge",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00040"
+    },
+    "questions": [
+      {
+        "q": "Why is there a problem with the traveler's belief?",
+        "options": [
+          "There is no water anywhere in the valley",
+          "The traveler does not really believe it",
+          "The reason for the true belief is a mirage",
+          "The traveler was told about it by a stranger"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Puzzles of this kind are now named after whom?",
+        "options": [
+          "Edmund Gettier",
+          "Plato",
+          "Dharmakīrti",
+          "A desert nomad"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-internalism-externalism",
+    "subject": "philosophy",
+    "title": "Internalism and Externalism",
+    "hook": "Do you need to remember why you believe something for that belief to be well founded?",
+    "what": "These are two views about justification, which means having good grounds for a belief. Internalism says that only things inside your own mind, such as reasons you are aware of, can justify a belief. Externalism says that at least part of what justifies it can lie outside your awareness.",
+    "points": [
+      "Internalists say you must be able to recall your reasons, either right away or after careful thought.",
+      "Externalists say it can be enough that the belief came from a reliable source, even if you have forgotten it.",
+      "Externalists often look at sources such as reasoning, what other people tell us, and what our senses report.",
+      "A key question between them: if a calculator works well, is that alone enough to justify trusting its answer?"
+    ],
+    "example": "You are sure that a certain museum closes on Mondays, but you cannot remember where you learned it. Suppose it was the museum's own leaflet. An externalist would say your belief is justified. An internalist would say it is not.",
+    "didYouKnow": "The philosopher Alvin Goldman argued that a belief is justified when a reliable process produced it, such as perception or memory. Because he looks at how the belief was formed in the past, his view is called historical reliabilism.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Epistemology",
+      "section": "7.3 Justification",
+      "heading": "Internalism and Externalism",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/7-3-justification",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00041"
+    },
+    "questions": [
+      {
+        "q": "What does internalism say can justify a belief?",
+        "options": [
+          "Only factors inside the person's own mind",
+          "Only the opinion of experts",
+          "Anything that turns out to be true",
+          "Only facts the person has never heard of"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "You forgot where you learned a fact, but the source was reliable. What would an externalist say?",
+        "options": [
+          "The belief is now false",
+          "The belief can still be justified",
+          "The belief was never a belief",
+          "You must find the source first"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-dream-argument",
+    "subject": "philosophy",
+    "title": "The Dream Argument",
+    "hook": "How can you be sure that you are not dreaming right now?",
+    "what": "The dream argument is used to support skepticism, the view that doubts whether we can really know things. While we dream, we usually take the dream to be real. So perhaps what seems like waking life is also a dream. If so, our beliefs about the world around us would be false.",
+    "points": [
+      "Zhuang Zhou, a Chinese Daoist philosopher, raised the worry that our whole waking life could be one long dream.",
+      "Much later, the French philosopher René Descartes also argued that dreaming and waking cannot be told apart.",
+      "Descartes noted that dreams often borrow experiences from real life.",
+      "The doubt reaches everything we think about the outside world, meaning whatever exists apart from our minds."
+    ],
+    "example": "Zhuang Zhou's picture involves a butterfly. After dreaming of being one, fluttering among flowers, you wake up. Could you instead be a butterfly that has just started dreaming it is a person?",
+    "didYouKnow": "Descartes noticed that some things seem safe even from this doubt, such as simple sums and the number of sides on a square. To shake those too, he imagined a powerful evil demon who tricks us.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Epistemology",
+      "section": "7.4 Skepticism",
+      "heading": "The Dream Argument",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/7-4-skepticism",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00042"
+    },
+    "questions": [
+      {
+        "q": "What does the dream argument suggest?",
+        "options": [
+          "Dreams can predict future events",
+          "We might be dreaming while we think we are awake",
+          "Only butterflies are able to dream",
+          "People never remember their dreams"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which creature appears in Zhuang Zhou's example?",
+        "options": [
+          "A fish",
+          "A horse",
+          "An owl",
+          "A butterfly"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-epistemic-injustice",
+    "subject": "philosophy",
+    "title": "Epistemic Injustice",
+    "hook": "Being unfair to someone can include not believing them, or having no word for what happened to them.",
+    "what": "Epistemic injustice is unfairness that concerns knowledge: who is heard, who is believed and what can be understood. The British philosopher Miranda Fricker created the term. She divides it into two kinds, called testimonial injustice and hermeneutical injustice.",
+    "points": [
+      "Testimonial injustice happens when what a person or group says is unfairly ignored or distrusted.",
+      "It often falls on people in groups that are pushed to the edges of society.",
+      "Hermeneutical injustice happens when a society lacks the words and ideas to capture someone's experience.",
+      "Twisting a group's message into something it never meant also counts as testimonial injustice."
+    ],
+    "example": "Imagine a court case where the jury gives little weight to a witness only because she seems poor. Her account may be accurate, but she is not given a fair hearing. That is testimonial injustice.",
+    "didYouKnow": "The classic example of the second kind is sexual harassment. Before that phrase existed, many women found it hard to describe or explain what was happening to them at work, and others might not take their accounts seriously.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Epistemology",
+      "section": "7.5 Applied Epistemology",
+      "heading": "Epistemic Injustice",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/7-5-applied-epistemology",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00043"
+    },
+    "questions": [
+      {
+        "q": "Who created the term \"epistemic injustice\"?",
+        "options": [
+          "Edmund Gettier",
+          "David Hume",
+          "Miranda Fricker",
+          "René Descartes"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is the problem in hermeneutical injustice?",
+        "options": [
+          "Words and ideas for an experience are missing",
+          "A witness is paid to lie",
+          "A book is too expensive to buy",
+          "Two experts disagree politely"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-is-ought-problem",
+    "subject": "philosophy",
+    "title": "Hume's Is-Ought Problem",
+    "hook": "Can knowing how things are ever tell us, by itself, how they should be?",
+    "what": "The is-ought problem asks how we can get from a fact to a judgment of value. A fact reports what is the case. A judgment of value says what should happen or what is good. David Hume (1711–1776), a Scottish philosopher, gave a famous account of this gap.",
+    "points": [
+      "Hume held that we cannot derive an \"ought\" from an \"is\".",
+      "His reason was that morality is a matter of sentiments, meaning feelings and attitudes, and not of facts.",
+      "He noticed that writers on morals would reason about what is, then suddenly switch to what ought to be.",
+      "Hume said this new kind of claim needs to be explained and given a reason."
+    ],
+    "example": "Someone argues, \"Our family has always eaten dinner at six, so we ought to keep doing it.\" The first part reports a fact. The word \"ought\" adds something more, and Hume would ask where it came from.",
+    "didYouKnow": "In Hume's day, many philosophers no longer wanted to rest morality on religious belief. They were searching for reasons that nobody could deny for being good or for improving society.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: Value Theory",
+      "section": "8.1 The Fact-Value Distinction",
+      "heading": "Hume and the Is-Ought Problem",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/8-1-the-fact-value-distinction",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00045"
+    },
+    "questions": [
+      {
+        "q": "What gap does the is-ought problem point to?",
+        "options": [
+          "Between old facts and new facts",
+          "Between facts and claims about what should be",
+          "Between dreams and waking life",
+          "Between science and mathematics"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "According to Hume, what is morality a matter of?",
+        "options": [
+          "Measurements",
+          "Laws of nature",
+          "Royal commands",
+          "Feelings and attitudes"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-euthyphro-problem",
+    "subject": "philosophy",
+    "title": "The Euthyphro Problem",
+    "hook": "Does God's command make an act good, or was the act good before any command?",
+    "what": "This problem is a challenge for anyone who bases right and wrong on God. Its name comes from Euthyphro, a written conversation by the Greek philosopher Plato. There Socrates questions Euthyphro, a man sure of his own expertise about piety, or proper devotion to the gods.",
+    "points": [
+      "Socrates asks which comes first: the holiness of an act, or the gods' love for it.",
+      "If goodness comes only from the command, there seem to be no principles explaining why one thing is commanded and not another.",
+      "The view that orders from God are what make things right is known as divine command theory.",
+      "If God commands things because they are already good, moral rules seem to stand above God, which raises doubts about God's unlimited power."
+    ],
+    "example": "A child asks a parent, \"Is sharing good only because you say so?\" If yes, the rule seems to have no reason behind it. If no, then the reason would still be there without the parent.",
+    "didYouKnow": "Some systems of right and wrong connect God and morality another way: God is the highest good and a model to follow. If God is loving, for instance, people should grow in their ability to love.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: Value Theory",
+      "section": "8.3 Metaethics",
+      "heading": "The Euthyphro problem",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/8-3-metaethics",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00047"
+    },
+    "questions": [
+      {
+        "q": "In which writer's dialogue does the Euthyphro problem appear?",
+        "options": [
+          "Plato",
+          "Aristotle",
+          "Hume",
+          "Kant"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What difficulty arises if God commands things because they are already good?",
+        "options": [
+          "God could no longer speak",
+          "Nothing at all could be called good",
+          "Moral rules seem to stand above God",
+          "People would forget the commands"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-experience-machine",
+    "subject": "philosophy",
+    "title": "The Experience Machine",
+    "hook": "Would you plug into a machine that gave you a wonderful life that was not real?",
+    "what": "Robert Nozick (1938–2002), an American philosopher, invented this case in 1974. Picture a device that can supply any experience you would treasure, without your knowing you are connected. It is used to question hedonism, the view that living well means gaining pleasure and avoiding pain.",
+    "points": [
+      "Inside the machine, everything feels real although it is all an illusion.",
+      "The big question is whether the right feelings are all that a good life needs.",
+      "Nozick judged that a life in the machine falls short, since none of it is real.",
+      "In his view, we wish to actually do things, and enjoying ourselves cannot replace that."
+    ],
+    "example": "Imagine a headset so convincing that you feel you have climbed a great mountain while you lie on your couch. You feel proud and happy. Would you be just as well off as someone who really made the climb?",
+    "didYouKnow": "Philosophical hedonism is not just about bodily treats. Epicurus, an ancient Greek who ranked pleasure above all other goods, held that nothing in life beat having friends keen to talk philosophy.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: Value Theory",
+      "section": "8.4 Well-Being",
+      "heading": "The Experience Machine (a Thought Experiment)",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/8-4-well-being",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00048"
+    },
+    "questions": [
+      {
+        "q": "Who imagined the experience machine?",
+        "options": [
+          "Epicurus",
+          "John Stuart Mill",
+          "Robert Nozick",
+          "Miranda Fricker"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why did Nozick think life in the machine was not good?",
+        "options": [
+          "It is not real",
+          "It would cost too much",
+          "It gives too little pleasure",
+          "People would know it is fake"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-intentional-fallacy",
+    "subject": "philosophy",
+    "title": "The Intentional Fallacy",
+    "hook": "Does a poem or painting mean only what its maker intended?",
+    "what": "Who decides what a painting or poem means? One answer is its maker. Two Americans, William Kurtz Wimsatt, who studied literature, and Monroe Beardsley, a philosopher of art, rejected that answer. They called it the intentional fallacy, a fallacy being a mistake in reasoning.",
+    "points": [
+      "We can explain and judge a work without bringing in what its creator had in mind.",
+      "Often there is no way to find out what the creator was aiming for.",
+      "Once a work is out in public and being talked about, its life goes beyond its maker.",
+      "An artist may aim for one reaction and get another, and a different reaction is not always a misreading."
+    ],
+    "example": "A friend writes a song meant to be cheerful, but many listeners hear it as a sad goodbye. On this view, the listeners are not automatically wrong just because the writer meant something else.",
+    "didYouKnow": "Wimsatt and Beardsley's work belongs to aesthetics, the study of beauty and art, where another debate asks whether beauty lies in the object itself or in the mind of the person looking.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: Value Theory",
+      "section": "8.5 Aesthetics",
+      "heading": "The Intentional Fallacy",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/8-5-aesthetics",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00049"
+    },
+    "questions": [
+      {
+        "q": "What is the mistake called the intentional fallacy?",
+        "options": [
+          "Thinking that art must be beautiful",
+          "Treating the artist's intention as what settles a work's meaning",
+          "Believing that museums can own art",
+          "Copying another artist's style"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What happens to a work of art once the public discusses it?",
+        "options": [
+          "It loses all meaning",
+          "It belongs only to critics",
+          "It takes on a life of its own",
+          "It can no longer be judged"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-trolley-problem",
+    "subject": "philosophy",
+    "title": "The Trolley Problem",
+    "hook": "A runaway trolley is about to hit five people. You can pull a lever, but then it will hit one.",
+    "what": "Trolley problems are thought experiments, or imagined cases, that test ideas about right and wrong. They were first invented by the philosopher Philippa Foot. In the version called the bystander case, you stand beside the tracks near a lever that can switch an out-of-control trolley onto another track.",
+    "points": [
+      "If you do nothing, the trolley will kill five workers who are repairing the track.",
+      "If you pull the lever, it takes another track where one worker will be killed instead.",
+      "The question is whether pulling the lever is morally allowed.",
+      "The simplest utilitarian answer is yes; utilitarianism is the view that the right act is the one producing the most happiness."
+    ],
+    "example": "A town has one rescue boat. It can reach either a group of five stranded hikers or a single hiker elsewhere in time, but not both. Counting heads points toward the five, and you can ask whether counting is enough.",
+    "didYouKnow": "John Stuart Mill, a leading utilitarian, recognized that not every question about what is most useful can be answered by counting numbers.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Normative Moral Theory",
+      "section": "9.2 Consequentialism",
+      "heading": "The Trolley Problem",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/9-2-consequentialism",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00053"
+    },
+    "questions": [
+      {
+        "q": "Who first invented trolley problems?",
+        "options": [
+          "Jeremy Bentham",
+          "Philippa Foot",
+          "Robert Nozick",
+          "Immanuel Kant"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What happens if you pull the lever in the bystander case?",
+        "options": [
+          "The trolley stops safely",
+          "All six workers are saved",
+          "Five workers die and one lives",
+          "One worker dies instead of five"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-categorical-imperative",
+    "subject": "philosophy",
+    "title": "Kant's Categorical Imperative",
+    "hook": "Kant offered a test for your choices: could everyone follow the same rule?",
+    "what": "Immanuel Kant (1724–1804), a highly influential modern philosopher, held that reason shows us moral commands we must obey whatever we happen to want. He called them categorical imperatives. They differ from hypothetical imperatives, which only tell you what to do if you want something, such as studying to get good grades.",
+    "points": [
+      "The universal law test says to act only on a rule you could want everyone to follow.",
+      "The humanity test says to treat people, including yourself, as valuable in themselves and never merely as tools.",
+      "Lying fails, since if everyone lied, liars would no longer be believed.",
+      "You may still get help from others, as long as you respect their ability to reason and decide."
+    ],
+    "example": "You think of telling a shop that you are a student to get a discount, though you are not. If every non-student did this, shops would start asking for proof. The rule cannot work for everyone, so Kant's test rejects it.",
+    "didYouKnow": "Kant stated the categorical imperative in four different forms. Scholars often see them as different routes to the same, or a similar, list of duties.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Normative Moral Theory",
+      "section": "9.3 Deontology",
+      "heading": "Categorical Imperative",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/9-3-deontology",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00054"
+    },
+    "questions": [
+      {
+        "q": "What does the universal law test ask you to do?",
+        "options": [
+          "Choose whatever brings the most pleasure",
+          "Follow whatever your neighbors do",
+          "Act only on a rule you could want everyone to follow",
+          "Obey only when it helps you reach a goal"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How should people be treated, according to the humanity test?",
+        "options": [
+          "Never merely as tools",
+          "Only as helpers",
+          "According to their wealth",
+          "As less important than rules"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-rosss-prima-facie-duties",
+    "subject": "philosophy",
+    "title": "Ross's Prima Facie Duties",
+    "hook": "What should you do when two things you owe to people pull in opposite directions?",
+    "what": "The philosopher William David Ross (1877–1971) thought earlier moral theories were too simple because each relied on a single principle. He proposed several prima facie duties, meaning duties seen \"at first sight\". We learn to see them as we gain experience and grow up, but none is absolute.",
+    "points": [
+      "His five: be faithful to your word and truthful, repair harm you did, show thanks, add to the good, and do no harm.",
+      "The duties do not all weigh the same; for example, not harming usually matters more than adding to the general good.",
+      "When duties clash, your actual duty is the one that is most pressing in that situation.",
+      "Working this out takes judgment, and sometimes we can only make our best informed choice."
+    ],
+    "example": "You have promised to call your sister at seven. Just then an elderly neighbor falls on the stairs and needs help. On Ross's view, helping is your actual duty, and you owe your sister an explanation later.",
+    "didYouKnow": "Ross faulted both of the great rival theories. He thought John Stuart Mill was wrong to treat rightness as only producing good, and Immanuel Kant was wrong to allow moral rules no exceptions.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Normative Moral Theory",
+      "section": "9.3 Deontology",
+      "heading": "Prima Facie Duties",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/9-3-deontology",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00054"
+    },
+    "questions": [
+      {
+        "q": "How many prima facie duties did Ross identify?",
+        "options": [
+          "Two",
+          "Five",
+          "Ten",
+          "Only one"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What did Ross say we should do when duties conflict?",
+        "options": [
+          "Always keep the promise first",
+          "Ignore both duties",
+          "Use judgment to find which duty is most pressing",
+          "Let someone else decide"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-daoist-wu-wei",
+    "subject": "philosophy",
+    "title": "Daoist Wu Wei",
+    "hook": "A Chinese tradition suggests that the best way to act may be to stop forcing things.",
+    "what": "Wu wei is an idea in Daoism, a Chinese philosophy linked with the thinkers Laozi and Zhuangzi. It is often translated as \"nonaction\". It does not simply mean doing nothing. It means acting naturally and spontaneously, in step with the dao, \"the way\" of the universe, without grasping or straining.",
+    "points": [
+      "Ordinary action tries to push our will onto the world in order to get what we want.",
+      "Someone practicing wu wei is free of unnecessary, selfish desires.",
+      "It builds a sense of being connected with nature instead of separate from it or against it.",
+      "Daoists call this a \"soft\" style: you move with the current of a stream rather than fight it."
+    ],
+    "example": "A gardener could force a climbing plant into a shape it keeps resisting. Instead, she notices how it tends to grow and gives it support that suits that habit. Her work goes with the plant's nature.",
+    "didYouKnow": "Chapter 8 of the Daodejing, a key Daoist text, compares the highest excellence to water. Water helps all things, does not struggle, and settles in the low places that people dislike.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Normative Moral Theory",
+      "section": "9.5 Daoism",
+      "heading": "Wu Wei",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/9-5-daoism",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00056"
+    },
+    "questions": [
+      {
+        "q": "What is wu wei often translated as?",
+        "options": [
+          "Victory",
+          "Silence",
+          "Nonaction",
+          "Duty"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which picture fits the \"soft\" style of Daoism?",
+        "options": [
+          "Moving along with the flow of a stream",
+          "Building a high dam",
+          "Training hard to defeat a rival",
+          "Reshaping a mountain to suit a city"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-ethics-of-care",
+    "subject": "philosophy",
+    "title": "The Ethics of Care",
+    "hook": "Some thinkers say that caring for particular people, not following abstract rules, is at the heart of ethics.",
+    "what": "The ethics of care is an approach to ethics, the study of right and wrong, that puts caring and relationships first. It grew out of research by the psychologist Carol Gilligan. It looks closely at the real people involved and the details of their situation, instead of applying one general rule to every case.",
+    "points": [
+      "Gilligan reported that men often approach moral problems in terms of justice, and women in terms of care.",
+      "In her account, the justice view stresses fairness, independence and general principles.",
+      "The care view stresses looking after others, relationships and responsibility.",
+      "The relationship between a caregiver and the person cared for serves as the model for how to act."
+    ],
+    "example": "A teacher has a rule that late homework loses points. One pupil is late because he was looking after a sick parent. A care approach asks the teacher to weigh this child's situation and needs, not only the rule.",
+    "didYouKnow": "Nel Noddings, a writer on care, defended partiality: it can be right to give weight to your particular ties and circumstances. She saw the focus on care as a feminine outlook and also a feminist one.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Normative Moral Theory",
+      "section": "9.6 Feminist Theories of Ethics",
+      "heading": "Ethics of Care",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/9-6-feminist-theories-of-ethics",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00057"
+    },
+    "questions": [
+      {
+        "q": "Whose research led to the development of care ethics?",
+        "options": [
+          "William David Ross",
+          "Carol Gilligan",
+          "Philippa Foot",
+          "Arne Naess"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does the ethics of care pay close attention to?",
+        "options": [
+          "Only the number of people affected",
+          "One rule that never changes",
+          "Real people, relationships and details",
+          "The wishes of the government"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-deep-ecology",
+    "subject": "philosophy",
+    "title": "Deep Ecology",
+    "hook": "What if a living thing matters for its own sake, not just for what it does for us?",
+    "what": "Arne Naess (1912–2009), a philosopher from Norway, gave deep ecology its name. This view of our relationship with nature holds that every living thing has intrinsic value, meaning worth of its own. So all life deserves respect, and we should hold back in how we treat the environment.",
+    "points": [
+      "It rejects anthropocentrism, the habit of putting humans at the center and treating nature only as a tool for us.",
+      "People are not seen as separate units; everything in nature is understood through its links with everything else.",
+      "Because we belong to something bigger than ourselves, we have a duty to look after nature.",
+      "The starting point is learning to notice how closely things in nature are tied together."
+    ],
+    "example": "Suppose a town wants to drain a marsh that nobody visits. A deep ecologist would not stop at asking whether people use it. The frogs, reeds and insects living there count for their own sake.",
+    "didYouKnow": "The view has critics. Some call it easier to hold in wealthy, developed nations, since people who struggle each day to eat or find safe water may have to put survival first.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 10: Applied Ethics",
+      "section": "10.2 Environmental Ethics",
+      "heading": "Deep Ecology and the Intrinsic Value of Nature",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/10-2-environmental-ethics",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00060"
+    },
+    "questions": [
+      {
+        "q": "According to deep ecology, why does a living thing deserve respect?",
+        "options": [
+          "It has value in itself",
+          "It can be sold at a good price",
+          "It is useful to people",
+          "It is rare and beautiful"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Who coined the term \"deep ecology\"?",
+        "options": [
+          "Carol Gilligan",
+          "Milton Friedman",
+          "Arne Naess",
+          "John Stuart Mill"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-shareholders-and-stakeholders",
+    "subject": "philosophy",
+    "title": "Shareholders and Stakeholders",
+    "hook": "Should a company serve only its owners, or everyone its actions touch?",
+    "what": "Shareholders are people who own part of a company because they have put money into it. Stakeholders are a much wider group: anyone with a stake, or interest, in what the business does, such as workers, customers and local communities. A debate in business ethics (questions of right and wrong in business) asks whose interests managers should serve.",
+    "points": [
+      "Shareholder primacy is the view that managers should act only in the shareholders' interests.",
+      "Some defend it by appeal to duty: owners invest, and executives are hired to run the firm for them.",
+      "Stakeholder theory says managers should balance the interests of all stakeholders.",
+      "Under stakeholder theory, company income should be used in ways that serve that whole group."
+    ],
+    "example": "A factory could save money by moving away. Shareholders might gain from higher profits, while workers would lose jobs and nearby shops would lose customers. The two views can lead managers to different choices.",
+    "didYouKnow": "In a famous 1970 newspaper essay, Milton Friedman said firms have a duty to make as much profit as they can. Stopping them from harming society, he argued, is a job for government rules.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 10: Applied Ethics",
+      "section": "10.3 Business Ethics and Emerging Technology",
+      "heading": "Interests of Shareholders and Stakeholders",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/10-3-business-ethics-and-emerging-technology",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00061"
+    },
+    "questions": [
+      {
+        "q": "Who counts as a stakeholder?",
+        "options": [
+          "Only people who own shares",
+          "Anyone with an interest in what the business does",
+          "Only the top managers",
+          "Only government officials"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does stakeholder theory say managers should do?",
+        "options": [
+          "Serve the owners and nobody else",
+          "Give all profits to the government",
+          "Balance the interests of all stakeholders",
+          "Avoid making any profit"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-al-farabi-rulership",
+    "subject": "philosophy",
+    "title": "Al-Farabi on Rulership",
+    "hook": "A thinker in medieval Baghdad asked what kind of ruler could help a whole city become truly happy.",
+    "what": "Al-Farabi (870–950 CE) was an Islamic philosopher who built on Greek ideas about politics. He described a city of excellence led by a supreme ruler with deep wisdom. The goal of such a city is to give its people the best chance of true happiness, which comes from virtue, or good character, and good actions.",
+    "points": [
+      "The top ruler knows both theory and practical politics and need not follow any earlier authority.",
+      "A successor accepts and builds on the supreme ruler's judgments without questioning them philosophically.",
+      "Power, money and bodily pleasures offer only a presumed happiness, one that corrupts.",
+      "In an immoral city, people choose vices and put wealth and rank ahead of virtue."
+    ],
+    "example": "Picture two mayors. One judges a plan only by how much money it brings in. The other also asks whether it will help residents become better people. The second is closer to Al-Farabi's concern.",
+    "didYouKnow": "Al-Farabi earned the nickname \"second master\", with the Greek philosopher Aristotle counted as the first. His work also influenced later thinkers, including Avicenna and Averroes.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 11: Political Philosophy",
+      "section": "11.1 Historical Perspectives on Government",
+      "heading": "Al-Farabi’s View of Rulership",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/11-1-historical-perspectives-on-government",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00065"
+    },
+    "questions": [
+      {
+        "q": "According to Al-Farabi, where does true happiness come from?",
+        "options": [
+          "Virtuous actions and good character",
+          "Great wealth",
+          "Military power",
+          "Rich food and drink"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What nickname was Al-Farabi often given?",
+        "options": [
+          "The first teacher",
+          "The wise king",
+          "The second master",
+          "The father of medicine"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-hobbes-absolute-monarchy",
+    "subject": "philosophy",
+    "title": "Hobbes and Absolute Monarchy",
+    "hook": "Without any government, what would life be like? Thomas Hobbes gave a very grim answer.",
+    "what": "Thomas Hobbes (1588–1679), an English philosopher, imagined people living before there were any social institutions. He called this the state of nature. To escape it, people need to form a political community. Hobbes believed its power should rest with a monarch: a single, central authority with absolute power.",
+    "points": [
+      "Before any institutions exist, people simply chase whatever they want.",
+      "As the population grows, people compete for scarce goods, and one person's gain becomes another's loss.",
+      "With no authority to limit violence, the result is a constant state of war.",
+      "Hobbes argued that one absolute authority is the best way to keep the peace and prevent rival factions (groups)."
+    ],
+    "example": "Imagine a crowd stranded with too little food and no one in charge. Each person fears being robbed, so nobody bothers to plant or build. Hobbes would say they need an authority that everyone must obey.",
+    "didYouKnow": "Hobbes set out these ideas in Leviathan, first published in 1651. He wrote that life without political authority would be \"solitary, poor, nasty, brutish, and short\", with no industry, arts or society.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 11: Political Philosophy",
+      "section": "11.3 Political Legitimacy and Duty",
+      "heading": "Thomas Hobbes and Absolute Monarchy",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/11-3-political-legitimacy-and-duty",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00067"
+    },
+    "questions": [
+      {
+        "q": "What did Hobbes call life before social institutions?",
+        "options": [
+          "The golden age",
+          "The state of nature",
+          "The city of excellence",
+          "The republic"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Who did Hobbes think should hold power?",
+        "options": [
+          "Every citizen equally",
+          "A council of priests",
+          "A monarch with absolute authority",
+          "Nobody at all"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-positive-negative-liberty",
+    "subject": "philosophy",
+    "title": "Positive and Negative Liberty",
+    "hook": "Being left alone and being in charge of your own life may sound alike, but they are not quite the same.",
+    "what": "The British political theorist Isaiah Berlin (1905–1997) discussed two ideas of liberty, or freedom, in an essay of 1958. Negative liberty is freedom from being blocked by others: there is a space in which you can act without interference. Positive liberty is the wish to be your own master.",
+    "points": [
+      "In politics, negative liberty often means that the government does not control people's lives.",
+      "Positive liberty means that your life decisions depend on you rather than on outside forces.",
+      "Being able to take part in democratic bodies is one example of positive liberty.",
+      "Berlin said he wanted his actions to flow from his own will, not from other people's."
+    ],
+    "example": "No law stops you from starting a garden on your own balcony: that is room to act without interference. Joining the vote on how your building's shared yard is used gives you a hand in decisions that shape your life.",
+    "didYouKnow": "An earlier British thinker, John Stuart Mill, held that there is just one good reason to force a person to do anything against their wishes: to stop them from hurting other people.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 11: Political Philosophy",
+      "section": "11.4 Political Ideologies",
+      "heading": "Positive and Negative Liberty",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/11-4-political-ideologies",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00068"
+    },
+    "questions": [
+      {
+        "q": "What is negative liberty?",
+        "options": [
+          "Freedom from interference by others",
+          "The duty to obey every law",
+          "A bad kind of freedom",
+          "The right to rule over others"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which is given as an example of positive liberty?",
+        "options": [
+          "Being left entirely alone",
+          "Taking part in democratic institutions",
+          "Obeying a monarch",
+          "Owning more land than others"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-du-bois-empirical-sociology",
+    "subject": "philosophy",
+    "title": "Du Bois and Evidence in Sociology",
+    "hook": "W. E. B. Du Bois insisted that claims about society should rest on evidence, not impressions.",
+    "what": "Sociology is the study of human society. When W. E. B. Du Bois, an American scholar and civil rights activist, took it up, the young field was mostly theory. He pioneered empirical methods in it, meaning methods based on gathering and examining evidence, and worked to make it a scientific discipline.",
+    "points": [
+      "He faulted early sociologists for sweeping claims that rested on loose impressions instead of evidence.",
+      "In Philadelphia he studied what stood in the way of African Americans trying to support themselves.",
+      "In 15 months he interviewed people at their doors 2,500 times, asking about work, schooling, health, income and more.",
+      "The resulting book, The Philadelphia Negro, was the first study to examine American racism through evidence."
+    ],
+    "example": "Suppose a neighbor says, \"Nobody around here can find decent work.\" In the spirit of Du Bois, you would not just agree or disagree. You would ask people about their jobs, count the answers and compare them with wider figures.",
+    "didYouKnow": "Du Bois compared one African American neighborhood, the Seventh Ward, with 1890 census figures for all of Philadelphia. He found a much larger share of African Americans in low-skilled, low-paid jobs.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 12: Contemporary Philosophies and Social Theories",
+      "section": "12.1 Enlightenment Social Theory",
+      "heading": "Du Bois and Empirical Sociology",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/12-1-enlightenment-social-theory",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00070"
+    },
+    "questions": [
+      {
+        "q": "What did Du Bois criticize early sociologists for?",
+        "options": [
+          "Collecting too many numbers",
+          "Making broad claims without gathering evidence",
+          "Writing only about history",
+          "Refusing to study cities"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In which city did Du Bois carry out his door-to-door study?",
+        "options": [
+          "Boston",
+          "Chicago",
+          "Philadelphia",
+          "Atlanta"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-existentialism",
+    "subject": "philosophy",
+    "title": "Existentialism",
+    "hook": "If people created many of society's rules and ideas, then perhaps people can change them.",
+    "what": "Existentialism is a kind of philosophy that looks closely at what it is to be human, such as being free and making meaning. It grew partly out of phenomenology, the study of how a person meets the world through their own experience. For existentialists, meaning is built up from lived experience, not handed down from abstract ideas.",
+    "points": [
+      "Existentialists stress that human beings are free.",
+      "If humans created the structures of society, those structures are not fixed truths that had to exist.",
+      "Unlike the law of gravity, such structures can be changed when needed.",
+      "Freedom also makes each person responsible for engaging with the world and helping to mold it."
+    ],
+    "example": "A family has always assumed that the eldest child must take over the shop. An existentialist might say that people made this expectation, so people can rethink it. The daughter is free to choose, and responsible for what she chooses.",
+    "didYouKnow": "Phenomenology, one of the roots of existentialism, was largely developed by the French thinker Maurice Merleau-Ponty and the German philosopher Edmund Husserl.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 12: Contemporary Philosophies and Social Theories",
+      "section": "12.3 Continental Philosophy’s Challenge to Enlightenment Theories",
+      "heading": "Existentialism",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/12-3-continental-philosophys-challenge-to-enlightenment-theories",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00072"
+    },
+    "questions": [
+      {
+        "q": "What does existentialism focus on?",
+        "options": [
+          "Being human, including freedom and meaning",
+          "The movements of the planets",
+          "The rules of formal logic",
+          "The history of money"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What do existentialists say comes with human freedom?",
+        "options": [
+          "Certainty about the future",
+          "An end to all rules",
+          "Responsibility to shape the world",
+          "Permission to do nothing"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
   }
 ]
