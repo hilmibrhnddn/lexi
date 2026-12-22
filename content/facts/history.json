@@ -52,14 +52,14 @@
     "subject": "history",
     "title": "Australia's Lost Giant Animals",
     "hook": "Huge wombats and a lion with a pouch once lived in Australia. Then people arrived.",
-    "what": "Early Australia was home to very large animals, including big reptiles, giant wombats and kangaroos, and a marsupial lion (a marsupial carries its young in a pouch). These species started disappearing around the time humans got there, and scientists think human hunting likely played a part.",
+    "what": "Early Australia had some remarkable animals, among them large reptiles, huge wombats and kangaroos, and a marsupial lion (a marsupial carries its young in a pouch). These species started disappearing around the time humans got there, and scientists think human hunting likely played a part.",
     "points": [
       "Evidence shows people had settled in Papua New Guinea and Australia at least 45,000 years ago.",
       "Australia was not joined to Asia by land then, so people must have crossed the water, probably on rafts from island to nearby island.",
-      "The animals began to disappear well before the climate warming that wiped out large animals elsewhere."
+      "A warmer climate cannot explain it, because these animals were already vanishing well before the warming that killed off big species in other parts of the world."
     ],
     "example": "Think of a detective comparing timelines. If animals start to vanish soon after newcomers arrive, and before a big change in climate, the newcomers become a likely suspect, though timing alone does not settle the case.",
-    "didYouKnow": "No early raft or boat from those sea crossings has ever been found, and perhaps none will be. Still, researchers assume some kind of craft existed, because people reached places that had no land route.",
+    "didYouKnow": "No early raft or boat from those sea crossings has ever been found, and perhaps none will be. Still, researchers assume some kind of boat existed, because people reached places that had no land route.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -77,7 +77,7 @@
           "The woolly mammoth",
           "The marsupial lion",
           "The giant sloth",
-          "The mastodon"
+          "The giant beaver"
         ],
         "answer": 1
       },
@@ -102,12 +102,12 @@
     "what": "The Neolithic Revolution is the name for the change from hunting animals and gathering wild plants to living mainly by farming. It began about 12,000 years ago and happened separately, at different times, in places such as the Near East, China, Africa south of the Sahara, and the Americas.",
     "points": [
       "Regions grew different crops: wheat and barley in the Near East, rice and millet in China, maize (corn) in Mexico.",
-      "Farming could feed far larger groups, led to the taming of animals and opened the way for civilization.",
+      "With farms, many more people could eat. People also began to tame animals, and in the long run this new way of life made civilization possible.",
       "The reasons are not fully understood, but drier weather after the last ice age in places like the Near East may have pushed people to try new ways of getting food.",
       "Not everyone switched. The Indigenous peoples of Australia lived where farming was possible but mostly kept hunting and gathering."
     ],
     "example": "Suppose your family collects wild grain each year and always saves the plumpest seeds to scatter near camp. Over many seasons, the plants growing there would slowly change to suit you. That kind of choosing is how crops were domesticated, or adapted to human use.",
-    "didYouKnow": "Early wild wheat and barley wrapped their seeds in thick husks, or outer coats. People wanted the seeds, so they favored plants with thinner coats and bigger yields, and over generations the crops changed.",
+    "didYouKnow": "Early wild wheat and barley wrapped their seeds in thick husks, or outer coats. People wanted the seeds, so they favored plants with thinner coats and more seeds, and over generations the crops changed.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -146,7 +146,7 @@
     "id": "history-sargon-first-empire",
     "subject": "history",
     "title": "Sargon of Akkad",
-    "hook": "A baby in a basket on a river, or so the story goes, grew up to build the first known empire.",
+    "hook": "A baby in a basket on a river, according to an old story, grew up to build the first known empire.",
     "what": "Around 2300 BCE, Sargon of Akkad conquered all of Mesopotamia, the land between the Tigris and Euphrates Rivers in what is now Iraq. Before this, Sumer, its southern part, had independent city-states (cities that each ruled their surrounding land). Sargon brought many regions under one ruler, creating the first known empire.",
     "points": [
       "His conquests reached today's northern Iraq, Syria and southwestern Iran.",
@@ -155,7 +155,7 @@
       "Historians think it was probably already weakened by decline and hunger when nomadic (wandering) Guti tribes moved in."
     ],
     "example": "Imagine several towns that each have their own leader and rules. One strong leader takes control of them all, so decisions for every town now come from one person. On a much larger scale, that is the change Sargon made.",
-    "didYouKnow": "A story written two centuries after Sargon's death, posing as his own life story, says his unwed mother set him adrift on the Euphrates in a basket and a farmer raised him. Historians think it served as propaganda (a story spread to win support), though some of it may be true.",
+    "didYouKnow": "A story written two centuries after Sargon's death, posing as his own life story, says his unmarried mother put him in a basket on the Euphrates River and a farmer raised him. Historians think it served as propaganda (a story spread to win support), though some of it may be true.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -203,7 +203,7 @@
       "A project this large shows how organized and powerful the Egyptian state had become."
     ],
     "example": "Picture a modern city building a giant stadium. It needs more than builders: someone must house them, feed them and look after them. The pyramid workers also had many others around them doing those jobs.",
-    "didYouKnow": "The ancient Greek historian Herodotus wrote that 100,000 workers spent twenty years on Khufu's pyramid. He lived two thousand years after it was built, so his figure may well be exaggerated.",
+    "didYouKnow": "The ancient Greek historian Herodotus wrote that 100,000 workers spent twenty years on Khufu's pyramid. Do not trust that number too much: the building was already two thousand years old in his time, and the figure may be far too high.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -290,7 +290,7 @@
     "subject": "history",
     "title": "Hammurabi's Code",
     "hook": "In ancient Babylon, your punishment could depend on who you were and whom you had hurt.",
-    "what": "Hammurabi ruled Babylon in the eighteenth century BCE and built it into an empire. His Code was a list of judicial decisions (rulings on legal cases), carved on stone pillars set up around his kingdom. It treated people differently according to their social class.",
+    "what": "Hammurabi ruled Babylon in the eighteenth century BCE and built it into an empire. People across his kingdom could find his Code on stone pillars. It collected his rulings on legal cases, and these did not treat everyone alike: a person's social class made a big difference.",
     "points": [
       "The Code named three classes: nobles, commoners (ordinary free people) and enslaved people.",
       "People could move between classes, yet a person's class shaped their treatment under the law.",
@@ -298,7 +298,7 @@
       "When the noble was the one who caused the harm, paying money was usually the whole penalty."
     ],
     "example": "Imagine a school where the same broken window costs one pupil a small fee and earns another a much harsher penalty, simply because of their families. That kind of unequal treatment was written openly into the Code.",
-    "didYouKnow": "If a wife was divorced for not having sons, her husband had to return her dowry, the property she brought to the marriage, and also pay an amount equal to any bride price, a payment made at the time of the marriage.",
+    "didYouKnow": "If a wife was divorced for not having sons, her husband had to return her dowry, the property she brought to the marriage, and also pay her an amount equal to any bride price, a payment made at the time of the marriage.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -343,10 +343,10 @@
       "In 550 BCE, the Median army turned against its own king, handed him over and accepted Cyrus.",
       "Cyrus brought leading Medes and their officials into his government.",
       "In 539 BCE he defeated the Babylonians, gaining lands that included Mesopotamia, Syria and Judah.",
-      "He usually chose local people as governors, a sensible step when revolts were common."
+      "To run his lands, he mostly gave the job of governor to people from the region itself. This was wise at a time of frequent uprisings."
     ],
     "example": "Suppose a company takes over a rival. Instead of replacing every manager, the new boss keeps many of them and picks local people to run each branch. That is a little like how Cyrus handled the peoples he brought under his rule.",
-    "didYouKnow": "Cyrus recorded his conquest of Babylon on a clay cylinder about eight inches long. Made in 539 BCE, it was quickly placed under the city wall and stayed hidden there until its rediscovery in 1879.",
+    "didYouKnow": "A small clay object, only about eight inches long, tells how Cyrus took Babylon. It was put inside the base of the city wall soon after it was made in 539 BCE, and nobody found it again until 1879.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -390,7 +390,7 @@
     "points": [
       "Under this idea, overthrowing a bad or corrupt government could be justified.",
       "To deserve it, rulers had to set a good moral example, help agriculture and culture, and look after common people.",
-      "Disasters and unrest, such as floods, famines or revolts, warned that heaven's support might be slipping.",
+      "People read disasters and unrest, such as floods, famines or revolts, as warnings that heaven's support might be slipping.",
       "Later ruling families kept the idea, so it shaped Chinese thinking for centuries."
     ],
     "example": "Picture a village that believes its leader has been approved by a higher power. After years of bad harvests and unrest, people might start to say that the approval has been lost and that someone better should lead.",
@@ -434,7 +434,7 @@
     "subject": "history",
     "title": "Emperor Ashoka's Change of Heart",
     "hook": "After winning a terribly costly battle, an Indian emperor turned toward Buddhism and reform.",
-    "what": "Ashoka ruled India's Mauryan Empire from about 268 BCE. He had been a fierce general, but a victory over the kingdom of Kalinga caused an estimated 100,000 deaths. The suffering led him to Buddhism, a faith teaching a path beyond suffering, and to reforms meant to encourage harmony and kind rule.",
+    "what": "Ashoka ruled India's Mauryan Empire from about 268 BCE. He had been a fierce general, but a victory over the kingdom of Kalinga caused an estimated 100,000 deaths. Shaken by this, he became a Buddhist, following a faith that teaches a path beyond suffering. He then changed how he governed, hoping people would live together peacefully and be treated kindly.",
     "points": [
       "His new laws protected vulnerable people, including the sick, the poor and travelers.",
       "His ministers built hospitals, dug wells and set up rest houses along roads.",
@@ -442,7 +442,7 @@
       "He had his moral teachings carved on stone pillars across India."
     ],
     "example": "Imagine a tough manager who sees how much harm a hard-won victory over a rival has caused, then changes course: fairer rules, help for struggling staff and a public statement of the values everyone should follow.",
-    "didYouKnow": "The pillars were not all alike. Near the capital they set out detailed rules of behavior, while in newly won lands farther away they gave very simple teachings, leaving room for local customs.",
+    "didYouKnow": "The message on a pillar depended on where it stood. People close to the capital got long, exact instructions on how to behave. In areas conquered more recently, the text was much simpler, so local ways of life could continue.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -530,15 +530,15 @@
     "subject": "history",
     "title": "The Roman Paterfamilias",
     "hook": "In a Roman household, one man was legally in charge of almost everyone under the roof.",
-    "what": "The paterfamilias was the male head of a Roman family. His household could include his wife, children, descendants through the male line and enslaved people. By tradition he held patria potestas, meaning paternal power, which even included power over their life and death.",
+    "what": "The paterfamilias was the male head of a Roman family. His household could include his wife, children, descendants through the male line and enslaved people. By tradition he held patria potestas, meaning \"a father's power,\" which even included power over their life and death.",
     "points": [
       "He acted as the family's judge and rule maker, but his aim was its welfare, and he consulted its members.",
-      "Wives managed the household, looked after children and oversaw enslaved people and other dependents.",
+      "Wives managed the household, looked after children and directed enslaved people and others who relied on the family.",
       "Many women, especially outside the upper class, also worked in fields such as medicine, trade and farming.",
       "A son who inherited took on his father's property and debts, and the duty to keep the family's good name."
     ],
     "example": "Think of a family business where one older relative has the final word on everything. A wise one still talks things over, rewards good work and plans for the next generation, because everyone's success is tied together.",
-    "didYouKnow": "Around the age of fifteen, a boy put on a plain white garment called the toga virilis, the toga of manhood, which marked his entry into adulthood and his enrollment as a citizen.",
+    "didYouKnow": "A change of clothes showed that a Roman boy had grown up. At about fifteen he began to wear the toga virilis, meaning \"toga of manhood\". It was simple and white, and from then on he counted as a man and a citizen.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -578,15 +578,15 @@
     "subject": "history",
     "title": "The Land Bridge to the Americas",
     "hook": "Dry land once joined Asia and Alaska, and people likely walked across it.",
-    "what": "During the last ice age, sea levels were much lower, and a stretch of land called Beringia linked what are now Russia and Alaska. It was likely across this land bridge that the first modern humans (Homo sapiens) reached the Americas, perhaps around 18,000 years ago at the earliest.",
+    "what": "During the last ice age, sea levels were much lower, and a stretch of land called Beringia linked what are now Russia and Alaska. The first modern humans (Homo sapiens) likely reached the Americas across this land bridge, during a very cold period that was near its peak about 18,000 years ago.",
     "points": [
-      "As the ice sheets melted back, people moved south through a corridor between them and spread out in waves.",
+      "When the ice began to melt, a path opened between two huge sheets of it. Group after group took this route south and settled different parts of the continent.",
       "At the earliest, people had reached the southern tip of South America by about 15,000 years ago.",
       "Some groups very likely also traveled down the west coast by land and by raft or canoe.",
       "Beringia now lies under water, in what is called the Bering Strait."
     ],
     "example": "Picture walking across a beach at low tide to reach an island, then finding the path covered when the water returns. On a far bigger scale and over thousands of years, rising seas hid the route the first Americans likely used.",
-    "didYouKnow": "Sites about 10,000 years old on high ground along the coasts of Alaska and Canada have persuaded many that similar, older traces of coastal travel may now lie under the sea.",
+    "didYouKnow": "Where is the proof of early boat travel? Much of it may be underwater. Traces from about 10,000 years ago survive on higher land by the coasts of Alaska and Canada, so many people suspect that older ones were swallowed by the rising sea.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -634,7 +634,7 @@
       "Some scholars call the Olmec a \"mother culture\" for later states, though how far their influence reached is uncertain."
     ],
     "example": "Suppose a town wanted to drag an enormous boulder across the countryside without engines. It would take planning, many workers and someone with the power to direct them. That effort is why the heads suggest powerful rulers.",
-    "didYouKnow": "The Olmec played a ritual ball game on a special court, using balls made from the region's natural rubber. Later peoples, including the Maya and the Aztec, played forms of it.",
+    "didYouKnow": "Sport mattered to the Olmec too. They bounced balls of local rubber around a court built for the game, which also had a religious side. Later peoples, including the Maya and the Aztec, played forms of it.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -674,7 +674,7 @@
     "subject": "history",
     "title": "The Inca Quipu",
     "hook": "The Inca ran a huge empire with records made of knotted string.",
-    "what": "The Inca ruled a large empire in the Andes mountains of South America. They did not have a writing system to paint in books or carve in stone. Instead they used the quipu (say \"kee-poo\"), a portable device made of many knotted strings, to keep records and send information.",
+    "what": "The Inca ruled a large empire in the Andes mountains of South America. They never wrote words on pages or cut them into rock. Their answer was the quipu (say \"kee-poo\"): lots of strings with knots in them, easy to carry, which stored information and passed it from place to place.",
     "points": [
       "Quipus could record numbers such as census counts (tallies of people) and taxes.",
       "They also tracked land, army movements and observations of the sky.",
@@ -778,7 +778,7 @@
       "Keeping Egyptian traditions helped them appear as rightful rulers."
     ],
     "example": "Imagine someone who grew up next door, learned your family's customs and later took charge of your household. By keeping those customs carefully, the newcomer would find it easier to be accepted.",
-    "didYouKnow": "Gold was one of the Egyptians' most prized imports from Nubia. Nubian gold was used to make the mask on the coffin of Tutankhamun, perhaps Egypt's most famous pharaoh.",
+    "didYouKnow": "Egyptians badly wanted Nubia's gold. If you have seen pictures of the golden mask of Tutankhamun, maybe the best-known pharaoh of all, you have seen an object made with it.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -821,12 +821,12 @@
     "what": "Aksum was a powerful trading kingdom in what are now Ethiopia and Eritrea, at its height from the third to the sixth century CE. In the mid-fourth century its king, Ezana, became a Christian. Before this, Aksumites were polytheists, meaning they worshipped many gods.",
     "points": [
       "Ezana was converted through Frumentius, a Christian from the city of Tyre, who later became a bishop (church leader).",
-      "Frumentius had first come to the region as an enslaved man and stayed after being freed.",
-      "Later missionaries from the Roman world carried the faith into the countryside.",
-      "Ethiopian Christianity developed its own character, blending local beliefs into ceremonies and holidays."
+      "Frumentius arrived in Aksum in slavery. Once he had gained his freedom, he did not leave.",
+      "In time, missionaries (people sent to spread a religion) from Roman lands took Christianity to villages outside the towns.",
+      "Over time, the church in Ethiopia became distinctive, with local ideas finding a place in its services and festivals."
     ],
-    "example": "Suppose a country's leader adopts a new symbol of belief and puts it on the money. Everyone who handles a coin sees the change, long before every village has made up its own mind.",
-    "didYouKnow": "Some traditions hold that Aksum was the kingdom of the Queen of Sheba, a figure in the Bible, and the resting place of the Ark of the Covenant, a sacred object said to have been brought from Jerusalem.",
+    "example": "Suppose a country's leader adopts a new symbol of belief and puts it on the money. Everyone who handles a coin sees the change, long before every village has decided what it believes.",
+    "didYouKnow": "Old stories link Aksum to two famous names from the Bible. In some, the Queen of Sheba ruled there. They also say the lost Ark of the Covenant, a sacred chest supposedly brought from Jerusalem, was in the kingdom.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -874,7 +874,7 @@
       "The fifth is the hajj, a pilgrimage (religious journey) to Mecca, made at least once by those able."
     ],
     "example": "A Muslim woman might pause her work to pray, set aside part of her income for people in need, fast during Ramadan and save for years so that one day she can travel to Mecca.",
-    "didYouKnow": "The word \"Allah\" is not only used by Muslims. In the Middle East today, Christians whose language is Arabic also call the God of the Bible by that name when they worship.",
+    "didYouKnow": "Muslims are not the only ones who say \"Allah.\" Arabic-speaking Christians in the Middle East use it too, when they worship the God of the Bible.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -900,7 +900,7 @@
         "q": "What is almsgiving?",
         "options": [
           "Praying toward Mecca",
-          "Reading scripture aloud",
+          "Reading holy books aloud",
           "Going without food",
           "Giving money and goods to those in need"
         ],
@@ -916,13 +916,13 @@
     "hook": "A people who never formed one country became leading traders on the Silk Roads.",
     "what": "Sogdiana was a region in what is now Uzbekistan and Tajikistan. Its merchants dominated trade along their stretch of the Silk Roads, the routes linking East and West. Its wealth and influence peaked between the fourth and eighth centuries CE.",
     "points": [
-      "Sogdiana was never united as one state and was almost always ruled by larger powers.",
+      "The region did not become a single country of its own, and nearly all the time some bigger power was in control of it.",
       "Contact with many cultures gave it merchants who spoke several languages and skilled craftspeople.",
       "Its traders controlled key oasis towns (towns with water in dry land) such as Samarkand and Bukhara.",
       "Sogdians also carried ideas, helping to spread Buddhism and other faiths."
     ],
     "example": "A modern go-between who speaks several languages and knows the customs on both sides can help strangers do business. Sogdian merchants played that role across great distances.",
-    "didYouKnow": "Traders along the Silk Roads once relied on the Sogdian language as a common tongue, until Persian took over that role in the seventh century.",
+    "didYouKnow": "Traders along the Silk Roads once relied on Sogdian as a shared language, until Persian took over that role in the seventh century.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -961,7 +961,7 @@
     "id": "history-first-crusade",
     "subject": "history",
     "title": "The First Crusade",
-    "hook": "An armed pilgrimage set out for Jerusalem, and its success shocked everyone.",
+    "hook": "An armed pilgrimage set out for Jerusalem, and its success came as a surprise.",
     "what": "The Crusades were religious wars that Christians from Europe waged, many of them for control of Jerusalem, a city holy to Jews, Christians and Muslims. The First Crusade reached Jerusalem in 1099. People at the time often saw crusading as a pilgrimage, a religious journey, made with weapons.",
     "points": [
       "Alexios, the Byzantine (eastern Roman) ruler, promised aid if the crusaders returned lands that Muslims had taken.",
@@ -970,7 +970,7 @@
       "They did not hand the city of Antioch back to the Byzantines, which strained relations."
     ],
     "example": "Imagine two partners who agree to share the results of a venture. If one then keeps a prize that was promised to the other, trust breaks down. The crusaders and the Byzantines fell out in a similar way over Antioch.",
-    "didYouKnow": "None of the later numbered Crusades managed what this one did: reaching its goal. Its states soon struggled with a shortage of soldiers and with quarrels among their own nobles.",
+    "didYouKnow": "None of the later Crusades managed what this one did: reaching its goal. Its states soon struggled with a shortage of soldiers and with quarrels among their own nobles.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -995,9 +995,9 @@
       {
         "q": "What were the Crusader States also called?",
         "options": [
-          "Anatolia",
-          "The Silk Roads",
-          "The Caliphate",
+          "The Holy Islands",
+          "The Eastern Towns",
+          "The New Kingdoms",
           "Outremer"
         ],
         "answer": 3
@@ -1018,7 +1018,7 @@
       "No faith got special treatment, and unfair treatment over religion was forbidden, possibly a first for any set of laws."
     ],
     "example": "Think of rival neighborhoods that keep raiding each other until one leader brings them together under shared rules. Life inside may grow calmer, even while that leader treats outsiders very harshly.",
-    "didYouKnow": "Mongol women often ran households while men were away herding or fighting. When Chinggis was on long campaigns, his wife Borte in effect led the civilians of the empire.",
+    "didYouKnow": "Mongol women often ran households while men were away herding or fighting. One woman's role was far bigger: Borte, the wife of Chinggis, was the real head of the empire's non-fighting people whenever he was off at war for a long time.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
@@ -1059,10 +1059,10 @@
     "hook": "Huge stone walls rose in southern Africa without any mortar to hold them.",
     "what": "Great Zimbabwe was a city built by the Shona, a Bantu-speaking people, in southern Africa. It flourished between the thirteenth and sixteenth centuries. Its builders used drystone, meaning stones fitted together without mortar (the paste that usually binds them).",
     "points": [
-      "Trade was the most important source of its wealth and power, linking inland gold fields to the coast.",
-      "Swahili merchants, traders linked to the East African coast, offered luxuries such as Chinese porcelain in exchange for gold, copper and ivory.",
+      "It was trade, more than anything else, that made the city rich and strong, as it sat on the route between inland gold fields and the coast.",
+      "Swahili merchants, traders linked to the East African coast, offered luxuries such as Chinese porcelain (fine china) in exchange for gold, copper and ivory.",
       "The Great Enclosure, an oval walled structure, has walls 35 feet high and up to 17 feet thick.",
-      "The layout suggests a society of around 18,000 people with leaders or a central authority."
+      "From the way the buildings are arranged, researchers think about 18,000 people may have lived in a community where some group or authority was in charge."
     ],
     "example": "Imagine a town at a spot where goods from the inland must pass on their way to the sea. Whoever organizes that trade can grow rich and can gather the workers needed for grand buildings.",
     "didYouKnow": "Experts are still unsure what the Great Enclosure was for. Its many doorways suggest it was not a fort, and its size hints that it may have been a royal home.",
@@ -1107,12 +1107,12 @@
     "hook": "A disease carried by fleas on rats traveled along the same routes as merchants.",
     "what": "The Black Death was a fourteenth-century pandemic (a disease outbreak across many lands) of plague, caused by a bacterium, a tiny living germ. Its most common form, bubonic plague, caused swellings called buboes. It swept through Asia, the Middle East, North Africa and Europe.",
     "points": [
-      "Fleas passed the disease on, and black rats carrying them hid on trade caravans and merchant ships.",
+      "Fleas passed the disease on, and black rats carrying them hid among groups of traveling traders and on merchant ships.",
       "Mongol armies, protected trade under Mongol rule and people fleeing famine all helped it travel farther.",
       "Its death rate ranged from 30 to 80 percent.",
       "Some people then saw it as punishment from God or blamed planets, and others unfairly blamed minority groups or foreigners."
     ],
-    "example": "Think of how a pest can ride in a shipping box from one city to another without anyone noticing. In the Middle Ages, rats and their fleas traveled like that with goods, and no one yet knew about germs.",
+    "example": "Think of how a pest can ride in a shipping box from one city to another without anyone noticing. Rats and their fleas traveled like that with goods, at a time when germs and how they pass on illness were not understood.",
     "didYouKnow": "Some parts of the world escaped entirely. Being so cut off from the affected lands kept the Americas and Australia free of the plague.",
     "source": {
       "book": "World History Volume 1, to 1500",
@@ -1157,11 +1157,11 @@
     "points": [
       "The fleets consisted of thousands of ships.",
       "Zheng He gave foreign rulers gifts of porcelain (fine china), silk and gold.",
-      "He brought back tribute, goods offered to show respect to the emperor, including ivory and exotic animals.",
-      "This reversed the policy of his father, Hongwu, the first Ming emperor, who had banned nearly all sea trade."
+      "He brought back tribute, goods offered to show respect to the emperor, including ivory and unusual foreign animals.",
+      "These voyages reversed an old policy. The Yongle emperor's father, Hongwu, the first Ming emperor, had banned nearly all sea trade."
     ],
     "example": "Picture a company sending a grand delegation with generous presents to many partners. The goal is not only to exchange things but to leave each host thinking about how rich and important the sender must be.",
-    "didYouKnow": "The same emperor moved China's capital from Nanjing to Beijing and began building the Forbidden City there, a walled compound of palaces, temples and gardens for the emperor and his household.",
+    "didYouKnow": "Yongle also gave China a new capital, leaving Nanjing for Beijing. In the middle of Beijing he started the Forbidden City. Walls surrounded it, and inside, the ruler and those living with him had their own palaces, temples and gardens.",
     "source": {
       "book": "World History Volume 1, to 1500",
       "publisher": "OpenStax",
