@@ -50,13 +50,20 @@ export function render(app, { query }) {
       h('p', { class: 'fact-hook' }, daily.hook))
     : null;
 
-  const feed = factFeed(app.facts, {
-    subject: filter,
-    read: app.state.facts.read,
-    saved: app.state.facts.saved,
-    date: app.today,
-    excludeId: showDaily ? daily.id : null,
-  });
+  // Coming back to the list just left (same filter, same day) keeps its order, rows and place.
+  // Saved is always fresh, so an unsaved fact drops off it.
+  const key = `${filter}|${app.today}`;
+  const last = app.factsPlace?.key === key ? app.factsPlace : null;
+  app.factsPlace = null;
+  const feed = last
+    ? last.ids.map((id) => app.factById.get(id)).filter(Boolean)
+    : factFeed(app.facts, {
+      subject: filter,
+      read: app.state.facts.read,
+      saved: app.state.facts.saved,
+      date: app.today,
+      excludeId: showDaily ? daily.id : null,
+    });
 
   let body;
   if (!feed.length) {
@@ -69,8 +76,8 @@ export function render(app, { query }) {
     const sentinel = h('div', { class: 'fact-sentinel', 'aria-hidden': 'true' });
     const moreBtn = h('button', { class: 'btn btn-soft btn-block fact-more' }, 'Show more facts');
     let observer = null;
-    const more = () => {
-      const next = feed.slice(shown, shown + PAGE);
+    const more = (count = PAGE) => {
+      const next = feed.slice(shown, shown + count);
       shown += next.length;
       list.append(...next.map((f) => row(app, f)));
       if (shown >= feed.length) {
@@ -84,16 +91,20 @@ export function render(app, { query }) {
         observer.observe(sentinel);
       }
     };
-    moreBtn.addEventListener('click', more);
-    more();
+    moreBtn.addEventListener('click', () => more());
+    more(Math.max(PAGE, last?.shown || 0));
+    if (last) app.scrollTo = last.scrollY;
     body = h('div', { class: 'stack' }, list, shown < feed.length ? [moreBtn, sentinel] : null);
     if (shown < feed.length && typeof IntersectionObserver === 'function') {
       observer = new IntersectionObserver((entries) => {
         if (entries.some((e) => e.isIntersecting) && shown < feed.length) more();
       });
       observer.observe(sentinel);
-      app.onLeave(() => observer.disconnect());
     }
+    app.onLeave(() => {
+      if (observer) observer.disconnect();
+      if (filter !== 'saved') app.factsPlace = { key, ids: feed.map((f) => f.id), shown, scrollY: window.scrollY };
+    });
   }
 
   return h('section', { class: 'view' }, header, chipRow, dailyCard, body);

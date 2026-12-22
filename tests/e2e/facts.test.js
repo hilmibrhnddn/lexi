@@ -36,7 +36,7 @@ test('a subject chip filters the list', async () => {
   } finally { await app.close(); }
 });
 
-test('opening a fact shows every part, marks it read and moves it down the list', async () => {
+test('opening a fact shows every part and marks it read; it keeps its row until the list is fresh', async () => {
   const app = await open();
   try {
     await app.page.waitForSelector('.fact-item');
@@ -58,10 +58,19 @@ test('opening a fact shows every part, marks it read and moves it down the list'
     assert.equal((await app.stored()).facts.read[id], DAY);
     await app.page.goBack();
     await app.page.waitForSelector('.fact-list');
-    const rows = await app.page.$$eval('.fact-item', (els) => els.map((e) => [e.dataset.id, !!e.querySelector('.read-tick')]));
+    const readRows = () => app.page.$$eval('.fact-item', (els) => els.map((e) => [e.dataset.id, !!e.querySelector('.read-tick')]));
+    const rows = await readRows();
     assert.equal(rows.length, 13);
-    assert.deepEqual(rows[12], [id, true]);
+    assert.deepEqual(rows[0], [id, true]);
     assert.equal(rows.filter((r) => r[1]).length, 1);
+    await app.page.click('.chip[data-subject="saved"]');
+    await app.page.waitForSelector('.chip[data-subject="saved"][aria-pressed="true"]');
+    await app.page.click('.chip[data-subject="all"]');
+    await app.page.waitForSelector('.chip[data-subject="all"][aria-pressed="true"]');
+    const fresh = await readRows();
+    assert.equal(fresh.length, 13);
+    assert.deepEqual(fresh[12], [id, true]);
+    assert.equal(fresh.filter((r) => r[1]).length, 1);
     assert.deepEqual(app.errors, []);
   } finally { await app.close(); }
 });
@@ -131,6 +140,52 @@ test('a list scrolled back to the bottom as soon as it grows still loads to the 
       toBottom();
     });
     await app.page.waitForFunction(() => document.querySelectorAll('.fact-item').length === 44);
+    assert.deepEqual(app.errors, []);
+  } finally { await app.close(); }
+});
+
+test('Back from a fact deep in the list keeps the rows loaded and the scroll position', async () => {
+  const template = FIXTURE.facts[0];
+  const facts = Array.from({ length: 45 }, (_, i) => ({ ...template, id: `history-gen-${String(i).padStart(2, '0')}`, title: `Generated ${i}` }));
+  const app = await open({ facts: { ...FIXTURE, facts } });
+  try {
+    const { page } = app;
+    await page.waitForSelector('.fact-item');
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+    await page.waitForFunction(() => document.querySelectorAll('.fact-item').length >= 40);
+    const row = page.locator('.fact-item').nth(30);
+    await row.evaluate((e) => e.scrollIntoView({ block: 'center' }));
+    const id = await row.getAttribute('data-id');
+    const count = await page.locator('.fact-item').count();
+    const before = await page.evaluate(() => window.scrollY);
+    await row.click();
+    await page.waitForSelector('.fact-page');
+    assert.equal(await page.evaluate(() => window.scrollY), 0);
+    await page.goBack();
+    await page.waitForSelector('.fact-list');
+    assert.ok(await page.locator('.fact-item').count() >= count, `rows ${await page.locator('.fact-item').count()} < ${count}`);
+    const after = await page.evaluate(() => window.scrollY);
+    assert.ok(Math.abs(after - before) <= 50, `scrollY ${after}, was ${before}`);
+    assert.equal(await page.locator(`.fact-item[data-id="${id}"] .read-tick`).count(), 1);
+    assert.deepEqual(app.errors, []);
+  } finally { await app.close(); }
+});
+
+test('leaving the list with Back still remembers its scroll position', async () => {
+  const template = FIXTURE.facts[0];
+  const facts = Array.from({ length: 45 }, (_, i) => ({ ...template, id: `history-gen-${String(i).padStart(2, '0')}`, title: `Generated ${i}` }));
+  const app = await open({ facts: { ...FIXTURE, facts }, hash: '#/today' });
+  try {
+    const { page } = app;
+    await page.click('nav.tabbar a[data-tab="facts"]');
+    await page.waitForSelector('.fact-item');
+    await page.evaluate(() => window.scrollTo(0, 900));
+    await page.goBack();
+    await page.waitForSelector('#app[data-route="/today"]');
+    await page.click('nav.tabbar a[data-tab="facts"]');
+    await page.waitForSelector('#app[data-route="/facts"]');
+    const after = await page.evaluate(() => window.scrollY);
+    assert.ok(Math.abs(after - 900) <= 50, `scrollY ${after}, was 900`);
     assert.deepEqual(app.errors, []);
   } finally { await app.close(); }
 });

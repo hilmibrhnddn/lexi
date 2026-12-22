@@ -116,6 +116,8 @@ export async function createApp({ root, storage, fetchWords, fetchFacts = () => 
   };
   // Views can register a function to run when they are replaced (timers etc.).
   app.onLeave = (fn) => { cleanup = fn; };
+  // A view may set this during render to open at that scroll position. Used once.
+  app.scrollTo = null;
 
   function applyTheme() {
     const html = document.documentElement;
@@ -164,7 +166,9 @@ export async function createApp({ root, storage, fetchWords, fetchFacts = () => 
     }
     root.replaceChildren(node);
     root.dataset.route = path;
-    if (path !== currentPath) window.scrollTo(0, 0);
+    if (app.scrollTo !== null) window.scrollTo(0, app.scrollTo);
+    else if (path !== currentPath) window.scrollTo(0, 0);
+    app.scrollTo = null;
     currentPath = path;
     updateChrome(route.tab || null);
   }
@@ -173,6 +177,9 @@ export async function createApp({ root, storage, fetchWords, fetchFacts = () => 
   const settingsBtn = document.getElementById('settings-btn');
   if (settingsBtn) settingsBtn.innerHTML = ICONS.settings;
 
+  // render() places the scroll itself. Left on 'auto', the browser moves it on Back before the
+  // view being left can read where it was.
+  if ('scrollRestoration' in window.history) window.history.scrollRestoration = 'manual';
   window.addEventListener('hashchange', render);
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') app.refreshDay();
