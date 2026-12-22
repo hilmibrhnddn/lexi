@@ -45,7 +45,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-australia-giant-animals",
@@ -92,7 +92,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-neolithic-revolution",
@@ -140,7 +140,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-sargon-first-empire",
@@ -188,7 +188,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-great-pyramid",
@@ -236,7 +236,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-indus-valley-cities",
@@ -283,7 +283,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-hammurabi-code",
@@ -331,7 +331,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-cyrus-the-great",
@@ -379,7 +379,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-mandate-of-heaven",
@@ -427,7 +427,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-ashoka",
@@ -475,7 +475,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-athenian-democracy",
@@ -523,7 +523,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-roman-paterfamilias",
@@ -571,7 +571,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-peopling-the-americas",
@@ -619,7 +619,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-olmec-stone-heads",
@@ -667,7 +667,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-inca-quipu",
@@ -715,7 +715,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-bantu-migrations",
@@ -763,7 +763,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-kushite-pharaohs",
@@ -811,7 +811,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-aksum-christianity",
@@ -859,7 +859,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-five-pillars-of-islam",
@@ -907,7 +907,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-sogdian-traders",
@@ -955,7 +955,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-first-crusade",
@@ -1003,7 +1003,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-chinggis-khan-laws",
@@ -1050,7 +1050,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-great-zimbabwe",
@@ -1098,7 +1098,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-black-death-spread",
@@ -1146,7 +1146,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-zheng-he-voyages",
@@ -1194,7 +1194,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-great-man-theory",
@@ -1241,7 +1241,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-malacca-sultanate",
@@ -1289,7 +1289,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-japan-limits-contact",
@@ -1337,7 +1337,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-askia-the-great",
@@ -1385,7 +1385,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-swahili-city-states",
@@ -1433,7 +1433,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-ottoman-janissaries",
@@ -1482,7 +1482,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-safavid-shiism",
@@ -1530,7 +1530,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-luther-reformation",
@@ -1578,7 +1578,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-columbian-exchange",
@@ -1626,7 +1626,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-steam-and-factories",
@@ -1674,7 +1674,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-coffeehouses",
@@ -1722,7 +1722,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-haitian-revolution",
@@ -1770,7 +1770,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-bolivar-liberation",
@@ -1818,7 +1818,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-brazil-independence",
@@ -1866,7 +1866,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-liliuokalani-hawaii",
@@ -1914,7 +1914,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-moshoeshoe-basuto",
@@ -1962,7 +1962,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-electricity-assembly-line",
@@ -2010,7 +2010,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-european-emigration",
@@ -2058,7 +2058,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-anzacs-gallipoli",
@@ -2106,7 +2106,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-new-economic-policy",
@@ -2154,7 +2154,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-gandhi-salt-march",
@@ -2202,7 +2202,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-d-day",
@@ -2250,7 +2250,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-bandung-conference",
@@ -2297,7 +2297,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-rise-of-environmentalism",
@@ -2345,7 +2345,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "history-personal-computer-revolution",
@@ -2393,6 +2393,6 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   }
 ]
