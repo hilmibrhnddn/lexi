@@ -56,6 +56,36 @@ test('Trivia: a wrong answer links to the fact', async () => {
   } finally { await app.close(); }
 });
 
+test('Trivia: reading a fact mid-game and coming back resumes the game', async () => {
+  const app = await open();
+  try {
+    const { page } = app;
+    const played = (await app.stored()).games.trivia.played;
+    const answer = async (i) => {
+      await page.locator(`.question[data-index="${i}"]`).waitFor();
+      await page.click('.option[data-answer="true"]');
+    };
+    const next = (i) => page.getByRole('button', { name: i < 9 ? 'Next' : 'See results' }).click();
+    for (let i = 0; i < 3; i++) {
+      await answer(i);
+      if (i < 2) await next(i);
+    }
+    await page.click('.feedback a[href^="#/fact/"]');
+    await page.waitForSelector('.fact-page');
+    await page.goBack();
+    await page.waitForSelector('#app[data-route="/practice/trivia"] .question');
+    assert.match(await page.textContent('.question .eyebrow'), /4 of 10/);
+    for (let i = 3; i < 10; i++) {
+      await answer(i);
+      await next(i);
+    }
+    await page.locator('.trivia-result').waitFor();
+    assert.match(await page.textContent('.trivia-result'), /10\/10/);
+    assert.equal((await app.stored()).games.trivia.played, played + 1);
+    assert.deepEqual(app.errors, []);
+  } finally { await app.close(); }
+});
+
 test('Progress shows fact tiles and the Trivia best', async () => {
   const id = FIXTURE.facts[0].id;
   const app = await open({

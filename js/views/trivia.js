@@ -15,26 +15,40 @@ export function render(app) {
   if (!app.facts.length) return h('section', { class: 'view' }, header, h('p', { class: 'empty' }, 'No facts yet.'));
 
   const body = h('div', { class: 'stack' });
-  let questions = [];
-  let score = 0;
+  // The run lives on app, so leaving to read a fact does not lose it.
+  let run = null;
 
   function start() {
-    questions = buildTrivia(app.facts, Math.random, ROUNDS);
-    score = 0;
+    run = { questions: buildTrivia(app.facts, Math.random, ROUNDS), index: 0, score: 0, answered: false };
+    app.triviaRun = run;
     show(0);
   }
 
+  // An answered question is not asked again, so it cannot score twice.
+  function resume() {
+    run = app.triviaRun;
+    show(run.answered ? run.index + 1 : run.index);
+  }
+
   function show(i) {
+    const { questions } = run;
     if (i >= questions.length) return finish();
+    run.index = i;
+    run.answered = false;
     body.replaceChildren(choiceQuestion(app, questions[i], i, questions.length, {
       title: 'Trivia',
-      onAnswer: (correct) => { if (correct) score++; },
+      onAnswer: (correct) => {
+        run.answered = true;
+        if (correct) run.score++;
+      },
       onNext: () => show(i + 1),
     }));
     window.scrollTo(0, 0);
   }
 
   function finish() {
+    const { questions, score } = run;
+    app.triviaRun = null;
     app.setState(recordGame(app.state, 'trivia', { score }), { render: false });
     body.replaceChildren(h('div', { class: 'card stack trivia-result' },
       h('p', { class: 'eyebrow' }, 'Trivia complete'),
@@ -44,6 +58,7 @@ export function render(app) {
       h('a', { class: 'btn btn-ghost btn-block', href: '#/practice' }, 'Done')));
   }
 
-  start();
+  if (app.triviaRun?.questions.every((q) => app.factById.has(q.factId))) resume();
+  else start();
   return h('section', { class: 'view' }, header, body);
 }
