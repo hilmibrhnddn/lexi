@@ -45,7 +45,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-correlation-not-causation",
@@ -93,7 +93,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-neuroplasticity",
@@ -141,7 +141,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-biological-rhythms",
@@ -189,7 +189,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-color-vision-theories",
@@ -237,7 +237,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-gestalt-principles",
@@ -284,7 +284,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-classical-conditioning-pavlov",
@@ -332,7 +332,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-reinforcement-schedules",
@@ -380,7 +380,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-schemata",
@@ -428,7 +428,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-short-term-memory",
@@ -476,7 +476,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-misinformation-effect",
@@ -524,7 +524,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-erikson-psychosocial-theory",
@@ -572,7 +572,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-attachment",
@@ -620,7 +620,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-maslows-hierarchy",
@@ -668,7 +668,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-facial-expressions-of-emotion",
@@ -716,7 +716,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-defense-mechanisms",
@@ -764,7 +764,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-locus-of-control",
@@ -812,7 +812,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-fundamental-attribution-error",
@@ -860,7 +860,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-milgram-obedience-experiment",
@@ -908,7 +908,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-bystander-effect",
@@ -956,7 +956,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-human-factors-psychology",
@@ -1003,7 +1003,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-fight-or-flight",
@@ -1051,7 +1051,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-flow",
@@ -1099,7 +1099,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-diathesis-stress-model",
@@ -1147,7 +1147,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-cognitive-behavioral-therapy",
@@ -1195,7 +1195,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-functionalism",
@@ -1243,7 +1243,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-cognitive-revolution",
@@ -1291,7 +1291,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-longitudinal-cross-sectional",
@@ -1339,7 +1339,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-illusory-correlations",
@@ -1387,7 +1387,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-henry-molaison",
@@ -1435,7 +1435,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-neurotransmitters-drugs",
@@ -1483,7 +1483,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-rem-sleep",
@@ -1531,7 +1531,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-hypnosis",
@@ -1579,7 +1579,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-pitch-perception",
@@ -1627,7 +1627,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-pain-perception",
@@ -1675,7 +1675,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-shaping",
@@ -1723,7 +1723,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-observational-learning",
@@ -1770,7 +1770,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-concepts-prototypes",
@@ -1818,7 +1818,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-bell-curve-intelligence",
@@ -1866,7 +1866,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-hippocampus-memory",
@@ -1914,7 +1914,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-piaget-cognitive-theory",
@@ -1962,7 +1962,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-stanford-prison-experiment",
@@ -2010,7 +2010,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-cognitive-dissonance",
@@ -2058,7 +2058,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-triangular-theory-love",
@@ -2106,7 +2106,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-general-adaptation-syndrome",
@@ -2154,7 +2154,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-trait-theories",
@@ -2201,7 +2201,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-organizational-culture",
@@ -2249,7 +2249,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-dissociative-identity-disorder",
@@ -2298,7 +2298,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-groupthink",
@@ -2346,7 +2346,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "psychology-group-therapy",
@@ -2394,6 +2394,6 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   }
 ]
