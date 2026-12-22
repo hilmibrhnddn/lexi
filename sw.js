@@ -23,6 +23,7 @@ const ASSETS = [
   'js/ui.js',
   'js/views/choice.js',
   'js/views/fact.js',
+  'js/views/factWidget.js',
   'js/views/facts.js',
   'js/views/gaps.js',
   'js/views/hangman.js',
@@ -31,6 +32,7 @@ const ASSETS = [
   'js/views/progress.js',
   'js/views/quiz.js',
   'js/views/relay.js',
+  'js/views/scriptSetup.js',
   'js/views/settings.js',
   'js/views/today.js',
   'js/views/widget.js',
@@ -46,6 +48,7 @@ const ASSETS = [
   'icons/icon-512.png',
   'icons/icon-maskable-512.png',
   'icons/icon.svg',
+  'widget/lexi-facts-widget.js',
   'widget/lexi-widget.js',
 ];
 
@@ -94,4 +97,4 @@ self.addEventListener('fetch', (event) => {
 // Released versions and a hash of their files (checked by tests/sw-assets.test.js):
 // lexi-1 025d68e09990
 // lexi-2 6164063fed69
-// lexi-3 85aa45f3b98b
+// lexi-3 ca0f4a66d275

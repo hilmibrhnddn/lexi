@@ -105,7 +105,8 @@ export function render(app) {
     h('div', { class: 'list' },
       row('Daily reminder', reminderOn, 'reminder-on'),
       row('Reminder time', reminderTime, 'reminder-time'),
-      h('a', { class: 'setting', href: '#/settings/widget' }, h('span', { class: 'label row' }, icon('widget'), 'Set up widget & reminder'), icon('next'))),
+      h('a', { class: 'setting', href: '#/settings/widget' }, h('span', { class: 'label row' }, icon('widget'), 'Set up widget & reminder'), icon('next')),
+      h('a', { class: 'setting', href: '#/settings/fact-widget' }, h('span', { class: 'label row' }, icon('widget'), 'Set up fact widget'), icon('next'))),
     h('p', { class: 'muted small', style: { margin: '-6px 4px 0' } },
       'The widget and reminder come from the Scriptable script. Copy it again after changing your level, topics or reminder.'),
 
@@ -123,6 +124,9 @@ export function render(app) {
       h('p', { class: 'block-title' }, 'About'),
       h('p', {}, h('strong', {}, `Lexi ${APP_VERSION}`), ` · word list ${app.dataVersion || ''}`),
       h('ul', { class: 'muted small', style: { margin: 0, paddingLeft: '18px' } }, app.credits.map((c) => h('li', {}, c))),
+      app.factCredits.length ? h('p', { class: 'muted small' }, 'Facts adapted from:') : null,
+      app.factCredits.length ? h('ul', { class: 'muted small', style: { margin: 0, paddingLeft: '18px' } }, app.factCredits.map((c) => h('li', {}, c))) : null,
+      app.factCredits.length ? h('p', { class: 'muted small' }, 'Facts are written for Lexi from these sources and shared under CC BY-NC-SA 4.0.') : null,
       h('p', { class: 'muted small' }, 'Lexi is a personal project and is not affiliated with any other word-of-the-day app. No accounts, no ads, no tracking.')),
   );
 }

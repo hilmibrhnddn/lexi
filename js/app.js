@@ -20,6 +20,7 @@ import * as relay from './views/relay.js';
 import * as progress from './views/progress.js';
 import * as settings from './views/settings.js';
 import * as widget from './views/widget.js';
+import * as factWidget from './views/factWidget.js';
 
 const ROUTES = [
   { path: '/onboarding', view: onboarding, chrome: false },
@@ -37,6 +38,7 @@ const ROUTES = [
   { path: '/progress', view: progress, tab: 'progress' },
   { path: '/settings', view: settings },
   { path: '/settings/widget', view: widget },
+  { path: '/settings/fact-widget', view: factWidget },
 ];
 
 export function parseHash(hash) {
