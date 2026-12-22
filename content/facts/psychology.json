@@ -104,11 +104,11 @@
     "points": [
       "Changes can include creating new synapses, which are the connections between neurons.",
       "Synapses that are no longer used can be pruned, or removed.",
-      "Glial cells can change, and new neurons can even be born.",
-      "Reporter Bob Woodruff recovered much of his memory and language after a brain injury, helped by intensive therapy."
+      "Other brain cells can change, and new neurons can even be born.",
+      "Reporter Bob Woodruff had memory and language problems after a brain injury, and intensive therapy helped him recover."
     ],
-    "example": "Suppose a person has a stroke and loses some speech. With months of speech therapy, nearby brain areas may adapt, and the person slowly speaks more clearly again.",
-    "didYouKnow": "Bob Woodruff, an ABC reporter, suffered a traumatic brain injury when a bomb exploded next to his vehicle in Iraq, yet he later showed an incredible recovery of function.",
+    "example": "Suppose a person has a stroke and loses some speech. With months of speech therapy, the brain can change and adapt, and the person slowly speaks more clearly again.",
+    "didYouKnow": "Woodruff was hurt when a bomb exploded next to the vehicle he was in while he covered a news story in Iraq.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -131,11 +131,11 @@
         "answer": 1
       },
       {
-        "q": "When is the nervous system most plastic, according to the section?",
+        "q": "When is the nervous system most flexible, according to the section?",
         "options": [
-          "Only after an injury",
           "In old age",
           "Only during sleep",
+          "Only after an injury",
           "When we are very young"
         ],
         "answer": 3
@@ -148,7 +148,7 @@
     "subject": "psychology",
     "title": "Biological Rhythms",
     "hook": "A tiny clock in your brain keeps your body on a 24-hour schedule.",
-    "what": "Biological rhythms are repeating patterns of activity inside the body. A circadian rhythm is one that lasts about 24 hours, such as the sleep-wake cycle. The brain has a clock for these rhythms. It sits in a part of the hypothalamus called the suprachiasmatic nucleus, and it uses information about light from the eyes.",
+    "what": "Biological rhythms are repeating patterns of activity inside the body. A circadian rhythm is one that lasts about 24 hours, such as the sleep-wake cycle. The brain has a clock for these rhythms. It sits in a brain area called the hypothalamus, in a small group of cells that use information about light from the eyes.",
     "points": [
       "A menstrual cycle lasts about 28 days, but many biological cycles are much shorter.",
       "Body temperature rises and falls over each day. Higher temperature goes with alertness, and lower temperature goes with sleepiness.",
@@ -156,7 +156,7 @@
       "Light-sensitive neurons in the retina tell the clock how much light is present, so it matches the outside world."
     ],
     "example": "A traveler flies far to the east and feels sleepy at noon. The inner clock still follows home time, while the light outside shows a different time.",
-    "didYouKnow": "The brain's clock sits in the suprachiasmatic nucleus of the hypothalamus, which also is a main center of homeostasis, the tendency to keep a balance.",
+    "didYouKnow": "Melatonin, a hormone released by the pineal gland in the brain, helps control sleep. Darkness starts its release, and light stops it.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -196,15 +196,15 @@
     "subject": "psychology",
     "title": "Color Vision",
     "hook": "Two different theories together explain how you see color.",
-    "what": "Normal-sighted people have three types of cones, the eye cells for color. Each type responds best to a different wavelength of light. The trichromatic theory says all colors come from combining red, green and blue signals. The opponent-process theory says color is coded in pairs: black-white, yellow-blue and green-red.",
+    "what": "Normal-sighted people have three types of cones, the eye cells that detect color. Each type responds best to a different wavelength, or kind, of light. The trichromatic theory says every color comes from mixing signals for red, green and blue. The opponent-process theory says colors work as opposing pairs: black and white, yellow and blue, green and red.",
     "points": [
-      "Under the trichromatic theory, the three cone types are each sensitive to one of three colors.",
-      "Under the opponent-process theory, a cell excited by green is inhibited by red, and the reverse.",
-      "This is why we do not see greenish-reds or yellowish-blues, and why negative afterimages happen.",
-      "Both theories are correct. Trichromatic theory applies in the retina, and opponent-process theory applies after the signal leaves the retina."
+      "In the trichromatic theory, each of the three cone types responds to one of the three colors.",
+      "In the opponent-process theory, a cell that responds to green is switched off by red, and the other way around.",
+      "Because of these pairs, we never see greenish-reds or yellowish-blues. We also see negative afterimages, which are colored ghost images that stay after we look away.",
+      "The two theories can both be true, because they apply at different levels. Trichromatic theory works in the retina, the light-sensing layer in the eye. Opponent-process theory works in cells after the signal leaves it."
     ],
     "example": "Stare at a bright red shape for half a minute, then look at a white wall. You may see a green copy of the shape, which is a negative afterimage.",
-    "didYouKnow": "Red-green color deficiency affects about 8% of males of White European descent, but only about 0.4% of females of the same descent.",
+    "didYouKnow": "Red-green color blindness affects about 8% of males of White European descent, but only about 0.4% of females of the same descent.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -252,7 +252,7 @@
       "Continuity prefers smooth lines to broken ones, and closure makes us see complete objects."
     ],
     "example": "In a football game, you quickly tell the two teams apart by uniform color. You group the players by similarity without thinking about it.",
-    "didYouKnow": "Wertheimer first showed that people see motion in rapidly flickering still images, an insight that came to him while using a child's toy tachistoscope.",
+    "didYouKnow": "Max Wertheimer showed that people see motion in rapidly flickering still images. The idea came to him while he used a child's toy that flashed pictures, called a tachistoscope.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -290,10 +290,10 @@
     "id": "psychology-classical-conditioning-pavlov",
     "subject": "psychology",
     "title": "Classical Conditioning and Pavlov's Dogs",
-    "hook": "A physiologist studying digestion discovered how we learn by association.",
-    "what": "Classical conditioning is a process in which we learn to link two stimuli and so expect an event. Ivan Pavlov, a Russian physiologist, found it by accident while studying how dogs produce saliva. A neutral stimulus, such as a tone, is paired again and again with food. Soon the tone alone makes the dogs salivate.",
+    "hook": "A scientist who studied digestion discovered how we learn by association.",
+    "what": "Classical conditioning is a process in which we learn to link two stimuli, which are things that trigger a reaction, and so expect an event. Ivan Pavlov, a Russian scientist who studied the body's life processes, found it by accident while studying how dogs make saliva. He repeatedly paired a tone with food. Soon the tone alone made the dogs salivate.",
     "points": [
-      "The meat powder is the unconditioned stimulus, and salivating to it is the unconditioned response, an unlearned reflex.",
+      "The meat powder is the unconditioned stimulus. It naturally causes salivating, an unlearned reflex called the unconditioned response.",
       "The tone is a neutral stimulus until it is paired with the food.",
       "After many pairings, the tone becomes the conditioned stimulus.",
       "Salivating to the tone alone is the conditioned response, which is learned."
@@ -341,13 +341,13 @@
     "hook": "How often a reward arrives changes how hard people keep trying.",
     "what": "A reinforcement schedule is the pattern by which a behavior gets rewarded. With continuous reinforcement, every correct behavior is rewarded, which is the quickest way to teach a new behavior. With partial reinforcement, only some are rewarded. Partial schedules are fixed or variable, and based on time (interval) or on number of responses (ratio).",
     "points": [
-      "Fixed interval: a reward after a set time. This is the least productive schedule and the easiest to extinguish.",
+      "Fixed interval: a reward after a set time. This is the least productive schedule, and the behavior stops soonest when rewards end.",
       "Variable interval: a reward after unpredictable time, which gives a steady, moderate response.",
       "Fixed ratio: a reward after a set number of responses. It suits a high quantity of output.",
-      "Variable ratio: a reward after an unpredictable number of responses. It is the most productive and resistant to extinction."
+      "Variable ratio: a reward after an unpredictable number of responses. It is the most productive, and the behavior is the hardest to stop."
     ],
     "example": "A slot machine pays out after an unpredictable number of plays. Because the next win could come at any time, a player keeps playing even through long periods without any prize.",
-    "didYouKnow": "Skinner claimed he could turn a pigeon into a pathological gambler, although recent research in rats did not support the idea that this schedule alone causes gambling problems.",
+    "didYouKnow": "Skinner claimed he could turn a pigeon into a gambler who cannot stop, although recent research in rats did not support the idea that this schedule alone causes gambling problems.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -360,11 +360,11 @@
     },
     "questions": [
       {
-        "q": "Which schedule is the most resistant to extinction?",
+        "q": "Which schedule keeps behavior going longest after rewards stop?",
         "options": [
-          "Fixed ratio",
           "Fixed interval",
           "Continuous reinforcement only",
+          "Fixed ratio",
           "Variable ratio"
         ],
         "answer": 3
@@ -387,12 +387,12 @@
     "subject": "psychology",
     "title": "Schemata",
     "hook": "Your brain uses mental shortcuts that fill in gaps and make habits hard to break.",
-    "what": "A schema is a mental cluster of related concepts. Schemata organize information so the brain can work more efficiently. When one is activated, the brain makes quick assumptions about a person or object. They also help fill gaps in the information we receive, but they can cause problems, even when the assumptions are accurate.",
+    "what": "A schema is a mental group of related ideas. Schemata help the brain handle information faster. When one switches on, we quickly guess things about a person or object. Schemata also fill in missing details, but they can lead us wrong even when the guesses are accurate.",
     "points": [
-      "A role schema makes assumptions about how people in certain roles behave, such as a firefighter.",
-      "An event schema, also called a cognitive script, is a routine set of behaviors, such as how we enter an elevator.",
-      "Event schemata are automatic, so they are hard to change.",
-      "Event schemata are one reason why many habits are difficult to break."
+      "A role schema is a guess about how people in a certain job or role will act, such as a firefighter.",
+      "An event schema, or cognitive script, is a routine set of actions, such as how we step into an elevator.",
+      "Event schemata are automatic, so they are hard to change. This is one reason why habits are difficult to break.",
+      "Schemata can lead us wrong. The firefighter you meet may not be brave at all."
     ],
     "example": "When you step into an elevator, you turn to face the doors without thinking. If the elevator is crowded and you cannot face the front, you feel uncomfortable, because the script has been broken.",
     "didYouKnow": "Event schemata differ between cultures. People in the United States greet with a handshake, people in Tibet stick out the tongue, and people in Belize bump fists.",
@@ -411,19 +411,19 @@
         "q": "What is a role schema?",
         "options": [
           "A routine set of behaviors",
-          "Assumptions about how people in certain roles behave",
+          "A guess about how people in a certain role will act",
           "A test of memory",
           "A type of brain scan"
         ],
         "answer": 1
       },
       {
-        "q": "Why is it hard to stop reaching for a ringing phone while driving?",
+        "q": "Why are event schemata hard to change?",
         "options": [
-          "It is a role schema",
-          "Phones are very loud",
-          "Drivers have poor eyesight",
-          "It is a powerful automatic event schema"
+          "They are very rare",
+          "They are written down",
+          "They only appear in children",
+          "They are automatic"
         ],
         "answer": 3
       }
@@ -434,13 +434,13 @@
     "id": "psychology-short-term-memory",
     "subject": "psychology",
     "title": "Short-Term Memory",
-    "hook": "Information stays in your short-term memory for only a few seconds.",
-    "what": "Short-term memory is a temporary storage system. It takes in information from sensory memory and sometimes links it to something in long-term memory. Storage lasts about 15 to 30 seconds. Information then moves to long-term memory, or it is lost. Psychologists compare it to what is open on a computer screen.",
+    "hook": "Information stays in your short-term memory for only about 15 to 30 seconds.",
+    "what": "Short-term memory holds new information for a short time. It gets information from sensory memory, our first, very brief record of what our senses take in, and sometimes links it to long-term memory. After about 15 to 30 seconds, the information is either stored in long-term memory or lost.",
     "points": [
       "Active rehearsal means repeating information, such as children singing the alphabet song.",
       "Elaborative rehearsal links new information to what you already know.",
       "George Miller reported in 1956 that people hold 5 to 9 items, the \"magic number\" 7 plus or minus 2. Newer research suggests 4 plus or minus 1.",
-      "Memory trace decay and proactive interference both affect short-term memory."
+      "Memory fades over time, which is called decay, and old learning can block new learning, which is called proactive interference. Both affect short-term memory."
     ],
     "example": "You meet someone at a party and want to remember a phone number that starts with area code 203. You link it to your uncle in Connecticut, who has the same area code, and the link helps you remember.",
     "didYouKnow": "In a 1959 study, people remembered about 80% of three-letter sequences after 3 seconds, but only about 10% after 18 seconds.",
@@ -483,7 +483,7 @@
     "subject": "psychology",
     "title": "The Misinformation Effect",
     "hook": "A single word in a question can change what a witness remembers.",
-    "what": "Psychologist Elizabeth Loftus developed the misinformation effect idea. It holds that after a person hears extra and possibly wrong information, they may misremember the original event. Loftus argued that an eyewitness's memory of an event is very flexible. She and John Palmer tested this in 1974 with films of car accidents.",
+    "what": "The misinformation effect was described by psychologist Elizabeth Loftus. After people hear extra information that may be wrong, they can misremember what they saw. Loftus said an eyewitness, a person who saw an event, has a memory that is easy to change. She and John Palmer tested this in 1974 with films of car accidents.",
     "points": [
       "Forty-five college students watched films of car accidents and estimated the speed of the cars.",
       "The questions used different verbs, from \"smashed\" to \"contacted.\"",
@@ -491,7 +491,7 @@
       "A week later, the \"smashed\" group was more than twice as likely to say they saw broken glass."
     ],
     "example": "A witness is asked, \"How fast was the car going when it crashed into the fence?\" Later, they may recall the crash as more violent than it was, because of the word used.",
-    "didYouKnow": "No broken glass was shown in the accident pictures, yet many people who heard the word \"smashed\" later said they remembered seeing glass.",
+    "didYouKnow": "No broken glass was shown in the accident pictures, yet people in the \"smashed\" group were more than twice as likely to remember seeing glass.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -582,12 +582,12 @@
     "what": "Attachment is a long-standing bond with others, and forming healthy attachments is the major social milestone of infancy. In the 1950s Harry Harlow studied baby monkeys with two artificial mothers, one of wire that gave milk and one of soft cloth. The babies clung to the cloth mother. Harlow concluded that comfort and security are critical to bonding.",
     "points": [
       "Before Harlow, many scientists thought babies attach to whoever provides food.",
-      "John Bowlby said a baby needs a bond with a primary caregiver, who acts as a secure base for exploring.",
-      "Mary Ainsworth's Strange Situation test found secure, avoidant and resistant attachment. A fourth style, disorganized, was added later.",
+      "John Bowlby said a baby needs a bond with a primary caregiver, who acts as a secure base, a presence that makes the child feel safe to explore.",
+      "Mary Ainsworth's Strange Situation test, in which a baby is left briefly with a stranger, found secure, avoidant (ignores the parent) and resistant (clingy but angry) attachment. A fourth style, disorganized, was added later.",
       "Secure attachment is the most common and healthiest style. Critics note that temperament and culture may also matter."
     ],
     "example": "A toddler in a play room explores the toys while her mother is nearby. She is upset when the mother leaves, but she is happy when the mother returns. This is a sign of secure attachment.",
-    "didYouKnow": "Harlow's baby monkeys went to the wire mother only to be fed, and today his experiments are widely considered unethical and even cruel.",
+    "didYouKnow": "Harlow's monkeys went to the wire mother only to be fed. His work came before modern ethics rules, and many people now see it as cruel.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -627,15 +627,15 @@
     "subject": "psychology",
     "title": "Maslow's Hierarchy of Needs",
     "hook": "Maslow said some needs must be met before we can work on others.",
-    "what": "In 1943 Abraham Maslow proposed a hierarchy of needs, often drawn as a pyramid. It ranges from biological needs to individual and social needs. Maslow said people must satisfy lower-level needs before they turn to higher ones. The top of the pyramid is self-actualization, which means reaching one's full potential.",
+    "what": "In 1943 Abraham Maslow described human motives as a hierarchy, which means a ranked order of needs. It is usually drawn as a pyramid. The needs run from the body's basic survival needs to personal and social ones. He said we must meet lower needs before we can work on higher ones. At the top is self-actualization, which means becoming all that you can be.",
     "points": [
-      "The base holds physiological needs, which are needed for survival.",
-      "Next come safety and security, then love and belonging, then self-worth and confidence.",
-      "Self-actualization is a lifelong process, and Maslow said only a small percentage of people reach it.",
-      "Critics say the theory is subjective and cannot explain some real-world events."
+      "The base holds the body's basic needs for survival.",
+      "Above it come safety, then love and belonging, then self-worth and confidence.",
+      "Self-actualization can come only after lower needs are met. Maslow thought it is a lifelong task that few people complete.",
+      "Some people criticize the theory because it is hard to measure and does not explain everything that happens in real life."
     ],
-    "example": "Someone who struggles to find enough food will spend all their energy on getting a meal. They are unlikely to spend much time wondering whether other people think they are a good person.",
-    "didYouKnow": "Late in life, Maslow is said to have added self-transcendence above self-actualization, which means striving for meaning and purpose beyond oneself.",
+    "example": "A family has no steady supply of food this month. The parents focus on getting meals, and they are unlikely to worry about how other people see them.",
+    "didYouKnow": "Maslow later suggested a level above self-actualization, called self-transcendence, which means seeking meaning and purpose beyond yourself. The section gives Gandhi's hunger strikes as an example of such higher motives.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -675,15 +675,15 @@
     "subject": "psychology",
     "title": "Facial Expressions of Emotion",
     "hook": "People around the world make and read the same basic facial expressions.",
-    "what": "Cultures have display rules, which are standards for which emotions are acceptable to show and how often. Even so, the ability to make and recognize facial expressions of emotion appears to be universal. Paul Ekman studied this, and there is strong evidence for seven universal emotions, each with its own facial expression.",
+    "what": "Cultures have display rules, which are standards about which emotions people may show and how often. Yet making and reading facial expressions seems to be the same for everyone. Paul Ekman studied this. The evidence points to seven basic emotions, and each has its own look on the face.",
     "points": [
       "The seven emotions are happiness, surprise, sadness, fright, disgust, contempt and anger.",
-      "Research found that people from the United States show fear, anger and disgust alone and with others, while Japanese people did so only when alone.",
+      "In one study, people in the United States showed anger, fear and disgust both alone and with others, but Japanese people showed them only when alone.",
       "Even people who were blind from birth make the same facial expressions.",
-      "We also communicate emotion through tone of voice and body language."
+      "Feelings are also shown through the voice and the body. Body language means the positions and movements of the body."
     ],
     "example": "Two travelers who share no language can still tell when a stranger is happy or angry, because the basic expressions on the face look much the same everywhere.",
-    "didYouKnow": "Ekman asked a man in a preliterate culture in New Guinea, who had never seen outsiders, to show how his face would look in several situations, such as stepping on a smelly dead pig.",
+    "didYouKnow": "Ekman visited a man in New Guinea whose community lived without writing and had never seen outsiders. He asked him to show how his face would look in several situations, such as stepping on a smelly dead pig.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -723,15 +723,15 @@
     "subject": "psychology",
     "title": "Defense Mechanisms",
     "hook": "Freud said the mind has hidden ways to protect us from anxiety.",
-    "what": "Freud believed anxiety arises when the ego cannot settle the conflict between the id and the superego. The ego then uses defense mechanisms, which are unconscious protective behaviors that reduce anxiety. We are unaware of using them, and they distort reality. Freud said everyone uses them, but he thought overuse may cause problems.",
+    "what": "Freud described the mind in parts: the id (basic urges), the superego (the moral voice) and the ego (the rational part that balances them). He said anxiety appears when the ego cannot settle the conflict between the other two. To cope, the ego uses defense mechanisms, which are protective behaviors that work outside our awareness. They bend the truth, and Freud said everyone uses them.",
     "points": [
-      "In repression, anxiety-causing memories are blocked from consciousness.",
-      "In reaction formation, a person shows feelings and behavior opposite to their inclinations.",
-      "In regression, a person acts much younger than their age.",
-      "In projection, a person will not accept their own feelings and sees them in someone else."
+      "In repression, the mind pushes upsetting memories out of awareness.",
+      "In reaction formation, a person shows the opposite of what they secretly feel.",
+      "In regression, a person goes back to the behavior of a younger child.",
+      "In projection, a person denies their own feelings and sees them in someone else. Freud thought that overusing these tools may cause problems."
     ],
-    "example": "A four-year-old resents the arrival of a new baby sister. He starts to drink from a bottle and talks like a baby again. This is regression, which Freud saw as a way to cope with anxiety.",
-    "didYouKnow": "Freud compared repression to turning up the car radio so that you no longer hear a strange noise you cannot afford to fix. The problem is hidden, not solved.",
+    "example": "A student feels very anxious before a big exam. Without noticing, she starts to suck her thumb like a small child. A follower of Freud would call this regression, an unconscious way to feel safer.",
+    "didYouKnow": "The book compares repression to turning up the car radio so you no longer hear a strange noise you cannot afford to fix. Eventually you forget about it.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -754,10 +754,10 @@
         "answer": 0
       },
       {
-        "q": "Which mechanism blocks anxiety-causing memories from consciousness?",
+        "q": "Which mechanism pushes upsetting memories out of awareness?",
         "options": [
-          "Regression",
           "Projection",
+          "Regression",
           "Repression",
           "Rationalization"
         ],
@@ -771,15 +771,15 @@
     "subject": "psychology",
     "title": "Locus of Control",
     "hook": "Do you believe your results come from your own effort or from luck?",
-    "what": "Julian Rotter proposed locus of control in 1966. It is about how much power we believe we have over our lives. This differs from self-efficacy, which is belief in our own abilities. People with an internal locus of control think outcomes result from their effort. People with an external locus think outcomes are controlled by other people, luck or chance.",
+    "what": "Julian Rotter proposed the idea of locus of control in 1966. It describes how much power people believe they have over their own lives. Some people see their own effort as the main cause of what happens to them. Others see other people, luck or chance as the cause.",
     "points": [
-      "\"Internals\" believe most outcomes are the direct result of their efforts.",
-      "\"Externals\" believe outcomes are outside their control.",
-      "Internals tend to perform better academically and achieve more in their careers.",
-      "Internals are also more independent, healthier, better able to cope and less depressed."
+      "People with an internal locus, called internals, feel their own effort decides most results.",
+      "People with an external locus, called externals, feel results are mostly out of their hands.",
+      "Internals tend to do better in school and careers.",
+      "They are also more independent and healthier, cope better and are less depressed."
     ],
-    "example": "Two students get a D on a test after skipping study time. One admits they did not study enough and plans to study more. The other says the test was too hard and does not bother, since a bad grade seems certain.",
-    "didYouKnow": "Researchers found that people with an internal locus of control are healthier and less depressed than people with an external locus of control.",
+    "example": "Two employees miss a sales target after not preparing for their meetings. One says, \"I should have prepared more,\" and plans better next month. The other blames bad luck and the customers, and changes nothing.",
+    "didYouKnow": "Locus of control is different from self-efficacy, which is belief in your own abilities. Locus of control is about how much power you think you have over your life.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -867,11 +867,11 @@
     "subject": "psychology",
     "title": "Milgram's Obedience Experiment",
     "hook": "Most volunteers obeyed an authority to the end of a harmful test.",
-    "what": "Obedience means changing your behavior to comply with a demand from an authority figure. Stanley Milgram, a professor at Yale, wanted to test the defense \"just following orders.\" In 1963, volunteers were told to give shocks to a learner for wrong answers. The shocks were not real, but the volunteers believed they were.",
+    "what": "Obedience means doing what an authority figure tells you to do. Stanley Milgram, a professor at Yale, wanted to test the excuse \"I was just following orders.\" In 1963 he told volunteers to give electric shocks to a learner for each wrong answer. The shocks were fake, but the volunteers believed they were real.",
     "points": [
       "The shocks rose in 15-volt steps, up to 450 volts.",
-      "The actors playing the learners cried out for help and even complained of heart trouble.",
-      "65% of participants continued to the maximum voltage when the researcher told them to continue.",
+      "The actors playing the learners shouted for help and said they had heart trouble.",
+      "When the researcher told them to go on, 65% of participants kept going to the top voltage.",
       "Obedience fell when the learner was close by or when the authority of the experimenter was lower."
     ],
     "example": "A junior nurse is told by a senior colleague to do something she privately thinks is wrong. Like many participants in later studies, she may obey, even though it goes against her own beliefs.",
@@ -900,7 +900,7 @@
       {
         "q": "Did the learners really receive shocks?",
         "options": [
-          "No, they were confederates who acted",
+          "No, the learners were actors and the shocks were not real",
           "Yes, but only small ones",
           "Yes, at the highest level",
           "Only in some trials"
@@ -963,11 +963,11 @@
     "subject": "psychology",
     "title": "Human Factors Psychology",
     "hook": "Psychologists help design machines and workplaces that fit human needs.",
-    "what": "Human factors psychology, also called ergonomics, is a part of industrial and organizational psychology. It studies how an individual worker interacts with a machine, a work station, information displays and the local environment, such as lighting. Its goal is to design machines that fit human requirements. In the United States, it has roots in both psychology and engineering.",
+    "what": "Human factors psychology, also called ergonomics, is a part of industrial and organizational psychology, the study of people at work. It looks at how one worker uses machines, a work station, screens and lighting. Its goal is to design machines that fit what people need. In the United States, it grew from both psychology and engineering.",
     "points": [
-      "Anyone who has used an unfamiliar television remote or new software has seen why this field is needed.",
+      "A hard-to-use remote control or a confusing new program shows why this field is needed.",
       "Many concerns relate to workplace safety, and checklists are one method of reducing accidents.",
-      "Pilots and astronauts use detailed checklists before takeoff, and a surgical safety checklist was developed by the World Health Organization.",
+      "Pilots go through a checklist before takeoff, and so do astronauts. The World Health Organization made a surgical safety checklist that many hospitals build on.",
       "Experts help develop safety rules, such as limits on how long a pilot may fly without an overnight break."
     ],
     "example": "A hospital uses a checklist before each operation. Staff confirm each step, so a tired worker is less likely to miss something important.",
@@ -1010,15 +1010,15 @@
     "subject": "psychology",
     "title": "The Fight-or-Flight Response",
     "hook": "Your body prepares in seconds to fight a threat or run from it.",
-    "what": "Cannon proposed the fight-or-flight response in 1932. It happens when a person feels a very strong emotion, especially one linked to a perceived threat. The sympathetic nervous system and the endocrine system quickly arouse the body. This prepares the person to either fight or flee.",
+    "what": "Walter Cannon described the fight-or-flight response in 1932. The body reacts this way to a very strong emotion, especially fear of a threat. Two body systems wake the body at once: the sympathetic nervous system (a part of the nervous system) and the endocrine system (the body's hormone system). The person is then ready to fight or run away.",
     "points": [
       "The adrenal glands release epinephrine (adrenaline) and norepinephrine (noradrenaline).",
       "The pupils widen, the heart pounds, breathing gets heavy and muscles tense.",
       "Cannon saw it as a built-in mechanism that helps keep homeostasis, an internal balance good for survival.",
-      "He viewed it as adaptive because it helps people overcome threats in their environment."
+      "Cannon saw it as helpful, because it lets people react quickly to danger around them and stay alive."
     ],
     "example": "You are hiking and see a large bear walking toward you. Your heart races, you breathe fast and your muscles tighten, so you are ready to act at once.",
-    "didYouKnow": "A flood of epinephrine and norepinephrine from the adrenal glands prompts these changes, and it also makes the pupils dilate, or widen.",
+    "didYouKnow": "Walter Cannon was an American scientist at Harvard Medical School. In the early 1900s, he was the first to identify the body's physical reactions to stress.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1058,11 +1058,11 @@
     "subject": "psychology",
     "title": "Flow",
     "hook": "Some activities are so absorbing that time seems to fly past.",
-    "what": "Flow is an experience that is so engaging that it is worth doing for its own sake. The idea comes from Csikszentmihalyi. It is usually linked to creative work and leisure, but workers who like their jobs and students who love studying can feel it too. People lose themselves in the activity, and it is considered a pleasurable experience.",
+    "what": "Flow is a state of deep absorption in an activity. It feels so rewarding that people do the activity just for itself. The idea comes from Csikszentmihalyi. It is often linked to creative work and free-time activities, but people who enjoy their jobs or love studying can feel it too.",
     "points": [
-      "In flow, people keep their concentration and focus without effort.",
+      "People in flow stay focused without trying hard.",
       "They feel in complete control of their actions, and time seems to pass faster than usual.",
-      "Flow usually occurs in challenging activities that use skills and knowledge a person knows they have.",
+      "Flow often appears in tasks that are hard but match skills the person knows they have.",
       "Flow suggests that wealth and possessions are not required for a happy and fulfilling life."
     ],
     "example": "A woman starts cooking a complex meal for friends. She is so absorbed that she does not notice that three hours have passed. This is a flow experience.",
@@ -1106,15 +1106,15 @@
     "subject": "psychology",
     "title": "The Diathesis-Stress Model",
     "hook": "Disorders often come from a mix of an inner weak point and outside stress.",
-    "what": "Many psychological disorders do not have a single cause. The diathesis-stress model says that a person with an underlying predisposition, or diathesis, is more likely to develop a disorder when faced with stress. Stress can be an adverse event such as childhood maltreatment, trauma or negative life events. The model joins biological and psychosocial factors.",
+    "what": "Many psychological disorders do not come from one cause. The diathesis-stress model says that a person with a diathesis, a built-in weak point, is more likely to develop a disorder when stress arrives. Stress can be harsh treatment in childhood, trauma or other bad life events.",
     "points": [
       "A diathesis is a built-in tendency toward a disorder.",
-      "A diathesis is not always biological. It can be psychological, such as a habit of thinking in a pessimistic way.",
-      "The key assumption is that both diathesis and stress are needed for a disorder to develop.",
-      "The amount of stress needed is inversely related to the level of diathesis."
+      "A diathesis is not always biological. It can be psychological, such as a habit of thinking about life in a gloomy, self-defeating way.",
+      "The model assumes that both are needed. A weak point alone is not enough, and neither is stress alone.",
+      "The more diathesis a person has, the less stress it takes to cause a disorder."
     ],
     "example": "Two people face the same job loss. One has a strong tendency toward depression, so the stress may tip them into an illness. The other has little tendency, so they cope without becoming ill.",
-    "didYouKnow": "A diathesis is not always an inherited weakness. A tendency to see life events in a pessimistic, self-defeating way can also be a diathesis.",
+    "didYouKnow": "The model brings together two views: the biological view, which stresses genes and brain differences, and the psychosocial view, which stresses learning, stress and thinking patterns.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1129,7 +1129,7 @@
       {
         "q": "What is a diathesis?",
         "options": [
-          "An underlying predisposition for a disorder",
+          "A built-in weak point or tendency toward a disorder",
           "An outside event that causes stress",
           "A type of therapy",
           "A medicine for anxiety"
@@ -1154,12 +1154,12 @@
     "subject": "psychology",
     "title": "Cognitive-Behavioral Therapy",
     "hook": "This treatment changes how people think so that they feel and act better.",
-    "what": "Cognitive-behavioral therapy (CBT) helps clients see how their thoughts affect their behavior. It tries to change cognitive distortions, which are faulty thinking patterns, and self-defeating behaviors. Therapists focus on present issues much more than on the past. CBT teaches people to replace irrational, negative thoughts with more positive ones and to practice healthier habits.",
+    "what": "Cognitive-behavioral therapy (CBT) is a talk therapy that links thoughts to actions. A therapist helps a client notice unhelpful thinking habits, called cognitive distortions, and swap them for more positive thoughts. The client also practices healthier habits. CBT looks at the present far more than at the past.",
     "points": [
-      "One early form was rational emotive therapy, founded by Albert Ellis, who disliked Freudian psychoanalysis.",
+      "One early form was rational emotive therapy, founded by Albert Ellis, who disliked the ideas of Sigmund Freud.",
       "The ABC model links an Action, a Belief about it and the Consequences of that belief.",
-      "Distortions include all-or-nothing thinking, overgeneralization and jumping to conclusions.",
-      "Hundreds of studies show that CBT helps with depression, PTSD, anxiety disorders, eating disorders, bipolar disorder and substance abuse."
+      "Distortions include all-or-nothing thinking (seeing only extremes), overgeneralization (making one small event seem huge) and jumping to conclusions.",
+      "Hundreds of studies show that CBT helps with depression, post-traumatic stress disorder (PTSD), anxiety disorders, eating disorders, bipolar disorder and substance abuse."
     ],
     "example": "A woman leaves a message for a new friend and gets no reply. She decides the friend dislikes her. A therapist helps her see that she is jumping to conclusions, since the friend may simply be busy.",
     "didYouKnow": "CBT has been found to reduce hopelessness and suicidal thoughts in teenagers who were previously suicidal, and to reduce PTSD in groups such as transit workers.",
