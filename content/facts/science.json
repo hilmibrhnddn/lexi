@@ -3,7 +3,7 @@
     "id": "science-scientific-method",
     "subject": "science",
     "title": "The Scientific Method",
-    "hook": "How do you turn a puzzling moment into an answer you can trust? Start by guessing, then test.",
+    "hook": "How do you get an answer you can trust? Notice something, make a guess, then put it to the test.",
     "what": "The scientific method is a way of finding things out through careful observation and experiments. It usually starts when someone notices something and asks why. The person then suggests an explanation that can be tested, called a hypothesis, and checks whether the results agree with it.",
     "points": [
       "A good hypothesis can be shown to be wrong by the results of a test.",
@@ -12,7 +12,7 @@
       "Scientists avoid saying an idea is proven for good, since later findings can change the picture."
     ],
     "example": "Your lamp will not light. You guess that the bulb is dead, and predict that a new bulb will fix it. You change the bulb and the lamp stays dark. You drop that idea and test another one, such as a broken wall socket.",
-    "didYouKnow": "Velcro began with curiosity. In the 1940s, a man wondered why burr seeds clung to him and his dog, saw tiny hooks, and experimented until he had a fastener that gripped in a similar way.",
+    "didYouKnow": "In the 1940s, a man wondered why burrs, prickly plant seeds, stuck to his clothes and his dog. He saw tiny hooks on them and experimented until he had made Velcro, which grips in a similar way.",
     "source": {
       "book": "Biology 2e",
       "publisher": "OpenStax",
@@ -54,13 +54,13 @@
     "hook": "Most solids sink in their own liquid. Ice does the opposite, and pond life depends on it.",
     "what": "Ice floats because it is less dense than liquid water, meaning the same space holds less of it. The cause is hydrogen bonds, which are weak attractions between neighboring water molecules (the tiny units that water is made of). When water freezes, these bonds hold the molecules in a regular pattern that keeps them farther apart.",
     "points": [
-      "In liquid water, hydrogen bonds keep breaking and forming again as molecules slide past one another.",
+      "In water that is still liquid, these bonds never last long: the moving molecules are always snapping old ones and making new ones.",
       "Most other liquids pack more tightly when they turn solid, so their solid form is heavier for its size.",
       "A layer of ice on a pond acts like a blanket that helps protect the plants and animals underneath from freezing.",
-      "Freezing can harm living things because ice crystals tear the delicate membranes (thin skins) that their cells need."
+      "Freezing does harm because the growing ice crystals break membranes, thin skins that a cell cannot work without."
     ],
     "example": "Drop an ice cube into a glass of water and it bobs at the top. An iceberg at sea floats for the same reason, only on a far larger scale.",
-    "didYouKnow": "Cells can survive being frozen only if another liquid, such as glycerol, takes the place of their water for a while.",
+    "didYouKnow": "Water's surface has another surprise. If you set a needle down on it very gently, the needle can stay on top, because water molecules cling to one another.",
     "source": {
       "book": "Biology 2e",
       "publisher": "OpenStax",
@@ -87,7 +87,7 @@
         "options": [
           "It feeds the fish",
           "It lets in extra air",
-          "It insulates the water below",
+          "It covers the water like a blanket",
           "It makes the water salty"
         ],
         "answer": 2
@@ -105,11 +105,11 @@
       "All living things are made of one or more cells.",
       "Cells are the basic building blocks of life.",
       "New cells come from cells that already exist.",
-      "Matthias Schleiden and Theodor Schwann, two scientists who studied tissues, proposed the combined theory by the late 1830s.",
+      "Matthias Schleiden and Theodor Schwann, two scientists who studied tissues (groups of similar cells working together), proposed the combined theory by the late 1830s.",
       "In 1665, Robert Hooke used the word \"cell\" for the little boxes he saw in cork."
     ],
     "example": "When a cut on your finger heals, the fresh skin does not appear from nowhere. Under this theory, each new cell there came from a cell that was already in your body.",
-    "didYouKnow": "Look through a light microscope and the picture is flipped: a sample that points right on the glass slide appears to point left, and its top appears at the bottom.",
+    "didYouKnow": "With many light microscopes, which use ordinary light, the picture is flipped: a sample that points right on the glass slide appears to point left, and its top appears at the bottom.",
     "source": {
       "book": "Biology 2e",
       "publisher": "OpenStax",
@@ -149,7 +149,7 @@
     "subject": "science",
     "title": "Photosynthesis",
     "hook": "Plants build their own food out of light, water and a gas in the air.",
-    "what": "Photosynthesis is how plants, algae and some bacteria capture the energy in sunlight and store it in sugars. They take in carbon dioxide (a gas in the air) and water. They end up with energy-rich sugar molecules and release oxygen.",
+    "what": "Photosynthesis is how plants, algae (simple plant-like living things) and some bacteria capture the energy in sunlight and store it in sugars. They take in carbon dioxide (a gas in the air) and water. They end up with energy-rich sugar molecules (tiny units) and release oxygen.",
     "points": [
       "It happens in two stages: one captures light energy, and the next uses that energy to build sugar.",
       "In plants, the work takes place in chloroplasts, small structures inside leaf cells.",
@@ -157,7 +157,7 @@
       "Tiny openings in leaves, called stomata, let gases in and out."
     ],
     "example": "A wolf that eats a deer is still running on sunlight. The deer got its energy from plants, and the plants got theirs from the sun.",
-    "didYouKnow": "The energy released when we burn coal and oil today is sunlight that photosynthesis stored between about 350 and 200 million years ago.",
+    "didYouKnow": "A lizard sitting in the sun on a cold day uses sunlight too, but only to warm itself. Photosynthesis does much more: it locks the sun's energy into sugar that living things can use later.",
     "source": {
       "book": "Biology 2e",
       "publisher": "OpenStax",
@@ -198,12 +198,12 @@
     "hook": "A monk counting pea plants uncovered rules of inheritance that others missed for decades.",
     "what": "Gregor Mendel was a monk and teacher who bred garden peas to study how traits (features such as flower color) pass from parents to offspring. Many people then thought parents' features blended together, like paints. Mendel's counts showed that features stay separate and can reappear later.",
     "points": [
-      "When he crossed violet-flowered plants with white-flowered ones, all the first set of offspring had violet flowers.",
+      "When he crossed (bred together) violet-flowered and white-flowered plants, all the first set of offspring had violet flowers.",
       "In the next generation, white flowers came back, at about one white for every three violet.",
       "He called the trait that showed up dominant and the one that could stay hidden recessive.",
-      "He proposed that each plant has two copies for a trait and hands one of them to each offspring."
+      "In his view, a plant holds a pair of versions for each feature, and every young plant gets one version from each of its two parents."
     ],
-    "example": "Imagine a plant that carries one violet copy and one white copy. Its flowers look violet, yet it can still pass the white copy to its offspring, where white may show up again.",
+    "example": "Imagine a plant that carries one violet version and one white version. Its flowers look violet, yet it can still pass the white version to its offspring, where white may show up again.",
     "didYouKnow": "Mendel was not recognized for this work during his lifetime. Other scientists rediscovered it in 1900, more than thirty years after he published it in 1866.",
     "source": {
       "book": "Biology 2e",
@@ -291,17 +291,17 @@
     "id": "science-natural-selection",
     "subject": "science",
     "title": "Natural Selection",
-    "hook": "Why do finches on neighboring islands have such different beaks? The answer changed biology.",
+    "hook": "Why do finches, small birds, on neighboring islands have such different beaks? The answer changed biology.",
     "what": "Natural selection is the way living things with helpful inherited features tend to survive and have more young. Those features then become more common over many generations. Charles Darwin and Alfred Russel Wallace each worked out this idea on their own in the mid-1800s.",
     "points": [
       "Many features are passed from parents to their young.",
-      "More young are born than can survive, so they compete for food and other needs.",
+      "Living things have so many young that not all of them can live, so they must compete for food and other needs.",
       "Individuals differ from one another, and some differences make survival and breeding more likely.",
       "Over time, a population (a group of one kind of living thing in one area) becomes better suited to its surroundings.",
       "On the Galápagos Islands, Darwin studied finches and realized that their different beak shapes suited different foods."
     ],
     "example": "Picture beetles on dark soil, some brown and some bright green. If birds spot the green ones more easily, more brown beetles live to breed. After many generations, most beetles may be brown.",
-    "didYouKnow": "Scientists Peter and Rosemary Grant saw the average beak size of one finch species on a Galápagos island shrink after unusually rainy weather left plenty of small seeds but few large, hard ones.",
+    "didYouKnow": "Peter and Rosemary Grant watched one kind of finch on a Galápagos island. After unusually rainy weather, small seeds were plentiful and large, hard ones scarce. The birds' average beak size then shrank.",
     "source": {
       "book": "Biology 2e",
       "publisher": "OpenStax",
@@ -324,7 +324,7 @@
         "answer": 1
       },
       {
-        "q": "Who worked out natural selection independently of Darwin?",
+        "q": "Who also worked out natural selection, on his own?",
         "options": [
           "Gregor Mendel",
           "Robert Hooke",
@@ -343,13 +343,13 @@
     "hook": "Only a few kinds of bacteria and their relatives cause disease. Many others keep us alive.",
     "what": "Prokaryotes are tiny single-celled living things, such as bacteria, that have no nucleus (the compartment that holds DNA in our cells). Some cause illness, but many do useful work in our bodies, in soil and water, and in food making.",
     "points": [
-      "Bacteria on our skin and in our gut help protect us from germs, digest food and make some vitamins.",
+      "We carry bacteria on our skin and in our gut (intestines). Among other jobs, they defend us against germs, supply certain vitamins and play a part in breaking down meals.",
       "Some bacteria turn nitrogen gas from the air into a form that plants can use.",
       "Humans have long used bacteria to make foods such as cheese and yogurt.",
-      "Certain microbes help clean up pollution, a process called bioremediation."
+      "Certain microbes (living things too small to see) help clean up pollution, a process called bioremediation."
     ],
     "example": "A farmer might grow beans or peas in a field. Bacteria living in small lumps on their roots capture nitrogen from the air, which gives the soil a natural fertilizer.",
-    "didYouKnow": "Some bacteria feed on spilled oil. When conditions are ideal, they and their relatives can break down as much as 80 percent of the oil that does not easily evaporate within one year.",
+    "didYouKnow": "Oil spilled at sea can be food for bacteria. According to reports, in the best conditions as much as 80 percent of the part that does not easily evaporate can be broken down within a year.",
     "source": {
       "book": "Biology 2e",
       "publisher": "OpenStax",
@@ -387,16 +387,16 @@
     "id": "science-endosymbiosis",
     "subject": "science",
     "title": "Endosymbiosis",
-    "hook": "The power plants inside your cells may once have been free-living bacteria.",
+    "hook": "The tiny energy makers inside your cells may once have been free-living bacteria.",
     "what": "Endosymbiosis is when one cell takes in another and the two go on living together, to the benefit of both. The theory says this helped create complex cells like ours. Mitochondria, the parts of a cell that release usable energy with the help of oxygen, are thought to descend from captured bacteria.",
     "points": [
       "The American biologist Lynn Margulis developed the theory in the 1960s.",
       "It met resistance at first, but its basic idea is now widely accepted.",
       "Mitochondria have their own DNA in a circle, as bacteria do.",
-      "They have two outer layers, called membranes, which fits one cell being swallowed by another.",
+      "They are wrapped in two thin layers, called membranes, which is what you would expect if one cell had swallowed another.",
       "New mitochondria come only from older ones, which divide much as bacteria do."
     ],
-    "example": "Imagine a lodger who moves into a house and pays rent by running the generator. After many generations, neither the household nor the lodger can manage alone.",
+    "example": "Imagine two families who start living in one house. One provides the rooms and the other makes the power. After many generations, their lives are so tied together that neither family could manage alone.",
     "didYouKnow": "The idea has early roots. In the late 1800s, people viewing mitochondria through light microscopes saw wriggling, worm-like shapes, and a few guessed these were bacteria living in cells.",
     "source": {
       "book": "Biology 2e",
@@ -412,7 +412,7 @@
       {
         "q": "Which parts of our cells are thought to descend from bacteria?",
         "options": [
-          "The nucleus walls",
+          "Drops of stored fat",
           "Mitochondria",
           "Red blood cells",
           "Stomach linings"
@@ -444,7 +444,7 @@
       "Flowers visited by bats at night are usually large, pale and strongly scented.",
       "Wind-pollinated plants, such as grasses, tend to have small, plain flowers and lots of light pollen."
     ],
-    "example": "A bumblebee crawls into one flower to feed and comes out dusted with pollen. At the next flower, some of that dust rubs off, and the bee has done the plant a delivery without meaning to.",
+    "example": "A bumblebee crawls into one flower to feed and comes out dusted with pollen. At the next flower, some of that dust rubs off, and the bee has made a delivery for the plant without meaning to.",
     "didYouKnow": "Some orchids trick their visitors. One gives off a smell like a female wasp's mating signal, so male wasps land on it and carry its pollen away.",
     "source": {
       "book": "Biology 2e",
@@ -488,7 +488,7 @@
     "points": [
       "A sensor notices a change, a control center (usually the brain) decides what to do, and a muscle or gland (an organ that releases substances) carries it out.",
       "In negative feedback, the response pushes against the change. This is the body's main method.",
-      "In positive feedback, the response builds the change up, as when blood forms a clot.",
+      "In positive feedback, the response builds the change up, as when blood forms a clot (a thick plug that stops bleeding).",
       "After a meal, the hormone insulin (a chemical messenger) lowers the sugar level in the blood."
     ],
     "example": "It works rather like a home thermostat. When you get too hot, you sweat and blood flow to your skin increases. When you get too cold, you shiver and less blood goes to the skin.",
@@ -533,13 +533,13 @@
     "hook": "Your body keeps a record of past invaders, which is why vaccines can protect you.",
     "what": "Your immune system, the body's defense against germs, has a part that learns. After it meets a new germ, it keeps some special white blood cells called memory cells. If the same germ returns, these cells act quickly, sometimes before you even notice an infection.",
     "points": [
-      "The first meeting with a germ brings a slow response, because the right cells must first be found and switched on.",
+      "The first meeting with a germ brings a slow response, partly because the right cells must first be found and switched on.",
       "On a second meeting, that search is skipped.",
       "The second response can make tens to hundreds of times more antibodies (proteins that target the germ).",
       "A vaccine shows the body a harmless form or part of a germ, so memory forms without the illness."
     ],
     "example": "Think of a doorman who once dealt with a troublemaker. The first time took a while. The next time, he recognizes the face at once and stops the person at the door.",
-    "didYouKnow": "Memory cells do not last equally long. Some survive for decades, but protection against tetanus needs a booster shot every ten years because those cells live only that long.",
+    "didYouKnow": "The moist linings of your body share their memory. If a germ that once infected your mouth returns there, your throat joins in the defense too.",
     "source": {
       "book": "Biology 2e",
       "publisher": "OpenStax",
@@ -581,7 +581,7 @@
     "hook": "Why are there so many more plants than top hunters? Energy leaks away at every step.",
     "what": "An ecosystem is a community of living things and their surroundings. Energy moves through it one way: from producers, which make their own food, to the animals that eat them, and then to the animals that eat those. Each feeding step is called a trophic level.",
     "points": [
-      "Most ecosystems run on sunlight captured by plants, algae and some bacteria.",
+      "Most ecosystems run on sunlight captured by plants, algae (simple plant-like living things) and some bacteria.",
       "A lot of energy is lost at each step, much of it as heat.",
       "After about four to six transfers, too little energy remains to support another level.",
       "A diagram of the energy at each level forms a pyramid that is always widest at the bottom."
@@ -599,7 +599,7 @@
     },
     "questions": [
       {
-        "q": "Why are food chains usually short?",
+        "q": "What limits how long a food chain can be?",
         "options": [
           "Animals dislike eating other animals",
           "Sunlight only reaches the top level",
@@ -674,15 +674,15 @@
     "subject": "science",
     "title": "Dalton's Atomic Theory",
     "hook": "An English schoolteacher argued that everything is built from tiny particles, and changed chemistry.",
-    "what": "Atoms are the tiniest pieces of an element (a basic substance such as copper or oxygen) that can join in chemical changes. John Dalton, first publishing in 1807, used the idea of atoms to explain how matter behaves. Many of his ideas still hold in modern science.",
+    "what": "Atoms are the tiniest pieces of an element (a basic substance such as copper or oxygen) that can join in chemical changes. John Dalton, first publishing in 1807, used the idea of atoms to explain how matter (the stuff things are made of) behaves. Many of his ideas still hold in modern science.",
     "points": [
       "In his theory, matter is made of extremely small atoms.",
       "He held that each element has its own kind of atom, which behaves unlike the atoms of any other.",
-      "He proposed that a compound (a substance made of two or more elements) combines their atoms in simple counts, such as one to two.",
+      "He proposed that a compound (a substance made of two or more elements) is built from their atoms in small whole numbers, such as one of one kind to two of another.",
       "For him, a chemical change only rearranges atoms, without creating or destroying any."
     ],
     "example": "Think of building blocks. You can pull a toy house apart and build a car from the same pieces. In Dalton's view, a chemical reaction likewise regroups atoms into new substances without losing any.",
-    "didYouKnow": "Thinkers in ancient Greece talked about atoms as early as the fifth century BC, but they apparently never thought of testing the idea with experiments.",
+    "didYouKnow": "Greek thinkers were discussing atoms in the fifth century BC, more than two thousand years before Dalton. It seems none of them used experiments to find out if they were right.",
     "source": {
       "book": "Chemistry 2e",
       "publisher": "OpenStax",
@@ -720,16 +720,16 @@
     "id": "science-isotopes",
     "subject": "science",
     "title": "Isotopes",
-    "hook": "Two atoms can be the same element and still not weigh the same.",
-    "what": "An atom has a tiny center, the nucleus, holding protons (with a positive charge) and neutrons (with no charge). Much lighter electrons (negative) surround it. The number of protons decides which element it is. Isotopes are atoms of one element with different numbers of neutrons.",
+    "hook": "Two atoms can be the same element, or basic substance, and still not weigh the same.",
+    "what": "An atom has a tiny center, the nucleus, holding protons (with a positive charge) and neutrons (with no charge). Much lighter electrons (negative) surround it. The number of protons decides which element (basic substance, such as oxygen) it is. Isotopes are atoms of one element with different numbers of neutrons.",
     "points": [
       "Every magnesium atom has 12 protons, but it can have 12, 13 or 14 neutrons.",
       "An isotope is often named by its total of protons and neutrons, such as magnesium-24.",
       "Because most elements are mixtures of isotopes, the weight listed for an element is an average.",
       "The average takes into account how common each isotope is."
     ],
-    "example": "Imagine a bag of mostly large apples with a few small ones. The average weight of an apple in the bag may match none of them exactly. An element's listed atomic weight works in a similar way.",
-    "didYouKnow": "Scientists can compare two isotopes of oxygen in an ice core, a long tube drilled from ice, to work out past temperatures.",
+    "example": "Imagine a bag of mostly large apples with a few small ones. The average weight of an apple in the bag may match none of them exactly. An element's listed weight works in a similar way.",
+    "didYouKnow": "Scientists can compare two isotopes of oxygen in an ice core, a long sample drilled out of ice, to work out past temperatures.",
     "source": {
       "book": "Chemistry 2e",
       "publisher": "OpenStax",
@@ -768,7 +768,7 @@
     "id": "science-periodic-table",
     "subject": "science",
     "title": "The Periodic Table",
-    "hook": "One chart arranges the elements so well that it once predicted some nobody had found.",
+    "hook": "One chart arranges the elements, or basic substances, so well that it once predicted some nobody had found.",
     "what": "The periodic table is a chart of the elements, the basic substances everything is made of. It lists them in order of atomic number, the count of protons (positive particles) in the center of each atom. Elements with similar behavior line up in the same column.",
     "points": [
       "Columns are called groups, and there are 18 of them.",
@@ -777,7 +777,7 @@
       "Dimitri Mendeleev and Lothar Meyer each published early versions, around 1869 and 1870.",
       "Mendeleev used his table to predict unknown elements."
     ],
-    "example": "A well-organized kitchen keeps similar things together. In the same way, lithium, sodium and potassium share a column: all are shiny, carry electricity well and react in similar ways.",
+    "example": "A well-organized kitchen keeps similar things together. In the same way, the metals lithium, sodium and potassium sit in one column. Each one gleams, lets electric current through easily, and behaves much like the other two in reactions.",
     "didYouKnow": "Drug researcher Gertrude Elion used the likeness of sulfur and oxygen, which share a column, to disrupt the copying of cells. Her work led to important treatments for leukemia, a blood cancer.",
     "source": {
       "book": "Chemistry 2e",
@@ -803,7 +803,7 @@
         "q": "What do elements in the same column share?",
         "options": [
           "The same weight",
-          "Similar properties",
+          "Similar behavior",
           "The same discoverer",
           "The same number of protons"
         ],
@@ -817,16 +817,16 @@
     "subject": "science",
     "title": "Ionic Bonds",
     "hook": "A soft metal that reacts wildly with water and a poisonous gas combine to make table salt.",
-    "what": "An ion is an atom or group of atoms with an electric charge, gained by losing or gaining electrons (tiny negative particles). An ionic bond is the pull between a positive ion and a negative ion. Substances made of elements joined this way are called ionic compounds, or salts.",
+    "what": "An ion is an atom or group of atoms that carries an electric charge because it has lost or gained electrons (tiny negative particles). An ionic bond is the pull between a positive ion and a negative ion. Substances made of elements (basic substances) joined this way are called ionic compounds, or salts.",
     "points": [
       "A metal atom usually loses electrons and becomes positive.",
       "A nonmetal atom usually gains them and becomes negative.",
       "The total positive and negative charges balance, so the compound as a whole is neutral.",
-      "Ionic solids tend to be stiff but easy to shatter, with high melting points.",
-      "They carry electricity well when melted or dissolved, because the ions can move."
+      "You cannot easily bend solids made of ions; they are more likely to crack apart. It also takes great heat to melt them.",
+      "Melting such a solid, or mixing it into water, sets its ions loose, and then electric current passes through easily."
     ],
     "example": "The salt you shake on food is sodium chloride. Stir it into a glass of water and it dissolves, freeing sodium and chloride ions to move around.",
-    "didYouKnow": "There is no such thing as a single molecule, or separate small unit, of table salt. Each ion pulls equally on all its opposite neighbors, so they stack into a large three-dimensional grid.",
+    "didYouKnow": "There is no such thing as a single molecule, or separate small unit, of table salt. Each ion pulls equally on all the nearby ions with the opposite charge, so they stack into a large three-dimensional grid.",
     "source": {
       "book": "Chemistry 2e",
       "publisher": "OpenStax",
@@ -838,12 +838,12 @@
     },
     "questions": [
       {
-        "q": "What holds an ionic bond together?",
+        "q": "What is an ionic bond?",
         "options": [
-          "Shared electrons",
+          "Atoms sharing electrons",
           "Gravity between atoms",
           "A layer of water",
-          "Pull between opposite charges"
+          "A pull between opposite charges"
         ],
         "answer": 3
       },
@@ -871,7 +871,7 @@
       "Different atoms may share unequally, giving a polar bond: one end is slightly negative and the other slightly positive.",
       "Electronegativity is the name for how strongly an atom pulls shared electrons toward itself.",
       "Breaking a bond takes energy, while forming one releases energy.",
-      "Compared with salt-like compounds, substances with these bonds usually melt and boil at lower temperatures."
+      "Substances held together by these bonds usually melt and boil at much lower temperatures than substances such as table salt."
     ],
     "example": "Picture two friends holding one blanket. If both pull equally, it stays in the middle. If one pulls harder, more of it ends up on that side, much as electrons shift toward a stronger atom.",
     "didYouKnow": "Linus Pauling, a pioneer in the study of bonds, won Nobel Prizes in chemistry and in peace. Nobody else has received two without sharing either one.",
@@ -916,12 +916,12 @@
     "what": "Molecules are groups of atoms joined together. Besides the strong bonds inside each molecule, there are usually much weaker attractions between one molecule and the next. Whether a substance is solid, liquid or gas depends on how these pulls compare with the energy of the moving particles.",
     "points": [
       "Heating gives particles more energy of motion, which helps them break away from one another.",
-      "Dispersion forces are brief pulls caused by electrons shifting around; larger molecules tend to have stronger ones.",
-      "Hydrogen bonds are a stronger kind, found where hydrogen is joined to oxygen, nitrogen or fluorine.",
+      "Dispersion forces are brief pulls caused by electrons (tiny negative particles) shifting around; larger molecules tend to have stronger ones.",
+      "Hydrogen bonds are usually a stronger kind, found where hydrogen is joined to oxygen, nitrogen or fluorine.",
       "Even hydrogen bonds are only about 5 to 10 percent as strong as the bonds inside molecules."
     ],
     "example": "A disposable lighter holds butane, which is normally a gas. Squeezing it inside the lighter pushes the molecules so close that their attractions can hold them together as a liquid.",
-    "didYouKnow": "A gecko can climb smooth walls without glue or suction. Its toes carry hundreds of thousands of tiny, branching hairs, and the weak dispersion forces over all their tips add up to support many times its weight.",
+    "didYouKnow": "A gecko, a small lizard, can run up smooth walls using no sticky stuff at all. The secret is a huge number of split hair tips on its feet. Each tip pulls only weakly, but together they can hold many times the animal's weight.",
     "source": {
       "book": "Chemistry 2e",
       "publisher": "OpenStax",
@@ -964,11 +964,11 @@
     "points": [
       "The catalyst takes part in the reaction but is formed again by the end.",
       "Some catalysts are mixed in with the starting materials; others are solids whose surface hosts the reaction.",
-      "Most gasoline cars have a catalytic converter, where metals such as platinum help turn harmful exhaust gases into less harmful ones.",
-      "Enzymes, usually proteins, are the catalysts that control many reactions in living things."
+      "Most gasoline cars have a part called a catalytic converter, where metals such as platinum help turn harmful exhaust gases into less harmful ones.",
+      "Living things have their own catalysts, called enzymes (usually proteins), which help set the speed of many reactions inside them."
     ],
-    "example": "Think of walking over a steep hill or taking a lower pass through it. Both paths reach the same village, but the easier route lets far more people get there in an hour.",
-    "didYouKnow": "Certain human-made chemicals release chlorine atoms high in the sky. There, one atom can act as a catalyst again and again, wrecking thousands of molecules of ozone, the gas that screens out harmful ultraviolet light.",
+    "example": "Think of walking over a steep hill or taking an easier route through a gap in it. Both paths reach the same village, but the easier route lets far more people get there in an hour.",
+    "didYouKnow": "Certain human-made chemicals release chlorine atoms high in the sky. There, one atom can act as a catalyst again and again, wrecking thousands of molecules of ozone, the gas that screens out harmful ultraviolet light (invisible rays from the sun).",
     "source": {
       "book": "Chemistry 2e",
       "publisher": "OpenStax",
@@ -1105,11 +1105,11 @@
     "points": [
       "Single-use batteries cannot be recharged.",
       "Rechargeable ones use reactions that an outside power source can run in reverse.",
-      "Lithium ion batteries, common in portable electronics, are lighter than similar batteries and lose charge only slowly when stored.",
+      "Many portable devices use lithium ion batteries. They weigh less than other kinds that do a similar job, and sitting unused drains them only slowly.",
       "A typical car battery links six small units, called cells, of 2 volts each to give 12 volts (a volt measures electrical push)."
     ],
     "example": "A phone uses a rechargeable battery: plugging it in drives the reaction backward, ready for another day. Many small household gadgets instead use single-use batteries that you replace when they run down.",
-    "didYouKnow": "A fuel cell is a cousin of the battery that is fed fuel, such as hydrogen, without stopping. It typically turns that fuel's energy into useful work more than twice as efficiently as a car engine does.",
+    "didYouKnow": "A fuel cell is a relative of the battery that is fed fuel, such as hydrogen, without stopping. It typically turns that fuel's energy into useful work more than twice as efficiently as a car engine does.",
     "source": {
       "book": "Chemistry 2e",
       "publisher": "OpenStax",
@@ -1152,11 +1152,11 @@
     "points": [
       "Each kind of radioactive atom has its own fixed half-life.",
       "After one half-life, half remain; after two, a quarter remain.",
-      "Knowing it shows how long a useful material will last, or how long a dangerous one must be stored.",
-      "One example is cobalt-60, used in cancer treatment, where half of the atoms decay every 5.27 years."
+      "The number helps people plan, for example when a hospital must replace a source of radiation, or how many years dangerous waste must stay locked away.",
+      "One example is cobalt-60, a radioactive form of the metal cobalt used in cancer treatment. Half of its atoms decay (change in this way) every 5.27 years."
     ],
-    "example": "Start with 80 grams of cobalt-60. After 5.27 years, 40 grams of it are left. After another 5.27 years, 20 grams are left. Its radiation weakens in the same way, so hospitals must replace the source regularly.",
-    "didYouKnow": "Marie Curie, who was the first to use the word \"radioactivity,\" is the only person to have won Nobel Prizes in two different sciences: chemistry and physics.",
+    "example": "Start with 80 grams of cobalt-60. After 5.27 years, 40 grams of it are left. After another 5.27 years, 20 grams are left. Its radiation weakens in the same way, so hospitals must replace the piece of cobalt regularly.",
+    "didYouKnow": "The scientist who invented the word \"radioactivity\" was Marie Curie. No one else has matched her record of Nobel Prizes in two separate sciences, physics and chemistry.",
     "source": {
       "book": "Chemistry 2e",
       "publisher": "OpenStax",
