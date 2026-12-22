@@ -1187,7 +1187,7 @@
     "subject": "economics",
     "title": "Microeconomics and Macroeconomics",
     "hook": "Economists look at the same economy both up close and from far away.",
-    "what": "Economics is usually split into two views. Microeconomics studies the separate players, such as households (people who share a home), workers and businesses. Macroeconomics studies the whole economy at once. These are not two unrelated subjects. They are two ways of looking at one thing, and each helps to explain the other.",
+    "what": "Economics is usually split into two views. Microeconomics studies the separate parts of the economy, such as households (people who share a home), workers and businesses. Macroeconomics studies the whole economy at once. These are not two unrelated subjects. They are two ways of looking at one thing, and each helps to explain the other.",
     "points": [
       "Micro questions include how a family spends its money and how a business sets its prices.",
       "Macro questions include what makes a country's production grow and why the number of jobs changes.",
@@ -1195,7 +1195,7 @@
       "Governments have two main macro tools: monetary policy, which affects bank lending and interest rates, and fiscal policy, meaning government spending and taxes. An interest rate is the price of borrowing money."
     ],
     "example": "Picture a town bakery that is thinking about hiring a helper. Studying the bakery's choice is microeconomics. Asking why many businesses across the country are hiring this year is macroeconomics. The two connect, because a healthy economy makes the bakery more likely to hire.",
-    "didYouKnow": "The book compares the two views to studying a lake. One researcher examines particular fish, snails or plants. Another looks at the whole system, including what eats what and how it stays in balance.",
+    "didYouKnow": "The book compares the two views to studying a lake. One person may look closely at one kind of fish or snail. Another steps back to see how the living things depend on and feed on each other.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1236,13 +1236,13 @@
     "hook": "Who decides what gets made? Societies have answered that in very different ways.",
     "what": "An economic system is the way a society organizes making, selling and working. The book describes three basic kinds. In a traditional economy, people do things as they always have. In a command economy, a ruler or the government makes the main decisions. In a market economy, private people and businesses decide, guided by what buyers want. Most real economies mix these.",
     "points": [
-      "In traditional economies, jobs usually pass down within families, most families farm, and there is little economic development.",
+      "In traditional economies, children often do the same work as their parents, usually farming, and ways of life change very slowly.",
       "Command systems put businesses and resources in government hands, and officials set prices and wages (pay).",
       "In a market economy, a person's income depends on how much others value what that person can offer.",
       "Even markets need rules, for example laws that protect property, enforce contracts and prevent fraud (cheating for money)."
     ],
     "example": "Imagine three villages that each need bread. In the first, a family bakes it because their grandparents did. In the second, an official orders how many loaves to make. In the third, someone opens a bakery because neighbors are willing to pay for bread.",
-    "didYouKnow": "When governments control heavily what is produced and what it costs, underground economies often appear. These are black markets, where people buy and sell without the government's approval.",
+    "didYouKnow": "Tight government control does not end private deals. Where officials decide what to make and what to charge, people often trade without permission, in what is called a black market.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1378,12 +1378,12 @@
     "what": "Total revenue is the price times the number of items sold. Price elasticity of demand describes how strongly buyers react to a price change. Demand is elastic when the amount bought changes by a bigger percentage than the price. It is inelastic when the amount changes by a smaller percentage. This difference tells a seller which way to move the price.",
     "points": [
       "With elastic demand, lowering the price raises total revenue, because sales grow by a bigger percentage than the price falls.",
-      "With inelastic demand, raising the price increases total revenue, because only a few buyers stop buying.",
+      "With inelastic demand, raising the price increases total revenue, because the amount sold falls by a smaller percentage than the price rises.",
       "When the two percentages are equal, called unitary elasticity, a moderate price change leaves total revenue the same.",
-      "Buyers usually react more over the long run, a period of years, than over the short run."
+      "Buyers usually react more over the long run, a period of years, than over the short run, such as a few months."
     ],
     "example": "A school theater sells 100 tickets at $10, earning $1,000. Suppose it raises the price to $11 and still sells 98. Revenue becomes $1,078. Demand was inelastic, so the higher price brought in more money.",
-    "didYouKnow": "Food demand is generally inelastic, so a very large harvest can push prices down so far that farmers earn less in total. A bad year can raise their total earnings.",
+    "didYouKnow": "A huge harvest can hurt farmers. People do not buy much more food just because it is cheap, so prices may fall so far that farmers earn less in total. A poor harvest can do the opposite.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1405,7 +1405,7 @@
         "answer": 1
       },
       {
-        "q": "How is total revenue worked out?",
+        "q": "How is total revenue calculated?",
         "options": [
           "Price minus the number sold",
           "Costs plus taxes",
@@ -1421,16 +1421,16 @@
     "id": "economics-behavioral-economics",
     "subject": "economics",
     "title": "Behavioral Economics",
-    "hook": "Losing $10 and then gaining $10 may not leave you feeling even.",
+    "hook": "Losing $10 and then gaining $10 may not leave you feeling the same as before.",
     "what": "Traditional economic models assume people are rational: they use the information they have and choose consistently in their own interest. Behavioral economics adds ideas from psychology, the study of the mind. Its supporters argue that feelings and situations affect choices, so actions that look illogical can often be predicted once we understand what is going on in a person's head.",
     "points": [
       "Loss aversion means a loss hurts more than an equal gain pleases.",
       "Mental accounting is treating money differently depending on where it came from or what it is set aside for.",
-      "Some people limit themselves on purpose, for instance by buying cigarettes one pack at a time, although a carton saves money.",
+      "Some people limit themselves on purpose, for instance by buying cigarettes one pack at a time, although a carton (a box holding many packs) saves money.",
       "A nudge is a gentle push toward a better choice without forcing it, such as signing workers up for retirement savings unless they refuse."
     ],
     "example": "You find $25 on the sidewalk and happily spend it on a treat. You would have thought much harder about spending $25 earned from three hours at work, although both amounts buy exactly the same things.",
-    "didYouKnow": "In a well-known 1979 article, Daniel Kahneman and Amos Tversky estimated that losing one dollar hurts about 2.25 times as much as gaining one dollar helps.",
+    "didYouKnow": "Two researchers, Daniel Kahneman and Amos Tversky, put a number on it. Their well-known 1979 article suggested that the pain of a loss is about 2.25 times as strong as the pleasure of an equal gain.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1477,7 +1477,7 @@
       "If the lowest cost is reached at a small size compared with total demand, many firms can compete."
     ],
     "example": "An alarm clock factory shows the pattern. In the book's example, a small plant making 1,000 clocks spends $12 on each one. A plant making 2,000 spends $8 each, and a plant making 5,000 spends only $4.",
-    "didYouKnow": "Pipes help explain why large chemical plants save money. Doubling the material used to build a pipe lets it carry four times the amount of chemicals.",
+    "didYouKnow": "Chemical plants are full of pipes, which helps big plants save money. Make a pipe twice as wide and it needs about twice the material, yet about four times as much can flow through it.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1516,7 +1516,7 @@
     "subject": "economics",
     "title": "How Perfectly Competitive Firms Choose Output",
     "hook": "Some firms cannot set their price at all. Their big choice is how much to make.",
-    "what": "In perfect competition, each firm is so small compared with the market that it must accept the going price. Economists call it a price taker. The firm's main decision is its output, meaning how much to produce. It earns the most by expanding until the extra cost of one more unit (marginal cost) equals the extra money from selling it (marginal revenue).",
+    "what": "In perfect competition, each firm is so small compared with the market that it must accept the current market price. Economists call it a price taker. The firm's main decision is its output, meaning how much to produce. It earns the most by expanding until the extra cost of one more unit (marginal cost) equals the extra money from selling it (marginal revenue).",
     "points": [
       "For a price taker, marginal revenue is simply the market price.",
       "Profit is positive when the price is above the average cost of each unit, and negative when it is below.",
@@ -1524,7 +1524,7 @@
       "A losing firm should keep running for now if sales cover its variable costs, the costs that change with output."
     ],
     "example": "Imagine a small farm selling frozen raspberries at the market price of $4 a pack. If one more pack costs $2.50 to produce, making it adds to profit. If it would cost $6.60, the farm is better off not making it.",
-    "didYouKnow": "A firm losing money may still be right to stay open. In the book's raspberry example at $2 a pack, operating loses $47.45, but closing would lose $62.",
+    "didYouKnow": "If raspberries sold for only $2 a pack, the farm in the book's example would lose $47.45 by staying open. Closing would be worse: it would lose $62.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1571,7 +1571,7 @@
       "Without competition, a monopoly may have little reason to improve its products."
     ],
     "example": "Picture the only ferry to a small island. A very high fare would leave many seats empty, and a very low fare would fill the boat but bring in little. The owner looks for the fare and number of riders that leave the most profit.",
-    "didYouKnow": "In a case that began in 1947, DuPont made 75% of U.S. cellophane, a clear wrapping film. In 1956 the Supreme Court dismissed the case, counting all flexible packaging as the market. DuPont's share of that was under 20%.",
+    "didYouKnow": "In 1947 the government accused the DuPont company of having a monopoly, since it made 75% of U.S. cellophane, a clear wrapping material. DuPont said it had under 20% of all bendable wrapping materials. In 1956 the Supreme Court accepted this wider market and dismissed the case.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1610,11 +1610,11 @@
     "subject": "economics",
     "title": "Monopolistic Competition",
     "hook": "Many restaurants compete for your dinner, yet each one is a little different.",
-    "what": "Monopolistic competition is a market with many firms whose products are similar but not identical. The difference may be real, such as a feature or a handy location, or it may exist mostly in buyers' minds. Each firm is a little like a monopoly (a sole seller) for its own version, while still facing many close rivals.",
+    "what": "Monopolistic competition is a market with many firms whose products are similar but not identical. The difference may be real, such as a feature or a handy location, or it may exist mostly in buyers' minds. Each firm is a little like a monopoly (the only seller) for its own version, while still facing many close rivals.",
     "points": [
-      "Differentiated products, meaning products that stand out, can differ in quality, location, service or image.",
+      "Differentiated products, meaning products that are different from rivals' in some way, can vary in quality, location, service or image.",
       "If one firm charges more, some customers switch to a similar product, but others stay loyal.",
-      "Profits attract new firms, and losses push some out, so in the long run (after several years) economic profit (profit beyond what resources could earn elsewhere) tends toward zero.",
+      "New firms join when there are profits, and some leave when there are losses. Over time, extra profit, meaning more than the owners' money and effort could earn elsewhere, falls toward zero.",
       "Buyers gain variety, but people disagree about whether all that variety is worth its cost."
     ],
     "example": "A street has five coffee shops. One is closest to the train, one has soft chairs and one is known for its cakes. The cake shop can charge a bit more, but if it charges too much, people will walk next door.",
@@ -1665,7 +1665,7 @@
       "Predatory pricing means cutting prices very low to drive out a newcomer, then raising them again. Proving it is often difficult."
     ],
     "example": "Imagine the only three ice cream sellers on a beach meeting and agreeing that none will charge less than $5. That is price fixing. If one of them simply wins more customers with tastier ice cream, that is ordinary competition.",
-    "didYouKnow": "In the late 1990s, U.S. regulators prosecuted an international group of vitamin makers. In 1999 the Swiss company Hoffmann-La Roche pleaded guilty and agreed to pay a $500 million fine.",
+    "didYouKnow": "Getting caught in a cartel can be expensive. After U.S. officials took legal action against vitamin makers, the Swiss company Hoffmann-La Roche admitted guilt in 1999 and accepted a $500 million fine.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1708,7 +1708,7 @@
     "points": [
       "Externalities are also called spillovers, and they can be helpful or harmful.",
       "Social cost means the firm's own costs plus the costs that fall on everyone else.",
-      "If firms had to pay for the harm, the price would rise, and both output and pollution would fall.",
+      "If firms had to pay for the harm, the price would rise, fewer goods would be made and there would be less pollution.",
       "Economists call this market failure: buying and selling alone do not lead to the best use of resources."
     ],
     "example": "In the book's example, each new refrigerator causes $100 of pollution harm. If makers must pay it, the market price rises from $650 to $700, and sales fall from 45,000 to 40,000 refrigerators.",
@@ -1734,7 +1734,7 @@
         "answer": 1
       },
       {
-        "q": "If firms must pay the cost of their pollution, what happens to output?",
+        "q": "If firms must pay the cost of their pollution, what happens to the amount they make?",
         "options": [
           "It rises",
           "It stays exactly the same",
@@ -1755,11 +1755,11 @@
     "points": [
       "With a patent, only the inventor may produce or sell the invention, usually for 20 years.",
       "A copyright gives similar control over writing, music, film and pictures.",
-      "Patents are imperfect: many new ideas cannot be patented, and some patents may be too broad.",
+      "Patents are imperfect: not every new idea can be patented, and some patents may be too broad.",
       "A tax credit for research lowers a company's tax bill when it spends on research and development."
     ],
     "example": "Suppose a company spends years developing a new medicine. Without a patent, rivals could copy it at once. With one, the company can charge more for a while and earn back its research costs.",
-    "didYouKnow": "Mickey Mouse's copyright was due to run out in 2003. Congress changed the law in 1998, giving the cartoon mouse 20 more years. The same change reached roughly 400,000 other works.",
+    "didYouKnow": "Mickey Mouse got extra time. His cartoons' copyright would have ended in 2003, but a law passed by Congress in 1998 added 20 years. The same law also covered about 400,000 books, movies and songs.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1773,7 +1773,7 @@
       {
         "q": "What does a patent give an inventor?",
         "options": [
-          "A sole right to the invention for a limited time",
+          "The only right to the invention for a limited time",
           "A permanent right to every idea",
           "A free factory",
           "A guaranteed number of customers"
@@ -1798,15 +1798,15 @@
     "subject": "economics",
     "title": "Labor Unions",
     "hook": "One worker asking for a raise has little power. Thousands asking together have more.",
-    "what": "In a labor union, workers join together and negotiate with their employer about pay and working conditions. This group bargaining is called collective bargaining. Unions are debated. Supporters see them as workers' main protection against low pay. Critics argue that they can push for so much that firms, and in time workers, are harmed.",
+    "what": "In a labor union, workers join together and negotiate with their employer about pay and working conditions. This group bargaining is called collective bargaining. Unions are debated. People in favor say that without unions, companies would find it easier to keep pay low. Critics argue that they can push for so much that firms, and in time workers, are harmed.",
     "points": [
-      "The book reports a U.S. union pay advantage of roughly 20%, comparing people with similar schooling and experience.",
+      "U.S. workers in unions are paid roughly a fifth more than others with similar schooling and experience.",
       "Higher pay can lead firms to hire fewer people or to use more machines.",
       "Union workers may also be more productive (get more done), partly because they tend to stay in their jobs longer.",
       "Possible causes of falling U.S. membership include fewer factory jobs, foreign competition, new worker protection laws and rules that make organizing harder."
     ],
     "example": "Forty workers at a warehouse want safer equipment. Each one alone might be ignored. If they form a union, the company must deal with them as a group, and they could threaten to strike, which means stopping work.",
-    "didYouKnow": "Forming a union works differently in neighboring countries. U.S. workers hold a secret vote. In Canada, a union is formed once enough workers, usually about 60%, sign a card saying they want one.",
+    "didYouKnow": "Starting a union is easier in Canada than in the United States. Americans must hold a secret vote. Canadians usually just need about 60% of workers to sign official cards asking for one.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1850,10 +1850,10 @@
       "A 1963 law, the Equal Pay Act, says men and women must be paid the same for equal work.",
       "Under the Civil Rights Act of 1964, employers may not treat people unfairly because of race, religion, sex or other listed traits.",
       "Economist Gary Becker argued that competition can give profit-seeking firms a reason to hire fairly.",
-      "Yet prejudice among customers, coworkers or managers can keep it going, and economist William Darity argues that markets alone are unlikely to end it."
+      "Yet prejudice among customers, coworkers or managers can keep discrimination going, and economist William Darity argues that markets alone are unlikely to end it."
     ],
     "example": "Two applicants have the same degree and the same years of experience. An employer offers one of them lower pay only because of her gender. That is discrimination, because nothing about their ability to do the job differs.",
-    "didYouKnow": "In a 2012 study of renting, Hispanic testers asking about rentals heard of about 12% fewer homes than White testers did, and saw 7% fewer. The book links housing discrimination to unequal job outcomes.",
+    "didYouKnow": "In a 2012 study, Hispanic testers (people posing as renters) heard about 12% fewer rental homes than White testers, and were shown 7% fewer. The book links unfair treatment in housing to unfair treatment in jobs.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1892,16 +1892,16 @@
     "subject": "economics",
     "title": "Drawing the Poverty Line",
     "hook": "The official U.S. measure of poverty began with the price of a healthy diet.",
-    "what": "A poverty line is a dollar amount meant to cover life's basic needs. Households with less income than that are counted as poor. The U.S. version goes back to Mollie Orshansky, a researcher at the agency that runs Social Security. In 1963 she proposed taking the cost of a nutritious diet for a family and multiplying it by three.",
+    "what": "A poverty line is a dollar amount meant to cover life's basic needs. Households with less income than that are counted as poor. The U.S. version goes back to Mollie Orshansky, a researcher at the agency that runs Social Security (government payments mainly to retired people). In 1963 she proposed taking the cost of a nutritious diet for a family and multiplying it by three.",
     "points": [
       "Why three? Back then, food took about a third of a typical family's budget.",
-      "The government has kept essentially the same method, updating the dollar amounts to keep the same buying power.",
+      "Her method is still basically in use. As prices change, the government changes the figures so that they can buy as much as before.",
       "For 2021, the figure was $12,880 for a person living alone and $26,500 for four people.",
       "It counts only cash income, so help such as food aid or health coverage is left out.",
       "Where to draw the line is debated, partly because prices differ widely between states."
     ],
     "example": "Using Orshansky's method with made-up numbers, if a healthy diet for a family cost $8,000 a year, the poverty line would be three times that, or $24,000. A family earning $22,000 in cash would be counted as poor.",
-    "didYouKnow": "Split among three family members and 365 days, the 2015 U.S. line came to $18.35 a day each. That is far above the lines the World Bank uses for low-income countries.",
+    "didYouKnow": "In 2015 the U.S. line for a family of three was $20,090, or $18.35 a day per person. The World Bank, by contrast, uses lines of just $1.90 and $3.20 a day for low-income countries.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1940,12 +1940,12 @@
     "subject": "economics",
     "title": "Measuring Income Inequality",
     "hook": "Split all households into five equal groups and see how much income each one gets.",
-    "what": "Income inequality describes how unevenly income is shared among people with high, middle and low incomes. It is not the same as poverty. A common measure ranks households from lowest to highest income and cuts them into five equal groups, called quintiles. Then it compares the share of all income that each group receives.",
+    "what": "Income inequality describes how unevenly income is shared among people with high, middle and low incomes. It is not the same as poverty. A common measure ranks households (people who share a home) from lowest to highest income and cuts them into five equal groups, called quintiles. Then it compares the share of all income that each group receives.",
     "points": [
       "A Lorenz curve is a graph of these shares; the farther it bends from a straight line of perfect equality, the more unequal incomes are.",
       "In 2020 the top fifth of U.S. households received 52.2% of income, compared with 44.1% back in 1980.",
       "Suppose everyone lost a tenth of their income: more people would be poor, yet the shares would not change.",
-      "Economists link the rise partly to changes in households and partly to growing differences in pay."
+      "Economists link the growth in inequality partly to changes in households and partly to growing differences in pay."
     ],
     "example": "Imagine five neighbors whose yearly incomes together make 100 coins. In perfect equality each gets 20 coins. If one gets 52 coins and the other four split the remaining 48, incomes are far more unequal.",
     "didYouKnow": "About half of the recent growth in U.S. household inequality comes from changing families, such as more single parents and more couples where both earn a lot.",
@@ -1992,10 +1992,10 @@
       "Winners of a policy are often easy to identify, while those who pay for it may be hard to see.",
       "Pork-barrel spending is public money aimed mainly at one lawmaker's home area, with costs spread across the whole country.",
       "Logrolling means lawmakers agree to support one another's projects.",
-      "Over time, elections and shifting parties also create ways to push back against special interests."
+      "Over time, elections and changes in which party holds power also create ways to limit special interests."
     ],
-    "example": "Suppose a rule would save each of a million people $2 a year but cost three companies $400,000 each. The people gain more in total, yet the companies have a far stronger reason to spend time and money fighting it.",
-    "didYouKnow": "A watchdog group that tracks spending requested for local projects counted 285 such items, costing $16.8 billion, in the 2021 U.S. budget year. Whether a particular item is wasteful can be disputed.",
+    "example": "Suppose a rule would save each of a million people $2 a year but cost three companies $400,000 a year each. The people gain more in total, yet the companies have a far stronger reason to spend time and money fighting it.",
+    "didYouKnow": "A private group called Citizens Against Government Waste counted 285 pieces of pork-barrel spending, costing $16.8 billion, in the 2021 U.S. budget year. People do not always agree about what counts as pork.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -2022,7 +2022,7 @@
           "Cutting down forests for money",
           "Refusing to vote on any law",
           "A tax on wood products",
-          "Lawmakers agreeing to back one another's projects"
+          "Lawmakers agreeing to support one another's projects"
         ],
         "answer": 3
       }
@@ -2036,13 +2036,13 @@
     "hook": "For most of history, the average person lived much as earlier generations had.",
     "what": "Steady, fast economic growth is new. Over roughly the last two centuries, some countries began to produce far more for each person. The turning point was the Industrial Revolution, when power-driven machines spread, starting in Great Britain. Profits paid for new inventions and investment, which created chances for still more profit.",
     "points": [
-      "Economists often measure living standards with GDP per capita, the value of a country's yearly output divided by its population.",
+      "Economists often measure living standards with GDP per capita, the value of what a country produces in a year divided by its population.",
       "In leading industrial countries, it grew by about 2% a year on average over the last two centuries.",
       "Growth has not reached every country equally.",
-      "A strong rule of law, with property rights (the right to own and use things) and enforced contracts, helps growth."
+      "A strong rule of law (laws that are enforced and apply to everyone), with property rights (the right to own and use things) and contracts that are upheld, helps growth."
     ],
-    "example": "A weaver working by hand can make only so much cloth in a day. With a power loom, one worker can produce far more. The extra value can raise pay and fund still better machines.",
-    "didYouKnow": "Economies can shrink as well as grow. Before modern growth, incomes sometimes fell because of epidemics, natural disasters, the difficulty of governing large empires and very slow progress in technology.",
+    "example": "A person weaving cloth by hand can make only so much in a day. With a power loom (a weaving machine), one worker can produce far more. The extra value can raise pay and fund still better machines.",
+    "didYouKnow": "Long ago, incomes could fall as well as rise. Outbreaks of disease, natural disasters, empires too big for their rulers to manage and technology that barely improved all played a part.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -2066,10 +2066,10 @@
       {
         "q": "What does GDP per capita measure?",
         "options": [
-          "A country's yearly output divided by its population",
+          "The value of a country's yearly production for each person",
           "The number of machines in a factory",
           "The size of a country's land",
-          "The price of one loom"
+          "The price of one machine"
         ],
         "answer": 0
       }
@@ -2086,10 +2086,10 @@
       "New technology can let rich countries keep growing despite diminishing returns.",
       "Copying technology is not automatic; a country also needs supportive schools, policies and institutions (rules and organizations).",
       "China and India are prominent examples of fast-growing economies.",
-      "Small differences in yearly growth rates add up to very large differences over time."
+      "A country that grows even a little faster each year can end up far ahead after many years."
     ],
-    "example": "In the book's example, one country starts with $40,000 of output per person and grows 2% a year. Another starts with $4,000 and grows 7%. After 30 years the gap shrinks from ten times to about 2.4 times.",
-    "didYouKnow": "Not all calories cost the same. According to University of Washington researchers, getting energy from lettuce or zucchini in America is 100 times as expensive as getting it from butter, oil or sugar.",
+    "example": "In the book's example, one country starts with $40,000 of yearly production per person and grows 2% a year. Another starts with $4,000 and grows 7%. After 30 years the gap shrinks from ten times to about 2.4 times.",
+    "didYouKnow": "Vegetables can be a costly way to get energy. University of Washington researchers compared U.S. foods: for the price of one calorie from zucchini or lettuce, you could buy about 100 from oil, butter or sugar.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -2128,15 +2128,15 @@
     "subject": "economics",
     "title": "Indexing",
     "hook": "Some paychecks and benefits rise by themselves when prices do.",
-    "what": "Inflation is a general rise in prices. Indexing means that a payment, wage or interest rate (the charge for borrowing) is adjusted automatically to match it. The goal is to keep the money's buying power from being eaten away, especially when inflation is higher than people expected.",
+    "what": "Inflation is a general rise in prices. Indexing means that a payment, wage or interest rate (the charge for borrowing) is adjusted automatically to match it. The goal is to stop rising prices from shrinking what the money can buy, especially when inflation is higher than people expected.",
     "points": [
       "A cost-of-living adjustment in a work contract raises pay as prices rise.",
       "An adjustable-rate mortgage is a home loan whose interest rate moves with inflation.",
-      "A 1972 law made U.S. Social Security benefits rise each year along with consumer prices.",
+      "A 1972 law made U.S. Social Security benefits (government payments mainly to retired people) rise each year along with consumer prices.",
       "Indexing is only partial, and some critics worry it weakens public pressure to control inflation."
     ],
     "example": "A contract promises a worker inflation plus 3%. If prices rise 5% this year, pay goes up 8%. If prices rise 9%, pay goes up 12%. Either way, the worker stays about 3% ahead.",
-    "didYouKnow": "Until the late 1970s, raises that merely matched inflation could push Americans into higher tax rates even though they could not buy more. This was called bracket creep, and the government ended it in 1981.",
+    "didYouKnow": "Before a 1981 change, a raise that only matched inflation could move Americans into a higher tax rate, although they could not buy any more than before. This problem is called bracket creep.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -2177,13 +2177,13 @@
     "hook": "America's central bank can make borrowing cheaper or more expensive across the whole economy.",
     "what": "A central bank is a bank for banks, run for the whole country. In the United States it is the Federal Reserve, or the Fed. Monetary policy means managing interest rates (the price of borrowing) and how easy credit is to get. This affects how much economic activity takes place.",
     "points": [
-      "In open market operations, the Fed buys government bonds (loans to the government) to add money to banks, or sells them to take money out.",
+      "Through open market operations, long its main tool, the Fed bought government bonds (loans to the government) to add money to banks, or sold them to take money out.",
       "Banks keep reserves, which are funds they hold back and do not lend.",
       "Ever since the money crisis of 2008 and 2009, banks have held very large reserves, and the Fed now mainly steers by changing the interest it pays on them.",
       "The federal funds rate, which banks charge each other for overnight loans, is the Fed's target; other interest rates tend to follow it."
     ],
-    "example": "Suppose the Fed pays banks less interest on the money they park with it. Lending that money to other banks now looks more attractive. More money is offered for loan, so the overnight rate falls, and other borrowing costs tend to follow.",
-    "didYouKnow": "Where does the Fed find the money to buy bonds? It has the power to create it, simply by entering numbers into a computer.",
+    "example": "Suppose the Fed pays banks less interest on the money they keep with it. Lending that money to other banks now looks more attractive. More money is offered for loan, so the overnight rate falls, and other borrowing costs tend to follow.",
+    "didYouKnow": "The Fed does not need to collect money before it buys bonds. It can make new money just by typing numbers into a computer.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -2197,7 +2197,7 @@
       {
         "q": "What does monetary policy manage?",
         "options": [
-          "Interest rates and credit conditions",
+          "Interest rates and how easy credit is to get",
           "The price of every food item",
           "Which jobs people choose",
           "The number of political parties"
@@ -2229,7 +2229,7 @@
       "A stronger dollar helps Americans traveling abroad but makes life harder for U.S. exporters (sellers to other countries).",
       "Hedging means paying for a contract that protects against a change in exchange rates."
     ],
-    "example": "You are flying from the United States to another country with $100. If the dollar has grown stronger since you planned the trip, your $100 turns into more local money, so meals and hotels feel cheaper. A visitor coming the other way gets fewer dollars.",
+    "example": "You are flying from the United States to another country with $100. If the dollar has grown stronger since you planned the trip, your $100 turns into more local money, so meals and hotels feel cheaper. Meanwhile, a foreign visitor to the United States gets fewer dollars for their own money.",
     "didYouKnow": "Not every country has its own money. Some smaller economies, such as Ecuador and Panama, simply adopted America's dollar as their own. This is called dollarizing.",
     "source": {
       "book": "Principles of Economics 3e",
@@ -2245,7 +2245,7 @@
         "q": "What is an exchange rate?",
         "options": [
           "A tax on travelers",
-          "The price of one currency in terms of another",
+          "The price of one currency measured in another currency",
           "The interest on a home loan",
           "The fee for opening a bank account"
         ],
@@ -2272,12 +2272,12 @@
     "what": "A budget deficit happens when the government spends more than it collects in taxes during one year. A surplus is the opposite. The national debt is everything the government has borrowed through the years and not yet paid back. To cover a deficit, the U.S. government sells Treasury bonds, which are promises to repay with interest.",
     "points": [
       "Economists often compare debt with GDP, the value of everything a country produces in a year.",
-      "The largest U.S. deficits, compared with the economy's size, paid for World War II.",
-      "From 1998 through 2001 the budget ran a surplus, helped by strong growth, higher tax collections and lower spending.",
+      "Since 1930, the largest U.S. deficits, compared with the economy's size, paid for World War II.",
+      "From 1998 through 2001 the budget ran a surplus. Strong growth brought in more taxes, while spending shrank compared with the size of the economy.",
       "Forecasts expect large future deficits, partly because more Americans are reaching retirement age."
     ],
     "example": "Think of a household that earns $50,000 but spends $53,000 in one year. The $3,000 gap is like a deficit. Everything it still owes from all years together is like the debt.",
-    "didYouKnow": "The U.S. population is aging. People older than 65 made up only one of every 13 Americans in 1946, but one of every eight in 2000. The forecast for 2030 is one of every five.",
+    "didYouKnow": "Older people are a growing share of Americans. Counting those over 65, it was about 1 in 13 in 1946 and 1 in 8 in 2000, and forecasts put it at 1 in 5 for 2030.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -2324,7 +2324,7 @@
       "The national interest argument warns against relying on foreigners for key supplies, though stockpiles (stored reserves) may be a better answer."
     ],
     "example": "A country wants its own computer makers, so it keeps foreign computers out for a while. Local firms gain sales. But if they never catch up, families and businesses are left paying more for older machines.",
-    "didYouKnow": "Washington declared wool and mohair (a fiber from goats) strategic in 1954, meaning vital to security, and began paying farmers. Wool left the list in 1960, but mohair payments lasted until 1993 and were restored in 2002.",
+    "didYouKnow": "In 1954 the U.S. government declared wool and mohair (a fiber from goats) strategic, meaning vital to security, and began paying farmers. Wool left the list in 1960, but mohair payments lasted until 1993 and were restored in 2002.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
