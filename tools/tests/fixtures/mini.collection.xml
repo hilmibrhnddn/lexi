@@ -1,0 +1,32 @@
+<col:collection xmlns="http://cnx.rice.edu/collxml" xmlns:md="http://cnx.rice.edu/mdml" xmlns:col="http://cnx.rice.edu/collxml" xml:lang="en">
+  <metadata xmlns:md="http://cnx.rice.edu/mdml" mdml-version="0.5">
+    <md:title>Mini Psychology</md:title>
+    <md:language>en</md:language>
+    <md:license url="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</md:license>
+    <md:uuid>00000000-0000-0000-0000-000000000001</md:uuid>
+<md:slug>mini-psychology-2e</md:slug>
+</metadata>
+  <col:content>
+    <col:module document="m5"/>
+    <col:subcollection>
+      <md:title>Unit One</md:title>
+      <col:content>
+        <col:subcollection>
+          <md:title>Getting Started</md:title>
+          <col:content>
+            <col:module document="m2"/>
+            <col:module document="m1"/>
+            <col:module document="m4"/>
+          </col:content>
+        </col:subcollection>
+      </col:content>
+    </col:subcollection>
+    <col:subcollection>
+      <md:title>Second Chapter</md:title>
+      <col:content>
+        <col:module document="m3"/>
+      </col:content>
+    </col:subcollection>
+    <col:module document="m6"/>
+  </col:content>
+</col:collection>
