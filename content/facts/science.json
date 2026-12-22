@@ -1,1 +1,1194 @@
-[]
+[
+  {
+    "id": "science-scientific-method",
+    "subject": "science",
+    "title": "The Scientific Method",
+    "hook": "How do you turn a puzzling moment into an answer you can trust? Start by guessing, then test.",
+    "what": "The scientific method is a way of finding things out through careful observation and experiments. It usually starts when someone notices something and asks why. The person then suggests an explanation that can be tested, called a hypothesis, and checks whether the results agree with it.",
+    "points": [
+      "A good hypothesis can be shown to be wrong by the results of a test.",
+      "A prediction often takes the form \"If I do this, then that will happen.\"",
+      "A control group is a comparison group that is treated the same, except for the one change being tested.",
+      "Scientists avoid saying an idea is proven for good, since later findings can change the picture."
+    ],
+    "example": "Your lamp will not light. You guess that the bulb is dead, and predict that a new bulb will fix it. You change the bulb and the lamp stays dark. You drop that idea and test another one, such as a broken wall socket.",
+    "didYouKnow": "Velcro began with curiosity. In the 1940s, a man wondered why burr seeds clung to him and his dog, saw tiny hooks, and experimented until he had a fastener that gripped in a similar way.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: The Study of Life",
+      "section": "1.1 The Science of Biology",
+      "heading": "The Scientific Method",
+      "url": "https://openstax.org/books/biology-2e/pages/1-1-the-science-of-biology",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66427"
+    },
+    "questions": [
+      {
+        "q": "What is a hypothesis?",
+        "options": [
+          "A final law that can never change",
+          "A tool for measuring results",
+          "A list of every observation made",
+          "A suggested explanation that can be tested"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Why does an experiment use a control group?",
+        "options": [
+          "To make the experiment run faster",
+          "To prove the hypothesis forever",
+          "To compare results without the change being tested",
+          "To replace the need for observation"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-ice-floats",
+    "subject": "science",
+    "title": "Why Ice Floats on Water",
+    "hook": "Most solids sink in their own liquid. Ice does the opposite, and pond life depends on it.",
+    "what": "Ice floats because it is less dense than liquid water, meaning the same space holds less of it. The cause is hydrogen bonds, which are weak attractions between neighboring water molecules (the tiny units that water is made of). When water freezes, these bonds hold the molecules in a regular pattern that keeps them farther apart.",
+    "points": [
+      "In liquid water, hydrogen bonds keep breaking and forming again as molecules slide past one another.",
+      "Most other liquids pack more tightly when they turn solid, so their solid form is heavier for its size.",
+      "A layer of ice on a pond acts like a blanket that helps protect the plants and animals underneath from freezing.",
+      "Freezing can harm living things because ice crystals tear the delicate membranes (thin skins) that their cells need."
+    ],
+    "example": "Drop an ice cube into a glass of water and it bobs at the top. An iceberg at sea floats for the same reason, only on a far larger scale.",
+    "didYouKnow": "Cells can survive being frozen only if another liquid, such as glycerol, takes the place of their water for a while.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: The Chemical Foundation of Life",
+      "section": "2.2 Water",
+      "heading": "Water’s States: Gas, Liquid, and Solid",
+      "url": "https://openstax.org/books/biology-2e/pages/2-2-water",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66434"
+    },
+    "questions": [
+      {
+        "q": "Why does ice float on liquid water?",
+        "options": [
+          "It contains trapped sunlight",
+          "It has no hydrogen bonds at all",
+          "It is warmer than the water below",
+          "It is less dense than liquid water"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "How does a layer of ice help life in a pond?",
+        "options": [
+          "It feeds the fish",
+          "It lets in extra air",
+          "It insulates the water below",
+          "It makes the water salty"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-cell-theory",
+    "subject": "science",
+    "title": "The Cell Theory",
+    "hook": "Every living thing you have ever met is built from the same basic unit: the cell.",
+    "what": "Nothing smaller than a cell counts as a living thing. Some living things, such as bacteria, are a single cell, while a human is made of many. The cell theory sums this up in three ideas about what living things are made of and where new cells come from.",
+    "points": [
+      "All living things are made of one or more cells.",
+      "Cells are the basic building blocks of life.",
+      "New cells come from cells that already exist.",
+      "Matthias Schleiden and Theodor Schwann, two scientists who studied tissues, proposed the combined theory by the late 1830s.",
+      "In 1665, Robert Hooke used the word \"cell\" for the little boxes he saw in cork."
+    ],
+    "example": "When a cut on your finger heals, the fresh skin does not appear from nowhere. Under this theory, each new cell there came from a cell that was already in your body.",
+    "didYouKnow": "Look through a light microscope and the picture is flipped: a sample that points right on the glass slide appears to point left, and its top appears at the bottom.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: Cell Structure",
+      "section": "4.1 Studying Cells",
+      "heading": "Cell Theory",
+      "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66445"
+    },
+    "questions": [
+      {
+        "q": "Which idea is part of the cell theory?",
+        "options": [
+          "Cells can form from dust",
+          "Only animals are made of cells",
+          "New cells come from existing cells",
+          "All cells are visible to the eye"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What did Robert Hooke look at when he named the cell?",
+        "options": [
+          "Pond water",
+          "Human blood",
+          "A pea flower",
+          "Cork"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-photosynthesis",
+    "subject": "science",
+    "title": "Photosynthesis",
+    "hook": "Plants build their own food out of light, water and a gas in the air.",
+    "what": "Photosynthesis is how plants, algae and some bacteria capture the energy in sunlight and store it in sugars. They take in carbon dioxide (a gas in the air) and water. They end up with energy-rich sugar molecules and release oxygen.",
+    "points": [
+      "It happens in two stages: one captures light energy, and the next uses that energy to build sugar.",
+      "In plants, the work takes place in chloroplasts, small structures inside leaf cells.",
+      "Chlorophyll is the pigment, or light-absorbing substance, that first catches the light.",
+      "Tiny openings in leaves, called stomata, let gases in and out."
+    ],
+    "example": "A wolf that eats a deer is still running on sunlight. The deer got its energy from plants, and the plants got theirs from the sun.",
+    "didYouKnow": "The energy released when we burn coal and oil today is sunlight that photosynthesis stored between about 350 and 200 million years ago.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: Photosynthesis",
+      "section": "8.1 Overview of Photosynthesis",
+      "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66473"
+    },
+    "questions": [
+      {
+        "q": "Which gas does photosynthesis release?",
+        "options": [
+          "Carbon dioxide",
+          "Nitrogen",
+          "Oxygen",
+          "Helium"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Where does photosynthesis take place in a plant cell?",
+        "options": [
+          "In the chloroplasts",
+          "In the stomata openings",
+          "In the carbon dioxide",
+          "In the oxygen it releases"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-mendels-peas",
+    "subject": "science",
+    "title": "Mendel's Pea Plants",
+    "hook": "A monk counting pea plants uncovered rules of inheritance that others missed for decades.",
+    "what": "Gregor Mendel was a monk and teacher who bred garden peas to study how traits (features such as flower color) pass from parents to offspring. Many people then thought parents' features blended together, like paints. Mendel's counts showed that features stay separate and can reappear later.",
+    "points": [
+      "When he crossed violet-flowered plants with white-flowered ones, all the first set of offspring had violet flowers.",
+      "In the next generation, white flowers came back, at about one white for every three violet.",
+      "He called the trait that showed up dominant and the one that could stay hidden recessive.",
+      "He proposed that each plant has two copies for a trait and hands one of them to each offspring."
+    ],
+    "example": "Imagine a plant that carries one violet copy and one white copy. Its flowers look violet, yet it can still pass the white copy to its offspring, where white may show up again.",
+    "didYouKnow": "Mendel was not recognized for this work during his lifetime. Other scientists rediscovered it in 1900, more than thirty years after he published it in 1866.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 12: Mendel's Experiments and Heredity",
+      "section": "12.1 Mendel’s Experiments and the Laws of Probability",
+      "heading": "Garden Pea Characteristics Revealed the Basics of Heredity",
+      "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66486"
+    },
+    "questions": [
+      {
+        "q": "What happened to white flowers in Mendel's first set of offspring?",
+        "options": [
+          "They turned pale violet",
+          "They made up half the plants",
+          "They did not appear",
+          "They were the only color seen"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is a recessive trait?",
+        "options": [
+          "One that can stay hidden and reappear later",
+          "One that always shows in every plant",
+          "One that blends two colors together",
+          "One that is never passed on"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-dna-double-helix",
+    "subject": "science",
+    "title": "DNA's Double Helix",
+    "hook": "The instructions inside your cells are written on a twisted ladder of just four chemical letters.",
+    "what": "DNA is the molecule that carries genetic information. In the 1950s, James Watson and Francis Crick proposed that it is made of two strands wound around each other, a shape called a double helix. You can picture it as a ladder that has been twisted.",
+    "points": [
+      "The sides of the ladder are alternating units of sugar and phosphate (a group built around the element phosphorus).",
+      "The rungs are pairs of bases, which are small nitrogen-containing parts known as A, T, G and C.",
+      "A always pairs with T, and G always pairs with C, so one strand tells you what the other holds.",
+      "Watson and Crick relied on X-ray data produced by the researcher Rosalind Franklin."
+    ],
+    "example": "Think of a zipper where each tooth fits only one kind of partner. If one side of a short stretch reads A, T, G, the matching side must read T, A, C.",
+    "didYouKnow": "The 1962 Nobel Prize for this work went to Watson, Crick and Maurice Wilkins. Franklin was not included: she had died, and the prize is not awarded after death.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 14: DNA Structure and Function",
+      "section": "14.2 DNA Structure and Sequencing",
+      "heading": "DNA Structure and Sequencing",
+      "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66387"
+    },
+    "questions": [
+      {
+        "q": "In DNA, which base pairs with A?",
+        "options": [
+          "G",
+          "C",
+          "T",
+          "Another A"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Who produced the X-ray data that Watson and Crick relied on?",
+        "options": [
+          "Rosalind Franklin",
+          "Lynn Margulis",
+          "Gregor Mendel",
+          "Robert Hooke"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-natural-selection",
+    "subject": "science",
+    "title": "Natural Selection",
+    "hook": "Why do finches on neighboring islands have such different beaks? The answer changed biology.",
+    "what": "Natural selection is the way living things with helpful inherited features tend to survive and have more young. Those features then become more common over many generations. Charles Darwin and Alfred Russel Wallace each worked out this idea on their own in the mid-1800s.",
+    "points": [
+      "Many features are passed from parents to their young.",
+      "More young are born than can survive, so they compete for food and other needs.",
+      "Individuals differ from one another, and some differences make survival and breeding more likely.",
+      "Over time, a population (a group of one kind of living thing in one area) becomes better suited to its surroundings.",
+      "On the Galápagos Islands, Darwin studied finches and realized that their different beak shapes suited different foods."
+    ],
+    "example": "Picture beetles on dark soil, some brown and some bright green. If birds spot the green ones more easily, more brown beetles live to breed. After many generations, most beetles may be brown.",
+    "didYouKnow": "Scientists Peter and Rosemary Grant saw the average beak size of one finch species on a Galápagos island shrink after unusually rainy weather left plenty of small seeds but few large, hard ones.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 18: Evolution and the Origin of Species",
+      "section": "18.1 Understanding Evolution",
+      "heading": "Charles Darwin and Natural Selection",
+      "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66518"
+    },
+    "questions": [
+      {
+        "q": "What happens to helpful inherited features under natural selection?",
+        "options": [
+          "They disappear in one generation",
+          "They become more common over generations",
+          "They are learned by watching others",
+          "They stop being passed to young"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Who worked out natural selection independently of Darwin?",
+        "options": [
+          "Gregor Mendel",
+          "Robert Hooke",
+          "Francis Crick",
+          "Alfred Russel Wallace"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-helpful-microbes",
+    "subject": "science",
+    "title": "Helpful Microbes",
+    "hook": "Only a few kinds of bacteria and their relatives cause disease. Many others keep us alive.",
+    "what": "Prokaryotes are tiny single-celled living things, such as bacteria, that have no nucleus (the compartment that holds DNA in our cells). Some cause illness, but many do useful work in our bodies, in soil and water, and in food making.",
+    "points": [
+      "Bacteria on our skin and in our gut help protect us from germs, digest food and make some vitamins.",
+      "Some bacteria turn nitrogen gas from the air into a form that plants can use.",
+      "Humans have long used bacteria to make foods such as cheese and yogurt.",
+      "Certain microbes help clean up pollution, a process called bioremediation."
+    ],
+    "example": "A farmer might grow beans or peas in a field. Bacteria living in small lumps on their roots capture nitrogen from the air, which gives the soil a natural fertilizer.",
+    "didYouKnow": "Some bacteria feed on spilled oil. When conditions are ideal, they and their relatives can break down as much as 80 percent of the oil that does not easily evaporate within one year.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 22: Prokaryotes: Bacteria and Archaea",
+      "section": "22.5 Beneficial Prokaryotes",
+      "url": "https://openstax.org/books/biology-2e/pages/22-5-beneficial-prokaryotes",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66549"
+    },
+    "questions": [
+      {
+        "q": "What do some bacteria do with nitrogen from the air?",
+        "options": [
+          "Turn it into pure oxygen",
+          "Store it inside human blood",
+          "Change it into crude oil",
+          "Turn it into a form plants can use"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is bioremediation?",
+        "options": [
+          "Growing plants without any soil",
+          "Making medicine from tree bark",
+          "Using microbes to remove pollution",
+          "Freezing food to keep it fresh"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-endosymbiosis",
+    "subject": "science",
+    "title": "Endosymbiosis",
+    "hook": "The power plants inside your cells may once have been free-living bacteria.",
+    "what": "Endosymbiosis is when one cell takes in another and the two go on living together, to the benefit of both. The theory says this helped create complex cells like ours. Mitochondria, the parts of a cell that release usable energy with the help of oxygen, are thought to descend from captured bacteria.",
+    "points": [
+      "The American biologist Lynn Margulis developed the theory in the 1960s.",
+      "It met resistance at first, but its basic idea is now widely accepted.",
+      "Mitochondria have their own DNA in a circle, as bacteria do.",
+      "They have two outer layers, called membranes, which fits one cell being swallowed by another.",
+      "New mitochondria come only from older ones, which divide much as bacteria do."
+    ],
+    "example": "Imagine a lodger who moves into a house and pays rent by running the generator. After many generations, neither the household nor the lodger can manage alone.",
+    "didYouKnow": "The idea has early roots. In the late 1800s, people viewing mitochondria through light microscopes saw wriggling, worm-like shapes, and a few guessed these were bacteria living in cells.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 23: Protists",
+      "section": "23.1 Eukaryotic Origins",
+      "heading": "Endosymbiotic Theory",
+      "url": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66552"
+    },
+    "questions": [
+      {
+        "q": "Which parts of our cells are thought to descend from bacteria?",
+        "options": [
+          "The nucleus walls",
+          "Mitochondria",
+          "Red blood cells",
+          "Stomach linings"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Who developed the endosymbiotic theory?",
+        "options": [
+          "Rosalind Franklin",
+          "Alfred Russel Wallace",
+          "Theodor Schwann",
+          "Lynn Margulis"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-pollination",
+    "subject": "science",
+    "title": "Pollination",
+    "hook": "Flowers cannot walk, so many of them recruit insects, birds, bats or the wind to help them breed.",
+    "what": "Pollination is the moving of pollen (a fine powder that carries a plant's male sex cells) to the stigma, the part of a flower that catches it. This is an early step toward making seeds. Pollen can stay on the same plant or travel to another one of the same kind.",
+    "points": [
+      "Moving pollen between different plants mixes their genes (inherited instructions), giving young plants more variety.",
+      "Bees often visit bright, scented flowers, and pollen clings to their fuzzy hair.",
+      "Flowers visited by bats at night are usually large, pale and strongly scented.",
+      "Wind-pollinated plants, such as grasses, tend to have small, plain flowers and lots of light pollen."
+    ],
+    "example": "A bumblebee crawls into one flower to feed and comes out dusted with pollen. At the next flower, some of that dust rubs off, and the bee has done the plant a delivery without meaning to.",
+    "didYouKnow": "Some orchids trick their visitors. One gives off a smell like a female wasp's mating signal, so male wasps land on it and carry its pollen away.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 32: Plant Reproduction",
+      "section": "32.2 Pollination and Fertilization",
+      "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66608"
+    },
+    "questions": [
+      {
+        "q": "What is pollination?",
+        "options": [
+          "The growth of a new root",
+          "The moving of pollen to a flower's stigma",
+          "The falling of ripe fruit",
+          "The making of sugar in leaves"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which flowers suit night-visiting bats?",
+        "options": [
+          "Small green ones with no scent",
+          "Bright red ones that open at noon",
+          "Large, pale ones with a strong scent",
+          "Tiny ones that float on water"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-homeostasis",
+    "subject": "science",
+    "title": "Homeostasis",
+    "hook": "Your body is constantly making small corrections to stay within safe limits, even while you rest.",
+    "what": "Homeostasis is the way a living body keeps its inner conditions, such as temperature and blood sugar, within a healthy range. Each condition has a target level, called a set point. When something drifts away from it, the body senses the change and acts to bring it back.",
+    "points": [
+      "A sensor notices a change, a control center (usually the brain) decides what to do, and a muscle or gland (an organ that releases substances) carries it out.",
+      "In negative feedback, the response pushes against the change. This is the body's main method.",
+      "In positive feedback, the response builds the change up, as when blood forms a clot.",
+      "After a meal, the hormone insulin (a chemical messenger) lowers the sugar level in the blood."
+    ],
+    "example": "It works rather like a home thermostat. When you get too hot, you sweat and blood flow to your skin increases. When you get too cold, you shiver and less blood goes to the skin.",
+    "didYouKnow": "A fever is now understood as a normal defense. The body's temperature target is turned up, which helps its protective cells and works against invading germs.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 33: The Animal Body: Basic Form and Function",
+      "section": "33.3 Homeostasis",
+      "url": "https://openstax.org/books/biology-2e/pages/33-3-homeostasis",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66613"
+    },
+    "questions": [
+      {
+        "q": "What is a set point?",
+        "options": [
+          "The target level the body tries to hold",
+          "The highest temperature a cell survives",
+          "The place where blood is made",
+          "A type of muscle that shivers"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does negative feedback do?",
+        "options": [
+          "Makes a change grow faster",
+          "Stops all body processes",
+          "Ignores changes while you sleep",
+          "Pushes against a change to reverse it"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-immune-memory",
+    "subject": "science",
+    "title": "Immune Memory",
+    "hook": "Your body keeps a record of past invaders, which is why vaccines can protect you.",
+    "what": "Your immune system, the body's defense against germs, has a part that learns. After it meets a new germ, it keeps some special white blood cells called memory cells. If the same germ returns, these cells act quickly, sometimes before you even notice an infection.",
+    "points": [
+      "The first meeting with a germ brings a slow response, because the right cells must first be found and switched on.",
+      "On a second meeting, that search is skipped.",
+      "The second response can make tens to hundreds of times more antibodies (proteins that target the germ).",
+      "A vaccine shows the body a harmless form or part of a germ, so memory forms without the illness."
+    ],
+    "example": "Think of a doorman who once dealt with a troublemaker. The first time took a while. The next time, he recognizes the face at once and stops the person at the door.",
+    "didYouKnow": "Memory cells do not last equally long. Some survive for decades, but protection against tetanus needs a booster shot every ten years because those cells live only that long.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 42: The Immune System",
+      "section": "42.2 Adaptive Immune Response",
+      "heading": "Immunological Memory",
+      "url": "https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66664"
+    },
+    "questions": [
+      {
+        "q": "Why is the second response to a germ faster?",
+        "options": [
+          "The germ has become weaker",
+          "The body stops making antibodies",
+          "White blood cells are no longer needed",
+          "Memory cells are already in place"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "How does a vaccine protect you?",
+        "options": [
+          "It builds memory without causing the illness",
+          "It kills all germs in the air",
+          "It replaces your white blood cells",
+          "It lowers your body temperature for good"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-energy-flow",
+    "subject": "science",
+    "title": "Energy Flow and Food Chains",
+    "hook": "Why are there so many more plants than top hunters? Energy leaks away at every step.",
+    "what": "An ecosystem is a community of living things and their surroundings. Energy moves through it one way: from producers, which make their own food, to the animals that eat them, and then to the animals that eat those. Each feeding step is called a trophic level.",
+    "points": [
+      "Most ecosystems run on sunlight captured by plants, algae and some bacteria.",
+      "A lot of energy is lost at each step, much of it as heat.",
+      "After about four to six transfers, too little energy remains to support another level.",
+      "A diagram of the energy at each level forms a pyramid that is always widest at the bottom."
+    ],
+    "example": "In a meadow, grass feeds grasshoppers, grasshoppers feed frogs, and frogs feed snakes. Only part of the energy in the grass ever reaches the snakes, so there are far fewer snakes than blades of grass.",
+    "didYouKnow": "Some harmful substances build up as they pass up a food chain. The pesticide (pest killer) DDT collected in fish-eating birds and made their eggshells so fragile that more eggs broke.",
+    "source": {
+      "book": "Biology 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 46: Ecosystems",
+      "section": "46.2 Energy Flow through Ecosystems",
+      "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-biology-bundle:m66702"
+    },
+    "questions": [
+      {
+        "q": "Why are food chains usually short?",
+        "options": [
+          "Animals dislike eating other animals",
+          "Sunlight only reaches the top level",
+          "Too little energy is left after several steps",
+          "Plants stop growing after a while"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What happened to fish-eating birds that collected DDT?",
+        "options": [
+          "Their beaks grew longer",
+          "Their eggshells became fragile",
+          "They stopped eating fish",
+          "They began to make their own food"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-states-of-matter",
+    "subject": "science",
+    "title": "States of Matter",
+    "hook": "Solid, liquid and gas are familiar, but there is a fourth state that shines in the stars.",
+    "what": "Matter is anything that takes up space and has mass (an amount of stuff). On Earth we usually meet it in three states: solid, liquid and gas. They differ in whether they keep their own shape and whether they keep the same volume, which is the space they fill.",
+    "points": [
+      "A solid is stiff and holds its own shape.",
+      "A liquid can be poured and fits itself to whatever holds it, while filling about the same amount of space.",
+      "A gas spreads out to take both the shape and the volume of its container.",
+      "Plasma is a gas-like state with many electrically charged particles, found inside stars and in lightning."
+    ],
+    "example": "Pour juice from a tall glass into a wide bowl. Its shape changes, but you have the same amount of space filled. Air let out of a balloon, by contrast, spreads through the whole room.",
+    "didYouKnow": "Without gravity, a liquid does not sit flat at the bottom of a cup. It pulls itself into the shape of a ball.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: Essential Ideas",
+      "section": "1.2 Phases and Classification of Matter",
+      "heading": "Phases and Classification of Matter",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68667"
+    },
+    "questions": [
+      {
+        "q": "Which state takes both the shape and volume of its container?",
+        "options": [
+          "Solid",
+          "Liquid",
+          "Gas",
+          "None of them"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What sets plasma apart from an ordinary gas?",
+        "options": [
+          "It has many electrically charged particles",
+          "It keeps a fixed shape",
+          "It has no mass at all",
+          "It only exists at freezing temperatures"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-dalton-atomic-theory",
+    "subject": "science",
+    "title": "Dalton's Atomic Theory",
+    "hook": "An English schoolteacher argued that everything is built from tiny particles, and changed chemistry.",
+    "what": "Atoms are the tiniest pieces of an element (a basic substance such as copper or oxygen) that can join in chemical changes. John Dalton, first publishing in 1807, used the idea of atoms to explain how matter behaves. Many of his ideas still hold in modern science.",
+    "points": [
+      "In his theory, matter is made of extremely small atoms.",
+      "He held that each element has its own kind of atom, which behaves unlike the atoms of any other.",
+      "He proposed that a compound (a substance made of two or more elements) combines their atoms in simple counts, such as one to two.",
+      "For him, a chemical change only rearranges atoms, without creating or destroying any."
+    ],
+    "example": "Think of building blocks. You can pull a toy house apart and build a car from the same pieces. In Dalton's view, a chemical reaction likewise regroups atoms into new substances without losing any.",
+    "didYouKnow": "Thinkers in ancient Greece talked about atoms as early as the fifth century BC, but they apparently never thought of testing the idea with experiments.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Atoms, Molecules, and Ions",
+      "section": "2.1 Early Ideas in Atomic Theory",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-1-early-ideas-in-atomic-theory",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68685"
+    },
+    "questions": [
+      {
+        "q": "In Dalton's theory, what happens to atoms in a chemical change?",
+        "options": [
+          "They are destroyed",
+          "They turn into new elements",
+          "They are rearranged",
+          "They are created from energy"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "When did Dalton first publish his atomic theory?",
+        "options": [
+          "1607",
+          "1707",
+          "1807",
+          "1907"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-isotopes",
+    "subject": "science",
+    "title": "Isotopes",
+    "hook": "Two atoms can be the same element and still not weigh the same.",
+    "what": "An atom has a tiny center, the nucleus, holding protons (with a positive charge) and neutrons (with no charge). Much lighter electrons (negative) surround it. The number of protons decides which element it is. Isotopes are atoms of one element with different numbers of neutrons.",
+    "points": [
+      "Every magnesium atom has 12 protons, but it can have 12, 13 or 14 neutrons.",
+      "An isotope is often named by its total of protons and neutrons, such as magnesium-24.",
+      "Because most elements are mixtures of isotopes, the weight listed for an element is an average.",
+      "The average takes into account how common each isotope is."
+    ],
+    "example": "Imagine a bag of mostly large apples with a few small ones. The average weight of an apple in the bag may match none of them exactly. An element's listed atomic weight works in a similar way.",
+    "didYouKnow": "Scientists can compare two isotopes of oxygen in an ice core, a long tube drilled from ice, to work out past temperatures.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Atoms, Molecules, and Ions",
+      "section": "2.3 Atomic Structure and Symbolism",
+      "heading": "Isotopes",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68692"
+    },
+    "questions": [
+      {
+        "q": "What makes isotopes of one element different?",
+        "options": [
+          "Their number of protons",
+          "Their number of neutrons",
+          "Their chemical symbol",
+          "Their lack of a nucleus"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What decides which element an atom is?",
+        "options": [
+          "The number of neutrons",
+          "The size of the sample",
+          "The number of protons",
+          "The temperature"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-periodic-table",
+    "subject": "science",
+    "title": "The Periodic Table",
+    "hook": "One chart arranges the elements so well that it once predicted some nobody had found.",
+    "what": "The periodic table is a chart of the elements, the basic substances everything is made of. It lists them in order of atomic number, the count of protons (positive particles) in the center of each atom. Elements with similar behavior line up in the same column.",
+    "points": [
+      "Columns are called groups, and there are 18 of them.",
+      "Rows are called periods, and there are seven.",
+      "Elements fall into broad classes: metals, nonmetals, and in-between ones called metalloids.",
+      "Dimitri Mendeleev and Lothar Meyer each published early versions, around 1869 and 1870.",
+      "Mendeleev used his table to predict unknown elements."
+    ],
+    "example": "A well-organized kitchen keeps similar things together. In the same way, lithium, sodium and potassium share a column: all are shiny, carry electricity well and react in similar ways.",
+    "didYouKnow": "Drug researcher Gertrude Elion used the likeness of sulfur and oxygen, which share a column, to disrupt the copying of cells. Her work led to important treatments for leukemia, a blood cancer.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Atoms, Molecules, and Ions",
+      "section": "2.5 The Periodic Table",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68695"
+    },
+    "questions": [
+      {
+        "q": "What order are elements listed in on the modern table?",
+        "options": [
+          "By atomic number",
+          "By date of discovery",
+          "By color",
+          "By name"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What do elements in the same column share?",
+        "options": [
+          "The same weight",
+          "Similar properties",
+          "The same discoverer",
+          "The same number of protons"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-ionic-bonds",
+    "subject": "science",
+    "title": "Ionic Bonds",
+    "hook": "A soft metal that reacts wildly with water and a poisonous gas combine to make table salt.",
+    "what": "An ion is an atom or group of atoms with an electric charge, gained by losing or gaining electrons (tiny negative particles). An ionic bond is the pull between a positive ion and a negative ion. Substances made of elements joined this way are called ionic compounds, or salts.",
+    "points": [
+      "A metal atom usually loses electrons and becomes positive.",
+      "A nonmetal atom usually gains them and becomes negative.",
+      "The total positive and negative charges balance, so the compound as a whole is neutral.",
+      "Ionic solids tend to be stiff but easy to shatter, with high melting points.",
+      "They carry electricity well when melted or dissolved, because the ions can move."
+    ],
+    "example": "The salt you shake on food is sodium chloride. Stir it into a glass of water and it dissolves, freeing sodium and chloride ions to move around.",
+    "didYouKnow": "There is no such thing as a single molecule, or separate small unit, of table salt. Each ion pulls equally on all its opposite neighbors, so they stack into a large three-dimensional grid.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Chemical Bonding and Molecular Geometry",
+      "section": "7.1 Ionic Bonding",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68737"
+    },
+    "questions": [
+      {
+        "q": "What holds an ionic bond together?",
+        "options": [
+          "Shared electrons",
+          "Gravity between atoms",
+          "A layer of water",
+          "Pull between opposite charges"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Why can melted salt carry electricity?",
+        "options": [
+          "Its ions can move freely",
+          "It turns into a metal",
+          "It has no charges left",
+          "It becomes a gas"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-covalent-bonds",
+    "subject": "science",
+    "title": "Covalent Bonds",
+    "hook": "Many atoms hold together by sharing, and they do not always share fairly.",
+    "what": "A covalent bond forms when two atoms share a pair of electrons (tiny negative particles). The center of each atom pulls on the shared pair, and that joint pull holds them together. These bonds often join one nonmetal, such as hydrogen or chlorine, to another.",
+    "points": [
+      "Two identical atoms share the pair equally.",
+      "Different atoms may share unequally, giving a polar bond: one end is slightly negative and the other slightly positive.",
+      "Electronegativity is the name for how strongly an atom pulls shared electrons toward itself.",
+      "Breaking a bond takes energy, while forming one releases energy.",
+      "Compared with salt-like compounds, substances with these bonds usually melt and boil at lower temperatures."
+    ],
+    "example": "Picture two friends holding one blanket. If both pull equally, it stays in the middle. If one pulls harder, more of it ends up on that side, much as electrons shift toward a stronger atom.",
+    "didYouKnow": "Linus Pauling, a pioneer in the study of bonds, won Nobel Prizes in chemistry and in peace. Nobody else has received two without sharing either one.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Chemical Bonding and Molecular Geometry",
+      "section": "7.2 Covalent Bonding",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68738"
+    },
+    "questions": [
+      {
+        "q": "What happens in a covalent bond?",
+        "options": [
+          "Atoms swap their centers",
+          "One atom is destroyed",
+          "Atoms share electrons",
+          "Water glues atoms together"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is a polar bond?",
+        "options": [
+          "A bond found only in ice",
+          "A bond with unequally shared electrons",
+          "A bond with no electrons",
+          "A bond between identical atoms"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-intermolecular-forces",
+    "subject": "science",
+    "title": "Forces Between Molecules",
+    "hook": "Weak pulls between molecules help decide whether something is a gas, a liquid or a solid.",
+    "what": "Molecules are groups of atoms joined together. Besides the strong bonds inside each molecule, there are usually much weaker attractions between one molecule and the next. Whether a substance is solid, liquid or gas depends on how these pulls compare with the energy of the moving particles.",
+    "points": [
+      "Heating gives particles more energy of motion, which helps them break away from one another.",
+      "Dispersion forces are brief pulls caused by electrons shifting around; larger molecules tend to have stronger ones.",
+      "Hydrogen bonds are a stronger kind, found where hydrogen is joined to oxygen, nitrogen or fluorine.",
+      "Even hydrogen bonds are only about 5 to 10 percent as strong as the bonds inside molecules."
+    ],
+    "example": "A disposable lighter holds butane, which is normally a gas. Squeezing it inside the lighter pushes the molecules so close that their attractions can hold them together as a liquid.",
+    "didYouKnow": "A gecko can climb smooth walls without glue or suction. Its toes carry hundreds of thousands of tiny, branching hairs, and the weak dispersion forces over all their tips add up to support many times its weight.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 10: Liquids and Solids",
+      "section": "10.1 Intermolecular Forces",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68761"
+    },
+    "questions": [
+      {
+        "q": "What do hydrogen bonds do?",
+        "options": [
+          "Join atoms inside every metal",
+          "Split atoms into smaller parts",
+          "Push gas particles far apart",
+          "Attract one molecule to another"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Why does heating help a liquid turn into gas?",
+        "options": [
+          "It makes molecules heavier",
+          "It gives particles energy to break away",
+          "It creates new atoms",
+          "It removes all the electrons"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-catalysts",
+    "subject": "science",
+    "title": "Catalysts",
+    "hook": "Some substances speed up a chemical reaction and come out the other side unused.",
+    "what": "A catalyst is a substance that makes a chemical reaction go faster without being used up. A reaction needs a certain push of energy to get started, called the activation energy. A catalyst offers a different route that needs less of it.",
+    "points": [
+      "The catalyst takes part in the reaction but is formed again by the end.",
+      "Some catalysts are mixed in with the starting materials; others are solids whose surface hosts the reaction.",
+      "Most gasoline cars have a catalytic converter, where metals such as platinum help turn harmful exhaust gases into less harmful ones.",
+      "Enzymes, usually proteins, are the catalysts that control many reactions in living things."
+    ],
+    "example": "Think of walking over a steep hill or taking a lower pass through it. Both paths reach the same village, but the easier route lets far more people get there in an hour.",
+    "didYouKnow": "Certain human-made chemicals release chlorine atoms high in the sky. There, one atom can act as a catalyst again and again, wrecking thousands of molecules of ozone, the gas that screens out harmful ultraviolet light.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 12: Kinetics",
+      "section": "12.7 Catalysis",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-7-catalysis",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68795"
+    },
+    "questions": [
+      {
+        "q": "What happens to a catalyst during a reaction?",
+        "options": [
+          "It is completely used up",
+          "It is formed again and not used up",
+          "It turns into heat",
+          "It stops the reaction from happening"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How does a catalyst speed up a reaction?",
+        "options": [
+          "By adding more starting material",
+          "By making the container smaller",
+          "By cooling the mixture",
+          "By offering a route that needs less energy"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-le-chatelier",
+    "subject": "science",
+    "title": "Le Chatelier's Principle",
+    "hook": "Disturb a balanced chemical reaction and it pushes back. A fizzy drink going flat shows how.",
+    "what": "Some reactions run both forward and backward. When both directions go at the same speed, the mixture is in equilibrium: a busy balance with no overall change. Le Chatelier's principle says that if you disturb this balance, the mixture shifts in a way that restores it.",
+    "points": [
+      "Adding more of a starting substance pushes the reaction forward to use some of it up.",
+      "Removing a product (something the reaction makes) also pushes it forward.",
+      "A change in temperature can shift the balance too.",
+      "A catalyst, which speeds up a reaction, gets the mixture to balance sooner but does not move the balance point."
+    ],
+    "example": "A sealed bottle of soda holds carbon dioxide gas above the liquid, in balance with the gas dissolved in it. Open the cap and the gas escapes, so more comes out of the liquid. Leave it open and the drink goes flat.",
+    "didYouKnow": "In 1767, Joseph Priestley found a way to put carbon dioxide into water, using gas made by reacting sulfuric acid with chalk. It was an early link between chemistry and soft drinks.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 13: Fundamental Equilibrium Concepts",
+      "section": "13.3 Shifting Equilibria: Le Châtelier’s Principle",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68799"
+    },
+    "questions": [
+      {
+        "q": "What does a mixture at equilibrium do when disturbed?",
+        "options": [
+          "It stops reacting forever",
+          "It turns completely into gas",
+          "It shifts to restore balance",
+          "It loses all its energy"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why does an open soda go flat?",
+        "options": [
+          "Sugar sinks to the bottom",
+          "Carbon dioxide leaves the drink",
+          "Water turns into acid",
+          "The bottle adds air bubbles"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-acids-bases-ph",
+    "subject": "science",
+    "title": "Acids, Bases and pH",
+    "hook": "One short number tells you whether a liquid is acidic like vinegar, or the opposite.",
+    "what": "The pH scale describes how acidic a water-based liquid is. It depends on the amount of hydronium ions, which are water molecules carrying an extra positive hydrogen particle. Acids have more of them than pure water does. Bases, the opposite of acids, have fewer.",
+    "points": [
+      "At 25 degrees Celsius (room temperature), a neutral liquid has a pH of 7.",
+      "Below 7 is acidic, and above 7 is basic.",
+      "A lower number means more hydronium ions.",
+      "Each step of one unit means a tenfold change in their concentration (how many are packed into a given amount of liquid)."
+    ],
+    "example": "Vinegar has a pH of about 2.4, so it is clearly acidic. Ordinary rain is mildly acidic, between 5 and 6, because carbon dioxide from the air dissolves in it.",
+    "didYouKnow": "The neutral point moves with temperature. In water at 80 degrees Celsius, a neutral liquid has a pH of about 6.31, not 7.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 14: Acid-Base Equilibria",
+      "section": "14.2 pH and pOH",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68804"
+    },
+    "questions": [
+      {
+        "q": "At room temperature, which pH is neutral?",
+        "options": [
+          "0",
+          "5",
+          "7",
+          "14"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does a pH below 7 show at room temperature?",
+        "options": [
+          "The liquid is basic",
+          "The liquid is acidic",
+          "The liquid is frozen",
+          "The liquid has no water"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-batteries",
+    "subject": "science",
+    "title": "Batteries and Fuel Cells",
+    "hook": "Inside every battery, a chemical reaction is quietly pushing electricity through your device.",
+    "what": "A battery is a device built to turn a chemical reaction into electric power. One material gives up electrons (tiny negative particles) and another takes them in. The electrons travel from one to the other through an outside path, and that flow runs your gadget.",
+    "points": [
+      "Single-use batteries cannot be recharged.",
+      "Rechargeable ones use reactions that an outside power source can run in reverse.",
+      "Lithium ion batteries, common in portable electronics, are lighter than similar batteries and lose charge only slowly when stored.",
+      "A typical car battery links six small units, called cells, of 2 volts each to give 12 volts (a volt measures electrical push)."
+    ],
+    "example": "A phone uses a rechargeable battery: plugging it in drives the reaction backward, ready for another day. Many small household gadgets instead use single-use batteries that you replace when they run down.",
+    "didYouKnow": "A fuel cell is a cousin of the battery that is fed fuel, such as hydrogen, without stopping. It typically turns that fuel's energy into useful work more than twice as efficiently as a car engine does.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 17: Electrochemistry",
+      "section": "17.5 Batteries and Fuel Cells",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68825"
+    },
+    "questions": [
+      {
+        "q": "What makes a battery rechargeable?",
+        "options": [
+          "Its reaction can be run in reverse",
+          "It contains no chemicals",
+          "It is made only of hydrogen",
+          "It is larger than other batteries"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How does a fuel cell differ from a battery?",
+        "options": [
+          "It uses no chemical reaction",
+          "It can only be used once",
+          "It produces no electricity",
+          "It is fed fuel continuously"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "science-half-life",
+    "subject": "science",
+    "title": "Radioactive Half-Life",
+    "hook": "Some atoms break down on a schedule so steady that you can plan around it.",
+    "what": "Some atoms are radioactive: their nucleus (center) is unstable and changes on its own, giving off radiation (energy or fast particles). A half-life is the time it takes for half of the radioactive atoms in a sample to change in this way.",
+    "points": [
+      "Each kind of radioactive atom has its own fixed half-life.",
+      "After one half-life, half remain; after two, a quarter remain.",
+      "Knowing it shows how long a useful material will last, or how long a dangerous one must be stored.",
+      "One example is cobalt-60, used in cancer treatment, where half of the atoms decay every 5.27 years."
+    ],
+    "example": "Start with 80 grams of cobalt-60. After 5.27 years, 40 grams of it are left. After another 5.27 years, 20 grams are left. Its radiation weakens in the same way, so hospitals must replace the source regularly.",
+    "didYouKnow": "Marie Curie, who was the first to use the word \"radioactivity,\" is the only person to have won Nobel Prizes in two different sciences: chemistry and physics.",
+    "source": {
+      "book": "Chemistry 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 21: Nuclear Chemistry",
+      "section": "21.3 Radioactive Decay",
+      "heading": "Radioactive Half-Lives",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-chemistry-bundle:m68854"
+    },
+    "questions": [
+      {
+        "q": "What is a half-life?",
+        "options": [
+          "Half the age of an atom",
+          "The time for half of the atoms to decay",
+          "The time for an atom to double",
+          "Half the weight of a nucleus"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "After two half-lives, how much of the radioactive material remains?",
+        "options": [
+          "None",
+          "Half",
+          "A quarter",
+          "All of it"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  }
+]
