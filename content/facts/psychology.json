@@ -1202,15 +1202,15 @@
     "subject": "psychology",
     "title": "Functionalism",
     "hook": "Some early psychologists asked what the mind is for, not what it is made of.",
-    "what": "Functionalism was an early school of psychology led by William James, John Dewey, and Charles Sanders Peirce. They accepted Darwin's theory of evolution by natural selection. They asked how mental activity helps a living thing fit into its environment. They also studied the whole mind at work, not only its separate parts.",
+    "what": "Functionalism was an early school of psychology led by William James, John Dewey, and Charles Sanders Peirce. They accepted Darwin's theory of natural selection, which says that traits that help living things survive and reproduce are kept. They asked how mental activity helps a living thing fit into its environment. They also studied the whole mind at work, not only its separate parts.",
     "points": [
       "Adaptation means a trait has a job in helping an individual survive and reproduce.",
       "James said psychology should study the function of behavior in the world.",
-      "Functionalists cared about how the whole mind operates, unlike structuralists, who studied its parts.",
-      "James accepted introspection, but he also used recording devices and studied the products of mental activity, plus anatomy and physiology."
+      "Functionalists cared about how the whole mind operates, unlike structuralists, an earlier school that studied the mind's separate parts.",
+      "James accepted introspection, which means looking inward at your own thoughts, but he also used recording devices and studied the products of mental activity, plus anatomy and physiology."
     ],
     "example": "A functionalist might ask why people feel fear. The answer could be that fear helps a person notice danger and act fast, which helps them stay alive.",
-    "didYouKnow": "Functionalism has a second, quieter meaning. Its followers were more interested in how the whole mind works than in its individual parts.",
+    "didYouKnow": "The book says that Wundt and James are generally credited as the founders of psychology as a science, separate from philosophy.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1250,11 +1250,11 @@
     "subject": "psychology",
     "title": "The Cognitive Revolution",
     "hook": "Psychology turned back to the mind after years of studying only behavior.",
-    "what": "For a long time, behaviorism kept psychologists focused on outside behavior. By the 1950s, new ideas from linguistics, neuroscience, and computer science revived interest in the mind. This change is called the cognitive revolution. It led to the cognitive sciences, where psychologists work with experts in other fields.",
+    "what": "For a long time, behaviorism, a view that studied only outside behavior, kept psychologists from studying the mind. By the 1950s, new ideas from linguistics, neuroscience, and computer science revived interest in the mind. This change is called the cognitive revolution. It led to the cognitive sciences, where psychologists work with experts in other fields.",
     "points": [
       "Behaviorism had pulled attention away from the mind for a long period.",
       "Noam Chomsky, an American linguist, was very influential in the early days.",
-      "In 1967, Ulric Neisser published the first textbook called Cognitive Psychology.",
+      "By 1967, Ulric Neisser had published the first textbook called Cognitive Psychology.",
       "European psychology was less shaped by behaviorism, so the revolution helped restore links between European and American psychologists."
     ],
     "example": "Imagine a researcher in the 1960s who studies how people solve a puzzle in their head. Before the revolution, she might only have counted the correct answers. Now she asks about the thinking itself.",
@@ -1281,7 +1281,7 @@
         "answer": 2
       },
       {
-        "q": "Who published the first textbook called Cognitive Psychology in 1967?",
+        "q": "By 1967, who had published the first textbook called Cognitive Psychology?",
         "options": [
           "Noam Chomsky",
           "Ulric Neisser",
@@ -1306,7 +1306,7 @@
       "Longitudinal research worries less about cohort differences because the same people are followed."
     ],
     "example": "To study eating habits, one researcher surveys the same people at 20, 30, and 40. Another researcher surveys a group of 20-year-olds, a group of 30-year-olds, and a group of 40-year-olds this month.",
-    "didYouKnow": "In surveys, younger people are more supportive of same-sex marriage than older people. The book asks if this is due to age or to the social climate each generation grew up in.",
+    "didYouKnow": "Long studies of diseases can follow tens of thousands of people for several decades. The book describes a cancer study that plans to track hundreds of thousands of people for 20 years.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1348,7 +1348,7 @@
     "hook": "Many people believe a full moon makes people act strangely. The data disagree.",
     "what": "An illusory correlation is a false link. People believe two things are related when they are not. A well-known example is the idea that the phases of the moon change human behavior. Studies show no such relationship. People often fall for these links because of habits in how they think.",
     "points": [
-      "A meta-analysis of nearly 40 studies found no link between the moon and behavior.",
+      "A review that combined nearly 40 studies found no link between the moon and behavior.",
       "We may notice odd behavior more during a full moon, but the rate stays the same all month.",
       "Confirmation bias means looking for evidence that supports a hunch and ignoring evidence against it.",
       "Research suggests illusory correlations help form prejudiced attitudes toward certain groups."
@@ -1377,7 +1377,7 @@
         "answer": 1
       },
       {
-        "q": "What did the meta-analysis of nearly 40 studies find?",
+        "q": "What did the review of nearly 40 studies find?",
         "options": [
           "Behavior changes with the moon",
           "Only men are affected",
@@ -1399,9 +1399,9 @@
       "He could not learn new facts, such as who the president was.",
       "He could learn new skills, but he did not remember learning them.",
       "He could not recognize new faces or remember events, even right after they happened.",
-      "His case showed the role of the hippocampus in turning new learning into explicit memory."
+      "His case showed that the hippocampus helps turn new learning into explicit memory, the kind of memory you are aware of and can consciously recall."
     ],
-    "example": "Suppose H.M. practiced a computer task each day. He might get better at it. Yet each day he would say he had never seen a computer before.",
+    "example": "Suppose H.M. learned to use a computer. He might get better with practice, yet each day he would have no memory of ever having used one.",
     "didYouKnow": "The book says the case gave tremendous insight into how the hippocampus helps consolidate, or lock in, new learning as explicit memory. It also mentions Clive Wearing, a musician with a similar loss.",
     "source": {
       "book": "Psychology 2e",
@@ -1442,15 +1442,15 @@
     "subject": "psychology",
     "title": "Neurotransmitters and Drugs",
     "hook": "Many medicines work by changing how brain chemicals pass their messages.",
-    "what": "Neurotransmitters are chemicals that carry messages between neurons. Some psychologists with a biological view link disorders such as depression to imbalances in these chemicals. Psychotropic medications are drugs that treat psychiatric symptoms by restoring that balance. Drugs can act as agonists, antagonists, or reuptake inhibitors.",
+    "what": "Neurotransmitters are chemicals that carry messages between nerve cells (neurons). Some psychologists with a biological view link disorders such as depression to imbalances in these chemicals. Psychotropic medicines are drugs that ease the symptoms of mental disorders by bringing these chemicals back into balance. Drugs can act as agonists, antagonists, or reuptake inhibitors.",
     "points": [
-      "An agonist mimics a neurotransmitter at the receptor site. An antagonist blocks the normal action of a neurotransmitter.",
+      "An agonist acts like a neurotransmitter and attaches to the same receptor, the spot on a cell where the chemical fits. An antagonist attaches to the receptor and stops the neurotransmitter from working.",
       "Parkinson's disease is linked with low dopamine, so dopamine agonists are a common treatment.",
-      "Reuptake inhibitors keep unused neurotransmitter active longer. SSRIs, used for depression, work this way on serotonin.",
+      "Reuptake inhibitors keep unused neurotransmitter active longer. SSRIs (selective serotonin reuptake inhibitors), used for depression, work this way on serotonin.",
       "Drugs are not instant fixes. Improvement often takes several weeks, and people respond very differently."
     ],
-    "example": "A person with depression takes an SSRI. The medicine stops serotonin from being taken back into the neuron too quickly. Serotonin stays active longer, but the person may wait weeks before feeling better.",
-    "didYouKnow": "The drug LSD is structurally very similar to serotonin, and it affects the same neurons and receptors as serotonin.",
+    "example": "A person with depression takes an SSRI. The medicine keeps serotonin active between nerve cells for longer. The person may wait weeks before feeling better.",
+    "didYouKnow": "The drug LSD has a structure very close to serotonin, so it acts on the same brain cells and receptors.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1465,8 +1465,8 @@
       {
         "q": "What does an antagonist do?",
         "options": [
-          "Copies a neurotransmitter at the receptor",
-          "Blocks a neurotransmitter's normal activity at the receptor",
+          "Acts like a neurotransmitter at the receptor",
+          "Attaches to the receptor and stops the neurotransmitter from working",
           "Makes more neurotransmitter",
           "Removes the receptor"
         ],
@@ -1498,7 +1498,7 @@
       "REM sleep may help with learning and memory, and with processing and regulating emotion."
     ],
     "example": "Imagine a person who is woken every time REM sleep starts for several nights. When finally left alone, that person spends extra time in REM sleep to catch up.",
-    "didYouKnow": "REM rebound suggests that REM sleep is homeostatically regulated, meaning the body tries to keep a balance and recover lost REM time.",
+    "didYouKnow": "The book says sleep deprivation in general is linked with a number of negative consequences.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1537,15 +1537,15 @@
     "id": "psychology-hypnosis",
     "subject": "psychology",
     "title": "Hypnosis",
-    "hook": "Hypnosis on stage is entertainment. In therapy, it is a trained skill.",
-    "what": "Hypnosis is a state of extreme self-focus in which very little attention goes to outside things. In therapy, a trained clinician uses relaxation and suggestion to try to change a patient's thoughts and perceptions. It is done with consenting clients. Most people are at least moderately hypnotizable.",
+    "hook": "Hypnosis can be a trained therapy, not just a show.",
+    "what": "Hypnosis is a state of extreme self-focus in which very little attention goes to outside things. In therapy, a trained therapist uses relaxation and suggestion to try to change a patient's thoughts and perceptions. It is done with consenting clients. Most people are at least moderately hypnotizable.",
     "points": [
       "Four parts help bring on hypnosis: focus on one thing, feel relaxed and sleepy, be open and trust the hypnotist, and use imagination.",
       "Hypnosis may improve memory or a skill, but only by a modest amount.",
       "With other techniques, it has helped somewhat with pain, depression, anxiety, smoking, and weight loss.",
       "One theory sees hypnosis as dissociation, a split in attention. Another sees it as playing a social role."
     ],
-    "example": "A patient with long-term pain sits in a quiet room. A trained clinician asks the patient to watch a ticking watch, relax, and imagine a calm place, as part of ongoing therapy.",
+    "example": "A patient with long-term pain sits in a quiet room. A trained therapist asks the patient to watch a ticking watch, relax, and imagine a calm place, as part of ongoing therapy.",
     "didYouKnow": "Brain imaging studies show that hypnotic states are linked with global changes in how the brain works.",
     "source": {
       "book": "Psychology 2e",
@@ -1572,7 +1572,7 @@
         "q": "What does the dissociation view say hypnosis is?",
         "options": [
           "A form of deep sleep",
-          "A dissociated state of consciousness",
+          "A split in attention",
           "A drug effect",
           "A lie told by the patient"
         ],
@@ -1586,15 +1586,15 @@
     "subject": "psychology",
     "title": "Pitch Perception",
     "hook": "How does the ear tell a low note from a high one? Two theories work together.",
-    "what": "Pitch is how high or low a sound seems. It depends on the frequency of the sound wave, where low frequency means low pitch. Two theories explain how the ear sorts pitches. Temporal theory focuses on how fast neurons fire. Place theory focuses on where along a membrane in the ear the sound is detected.",
+    "what": "Pitch is how high or low a sound seems. It depends on frequency, the number of sound waves per second, where low frequency means low pitch. Two theories explain how the ear sorts pitches. Temporal theory focuses on how fast nerve cells (neurons) fire. Place theory focuses on where along a membrane in the ear the sound is detected.",
     "points": [
-      "Temporal theory says frequency is coded by how active a sensory neuron is.",
-      "Place theory says the base of the basilar membrane responds best to high frequencies and the tip to low frequencies.",
-      "People hear frequencies from 20 to 20,000 Hz. A neuron cannot fire fast enough to cover this whole range.",
-      "Both theories are right. Up to about 4000 Hz both help, but higher sounds rely on place cues only."
+      "Temporal theory says the rate at which a nerve cell fires matches the frequency of the sound.",
+      "Place theory says the base of the basilar membrane, a strip inside the ear, responds best to high frequencies. Its tip responds best to low frequencies.",
+      "People hear frequencies from 20 to 20,000 Hz (hertz, or waves per second). A nerve cell cannot fire fast enough to cover this whole range.",
+      "Both theories explain part of the answer. Up to about 4000 Hz both help, but much higher sounds can only be detected using place cues."
     ],
     "example": "A piano's lowest key and highest key make waves of different frequencies. Hair cells at the tip of the basilar membrane respond to the low note. Those at the base respond to the high note.",
-    "didYouKnow": "Because of properties of sodium channels on the neuron's membrane, there is a point at which a cell simply cannot fire any faster.",
+    "didYouKnow": "A nerve cell has a speed limit. At some point it simply cannot fire any faster, so one theory cannot explain every pitch.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1617,12 +1617,12 @@
         "answer": 1
       },
       {
-        "q": "What is the range of frequencies people detect, according to the section?",
+        "q": "Why can temporal theory not explain the whole range of hearing?",
         "options": [
-          "2 to 200 Hz",
-          "20 to 20,000 Hz",
-          "200 to 2,000 Hz",
-          "2,000 to 200,000 Hz"
+          "Hearing has no range",
+          "A nerve cell cannot fire fast enough to cover it",
+          "Sounds have no frequency",
+          "The ear is too small"
         ],
         "answer": 1
       }
@@ -1634,15 +1634,15 @@
     "subject": "psychology",
     "title": "Pain Perception",
     "hook": "Pain feels bad, but it protects you. Some people are born unable to feel it.",
-    "what": "Pain is an unpleasant experience with both physical and psychological parts. It is useful because it alerts us to injury and pushes us away from the cause. Pain can be inflammatory, signaling tissue damage, or neuropathic, caused by damage to neurons. A rare condition prevents people from feeling pain at all.",
+    "what": "Pain is an unpleasant experience with both physical and psychological parts. It is useful because it alerts us to injury and pushes us away from the cause. Pain can be inflammatory, signaling tissue damage, or neuropathic, caused by damage to nerve cells (neurons). A rare condition prevents people from feeling pain at all.",
     "points": [
       "Pain makes us gentler with injured body parts, which lowers the risk of more injury.",
       "Neuropathic pain happens when damaged neurons send exaggerated pain signals to the brain.",
-      "Treatments range from relaxation therapy to analgesic medications to deep brain stimulation.",
+      "Treatments range from relaxation therapy to pain-killing medicines (analgesics) to deep brain stimulation. The best choice depends on the person.",
       "People with congenital insensitivity to pain can feel temperature and pressure but not pain."
     ],
     "example": "A child touches a hot stove and pulls the hand away at once because of pain. A child who cannot feel pain might not move the hand, and the burn could be serious.",
-    "didYouKnow": "People with congenital analgesia often have shorter lives because of injuries and infections. Young children may badly hurt their mouths and tongues by biting themselves repeatedly.",
+    "didYouKnow": "People born unable to feel pain (congenital analgesia) often have shorter lives because of injuries and infections. Young children may badly hurt their mouths and tongues by biting themselves repeatedly.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1682,7 +1682,7 @@
     "subject": "psychology",
     "title": "Shaping",
     "hook": "How do you teach a pigeon to play ping pong? One small step at a time.",
-    "what": "Shaping is a method from operant conditioning. Instead of rewarding only the final target behavior, you reward successive approximations, which are steps that get closer and closer to it. This is needed because an animal rarely shows a complex behavior on its own, and reinforcement can only work after a behavior appears.",
+    "what": "Shaping is a method from operant conditioning, which is learning from rewards for behavior. Instead of rewarding only the final target behavior, you reward successive approximations, which are steps that get closer and closer to it. This is needed because an animal rarely shows a complex behavior on its own, and a reward can only work after a behavior appears.",
     "points": [
       "Reinforce any response that looks like the goal. Then reward only responses that are closer, and stop rewarding the earlier one.",
       "In the final step, only the full desired behavior is reinforced.",
@@ -1690,7 +1690,7 @@
       "Animal trainers use the technique today."
     ],
     "example": "Parents want a child to clean his room. First they reward him for putting away one toy, then five toys, then ten items, then almost everything, and finally for cleaning the whole room.",
-    "didYouKnow": "Skinner's pigeons learned to play ping pong through shaping, and animal trainers still use the technique today.",
+    "didYouKnow": "Skinner linked shaping to Pavlov's dogs. Pavlov trained them to respond to the tone of a bell and not to similar sounds, and this kind of discrimination also matters in shaping.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1735,7 +1735,7 @@
       "Bandura named three kinds of models: live, verbal, and symbolic.",
       "A live model shows a behavior in person. A verbal model explains it. A symbolic model appears in books, movies, games, or online.",
       "People choose whether to copy a model based on what they saw happen to the model.",
-      "Mirror neurons may be involved in this kind of imitation."
+      "Mirror neurons, a special type of brain cell, may be involved in this kind of imitation."
     ],
     "example": "A worker sees a coworker scolded for arriving late. The next day, the worker leaves home ten minutes earlier. Nobody rewarded or punished the worker directly.",
     "didYouKnow": "In one study, captive chimpanzees that dipped a straw into juice switched to sucking through it after watching other chimps do so. All of the dippers changed.",
@@ -1777,7 +1777,7 @@
     "subject": "psychology",
     "title": "Concepts and Prototypes",
     "hook": "Your mind keeps a file cabinet of ideas. Each file has a best example.",
-    "what": "Concepts are categories or groups of information, images, ideas, or memories that the mind uses to stay organized. A prototype is the best example of a concept. For the concept of a dog, your prototype may be the first dog you knew well. Concepts can be abstract, like justice, or concrete, like types of birds.",
+    "what": "Concepts are categories or groups of information, images, ideas, or memories that the mind uses to stay organized. A prototype is the best example of a concept. For the concept of a dog, your prototype may be the first dog you knew well. Concepts can be abstract, meaning ideas you cannot see or touch, like justice, or concrete, like types of birds.",
     "points": [
       "Concepts are built by observing details and sorting them into mental structures.",
       "Some concepts are shared by many people, like tolerance. Others are personal, like your family's birthday traditions.",
@@ -1825,15 +1825,15 @@
     "subject": "psychology",
     "title": "The Bell Curve of Intelligence",
     "hook": "Most people score near the middle on IQ tests. Few score very high or very low.",
-    "what": "IQ test results follow a bell curve, a graph shaped like a bell that shows a normal distribution of a trait. On most IQ tests, the average score is 100. Most people cluster near that average, and fewer people have very low or very high scores. The standard deviation shows how scores spread around the average.",
+    "what": "IQ test results follow a bell curve. This is a graph shaped like a bell. It shows that most people are near the middle of a trait, and few people are at the very low or very high ends. On most IQ tests, the average score is 100.",
     "points": [
-      "In modern IQ testing, one standard deviation is 15 points.",
-      "Scores between 85 and 115 are considered average, and 68% of the population falls in this range.",
+      "Scores are measured in steps of 15 IQ points. One step is called one standard deviation, a measure of how spread out scores are.",
+      "About 68 out of every 100 people score between 85 and 115, so this range is called average.",
       "A score of 130 or above is considered superior.",
-      "Only 2.2% of the population has an IQ score below 70."
+      "About 2.2% of people score below 70, which is two steps under the average."
     ],
-    "example": "Suppose a person scores 115 on an IQ test. That is one standard deviation above the mean of 100, so it sits at the top edge of the average range.",
-    "didYouKnow": "A bell curve is easiest to see in a large, representative sample. The book compares it to the heights of all women at a school, which would cluster around the average.",
+    "example": "Suppose a person scores 115 on an IQ test. The average is 100, so 115 is one standard deviation (15 points) above it, at the top edge of the average range.",
+    "didYouKnow": "A bell curve shows best when you measure many people chosen to match the whole population. The book gives the heights of all women at one school, which cluster around the average.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1872,16 +1872,16 @@
     "id": "psychology-hippocampus-memory",
     "subject": "psychology",
     "title": "The Hippocampus and Memory",
-    "hook": "A small brain structure turns new experiences into lasting memories.",
-    "what": "The hippocampus is a brain structure that helps with memory. It plays a part in memory consolidation, which is moving new learning into long-term memory. It also sends information to cortical regions that give memories meaning and link them with other memories. Damage to it makes it hard to form new declarative memories.",
+    "hook": "A brain structure helps turn new experiences into lasting memories.",
+    "what": "The hippocampus is a brain structure that helps with memory. It plays a part in memory consolidation, which is moving new learning into long-term memory. It also sends information to outer brain areas that give memories meaning and link them with other memories. Damage to it makes it hard to form new declarative memories, which are memories of facts and events.",
     "points": [
-      "Rats with hippocampal lesions had trouble with object recognition and maze running.",
+      "Rats with lesions (damaged spots) in the hippocampus had trouble with object recognition and maze running.",
       "The hippocampus is involved in recognition memory and spatial memory.",
-      "After his surgery, H.M. could not form new semantic knowledge but still remembered things from before.",
-      "Without a hippocampus, a person can still form implicit memories, thanks to the cerebellum."
+      "After surgery that removed parts of his hippocampus, a patient known as H.M. could not form new semantic knowledge (facts about the world), but he still remembered things from before.",
+      "Without a hippocampus, a person can still form implicit memories, which work without conscious effort, thanks to the cerebellum."
     ],
     "example": "After an injury to the hippocampus, a person might meet a new neighbor many times and never remember the name. Yet the person could still remember friends from years before.",
-    "didYouKnow": "In one experiment, rabbits with a damaged cerebellum could not learn a conditioned eye blink response to a puff of air.",
+    "didYouKnow": "The hippocampus also sends information to outer brain areas that give memories meaning. The book calls it more of a processing area for explicit memories, the ones you can consciously recall.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1904,12 +1904,12 @@
         "answer": 1
       },
       {
-        "q": "What did rats with hippocampal lesions show?",
+        "q": "What did rats with lesions in the hippocampus show?",
         "options": [
           "Better maze running",
           "No change in memory",
           "Loss of sight",
-          "Memory impairment on various tasks"
+          "Trouble with tasks such as maze running"
         ],
         "answer": 3
       }
@@ -1968,16 +1968,16 @@
     "id": "psychology-stanford-prison-experiment",
     "subject": "psychology",
     "title": "The Stanford Prison Experiment",
-    "hook": "Ordinary students took on prison roles so strongly that the study stopped early.",
-    "what": "In 1971, social psychologist Philip Zimbardo and colleagues ran a study at Stanford University. Twenty-four healthy male college students were randomly assigned to be prisoners or guards in a mock prison. The roles became so powerful that the study was ended after six days. It is often used to show the power of social roles, norms, and scripts.",
+    "hook": "Zimbardo reported that students playing prison roles acted so strongly that the study stopped early.",
+    "what": "In 1971, social psychologist Philip Zimbardo and colleagues ran a study at Stanford University. Twenty-four healthy male college students were randomly assigned to be prisoners or guards in a mock prison. Zimbardo reported that the roles became so powerful that the study was ended after six days. It is often used to show the power of social roles, norms, and scripts (what people expect to happen in a place), but it has also been criticized.",
     "points": [
-      "Over 70 men volunteered. They were tested to remove anyone with psychiatric or medical problems or a history of crime or drug abuse.",
+      "Over 70 men volunteered. They were tested to remove anyone with mental health or medical problems or a history of crime or drug abuse.",
       "Each student was paid $15 per day, which the book says equals about $80 today.",
-      "Guards became more and more harsh, and prisoners showed anxiety and hopelessness.",
-      "Critics have raised ethical concerns, and they question how students were recruited and what conclusions the study can support."
+      "Zimbardo reported that guards became more and more harsh, and prisoners showed anxiety and hopelessness.",
+      "Critics say Zimbardo gave the guards guidelines on how to act, and a later study with no guidelines found different results. Others raise ethical concerns and question how students were recruited."
     ],
-    "example": "Imagine a quiet student given a guard's uniform and told that this is his role. Over several days he begins to act the part, even though he would never behave this way in everyday life.",
-    "didYouKnow": "Even Zimbardo found himself acting as if the prison and his role as supervisor were real. No guard ever came late, called in sick, or asked for extra pay.",
+    "example": "Think of a student told he is now a guard. The study's authors reported that students in this role began to act harshly, and they took this as a sign of how strongly roles shape behavior.",
+    "didYouKnow": "Zimbardo wrote that even he began to act as if the prison were real. He also said that no guard ever came late, called in sick, or demanded extra pay for overtime.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -2017,14 +2017,14 @@
     "subject": "psychology",
     "title": "Cognitive Dissonance",
     "hook": "Holding two conflicting beliefs feels bad, so the mind works to fix it.",
-    "what": "Psychologist Leon Festinger defined cognitive dissonance as the discomfort of holding two or more inconsistent attitudes, behaviors, or thoughts. It arises most when a conflict threatens our positive view of ourselves. Because it feels bad, we are motivated to reduce it.",
+    "what": "Psychologist Leon Festinger defined cognitive dissonance as the discomfort of holding two or more inconsistent attitudes, behaviors, or thoughts. It appears when a conflict threatens our positive view of ourselves. Because it feels bad, we are motivated to reduce it.",
     "points": [
-      "Dissonance can cause physiological arousal and activates brain regions important for emotion and thinking.",
+      "Dissonance can make the body tense and excited, and it activates brain areas that handle emotion and thinking.",
       "One way to reduce it is to change the behavior, such as quitting smoking.",
-      "Another way is to change a belief through rationalization or denial.",
+      "Another way is to change a belief by making an excuse or refusing to accept the facts, such as saying that a filter makes smoking safe enough.",
       "A third way is to add a new thought that makes the conflict seem smaller."
     ],
-    "example": "A person believes smoking harms health but keeps smoking. To feel better, she might tell herself that a filter makes it safe enough, which lowers the discomfort without changing the habit.",
+    "example": "A person believes smoking harms health but keeps smoking. To feel better, she tells herself that a filter makes it safe enough. This lowers the discomfort without changing the habit.",
     "didYouKnow": "A recruit in boot camp who cannot leave for four years may reduce dissonance by telling himself he is becoming stronger and learning discipline, so his misery feels worthwhile.",
     "source": {
       "book": "Psychology 2e",
@@ -2065,15 +2065,15 @@
     "subject": "psychology",
     "title": "Sternberg's Triangular Theory of Love",
     "hook": "Love is not one thing. It can be built from three parts.",
-    "what": "Robert Sternberg proposed in 1986 that love has three components: intimacy, passion, and commitment. Together they form a triangle. Different mixes of the three produce different types of love. A relationship with all three is called consummate love.",
+    "what": "Robert Sternberg proposed in 1986 that love has three components: intimacy, passion, and commitment. Together they form a triangle. Different mixes of the three produce different types of love. A relationship with all three is called consummate love, or complete love.",
     "points": [
       "Intimacy is sharing details and deep thoughts and feelings. Passion is physical attraction. Commitment is standing by the person.",
-      "Liking has intimacy only. Infatuation has passion only. Empty love has commitment only.",
+      "Liking has intimacy only. Infatuation (a strong crush) has passion only. Empty love has commitment only.",
       "Companionate love, found in close friendships and families, has intimacy and commitment but no passion.",
       "Romantic love has passion and intimacy but no commitment."
     ],
     "example": "Two lifelong friends share secrets and always help each other, but they are not physically attracted to each other. Their bond has intimacy and commitment, so it is companionate love.",
-    "didYouKnow": "Sternberg said a healthy relationship will have all three parts, but different parts may matter more at different stages of life.",
+    "didYouKnow": "Sternberg said a healthy relationship will have all three parts. The book adds that different parts may matter more at different stages of life.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -2099,7 +2099,7 @@
         "q": "Which type of love has all three components?",
         "options": [
           "Liking",
-          "Infatuation",
+          "Infatuation (a strong crush)",
           "Empty love",
           "Consummate love"
         ],
@@ -2113,10 +2113,10 @@
     "subject": "psychology",
     "title": "General Adaptation Syndrome",
     "hook": "Hans Selye found that the body reacts to many kinds of stress in the same way.",
-    "what": "Hans Selye found that rats showed the same pattern of body reactions to different stressors, such as extreme cold or injury. He called this the general adaptation syndrome, the body's nonspecific response to stress. It has three stages: alarm reaction, resistance, and exhaustion.",
+    "what": "Hans Selye found that rats showed the same pattern of body reactions to different kinds of stress, such as extreme cold or injury. He called this the general adaptation syndrome, the body's nonspecific response to stress. It has three stages: alarm reaction, resistance, and exhaustion.",
     "points": [
-      "Alarm reaction is the immediate response to a threat and is roughly like the fight-or-flight response.",
-      "In the stage of resistance, the body adapts to a long-lasting stressor but stays on alert.",
+      "Alarm reaction is the body's immediate response to a threat. It is roughly like the fight-or-flight response, in which the body gets ready to fight or run away.",
+      "In the stage of resistance, the body adapts to a long-lasting stress but stays on alert.",
       "In the stage of exhaustion, the body can no longer resist, which may lead to illness or other permanent damage.",
       "The model focuses on the body's physical responses and largely ignores psychological factors."
     ],
@@ -2160,16 +2160,16 @@
     "id": "psychology-trait-theories",
     "subject": "psychology",
     "title": "Trait Theories of Personality",
-    "hook": "Allport found 4,500 English words for personality. Later experts boiled them down to five.",
+    "hook": "Allport found 4,500 English words for personality. Later theorists tried to shrink the list.",
     "what": "Trait theorists believe each person has certain traits, which are characteristic ways of behaving. Early theorists tried to list them all. Later theorists reduced the list. Today the most popular view is the Five Factor Model, or Big Five: openness, conscientiousness, extroversion, agreeableness, and neuroticism. A helpful memory word is OCEAN.",
     "points": [
-      "Gordon Allport found 4,500 English words that describe people and sorted traits into cardinal, central, and secondary types.",
+      "Gordon Allport found 4,500 English words that describe people. He sorted traits into cardinal (one trait that rules a life), central (main traits), and secondary (traits seen only in some situations).",
       "Raymond Cattell reduced the list to 16 factors and built the 16PF test. Each factor is scored from low to high.",
       "The Eysencks used two dimensions: extroversion/introversion and neuroticism/stability.",
       "In the Big Five, each person has every factor on a spectrum, and most people sit near the middle."
     ],
-    "example": "Someone who scores high on conscientiousness is hardworking and dependable. Someone who scores high on extroversion is outgoing and warm. The same person can score differently on each factor.",
-    "didYouKnow": "Studies have found a positive link between conscientiousness and success in school. One study reported that men low on agreeableness earned more money than men who were more agreeable.",
+    "example": "Someone who scores high on conscientiousness is hardworking and dependable. Someone high in extroversion is outgoing and warm. Someone high in neuroticism tends to feel anxious and unhappy.",
+    "didYouKnow": "Studies have found a positive link between conscientiousness and success in school. One study reported that men low on agreeableness (being pleasant and cooperative) earned more money than men who were more agreeable.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -2207,16 +2207,16 @@
     "id": "psychology-organizational-culture",
     "subject": "psychology",
     "title": "Organizational Culture",
-    "hook": "Every workplace has its own unwritten way of doing things.",
-    "what": "Organizational culture covers the values, visions, hierarchies, norms, and interactions among employees. It shapes how an organization runs and makes decisions. Researchers describe three layers: observable artifacts, espoused values, and basic assumptions. Different departments can also build their own subcultures.",
+    "hook": "Every workplace has its own way of doing things.",
+    "what": "Organizational culture covers the values, visions, hierarchies (who reports to whom), norms (usual ways of acting), and interactions among employees. It shapes how an organization runs and makes decisions. Researchers describe three layers: observable artifacts, espoused values, and basic assumptions. Different departments can also build their own subcultures.",
     "points": [
       "Observable artifacts are visible signs, such as symbols, language, stories, and rituals.",
-      "Espoused values are beliefs that management or the whole organization supports. They guide which actions employees should take.",
-      "Basic assumptions are generally unobservable and unquestioned.",
+      "Espoused values are stated beliefs that management or the whole organization openly supports. They guide which actions employees should take.",
+      "Basic assumptions are deep beliefs that people usually do not see or question.",
       "Researchers have developed surveys to measure organizational culture."
     ],
     "example": "A company's workers all tell the same story about its founder, use the same jokes, and hold a weekly ritual. These are artifacts. The beliefs behind them, such as valuing teamwork, are the deeper layers.",
-    "didYouKnow": "A review of studies found that contact between groups moderately reduces prejudice. The effect grows when the groups have equal standing, common goals, cooperation, and support from authorities.",
+    "didYouKnow": "Many workplaces offer diversity training. It teaches people about cultural differences, with the goal of improving teamwork.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -2255,16 +2255,17 @@
     "id": "psychology-dissociative-identity-disorder",
     "subject": "psychology",
     "title": "Dissociative Identity Disorder",
-    "hook": "A rare condition in which a person has two or more separate identity states.",
-    "what": "Dissociative identity disorder, once called multiple personality disorder, is a condition in which a person shows two or more distinct personality states. Each can differ in behavior, memory, and perception. A diagnosis needs memory disruptions that are more serious than ordinary forgetting. The condition has long been debated.",
+    "hook": "A condition in which a person has two or more separate identity states.",
+    "what": "Dissociative identity disorder (DID), once called multiple personality disorder, is a condition in which a person shows two or more distinct personality states. Each can differ in behavior, memory, and perception. A diagnosis needs memory disruptions that are more serious than ordinary forgetting. Some experts question the diagnosis, while others point to evidence that it is real.",
     "points": [
       "Some people notice gaps in memory, such as unfamiliar items in their shopping bags.",
       "Some people can talk internally with other states, which may resemble hearing voices.",
       "In one study of upstate New York residents, 1.5% had symptoms in the previous year.",
-      "Strong evidence links trauma to dissociation, which may be a way of coping with threat and danger."
+      "Strong evidence links trauma to dissociation, a feeling of being split off from one's sense of self. It may be a way of coping with threat and danger.",
+      "Brain scans (fMRI) showed clear differences between people diagnosed with DID and control people who were told to fake it. This supports DID as a real condition."
     ],
     "example": "A person might find items at home that they do not remember buying. For a diagnosis, the memory gaps must be more serious than normal forgetting, such as losing a set of keys.",
-    "didYouKnow": "The book says more cases were identified in the five years before 1986 than in the previous two centuries. Some experts think a popular 1970s book called Sybil may have led to overdiagnosis.",
+    "didYouKnow": "The book says more cases were found in the five years before 1986 than in the two centuries before. Some experts think better testing explains this. Others think the popular 1970s book Sybil led to too many diagnoses.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -2277,7 +2278,7 @@
     },
     "questions": [
       {
-        "q": "What was DID formerly called?",
+        "q": "What was dissociative identity disorder formerly called?",
         "options": [
           "Split brain disorder",
           "Multiple personality disorder",
@@ -2287,14 +2288,14 @@
         "answer": 1
       },
       {
-        "q": "What do brain scans suggest about DID?",
+        "q": "What did brain scans show about people with DID?",
         "options": [
-          "It cannot be studied",
-          "People who faked DID looked the same as people with DID",
-          "People with DID differ from controls told to fake it",
+          "No difference from anyone else",
+          "Differences from control people who were told to fake DID",
+          "Damage in the hippocampus",
           "Only men have it"
         ],
-        "answer": 2
+        "answer": 1
       }
     ],
     "checked": false
@@ -2306,13 +2307,13 @@
     "hook": "A close group can make a bad choice because nobody wants to disagree.",
     "what": "Groupthink happens when members of a group change their opinions to match what they think the group agrees on. Janis described it in 1972. Groups often take actions that individuals would not take alone, and they make more extreme decisions. Hiding other views can lead to faulty decisions.",
     "points": [
-      "Causes include a very cohesive group, a leader who makes his own opinion known, and isolation from other viewpoints.",
-      "One symptom is self-censorship, where members hold back information to avoid disturbing the consensus.",
-      "Others include seeing the group as invincible, believing it is morally right, and silencing dissent.",
+      "Causes include a very close group, a leader who states his own opinion, and no contact with other viewpoints.",
+      "One symptom is self-censorship, where members keep information to themselves so the group does not argue.",
+      "Others include thinking the group cannot fail, believing it is morally right, and silencing members who disagree.",
       "Because there are known causes, groupthink can be prevented."
     ],
     "example": "A team meets to choose a project. The leader says which plan he likes. Others have doubts but stay quiet. Everyone seems to agree, but they have not looked at any other options.",
-    "didYouKnow": "A group can feel it is unanimous when it is not. The book lists an illusion of unanimity, where members assume everyone agrees, as one symptom of groupthink.",
+    "didYouKnow": "A group can seem to agree completely when it does not. The book lists an illusion of unanimity, where members wrongly think everyone agrees, as one symptom.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -2327,17 +2328,17 @@
       {
         "q": "What is groupthink?",
         "options": [
-          "Members changing opinions to match the perceived group consensus",
-          "A group voting openly",
+          "A group voting in the open",
+          "Members changing opinions to match what they think the group agrees on",
           "A group of experts working alone",
           "A leader asking for new ideas"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "q": "Which is a symptom of groupthink?",
         "options": [
-          "Welcoming dissenting views",
+          "Welcoming members who disagree",
           "Self-censorship by group members",
           "Seeking outside advice",
           "Slow decisions"
@@ -2352,15 +2353,15 @@
     "subject": "psychology",
     "title": "Group Therapy",
     "hook": "Sometimes it helps to learn that you are not the only one with a problem.",
-    "what": "In group therapy, a clinician meets with several clients who have similar problems. Group members support each other, and this can lower shame and isolation. Groups with a strong teaching part are called psycho-educational groups. Group therapy has also been found to work well with children facing many kinds of challenges.",
+    "what": "In group therapy, a therapist meets with several clients who have similar problems. Group members support each other, and this can lower shame and isolation. Groups with a strong teaching part are called psycho-educational groups. Group therapy has also been found to work well with children facing many kinds of challenges.",
     "points": [
       "A group can lower shame and isolation while giving support from the therapist and other members.",
-      "Limits include fear of speaking in front of strangers, personality clashes, and worries about confidentiality.",
+      "Limits include fear of speaking in front of strangers, personality clashes, and worries that someone may repeat private things outside the group.",
       "Members can confront each other about their patterns and practice social skills.",
       "School groups, led by counselors or psychologists, may focus on test anxiety, bullying, or self-esteem."
     ],
     "example": "A woman with postpartum depression joins a group of similar women. She feels less guilty and more supported when she hears others describe the same feelings.",
-    "didYouKnow": "Group treatment can be more economical than individual, couples, or family therapy. The book also says clients often accept feedback more willingly from other group members than from therapists.",
+    "didYouKnow": "Groups can be organized in many ways. Some have a theme, some are time-limited, some are open so people can come and go, and some are closed.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
