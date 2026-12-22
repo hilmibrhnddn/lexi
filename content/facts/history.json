@@ -1,1 +1,1199 @@
-[]
+[
+  {
+    "id": "history-primary-sources",
+    "subject": "history",
+    "title": "Primary and Secondary Sources",
+    "hook": "A diary from long ago and a modern book about that time are not the same kind of evidence.",
+    "what": "Historians sort their evidence into two main kinds. A primary source is a document or object made in the period being studied, such as a letter, a song or a photograph. A secondary source is made later, for example a modern biography of a pharaoh, a king of ancient Egypt.",
+    "points": [
+      "Primary sources are usually valued more, because nothing else sits nearer in time to what happened.",
+      "Secondary sources still help: they give background and pass on research to readers who cannot reach or read the originals.",
+      "A strong study draws on the two together and pays some attention to historiography, the study of how earlier historians explained that past.",
+      "To judge a source, ask who made it, for whom, why, and in what circumstances."
+    ],
+    "example": "Imagine you want to know about a street festival held long ago. A visitor's diary entry written that week would be a primary source. A book that a researcher writes about the festival many years later would be a secondary source.",
+    "didYouKnow": "A written text usually tells historians more than an object alone. Even a short caption under a magazine cover photo would give future researchers much more to work with than the picture by itself.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: Understanding the Past",
+      "section": "1.2 Primary Sources",
+      "heading": "Learning to Evaluate Documents and Images",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/1-2-primary-sources",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00055"
+    },
+    "questions": [
+      {
+        "q": "Which of these is a primary source for ancient Egypt?",
+        "options": [
+          "A modern biography of a pharaoh",
+          "A museum blog post about pharaohs",
+          "A statue of a pharaoh made in his time",
+          "A recent map of old battle sites"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why are primary sources usually valued more?",
+        "options": [
+          "They are close in time to the events",
+          "They never contain any mistakes",
+          "They are always easy to read",
+          "They are written by historians"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-australia-giant-animals",
+    "subject": "history",
+    "title": "Australia's Lost Giant Animals",
+    "hook": "Huge wombats and a lion with a pouch once lived in Australia. Then people arrived.",
+    "what": "Early Australia was home to very large animals, including big reptiles, giant wombats and kangaroos, and a marsupial lion (a marsupial carries its young in a pouch). These species started disappearing around the time humans got there, and scientists think human hunting likely played a part.",
+    "points": [
+      "Evidence shows people had settled in Papua New Guinea and Australia at least 45,000 years ago.",
+      "Australia was not joined to Asia by land then, so people must have crossed the water, probably on rafts from island to nearby island.",
+      "The animals began to disappear well before the climate warming that wiped out large animals elsewhere."
+    ],
+    "example": "Think of a detective comparing timelines. If animals start to vanish soon after newcomers arrive, and before a big change in climate, the newcomers become a likely suspect, though timing alone does not settle the case.",
+    "didYouKnow": "No early raft or boat from those sea crossings has ever been found, and perhaps none will be. Still, researchers assume some kind of craft existed, because people reached places that had no land route.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Early Humans",
+      "section": "2.1 Early Human Evolution and Migration",
+      "heading": "Why Did Humans Move and Where Did They Go?",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/2-1-early-human-evolution-and-migration",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00088"
+    },
+    "questions": [
+      {
+        "q": "Which animal in early Australia carried its young in a pouch?",
+        "options": [
+          "The woolly mammoth",
+          "The marsupial lion",
+          "The giant sloth",
+          "The mastodon"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What likely played a part in the loss of these giant animals?",
+        "options": [
+          "A warming climate that came first",
+          "Disease brought by farm animals",
+          "Volcanoes erupting across the land",
+          "Hunting by humans"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-neolithic-revolution",
+    "subject": "history",
+    "title": "The Neolithic Revolution",
+    "hook": "Farming was not invented once. People in several parts of the world came to it on their own.",
+    "what": "The Neolithic Revolution is the name for the change from hunting animals and gathering wild plants to living mainly by farming. It began about 12,000 years ago and happened separately, at different times, in places such as the Near East, China, Africa south of the Sahara, and the Americas.",
+    "points": [
+      "Regions grew different crops: wheat and barley in the Near East, rice and millet in China, maize (corn) in Mexico.",
+      "Farming could feed far larger groups, led to the taming of animals and opened the way for civilization.",
+      "The reasons are not fully understood, but drier weather after the last ice age in places like the Near East may have pushed people to try new ways of getting food.",
+      "Not everyone switched. The Indigenous peoples of Australia lived where farming was possible but mostly kept hunting and gathering."
+    ],
+    "example": "Suppose your family collects wild grain each year and always saves the plumpest seeds to scatter near camp. Over many seasons, the plants growing there would slowly change to suit you. That kind of choosing is how crops were domesticated, or adapted to human use.",
+    "didYouKnow": "Early wild wheat and barley wrapped their seeds in thick husks, or outer coats. People wanted the seeds, so they favored plants with thinner coats and bigger yields, and over generations the crops changed.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Early Humans",
+      "section": "2.3 The Neolithic Revolution",
+      "heading": "The Development of Agriculture",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/2-3-the-neolithic-revolution",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00090"
+    },
+    "questions": [
+      {
+        "q": "What is the Neolithic Revolution?",
+        "options": [
+          "A war between two early peoples",
+          "The first use of fire for cooking",
+          "The shift from hunting and gathering to farming",
+          "The move of humans out of Africa"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which crops were grown early on in China?",
+        "options": [
+          "Rice and millet",
+          "Maize and squash",
+          "Wheat and barley",
+          "Potatoes and peas"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-sargon-first-empire",
+    "subject": "history",
+    "title": "Sargon of Akkad",
+    "hook": "A baby in a basket on a river, or so the story goes, grew up to build the first known empire.",
+    "what": "Around 2300 BCE, Sargon of Akkad conquered all of Mesopotamia, the land between the Tigris and Euphrates Rivers in what is now Iraq. Before this, Sumer, its southern part, had independent city-states (cities that each ruled their surrounding land). Sargon brought many regions under one ruler, creating the first known empire.",
+    "points": [
+      "His conquests reached today's northern Iraq, Syria and southwestern Iran.",
+      "The Akkadians, the people linked with his name, borrowed much from Sumer, including cuneiform (wedge-shaped writing), which they used for their own language.",
+      "The empire lasted about a century and a half and ended in 2193 BCE.",
+      "Historians think it was probably already weakened by decline and hunger when nomadic (wandering) Guti tribes moved in."
+    ],
+    "example": "Imagine several towns that each have their own leader and rules. One strong leader takes control of them all, so decisions for every town now come from one person. On a much larger scale, that is the change Sargon made.",
+    "didYouKnow": "A story written two centuries after Sargon's death, posing as his own life story, says his unwed mother set him adrift on the Euphrates in a basket and a farmer raised him. Historians think it served as propaganda (a story spread to win support), though some of it may be true.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: Early Civilizations and Urban Societies",
+      "section": "3.2 Ancient Mesopotamia",
+      "heading": "The Rise of the World’s First Empire",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/3-2-ancient-mesopotamia",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00105"
+    },
+    "questions": [
+      {
+        "q": "What did Sargon of Akkad create?",
+        "options": [
+          "The first writing system",
+          "The first known empire",
+          "The first pyramid",
+          "The first code of laws"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What had Sumer been made of before Sargon conquered it?",
+        "options": [
+          "One large kingdom",
+          "Provinces of an Egyptian state",
+          "Camps of wandering herders only",
+          "Independent city-states"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-great-pyramid",
+    "subject": "history",
+    "title": "The Great Pyramid of Giza",
+    "hook": "Millions of heavy stone blocks, and the people who moved them were not enslaved.",
+    "what": "The Great Pyramid at Giza, near Cairo, is a huge stone tomb built for the pharaoh (king) Khufu during Egypt's Old Kingdom (2613–2181 BCE). Egyptians believed parts of a person's spirit needed the body after death, so protecting a ruler's body in a secure tomb mattered greatly.",
+    "points": [
+      "Each side was 756 feet long, and it first stood 481 feet high.",
+      "It holds about 2.3 million stone blocks of roughly 2.5 tons each.",
+      "Archaeologists suspect around 20,000 people worked on it, living in cities built close by.",
+      "A project this large shows how organized and powerful the Egyptian state had become."
+    ],
+    "example": "Picture a modern city building a giant stadium. It needs more than builders: someone must house them, feed them and look after them. The pyramid workers also had many others around them doing those jobs.",
+    "didYouKnow": "The ancient Greek historian Herodotus wrote that 100,000 workers spent twenty years on Khufu's pyramid. He lived two thousand years after it was built, so his figure may well be exaggerated.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: Early Civilizations and Urban Societies",
+      "section": "3.3 Ancient Egypt",
+      "heading": "The Age of Pyramid Building",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/3-3-ancient-egypt",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00106"
+    },
+    "questions": [
+      {
+        "q": "Who was the Great Pyramid built for?",
+        "options": [
+          "The pharaoh Djoser",
+          "The architect Imhotep",
+          "The pharaoh Khufu",
+          "The historian Herodotus"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does the page say about the pyramid's workers?",
+        "options": [
+          "They were not enslaved",
+          "They were all prisoners of war",
+          "They lived far away in Mesopotamia",
+          "They numbered only a few hundred"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-indus-valley-cities",
+    "subject": "history",
+    "title": "The Cities of the Indus Valley",
+    "hook": "In these ancient cities, indoor toilets were linked to drains that ran through town.",
+    "what": "The Indus Valley civilization (about 2800 to 1800 BCE) grew up along the Indus River, in what are now Pakistan and India. Its two best-known cities, Harappa and Mohenjo-Daro, probably held about 30,000 people each at their height. Its writing has never been deciphered, meaning nobody can read it yet.",
+    "points": [
+      "The cities had carefully planned streets laid out in a grid, which may point to some central authority.",
+      "Each had a lower town for homes and a walled upper area called a citadel, possibly used for rituals and by leaders.",
+      "Builders created drainage systems across whole cities, with covers so they could be serviced.",
+      "Why the civilization declined is unknown; ideas include climate change, shifting rivers, disease and invasion."
+    ],
+    "example": "Think of a new town where streets cross at neat angles and every house connects to shared drains. Someone had to plan that and agree on rules. Historians use clues like these because they cannot yet read what the Indus people wrote.",
+    "didYouKnow": "There are signs of a kind of early cooling system: gadgets on certain roofs that pumped breezes indoors.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: Early Civilizations and Urban Societies",
+      "section": "3.4 The Indus Valley Civilization",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/3-4-the-indus-valley-civilization",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00107"
+    },
+    "questions": [
+      {
+        "q": "Which were the two best-known Indus Valley cities?",
+        "options": [
+          "Ur and Uruk",
+          "Harappa and Mohenjo-Daro",
+          "Babylon and Susa",
+          "Giza and Ebla"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does the page say about Indus Valley writing?",
+        "options": [
+          "It was borrowed unchanged from Egypt",
+          "It was read for the first time long ago",
+          "It was used only on pyramids",
+          "Nobody has deciphered it yet"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-hammurabi-code",
+    "subject": "history",
+    "title": "Hammurabi's Code",
+    "hook": "In ancient Babylon, your punishment could depend on who you were and whom you had hurt.",
+    "what": "Hammurabi ruled Babylon in the eighteenth century BCE and built it into an empire. His Code was a list of judicial decisions (rulings on legal cases), carved on stone pillars set up around his kingdom. It treated people differently according to their social class.",
+    "points": [
+      "The Code named three classes: nobles, commoners (ordinary free people) and enslaved people.",
+      "People could move between classes, yet a person's class shaped their treatment under the law.",
+      "A noble whose eye or bone was damaged by a commoner was allowed to do the same back.",
+      "When the noble was the one who caused the harm, paying money was usually the whole penalty."
+    ],
+    "example": "Imagine a school where the same broken window costs one pupil a small fee and earns another a much harsher penalty, simply because of their families. That kind of unequal treatment was written openly into the Code.",
+    "didYouKnow": "If a wife was divorced for not having sons, her husband had to return her dowry, the property she brought to the marriage, and also pay an amount equal to any bride price, a payment made at the time of the marriage.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: The Near East",
+      "section": "4.1 From Old Babylon to the Medes",
+      "heading": "Daily Life and the Family in the Near East",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/4-1-from-old-babylon-to-the-medes",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00109"
+    },
+    "questions": [
+      {
+        "q": "How did Hammurabi's Code treat people?",
+        "options": [
+          "Differently according to social class",
+          "Exactly the same in every case",
+          "Only according to their age",
+          "Only according to their city"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Where was the Code displayed?",
+        "options": [
+          "On clay tokens kept in temples",
+          "On the walls of pyramids",
+          "On stone pillars around the kingdom",
+          "On scrolls hidden in the palace"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-cyrus-the-great",
+    "subject": "history",
+    "title": "Cyrus the Great",
+    "hook": "A Persian leader built an empire bigger than any the Near East had known before.",
+    "what": "Cyrus II, known as Cyrus the Great, led the Persians, a people living in what is now Iran. According to the ancient Greek historian Herodotus, he freed them from the control of their neighbors, the Medes, in the sixth century BCE. He went on to found the vast Persian Empire.",
+    "points": [
+      "In 550 BCE, the Median army turned against its own king, handed him over and accepted Cyrus.",
+      "Cyrus brought leading Medes and their officials into his government.",
+      "In 539 BCE he defeated the Babylonians, gaining lands that included Mesopotamia, Syria and Judah.",
+      "He usually chose local people as governors, a sensible step when revolts were common."
+    ],
+    "example": "Suppose a company takes over a rival. Instead of replacing every manager, the new boss keeps many of them and picks local people to run each branch. That is a little like how Cyrus handled the peoples he brought under his rule.",
+    "didYouKnow": "Cyrus recorded his conquest of Babylon on a clay cylinder about eight inches long. Made in 539 BCE, it was quickly placed under the city wall and stayed hidden there until its rediscovery in 1879.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: The Near East",
+      "section": "4.3 The Persian Empire",
+      "heading": "The Rise of Persia",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00111"
+    },
+    "questions": [
+      {
+        "q": "Who did Cyrus usually pick as governors?",
+        "options": [
+          "Only members of his own family",
+          "Greek historians",
+          "People from the local areas",
+          "Enslaved people from Persia"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which kingdom did Cyrus defeat in 539 BCE?",
+        "options": [
+          "The Babylonians",
+          "The Romans",
+          "The Zhou",
+          "The Maurya"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-mandate-of-heaven",
+    "subject": "history",
+    "title": "The Mandate of Heaven",
+    "hook": "In ancient China, a flood or famine could be read as a warning to the ruling family.",
+    "what": "The Mandate of Heaven was the idea that heaven, a higher power, gave a ruling family the right to govern, and could take it away. It was tied to the Zhou dynasty (a line of rulers), who overthrew the Shang kings around 1046 BCE and said heaven had passed that right to them.",
+    "points": [
+      "Under this idea, overthrowing a bad or corrupt government could be justified.",
+      "To deserve it, rulers had to set a good moral example, help agriculture and culture, and look after common people.",
+      "Disasters and unrest, such as floods, famines or revolts, warned that heaven's support might be slipping.",
+      "Later ruling families kept the idea, so it shaped Chinese thinking for centuries."
+    ],
+    "example": "Picture a village that believes its leader has been approved by a higher power. After years of bad harvests and unrest, people might start to say that the approval has been lost and that someone better should lead.",
+    "didYouKnow": "Even conquerors who were not Chinese, such as the Mongols and the Jurchen, later called on the Mandate of Heaven to support their own rule.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Asia in Ancient Times",
+      "section": "5.1 Ancient China",
+      "heading": "The Zhou Dynasty",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00127"
+    },
+    "questions": [
+      {
+        "q": "Which dynasty was tied to the start of the Mandate of Heaven?",
+        "options": [
+          "The Shang",
+          "The Ming",
+          "The Han",
+          "The Zhou"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Under this idea, what could floods and famine suggest?",
+        "options": [
+          "The ruler had earned a reward",
+          "The dynasty might lose its right to rule",
+          "The farmers should be punished",
+          "The capital should be made bigger"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-ashoka",
+    "subject": "history",
+    "title": "Emperor Ashoka's Change of Heart",
+    "hook": "After winning a terribly costly battle, an Indian emperor turned toward Buddhism and reform.",
+    "what": "Ashoka ruled India's Mauryan Empire from about 268 BCE. He had been a fierce general, but a victory over the kingdom of Kalinga caused an estimated 100,000 deaths. The suffering led him to Buddhism, a faith teaching a path beyond suffering, and to reforms meant to encourage harmony and kind rule.",
+    "points": [
+      "His new laws protected vulnerable people, including the sick, the poor and travelers.",
+      "His ministers built hospitals, dug wells and set up rest houses along roads.",
+      "He supported missionaries, people who spread a religion, in carrying Buddhism to Burma and Sri Lanka.",
+      "He had his moral teachings carved on stone pillars across India."
+    ],
+    "example": "Imagine a tough manager who sees how much harm a hard-won victory over a rival has caused, then changes course: fairer rules, help for struggling staff and a public statement of the values everyone should follow.",
+    "didYouKnow": "The pillars were not all alike. Near the capital they set out detailed rules of behavior, while in newly won lands farther away they gave very simple teachings, leaving room for local customs.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Asia in Ancient Times",
+      "section": "5.4 Vedic India to the Fall of the Maurya Empire",
+      "heading": "The Mauryan Empire",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/5-4-vedic-india-to-the-fall-of-the-maurya-empire",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00130"
+    },
+    "questions": [
+      {
+        "q": "What led Ashoka to Buddhism?",
+        "options": [
+          "A visit from a Greek historian",
+          "The great loss of life in a war",
+          "A long famine near the capital",
+          "A dream about his ancestors"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What did Ashoka have carved on stone pillars?",
+        "options": [
+          "His moral teachings",
+          "Lists of taxes owed",
+          "Maps of trade routes",
+          "Stories of earlier kings"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-athenian-democracy",
+    "subject": "history",
+    "title": "Athenian Democracy",
+    "hook": "Ancient Athenians voted on laws and war themselves, but many residents had no say at all.",
+    "what": "Athens, a Greek city-state (a city that governed itself and the land around it), developed a direct democracy. This means citizens decided matters themselves instead of electing representatives to do it. Citizens were free adult males. Women, enslaved people and foreign residents could not take part.",
+    "points": [
+      "Every citizen could attend the Assembly, which approved all laws and alone could declare war or approve treaties.",
+      "From around 509 BCE, a leader named Cleisthenes won the support of ordinary villagers and reformed the government.",
+      "A council of 500 was filled by lot (random drawing), with 50 members from each of ten tribes.",
+      "Each tribe mixed villages from different areas, so Athenians from across the region had to work together."
+    ],
+    "example": "Imagine a sports club where members do not elect a committee to decide things for them. Everyone allowed to join the meeting votes on each new rule. But only some of the people who use the club count as members.",
+    "didYouKnow": "In the Classical period (Athens' later great age), somewhere between 30,000 and 40,000 men were citizens, yet an Assembly meeting required just 6,000 of them.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 6: Mediterranean Peoples",
+      "section": "6.2 Ancient Greece",
+      "heading": "The Rise and Organization of Athens",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00133"
+    },
+    "questions": [
+      {
+        "q": "What made Athens a direct democracy?",
+        "options": [
+          "A king chose all the laws",
+          "Citizens elected representatives to vote for them",
+          "Citizens voted on laws themselves",
+          "Priests decided matters of war"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Who could take part in the government?",
+        "options": [
+          "Free adult male citizens",
+          "Every person living in Athens",
+          "Only the foreign residents",
+          "Only women of citizen families"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-roman-paterfamilias",
+    "subject": "history",
+    "title": "The Roman Paterfamilias",
+    "hook": "In a Roman household, one man was legally in charge of almost everyone under the roof.",
+    "what": "The paterfamilias was the male head of a Roman family. His household could include his wife, children, descendants through the male line and enslaved people. By tradition he held patria potestas, meaning paternal power, which even included power over their life and death.",
+    "points": [
+      "He acted as the family's judge and rule maker, but his aim was its welfare, and he consulted its members.",
+      "Wives managed the household, looked after children and oversaw enslaved people and other dependents.",
+      "Many women, especially outside the upper class, also worked in fields such as medicine, trade and farming.",
+      "A son who inherited took on his father's property and debts, and the duty to keep the family's good name."
+    ],
+    "example": "Think of a family business where one older relative has the final word on everything. A wise one still talks things over, rewards good work and plans for the next generation, because everyone's success is tied together.",
+    "didYouKnow": "Around the age of fifteen, a boy put on a plain white garment called the toga virilis, the toga of manhood, which marked his entry into adulthood and his enrollment as a citizen.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Experiencing the Roman Empire",
+      "section": "7.1 The Daily Life of a Roman Family",
+      "heading": "The Structure of Roman Families",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/7-1-the-daily-life-of-a-roman-family",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00138"
+    },
+    "questions": [
+      {
+        "q": "Who was the paterfamilias?",
+        "options": [
+          "A priest of the city",
+          "The male head of the family",
+          "A teacher hired for the children",
+          "An elected Roman official"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What did the toga virilis mark?",
+        "options": [
+          "A woman's marriage",
+          "A man's retirement",
+          "A family's loss of property",
+          "A boy's entry into manhood"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-peopling-the-americas",
+    "subject": "history",
+    "title": "The Land Bridge to the Americas",
+    "hook": "Dry land once joined Asia and Alaska, and people likely walked across it.",
+    "what": "During the last ice age, sea levels were much lower, and a stretch of land called Beringia linked what are now Russia and Alaska. It was likely across this land bridge that the first modern humans (Homo sapiens) reached the Americas, perhaps around 18,000 years ago at the earliest.",
+    "points": [
+      "As the ice sheets melted back, people moved south through a corridor between them and spread out in waves.",
+      "At the earliest, people had reached the southern tip of South America by about 15,000 years ago.",
+      "Some groups very likely also traveled down the west coast by land and by raft or canoe.",
+      "Beringia now lies under water, in what is called the Bering Strait."
+    ],
+    "example": "Picture walking across a beach at low tide to reach an island, then finding the path covered when the water returns. On a far bigger scale and over thousands of years, rising seas hid the route the first Americans likely used.",
+    "didYouKnow": "Sites about 10,000 years old on high ground along the coasts of Alaska and Canada have persuaded many that similar, older traces of coastal travel may now lie under the sea.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: The Americas in Ancient Times",
+      "section": "8.1 Populating and Settling the Americas",
+      "heading": "Populating the Americas",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/8-1-populating-and-settling-the-americas",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00114"
+    },
+    "questions": [
+      {
+        "q": "What was Beringia?",
+        "options": [
+          "A land bridge linking Russia and Alaska",
+          "A city in South America",
+          "A type of ancient canoe",
+          "A mountain range in Canada"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Why is Beringia no longer dry land?",
+        "options": [
+          "Volcanoes destroyed it",
+          "Ice sheets still cover it",
+          "Rising waters covered it",
+          "People dug it away"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-olmec-stone-heads",
+    "subject": "history",
+    "title": "The Olmec and Their Giant Heads",
+    "hook": "An early people in Mexico carved stone heads, some far taller than a person.",
+    "what": "The Olmec built the first complex civilization of Mesoamerica, a region covering southern Mexico and nearby lands, around 1200 BCE or somewhat earlier. Their great centers included San Lorenzo and La Venta. They are famous for huge carved heads of men, likely portraits of their rulers.",
+    "points": [
+      "Seventeen stone heads have been found, some standing eleven feet tall. Some Olmec sculptures weigh as much as fifty tons.",
+      "The stone, a volcanic rock called basalt, came from as far as ninety miles away.",
+      "It was likely moved partly by raft and partly over land on rollers.",
+      "Some scholars call the Olmec a \"mother culture\" for later states, though how far their influence reached is uncertain."
+    ],
+    "example": "Suppose a town wanted to drag an enormous boulder across the countryside without engines. It would take planning, many workers and someone with the power to direct them. That effort is why the heads suggest powerful rulers.",
+    "didYouKnow": "The Olmec played a ritual ball game on a special court, using balls made from the region's natural rubber. Later peoples, including the Maya and the Aztec, played forms of it.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: The Americas in Ancient Times",
+      "section": "8.2 Early Cultures and Civilizations in the Americas",
+      "heading": "Olmec Culture",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/8-2-early-cultures-and-civilizations-in-the-americas",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00115"
+    },
+    "questions": [
+      {
+        "q": "What do the giant Olmec heads likely show?",
+        "options": [
+          "Foreign traders",
+          "Portraits of rulers",
+          "Animals of the jungle",
+          "Ball game players"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How was the stone for the heads likely moved?",
+        "options": [
+          "By horse-drawn carts",
+          "By sleds over snow",
+          "By elephants and ropes",
+          "By raft and on rollers"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-inca-quipu",
+    "subject": "history",
+    "title": "The Inca Quipu",
+    "hook": "The Inca ran a huge empire with records made of knotted string.",
+    "what": "The Inca ruled a large empire in the Andes mountains of South America. They did not have a writing system to paint in books or carve in stone. Instead they used the quipu (say \"kee-poo\"), a portable device made of many knotted strings, to keep records and send information.",
+    "points": [
+      "Quipus could record numbers such as census counts (tallies of people) and taxes.",
+      "They also tracked land, army movements and observations of the sky.",
+      "Different string colors and knot types allowed many thousands of combinations.",
+      "They could also hold ideas, possibly even poems, but much of the knowledge needed to read them has been lost."
+    ],
+    "example": "Imagine a shop owner who ties one cord for bread and another for cloth, with knots showing how many of each were sold. A trained reader could look at the cords and report the totals. Quipus worked on a far richer system.",
+    "didYouKnow": "A Spanish explorer, Pedro de Cieza de León, asked a local lord to explain a quipu. He wrote that he was astonished at how carefully it recorded what had been handed over to the Spaniards.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: The Americas in Ancient Times",
+      "section": "8.3 The Age of Empires in the Americas",
+      "heading": "The Inca Empire",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/8-3-the-age-of-empires-in-the-americas",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00116"
+    },
+    "questions": [
+      {
+        "q": "What was a quipu made of?",
+        "options": [
+          "Clay tablets",
+          "Carved wooden sticks",
+          "Knotted strings",
+          "Painted animal skins"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which of these could a quipu record?",
+        "options": [
+          "Census and tax figures",
+          "Recorded voices",
+          "Painted portraits",
+          "Printed books"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-bantu-migrations",
+    "subject": "history",
+    "title": "The Bantu Migrations",
+    "hook": "Small groups on the move over thousands of years changed the languages of much of Africa.",
+    "what": "The Bantu migrations were the gradual spread of people speaking Bantu languages, a family of related languages, across Africa south of the Sahara. Their likely homeland lay between today's Nigeria and Cameroon, and the expansion probably began between 3000 and 2000 BCE.",
+    "points": [
+      "The first Bantu speakers were farmers who grew millet, a small grain, and yams.",
+      "Historians once imagined conquering bands, but now see small groups that settled and often intermarried with hunter-gatherers.",
+      "Contact was not always peaceful or equal: some earlier peoples were pushed from their lands.",
+      "Iron tools helped clear forest for farms, and Bantu farmers spread ironworking widely."
+    ],
+    "example": "Think of a family that moves to fresh farmland when the old fields get crowded, and whose grown children later do the same. Repeated over many generations, such short moves can carry a language across a huge distance.",
+    "didYouKnow": "Many words about cattle in southern Bantu languages come from Khoisan, the speech of herders already living there, and some southern Bantu languages also use Khoisan \"click\" sounds.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Africa in Ancient Times",
+      "section": "9.2 The Emergence of Farming and the Bantu Migrations",
+      "heading": "The Bantu Migrations",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00095"
+    },
+    "questions": [
+      {
+        "q": "Where did the first Bantu speakers likely live?",
+        "options": [
+          "Along the lower Nile in Egypt",
+          "On the coast of southern Arabia",
+          "Between today's Nigeria and Cameroon",
+          "In the far south of Africa"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How do historians now picture the Bantu spread?",
+        "options": [
+          "As small groups moving gradually",
+          "As one great army on a single march",
+          "As a fleet crossing the ocean",
+          "As a move lasting only a few years"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-kushite-pharaohs",
+    "subject": "history",
+    "title": "The Kushite Kings of Egypt",
+    "hook": "A kingdom south of Egypt once conquered it and supplied its pharaohs.",
+    "what": "Kush was a kingdom in Nubia, the land along the Nile south of Egypt. Egypt influenced and at times ruled it. In the eighth century BCE, however, the Kushite king Piye marched down the river and conquered Egypt. Kushite kings then ruled as pharaohs (Egyptian kings) for several decades.",
+    "points": [
+      "This period is known as the Twenty-Fifth Dynasty, or line of rulers.",
+      "The Kushite pharaohs had deeply taken on Egyptian culture and religion.",
+      "They wore the traditional double crown, supported Egyptian gods and built in Egyptian style.",
+      "Keeping Egyptian traditions helped them appear as rightful rulers."
+    ],
+    "example": "Imagine someone who grew up next door, learned your family's customs and later took charge of your household. By keeping those customs carefully, the newcomer would find it easier to be accepted.",
+    "didYouKnow": "Gold was one of the Egyptians' most prized imports from Nubia. Nubian gold was used to make the mask on the coffin of Tutankhamun, perhaps Egypt's most famous pharaoh.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Africa in Ancient Times",
+      "section": "9.3 The Kingdom of Kush",
+      "heading": "The Origin and Rise of the Kingdom of Kush",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/9-3-the-kingdom-of-kush",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00096"
+    },
+    "questions": [
+      {
+        "q": "Which Kushite king conquered Egypt?",
+        "options": [
+          "Ezana",
+          "Piye",
+          "Thutmose",
+          "Khufu"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How did the Kushite pharaohs rule Egypt?",
+        "options": [
+          "They banned Egyptian gods",
+          "They moved all Egyptians to Nubia",
+          "They replaced the crown with a helmet",
+          "They kept Egyptian customs"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-aksum-christianity",
+    "subject": "history",
+    "title": "Aksum Turns to Christianity",
+    "hook": "An African kingdom on the Red Sea left a record of its change of faith on stone and coins.",
+    "what": "Aksum was a powerful trading kingdom in what are now Ethiopia and Eritrea, at its height from the third to the sixth century CE. In the mid-fourth century its king, Ezana, became a Christian. Before this, Aksumites were polytheists, meaning they worshipped many gods.",
+    "points": [
+      "Ezana was converted through Frumentius, a Christian from the city of Tyre, who later became a bishop (church leader).",
+      "Frumentius had first come to the region as an enslaved man and stayed after being freed.",
+      "Later missionaries from the Roman world carried the faith into the countryside.",
+      "Ethiopian Christianity developed its own character, blending local beliefs into ceremonies and holidays."
+    ],
+    "example": "Suppose a country's leader adopts a new symbol of belief and puts it on the money. Everyone who handles a coin sees the change, long before every village has made up its own mind.",
+    "didYouKnow": "Some traditions hold that Aksum was the kingdom of the Queen of Sheba, a figure in the Bible, and the resting place of the Ark of the Covenant, a sacred object said to have been brought from Jerusalem.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 10: Empires of Faith",
+      "section": "10.3 The Kingdoms of Aksum and Himyar",
+      "heading": "The Kingdom of Aksum",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/10-3-the-kingdoms-of-aksum-and-himyar",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00101"
+    },
+    "questions": [
+      {
+        "q": "Who was the Aksumite king who became a Christian?",
+        "options": [
+          "Ezana",
+          "Piye",
+          "Ashoka",
+          "Cyrus"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What did Aksumites believe before Christianity came?",
+        "options": [
+          "There was only one god",
+          "No gods existed",
+          "Many gods should be worshipped",
+          "Only the king was a god"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-five-pillars-of-islam",
+    "subject": "history",
+    "title": "The Five Pillars of Islam",
+    "hook": "Five core practices link Muslims around the world.",
+    "what": "Islam, a word meaning \"submission\" to the one God, arose in western Arabia in the early seventh century. It is monotheistic, meaning it holds that there is one God. Its Five Pillars are central duties. The first is the shahada, the statement that there is no god but Allah and that Muhammad is God's messenger.",
+    "points": [
+      "The second is daily prayer, facing toward the holy mosque (house of worship) in Mecca.",
+      "The third is almsgiving: giving money and goods to the community and to people in need.",
+      "The fourth is fasting, for those able, during the holy month of Ramadan.",
+      "The fifth is the hajj, a pilgrimage (religious journey) to Mecca, made at least once by those able."
+    ],
+    "example": "A Muslim woman might pause her work to pray, set aside part of her income for people in need, fast during Ramadan and save for years so that one day she can travel to Mecca.",
+    "didYouKnow": "The word \"Allah\" is not only used by Muslims. In the Middle East today, Christians whose language is Arabic also call the God of the Bible by that name when they worship.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 11: The Rise of Islam and the Caliphates",
+      "section": "11.1 The Rise and Message of Islam",
+      "heading": "The Religious Tradition of Islam",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/11-1-the-rise-and-message-of-islam",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00092"
+    },
+    "questions": [
+      {
+        "q": "What is the hajj?",
+        "options": [
+          "A month of fasting",
+          "The pilgrimage to Mecca",
+          "A gift to people in need",
+          "The statement of faith"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is almsgiving?",
+        "options": [
+          "Praying toward Mecca",
+          "Reading scripture aloud",
+          "Going without food",
+          "Giving money and goods to those in need"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-sogdian-traders",
+    "subject": "history",
+    "title": "The Sogdians, Traders of the Silk Roads",
+    "hook": "A people who never formed one country became leading traders on the Silk Roads.",
+    "what": "Sogdiana was a region in what is now Uzbekistan and Tajikistan. Its merchants dominated trade along their stretch of the Silk Roads, the routes linking East and West. Its wealth and influence peaked between the fourth and eighth centuries CE.",
+    "points": [
+      "Sogdiana was never united as one state and was almost always ruled by larger powers.",
+      "Contact with many cultures gave it merchants who spoke several languages and skilled craftspeople.",
+      "Its traders controlled key oasis towns (towns with water in dry land) such as Samarkand and Bukhara.",
+      "Sogdians also carried ideas, helping to spread Buddhism and other faiths."
+    ],
+    "example": "A modern go-between who speaks several languages and knows the customs on both sides can help strangers do business. Sogdian merchants played that role across great distances.",
+    "didYouKnow": "Traders along the Silk Roads once relied on the Sogdian language as a common tongue, until Persian took over that role in the seventh century.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 12: India, the Indian Ocean Basin, and East Asia",
+      "section": "12.3 Border States: Sogdiana, Korea, and Japan",
+      "heading": "Sogdiana and Silk Road Trade",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/12-3-border-states-sogdiana-korea-and-japan",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00155"
+    },
+    "questions": [
+      {
+        "q": "What were the Sogdians best known as?",
+        "options": [
+          "Sea raiders",
+          "Pyramid builders",
+          "Merchants",
+          "Rice farmers"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which city did Sogdian traders control?",
+        "options": [
+          "Samarkand",
+          "Cuzco",
+          "Babylon",
+          "Athens"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-first-crusade",
+    "subject": "history",
+    "title": "The First Crusade",
+    "hook": "An armed pilgrimage set out for Jerusalem, and its success shocked everyone.",
+    "what": "The Crusades were religious wars that Christians from Europe waged, many of them for control of Jerusalem, a city holy to Jews, Christians and Muslims. The First Crusade reached Jerusalem in 1099. People at the time often saw crusading as a pilgrimage, a religious journey, made with weapons.",
+    "points": [
+      "Alexios, the Byzantine (eastern Roman) ruler, promised aid if the crusaders returned lands that Muslims had taken.",
+      "The crusaders took Jerusalem and killed many of its Muslim and Jewish residents, which shocked Muslims and Christians alike.",
+      "They set up four Crusader States, also known as Outremer, meaning \"overseas\" in French.",
+      "They did not hand the city of Antioch back to the Byzantines, which strained relations."
+    ],
+    "example": "Imagine two partners who agree to share the results of a venture. If one then keeps a prize that was promised to the other, trust breaks down. The crusaders and the Byzantines fell out in a similar way over Antioch.",
+    "didYouKnow": "None of the later numbered Crusades managed what this one did: reaching its goal. Its states soon struggled with a shortage of soldiers and with quarrels among their own nobles.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 13: The Post-Roman West and the Crusading Movement",
+      "section": "13.4 The Crusading Movement",
+      "heading": "The First, Second, and Third Crusades",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/13-4-the-crusading-movement",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00121"
+    },
+    "questions": [
+      {
+        "q": "When did the First Crusade reach Jerusalem?",
+        "options": [
+          "In 622",
+          "In 1099",
+          "In 1291",
+          "In 1453"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What were the Crusader States also called?",
+        "options": [
+          "Anatolia",
+          "The Silk Roads",
+          "The Caliphate",
+          "Outremer"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-chinggis-khan-laws",
+    "subject": "history",
+    "title": "Chinggis Khan's New Order",
+    "hook": "The famous conqueror also made rules about theft, hunting and equal treatment of religions.",
+    "what": "In 1206, a great assembly confirmed the Mongol leader Temujin as Chinggis Khan, meaning \"World Leader.\" He wanted to end constant fighting on the steppe (the vast grasslands of Asia) and to gain goods peacefully, yet he pursued these aims with ruthless violence and wide conquests.",
+    "points": [
+      "Under his set of rules, called the yassa, stealing and robbing could cost a person their life.",
+      "Enslaving Mongols and kidnapping women to sell them as wives were banned.",
+      "Hunters had to leave animals alone while they were breeding, and could take only what their household needed.",
+      "No faith got special treatment, and unfair treatment over religion was forbidden, possibly a first for any set of laws."
+    ],
+    "example": "Think of rival neighborhoods that keep raiding each other until one leader brings them together under shared rules. Life inside may grow calmer, even while that leader treats outsiders very harshly.",
+    "didYouKnow": "Mongol women often ran households while men were away herding or fighting. When Chinggis was on long campaigns, his wife Borte in effect led the civilians of the empire.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 14: Pax Mongolica: The Steppe Empire of the Mongols",
+      "section": "14.2 Chinggis Khan and the Early Mongol Empire",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/14-2-chinggis-khan-and-the-early-mongol-empire",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00145"
+    },
+    "questions": [
+      {
+        "q": "What did the name Chinggis Khan mean?",
+        "options": [
+          "Great Hunter",
+          "Son of the Sky",
+          "World Leader",
+          "Keeper of Laws"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What did the yassa say about religion?",
+        "options": [
+          "It banned discrimination based on religion",
+          "It required everyone to follow one faith",
+          "It outlawed all religious leaders",
+          "It taxed religious leaders most heavily"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-great-zimbabwe",
+    "subject": "history",
+    "title": "Great Zimbabwe",
+    "hook": "Huge stone walls rose in southern Africa without any mortar to hold them.",
+    "what": "Great Zimbabwe was a city built by the Shona, a Bantu-speaking people, in southern Africa. It flourished between the thirteenth and sixteenth centuries. Its builders used drystone, meaning stones fitted together without mortar (the paste that usually binds them).",
+    "points": [
+      "Trade was the most important source of its wealth and power, linking inland gold fields to the coast.",
+      "Swahili merchants, traders linked to the East African coast, offered luxuries such as Chinese porcelain in exchange for gold, copper and ivory.",
+      "The Great Enclosure, an oval walled structure, has walls 35 feet high and up to 17 feet thick.",
+      "The layout suggests a society of around 18,000 people with leaders or a central authority."
+    ],
+    "example": "Imagine a town at a spot where goods from the inland must pass on their way to the sea. Whoever organizes that trade can grow rich and can gather the workers needed for grand buildings.",
+    "didYouKnow": "Experts are still unsure what the Great Enclosure was for. Its many doorways suggest it was not a fort, and its size hints that it may have been a royal home.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 15: States and Societies in Sub-Saharan Africa",
+      "section": "15.2 Medieval Sub-Saharan Africa",
+      "heading": "Great Zimbabwe",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/15-2-medieval-sub-saharan-africa",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00150"
+    },
+    "questions": [
+      {
+        "q": "How were the stone walls of Great Zimbabwe built?",
+        "options": [
+          "With mortar made from clay",
+          "Without any mortar",
+          "With iron bars through the stones",
+          "From fired bricks"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What was most important to Great Zimbabwe's wealth?",
+        "options": [
+          "Raiding neighboring cities",
+          "Growing rice for export",
+          "Fishing along the coast",
+          "Trade"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-black-death-spread",
+    "subject": "history",
+    "title": "How the Black Death Spread",
+    "hook": "A disease carried by fleas on rats traveled along the same routes as merchants.",
+    "what": "The Black Death was a fourteenth-century pandemic (a disease outbreak across many lands) of plague, caused by a bacterium, a tiny living germ. Its most common form, bubonic plague, caused swellings called buboes. It swept through Asia, the Middle East, North Africa and Europe.",
+    "points": [
+      "Fleas passed the disease on, and black rats carrying them hid on trade caravans and merchant ships.",
+      "Mongol armies, protected trade under Mongol rule and people fleeing famine all helped it travel farther.",
+      "Its death rate ranged from 30 to 80 percent.",
+      "Some people then saw it as punishment from God or blamed planets, and others unfairly blamed minority groups or foreigners."
+    ],
+    "example": "Think of how a pest can ride in a shipping box from one city to another without anyone noticing. In the Middle Ages, rats and their fleas traveled like that with goods, and no one yet knew about germs.",
+    "didYouKnow": "Some parts of the world escaped entirely. Being so cut off from the affected lands kept the Americas and Australia free of the plague.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 16: Climate Change and Plague in the Fourteenth Century",
+      "section": "16.3 The Black Death from East to West",
+      "heading": "The Origins and Spread of the Bubonic Plague",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/16-3-the-black-death-from-east-to-west",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00159"
+    },
+    "questions": [
+      {
+        "q": "What helped carry the plague from place to place?",
+        "options": [
+          "Fleas on rats traveling with trade",
+          "Smoke from factory chimneys",
+          "Water from melting glaciers",
+          "Birds flying to the Americas"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which places were spared by the Black Death?",
+        "options": [
+          "Europe and North Africa",
+          "China and Central Asia",
+          "The Americas and Australia",
+          "The Middle East and Egypt"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-zheng-he-voyages",
+    "subject": "history",
+    "title": "Zheng He's Treasure Voyages",
+    "hook": "Chinese fleets sailed as far as East Africa, carrying silk and coming home with zebras.",
+    "what": "Between 1405 and 1433, China's Yongle emperor, of the Ming dynasty (ruling family), sent Admiral Zheng He on seven sea expeditions. The fleets reached Southeast Asia, India, Arabia and East Africa. The emperor wanted other kings to see how rich and mighty China was.",
+    "points": [
+      "The fleets consisted of thousands of ships.",
+      "Zheng He gave foreign rulers gifts of porcelain (fine china), silk and gold.",
+      "He brought back tribute, goods offered to show respect to the emperor, including ivory and exotic animals.",
+      "This reversed the policy of his father, Hongwu, the first Ming emperor, who had banned nearly all sea trade."
+    ],
+    "example": "Picture a company sending a grand delegation with generous presents to many partners. The goal is not only to exchange things but to leave each host thinking about how rich and important the sender must be.",
+    "didYouKnow": "The same emperor moved China's capital from Nanjing to Beijing and began building the Forbidden City there, a walled compound of palaces, temples and gardens for the emperor and his household.",
+    "source": {
+      "book": "World History Volume 1, to 1500",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 17: The Ottomans, the Mamluks, and the Ming",
+      "section": "17.2 From the Mamluks to Ming China",
+      "heading": "Ming China and Its Neighbors",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/17-2-from-the-mamluks-to-ming-china",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00124"
+    },
+    "questions": [
+      {
+        "q": "Who led China's seven sea expeditions?",
+        "options": [
+          "Marco Polo",
+          "Zheng He",
+          "Kublai Khan",
+          "Hongwu"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What was one main aim of the voyages?",
+        "options": [
+          "To find a new capital",
+          "To conquer the Americas",
+          "To collect plague medicine",
+          "To show China's wealth and power"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  }
+]
