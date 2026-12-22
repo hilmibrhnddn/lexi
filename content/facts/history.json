@@ -1195,5 +1195,1204 @@
       }
     ],
     "checked": false
+  },
+  {
+    "id": "history-great-man-theory",
+    "subject": "history",
+    "title": "The Great Man Theory of History",
+    "hook": "Do a few powerful people steer history, or does everyone? Writers have argued about it for a long time.",
+    "what": "The great man theory is the view that leaders and heroes set off the turning points of history. Early historians mostly wrote about rulers and wars. In the nineteenth century, the Scottish historian Thomas Carlyle held that studying \"big men\" was enough to understand the whole story of the past.",
+    "points": [
+      "The Russian novelist Leo Tolstoy disagreed: in his view, the mass of people taking part in events are what really cause them.",
+      "Romanticism, an artistic and intellectual movement that saw greatness in ordinary life, helped open the question of who deserves to be studied.",
+      "Later, social history grew in importance. It treats ordinary people, not just elites (the most powerful), as makers of the past."
+    ],
+    "example": "Picture two friends explaining why a local team won. One says the captain did it all. The other points to every player, the coaches and the fans. They are having a small version of the argument between Carlyle and Tolstoy.",
+    "didYouKnow": "Bias, meaning a personal leaning, is not always harmful to historians. In the 1960s and 1970s, a leaning toward the counterculture (a movement against mainstream values) led some of them to search for new sources about ordinary lives.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: Understanding the Past",
+      "section": "1.3 Causation and Interpretation in History",
+      "heading": "Interpretation in History",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/1-3-causation-and-interpretation-in-history",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00052"
+    },
+    "questions": [
+      {
+        "q": "Who held that studying great men was enough to understand history?",
+        "options": [
+          "Leo Tolstoy",
+          "A social historian",
+          "A Romantic poet",
+          "Thomas Carlyle"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What did Tolstoy think really causes historical events?",
+        "options": [
+          "The plans of kings",
+          "The choices of one hero",
+          "The mass of people taking part",
+          "Pure luck"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-malacca-sultanate",
+    "subject": "history",
+    "title": "The Malacca Sultanate",
+    "hook": "A fishing village beside a narrow sea lane grew into one of Asia's great trading ports.",
+    "what": "Around 1400, a prince named Parameswara, who had fled the destroyed kingdom of Singapura, founded the city of Malacca on the Malay Peninsula. It became the heart of a sultanate (a state ruled by a sultan, a Muslim monarch) that controlled the Straits of Malacca. This narrow channel was the shortest way from the Indian Ocean to the South China Sea.",
+    "points": [
+      "Goods moving among China, India and Southeast Asia had to sail this way, so merchants from as far as Arabia and Persia gathered in the city.",
+      "Parameswara became a Muslim and took the title of sultan, which helped build ties with other Muslim states.",
+      "China's Ming dynasty, its ruling family, warned Siam (now Thailand) that Malacca was China's vassal, a state under its overlordship, so Siam should leave it alone.",
+      "A legal code, including rules for life at sea, made merchants feel safer doing business there."
+    ],
+    "example": "Think of the only bridge across a wide river. Almost everyone traveling between the two banks has to use it, so a market beside it would have plenty of customers. Malacca enjoyed that kind of position at sea.",
+    "didYouKnow": "According to the story, Parameswara chose the site after seeing a small deer that showed no fear of his hunting dogs. Its courage supposedly inspired him to build his new kingdom on that spot.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Exchange in East Asia and the Indian Ocean",
+      "section": "2.2 The Malacca Sultanate",
+      "heading": "The Rise of the Malacca Sultanate",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/2-2-the-malacca-sultanate",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00009"
+    },
+    "questions": [
+      {
+        "q": "Why was Malacca's location so valuable?",
+        "options": [
+          "It sat on rich farmland far inland",
+          "It guarded a mountain pass to China",
+          "It controlled a direct sea route between two oceans",
+          "It was the only port in India"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What helped merchants feel safe doing business in Malacca?",
+        "options": [
+          "A legal code that governed conduct",
+          "A ban on all foreign traders",
+          "A great wall around the harbor",
+          "Free goods for every visitor"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-japan-limits-contact",
+    "subject": "history",
+    "title": "Japan Limits Contact with Outsiders",
+    "hook": "For a long time, Japan let in very few foreigners and kept most of its own people at home.",
+    "what": "In the early 1600s, Japan's Tokugawa rulers tightly restricted contact with the outside world. Tokugawa Ieyasu, who became shogun (a military overlord) in 1603, feared that Christianity, spread by European missionaries, could help disloyal lords plot against him, and that foreigners might aim to take control of Japan.",
+    "points": [
+      "Christianity was outlawed in 1614, and missionaries were ordered out of the country.",
+      "Spanish ships were shut out in 1624 and Portuguese ones in 1639.",
+      "From 1635, Japanese people could not go abroad unless sent on particular business, such as trading with Korea or China.",
+      "The Dutch, who did not try to win converts, could still trade, but only from a walled compound on Dejima, a small island in Nagasaki harbor."
+    ],
+    "example": "Imagine a building with one guarded side door. Deliveries can still arrive, but the visitors must stay in the entry room and only approved staff may speak with them. Japan's arrangement with Dutch traders worked in a similar way.",
+    "didYouKnow": "The narrow opening still mattered. Knowledge picked up from the Dutch, called \"Dutch learning,\" brought Japan medical, scientific and geography books, and sick people sometimes visited doctors on Dejima when Japanese doctors could not help them.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Exchange in East Asia and the Indian Ocean",
+      "section": "2.3 Exchange in East Asia",
+      "heading": "Japan",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/2-3-exchange-in-east-asia",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00010"
+    },
+    "questions": [
+      {
+        "q": "Which Europeans could still trade with Japan from Dejima?",
+        "options": [
+          "The Spanish",
+          "The Portuguese",
+          "The English",
+          "The Dutch"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What did Ieyasu fear about Christianity?",
+        "options": [
+          "It could help disloyal lords plot against him",
+          "It would make rice harvests fail",
+          "It would stop people from reading",
+          "It would end trade with China"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-askia-the-great",
+    "subject": "history",
+    "title": "Askia the Great of Songhai",
+    "hook": "A general took the throne and built the largest empire West Africa had known.",
+    "what": "Askia Muhammad, known as Askia the Great, was a general who seized power over the Songhai Empire in West Africa in 1493. By adding lands that paid tribute (regular payments to a stronger ruler), he made it the largest empire in the region's history. Gaining command of the caravan roads over the Sahara Desert was one of his main goals.",
+    "points": [
+      "He replaced local traditional rulers with governors chosen from his family or trusted servants, who depended on his favor.",
+      "His right to rule rested on the Muslim faith. He made a pilgrimage (a religious journey) to Mecca, Islam's holy city, but did not force subjects to convert.",
+      "He introduced standard weights and measures and placed trade inspectors at major trading centers.",
+      "The city of Timbuktu revived under him and again became a home for scholars."
+    ],
+    "example": "Think of a company owner who opens many branches. Instead of letting each town's old bosses run them, she sends managers who owe their jobs to her. They are less likely to break away. Askia used a similar idea with his provinces.",
+    "didYouKnow": "In Songhai, salt served as money for trade with outsiders, and at home people paid with cowrie shells. These had to be brought from the Indian Ocean, which kept them rare and impossible to counterfeit, or fake.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: Early Modern Africa and the Wider World",
+      "section": "3.2 The Songhai Empire",
+      "heading": "The Reign of Askia the Great",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/3-2-the-songhai-empire",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00041"
+    },
+    "questions": [
+      {
+        "q": "How did Askia the Great come to power?",
+        "options": [
+          "He inherited the throne as a child",
+          "He was sent by the ruler of Morocco",
+          "He was elected by merchants",
+          "He was a general who took the throne"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "How did Askia try to keep provinces from breaking away?",
+        "options": [
+          "He appointed governors loyal to him",
+          "He let traditional rulers do as they liked",
+          "He moved everyone to the capital",
+          "He closed all the trade routes"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-swahili-city-states",
+    "subject": "history",
+    "title": "The Swahili City-States",
+    "hook": "Seasonal winds helped East African ports trade with Arabia, India and beyond.",
+    "what": "From the seventh century, towns on the coast of East Africa joined the trade of the Indian Ocean. Many grew into city-states, cities that govern themselves like small countries, such as Mogadishu, Mombasa, Kilwa and Zanzibar. African Bantu peoples, Arabs and Persians lived and traded along this coast.",
+    "points": [
+      "Monsoon winds, which change direction with the seasons, blew ships toward India in summer and back again in winter.",
+      "Sailors used the dhow, a boat of coconut-wood planks stitched with coconut fiber, with a triangle-shaped sail.",
+      "Swahili, a language mixing Bantu grammar with Bantu and Arabic words, let many different peoples do business together.",
+      "Islam spread along the coast, while some older local customs, such as honoring ancestors, continued."
+    ],
+    "example": "Suppose a shuttle bus ran one way all summer and the other way all winter. Traders would plan their year around it, gathering goods while they waited. Ships on this coast had to time their voyages to the winds in much the same way.",
+    "didYouKnow": "Wealthy people on the coast wore Chinese silk and ate from Chinese porcelain, a fine kind of pottery. Some merchants even set pieces of porcelain into the walls of their houses as decoration.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: Early Modern Africa and the Wider World",
+      "section": "3.3 The Swahili Coast",
+      "heading": "The Rise of the Swahili City-States",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/3-3-the-swahili-coast",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00042"
+    },
+    "questions": [
+      {
+        "q": "What made seasonal sea trade with India possible?",
+        "options": [
+          "Steam engines on the ships",
+          "Winds that changed direction with the seasons",
+          "A canal dug across the desert",
+          "Ice that melted each spring"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is Swahili, as described here?",
+        "options": [
+          "A type of sailing boat",
+          "A gold mine in the interior",
+          "A language that mixes Bantu and Arabic elements",
+          "A Persian ruler"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-ottoman-janissaries",
+    "subject": "history",
+    "title": "The Ottoman Janissaries",
+    "hook": "The sultan's most loyal soldiers were taken from their families as young boys.",
+    "what": "The Janissaries were the elite soldiers of the Ottoman Empire, a Muslim-ruled state centered on Anatolia (roughly modern Turkey). Most came from the devshirme, or \"gathering.\" Under this system, boys from Christian villages in the empire's European lands were enslaved, converted to Islam and trained to serve the sultan, the empire's ruler.",
+    "points": [
+      "The boys were between eight and ten years old and were chosen for both their bodies and their minds.",
+      "Training was strict and stressed discipline, endurance and loyalty.",
+      "Janissaries guarded the sultan, who paid them directly.",
+      "A few especially bright boys went to a palace school to become top officials.",
+      "The goal was servants loyal to the ruler rather than to family, which was meant to limit infighting and favoritism toward relatives."
+    ],
+    "example": "Suppose a king worries that powerful families will fill the government with their own relatives. He decides to train officials who owe everything to him instead. That was the thinking behind this system, though it came at a heavy cost to the boys' families.",
+    "didYouKnow": "Janissaries had a striking way to protest. When unhappy with government policy, they flipped over the metal bowls they ate soup from and drummed on them. The whole capital could hear the complaint.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: The Islamic World",
+      "section": "4.2 The Ottoman Empire",
+      "heading": "Culture and Society",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/4-2-the-ottoman-empire",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00060"
+    },
+    "questions": [
+      {
+        "q": "Where did most Janissaries come from?",
+        "options": [
+          "Volunteers from wealthy Muslim families",
+          "Soldiers hired from France",
+          "Christian boys taken and trained for the sultan",
+          "Merchants who joined for pay"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How did Janissaries show they were unhappy?",
+        "options": [
+          "They beat upturned soup bowls like drums",
+          "They wrote letters to foreign kings",
+          "They refused to wear their uniforms",
+          "They rang church bells"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-safavid-shiism",
+    "subject": "history",
+    "title": "The Safavids and Shi'ism",
+    "hook": "A ruler's choice in the early 1500s still shapes the religion of Iran today.",
+    "what": "In the early 1500s, the Safavid rulers made Shia Islam the official religion of Iran. Shah (emperor) Ismail chose its largest branch, Twelver Shi'ism, at a time when most Iranians were Sunni, the other main branch of Islam. He hoped a shared identity would unite his subjects and set them apart from their Sunni rivals, such as the Ottoman Empire.",
+    "points": [
+      "The Sunni and Shia split began as a disagreement over who should lead Muslims after the Prophet Muhammad died in 632.",
+      "Shia Muslims believe leadership belonged in Muhammad's family, starting with Ali, his cousin and son-in-law.",
+      "Twelvers honor twelve imams, or spiritual leaders, and believe the last is hidden and will return.",
+      "Most historians accept that Safavid rulers compelled many Muslims to change, sometimes by force."
+    ],
+    "example": "Imagine a new ruler who wants people in many regions to feel they belong to one country, distinct from the neighbors. A shared faith can do that, but, as in Safavid Iran, people who are forced to change may pay a high price.",
+    "didYouKnow": "The conversion had a lasting effect. A later ruler, Nader Shah, tried to make Sunni Islam dominant again, but few people were eager. After his death, most of those who had claimed to switch quietly returned to Shi'ism.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: The Islamic World",
+      "section": "4.3 The Safavid Empire",
+      "heading": "Establishing Shi‘ism as the State Religion",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/4-3-the-safavid-empire",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00061"
+    },
+    "questions": [
+      {
+        "q": "Why did Ismail want Shi'ism to be Iran's religion?",
+        "options": [
+          "To please the Ottoman sultan",
+          "To unite his subjects and set them apart from rivals",
+          "To attract traders from Europe",
+          "Because most Iranians were already Shia"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What was the original Sunni and Shia disagreement about?",
+        "options": [
+          "The direction to face in prayer",
+          "The price of trade goods",
+          "The borders of Iran",
+          "Who should lead after Muhammad"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-luther-reformation",
+    "subject": "history",
+    "title": "Martin Luther's Challenge to the Church",
+    "hook": "A German monk's objection to a church practice helped split Western Christianity.",
+    "what": "In 1517, Martin Luther, a monk and university professor in Germany, objected to the sale of indulgences. These were grants from the Catholic Church said to shorten or cancel time in purgatory, where souls were believed to make up for sins before heaven. He set out his case in the Ninety-five Theses, a list of arguments. This began the Protestant Reformation.",
+    "points": [
+      "Luther held that only God could forgive, and that salvation (being saved from sin) came through faith alone.",
+      "In his view, Christians should take their beliefs and customs from the Bible alone.",
+      "The pope condemned his views, and in 1521 Luther was excommunicated, meaning shut out of church life.",
+      "The printing press helped thousands of copies of his writings spread across Europe."
+    ],
+    "example": "Today someone with a complaint might post it online and watch it travel overnight. Luther's printed pages played a similar role: people far from Wittenberg could read his arguments for themselves.",
+    "didYouKnow": "Luther probably only meant to fix church practices, not to start a revolt. He later broke with custom in his own life too: though he had been a monk, he married a former nun, Katharina von Bora, and started a family.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Foundations of the Atlantic World",
+      "section": "5.1 The Protestant Reformation",
+      "heading": "The Origins of the Protestant Reformation",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00063"
+    },
+    "questions": [
+      {
+        "q": "What practice did Luther object to in 1517?",
+        "options": [
+          "The printing of Bibles",
+          "The sale of indulgences",
+          "The building of schools",
+          "The study of Greek writers"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "According to Luther, how is a person saved?",
+        "options": [
+          "By buying indulgences",
+          "By going on long journeys",
+          "Through faith alone",
+          "By doing many good works"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-columbian-exchange",
+    "subject": "history",
+    "title": "The Columbian Exchange",
+    "hook": "Horses, potatoes, coffee and germs all crossed the ocean after 1492.",
+    "what": "The Columbian Exchange is the name for the two-way travel of crops, livestock and germs between the Americas and the lands across the oceans. It started when Columbus reached the Caribbean in 1492. People, ideas and customs moved too. It reshaped societies on both sides of the Atlantic Ocean, sometimes destroying them.",
+    "points": [
+      "The Americas gave the wider world maize (corn), potatoes, tomatoes, chili peppers, peanuts, chocolate and tobacco.",
+      "Europeans brought wheat, grapes, horses, cattle and pigs, as well as coffee and sugar cane.",
+      "Diseases such as smallpox caused huge loss of life among Indigenous (native) peoples, who had little resistance to them.",
+      "Violence, enslavement and hunger made the death toll from disease even worse."
+    ],
+    "example": "Think of a tomato sauce in Italy or a spicy chili dish in China. Both rely on plants that came from the Americas. Meanwhile, a cowboy on horseback depends on an animal that Europeans carried across the sea.",
+    "didYouKnow": "Horses changed life for many Indigenous groups. The Lakota moved onto the Great Plains to hunt bison on horseback, and the Comanche, using horses and metal weapons, built an empire that dealt with European powers as equals.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Foundations of the Atlantic World",
+      "section": "5.2 Crossing the Atlantic",
+      "heading": "The Columbian Exchange",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/5-2-crossing-the-atlantic",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00064"
+    },
+    "questions": [
+      {
+        "q": "Which of these came from the Americas?",
+        "options": [
+          "Wheat",
+          "Horses",
+          "Potatoes",
+          "Sugar cane"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why were diseases from Europe so deadly in the Americas?",
+        "options": [
+          "The diseases came from American animals",
+          "The diseases only struck in cold weather",
+          "Native peoples had no food crops",
+          "Native peoples had little resistance to them"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-steam-and-factories",
+    "subject": "history",
+    "title": "Steam Power and the First Factories",
+    "hook": "Machines driven by steam moved work out of family cottages and into factories.",
+    "what": "Toward the end of the eighteenth century, countries in western Europe started giving to machines work that people and animals had done. This helped bring on the Industrial Revolution, a shift from farming and handmade goods to economies based on manufacturing. A key machine was the steam engine, which uses heat to turn water into expanding steam that pushes a piston, a sliding part that does work.",
+    "points": [
+      "At first, British business owners gave raw materials to farm families, who made goods at home.",
+      "Later, owners gathered workers in factories, where they could supervise them and install machines.",
+      "Improved engines designed by the Scottish engineer James Watt were powering some British factories by 1776.",
+      "Goods became cheaper, but many workers faced long hours, low pay and often dangerous conditions."
+    ],
+    "example": "Imagine sewing shirts at your kitchen table, at your own pace. Then you take a job in a big workshop where a machine sets the speed and a manager sets your hours. Many workers felt a change like that.",
+    "didYouKnow": "Steam power was old before it was useful. Hero of Alexandria, in Egypt, built a simple steam turbine around the year 70 CE, but it only powered toys. Engines stayed mostly curiosities until the late 1600s.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 6: Colonization and Economic Expansion",
+      "section": "6.3 Capitalism and the First Industrial Revolution",
+      "heading": "Mechanization",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/6-3-capitalism-and-the-first-industrial-revolution",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00078"
+    },
+    "questions": [
+      {
+        "q": "What was the Industrial Revolution?",
+        "options": [
+          "A war between Britain and Egypt",
+          "A shift toward making goods mainly with machines",
+          "A return to farming by hand",
+          "A ban on factory work"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Why did owners gather workers into factories?",
+        "options": [
+          "To give workers shorter hours",
+          "To let farm families work at home",
+          "To stop using machines",
+          "To supervise them and use machines"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-coffeehouses",
+    "subject": "history",
+    "title": "Coffeehouses and the Exchange of Ideas",
+    "hook": "For the price of a cup, Europeans could join the liveliest debates of their day.",
+    "what": "In the seventeenth and eighteenth centuries, European cities developed public places where people could meet and argue about ideas. Coffeehouses were among the most important. They had long been popular in the Islamic world before the model spread to Europe, where the first one based on the Turkish style opened in Venice in 1645.",
+    "points": [
+      "London's first coffeehouse appeared in 1652, and by 1708 the city had more than five hundred.",
+      "Some rulers, such as Charles II of England, feared they encouraged dissent (open disagreement), but attempts to suppress them generally failed.",
+      "People could hear news and debate even if they could not read or buy books.",
+      "Visitors were mostly men, and the poorest people rarely had free time to go."
+    ],
+    "example": "Imagine a cafe where a shopkeeper, a sailor and a writer at nearby tables argue about the latest pamphlet, a short printed booklet. Someone who cannot read hears the argument and adds an opinion. That mixing is what made coffeehouses matter.",
+    "didYouKnow": "France had another kind of meeting place, the salon: a gathering in a wealthy home, usually by invitation. Salons were typically run by women, who decided who could attend and guided the conversation.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Revolutions in Europe and North America",
+      "section": "7.2 The Exchange of Ideas in the Public Sphere",
+      "heading": "Public Debate and Dissent",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/7-2-the-exchange-of-ideas-in-the-public-sphere",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00018"
+    },
+    "questions": [
+      {
+        "q": "Where did the first European coffeehouse on the Turkish model open?",
+        "options": [
+          "London",
+          "Paris",
+          "Venice",
+          "Vienna"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why did some rulers dislike coffeehouses?",
+        "options": [
+          "They feared the places encouraged dissent",
+          "They wanted people to drink wine",
+          "Coffee could not be grown in Europe",
+          "Only women went there"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-haitian-revolution",
+    "subject": "history",
+    "title": "The Haitian Revolution",
+    "hook": "Enslaved people rose against their rulers and ended up founding a new nation.",
+    "what": "Saint-Domingue was France's richest colony, on the Caribbean island of Hispaniola. Its sugar and coffee were produced by about 500,000 enslaved people at the start of the revolution. A rebellion that began in 1791 grew into a revolution, and in 1804 the country declared independence under the name Haiti.",
+    "points": [
+      "Vodou, a religion blending Roman Catholic and West African practices, helped unite the rebel groups.",
+      "In 1794, when its own revolution was at its most extreme, France ended slavery by law.",
+      "Toussaint Louverture, a formerly enslaved man, became a leading commander; the French arrested him in 1802.",
+      "Jean-Jacques Dessalines, his successor, defeated Napoléon's army and declared independence."
+    ],
+    "example": "Think of people told that their country believes in liberty while they remain enslaved. Haiti's revolutionaries insisted that such ideas must apply to them too, whatever their color.",
+    "didYouKnow": "Freedom came with a heavy bill. In 1825, France imposed a huge debt on Haiti as the price of independence, to make up for French citizens' lost property. The burden held back the young nation for a long time.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 7: Revolutions in Europe and North America",
+      "section": "7.3 Revolutions: America, France, and Haiti",
+      "heading": "The Haitian Revolution",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/7-3-revolutions-america-france-and-haiti",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00019"
+    },
+    "questions": [
+      {
+        "q": "Who led the army that defeated Napoléon's forces in Haiti?",
+        "options": [
+          "Toussaint Louverture",
+          "Dutty Boukman",
+          "Louis XVI",
+          "Jean-Jacques Dessalines"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What did France impose on Haiti in 1825?",
+        "options": [
+          "A new king",
+          "A ban on coffee",
+          "A huge independence debt",
+          "A return to Vodou"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-bolivar-liberation",
+    "subject": "history",
+    "title": "Simón Bolívar's Fight for Independence",
+    "hook": "Defeated and exiled more than once, he kept coming back to fight Spanish rule.",
+    "what": "Simón Bolívar was a creole (a person of Spanish descent born in the Americas) who commanded the fight to free northern South America from Spanish rule. After defeats drove him out of Venezuela, he took shelter in places including Jamaica and Haiti. He returned and won a decisive victory at Boyacá, in Colombia, in 1819.",
+    "points": [
+      "In his \"Letter from Jamaica\" of 1815, he described his hope for a united Spanish America.",
+      "Haiti's president gave him money and weapons on the condition that he end slavery in the new nations.",
+      "His army grew when llaneros, mixed-race cowboys of the plains, and Black soldiers joined it.",
+      "He favored a strong central government, believing people were not ready for popular democracy."
+    ],
+    "example": "Picture a team that keeps losing while only a small group plays. It starts to win once many more people are welcomed in. Bolívar's success likely depended on bringing marginalized groups (those pushed to the edges of society) into his cause.",
+    "didYouKnow": "Ending slavery proved much slower than promised. Under a law of 1821, panels of prominent local people managed a slow, step-by-step release. The arrangement was so complex that it mostly kept slavery going.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: Revolutions in Latin America",
+      "section": "8.3 Spanish South America",
+      "heading": "The Northern Liberation Movement",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/8-3-spanish-south-america",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00014"
+    },
+    "questions": [
+      {
+        "q": "Where did Bolívar win a decisive victory in 1819?",
+        "options": [
+          "At Boyacá",
+          "At Kingston",
+          "At Madrid",
+          "At Lima"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What did Haiti's president ask in return for help?",
+        "options": [
+          "A share of the gold mines",
+          "An end to slavery in the new nations",
+          "A marriage between the two families",
+          "That Bolívar become king"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-brazil-independence",
+    "subject": "history",
+    "title": "Brazil's Independence Under a Prince",
+    "hook": "Brazil broke away from Portugal, and the son of Portugal's king led the way.",
+    "what": "In 1807, as French troops approached, Portugal's royal family moved to Brazil, then its colony. When King João VI went home in 1821, he left his son Pedro in charge. Portugal's parliament then tried to push Brazil back to its old colonial status. On September 7, 1822, Pedro declared Brazil independent and became its emperor.",
+    "points": [
+      "In January 1822, Pedro refused an order to return to Portugal and chose to stay.",
+      "A British former naval officer, Thomas Cochrane, led Brazil's small navy against Portuguese forces.",
+      "Portugal recognized Brazil's independence in a treaty in 1825.",
+      "The new country kept a monarchy, rule by a king or emperor, and did not end slavery."
+    ],
+    "example": "Suppose a company sends the owner's son to run a distant branch. Head office then tries to shrink the branch's powers, and the son sides with the branch and makes it its own business. Pedro did something like that.",
+    "didYouKnow": "Pedro I did not keep his throne for long. Facing protests over his high-handed rule, he stepped down in 1831 in favor of his six-year-old son, Pedro II, who had been born in Brazil, and sailed to Portugal.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 8: Revolutions in Latin America",
+      "section": "8.4 Portuguese South America",
+      "heading": "Pedro I and Brazilian Independence",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/8-4-portuguese-south-america",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00015"
+    },
+    "questions": [
+      {
+        "q": "Why had Portugal's royal family moved to Brazil?",
+        "options": [
+          "To search for gold",
+          "French troops were about to reach them",
+          "Spain invited them",
+          "To escape a plague"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What kind of government did independent Brazil have?",
+        "options": [
+          "A republic with a president",
+          "Rule by Portugal's parliament",
+          "An empire ruled by a monarch",
+          "A group of city-states"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-liliuokalani-hawaii",
+    "subject": "history",
+    "title": "Queen Liliuokalani and Hawaii",
+    "hook": "Hawaii's queen tried to give her people back their voice, and lost her throne.",
+    "what": "Liliuokalani became ruler of the Kingdom of Hawaii, in the Pacific Ocean, when her brother, King Kalakaua, died in 1891. She resented United States interference in her government and wanted a new constitution (a basic set of laws) that would give many Native Hawaiians their votes back. In 1893, plotters, most of them American, forced her to give up the throne.",
+    "points": [
+      "An 1887 constitution, forced on the king, had taken the vote from many Indigenous (Native) Hawaiians and given it to property-owning Americans.",
+      "Many Americans in Hawaii grew sugar to sell to the United States.",
+      "A US tax on foreign sugar in 1890 threatened their profits; annexation (being made part of the US) would remove it.",
+      "The United States annexed Hawaii in 1898."
+    ],
+    "example": "Imagine newcomers who own much of a town's business and then rewrite the rules about who can vote. When the town's leader tries to change them back, they push the leader out. That is roughly the pattern the Hawaiian story shows.",
+    "didYouKnow": "Her proposed constitution would not only have restored votes to many Native Hawaiians. Americans and Europeans living there would have been left without a vote, a serious threat to their political power.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Expansion in the Industrial Age",
+      "section": "9.3 Colonial Empires",
+      "heading": "The Pacific",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/9-3-colonial-empires",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00070"
+    },
+    "questions": [
+      {
+        "q": "What did Liliuokalani's new constitution aim to do?",
+        "options": [
+          "Restore voting rights to many Native Hawaiians",
+          "End the growing of sugar",
+          "Join Hawaii to the United States",
+          "Crown a new king"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Why would annexation help American sugar planters?",
+        "options": [
+          "It would raise the price of land",
+          "Their sugar would no longer be taxed as foreign",
+          "It would stop sugar from other places from growing",
+          "It would give them a new queen"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-moshoeshoe-basuto",
+    "subject": "history",
+    "title": "Moshoeshoe I and the Basuto Kingdom",
+    "hook": "A southern African king hoped to avoid war, but fought when his people were attacked.",
+    "what": "Moshoeshoe I ruled the Basuto kingdom in southern Africa. He hoped to prevent violence between his people and European settlers. But when Boers (settlers of Dutch descent) attacked Basuto settlements, he went to war, and in 1858 his soldiers defeated them. It was one of many examples of resistance to colonial expansion.",
+    "points": [
+      "The Basuto lost land to the Boers in two later wars.",
+      "In 1868, the kingdom became Basutoland, a British protectorate (a territory under British protection and control).",
+      "After that, the Boer attacks ended.",
+      "The land is known today as Lesotho."
+    ],
+    "example": "Think of a family that would rather get along with new neighbors, yet defends its home when they attack it. Moshoeshoe wanted to avoid violence in much the same way, but was ready to fight when it came.",
+    "didYouKnow": "In an 1858 letter to a British governor, Moshoeshoe said he had agreed to stop fighting although many of his people, who had suffered losses, had not wanted to. He kept them quiet by persuading them that justice might come.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 9: Expansion in the Industrial Age",
+      "section": "9.4 Exploitation and Resistance",
+      "heading": "Resistance and Revolution",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/9-4-exploitation-and-resistance",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00071"
+    },
+    "questions": [
+      {
+        "q": "What did the Basuto kingdom become in 1868?",
+        "options": [
+          "A French colony",
+          "A British protectorate",
+          "A Boer republic",
+          "An empire"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is the land called today?",
+        "options": [
+          "Lesotho",
+          "Zimbabwe",
+          "Ethiopia",
+          "Samoa"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-electricity-assembly-line",
+    "subject": "history",
+    "title": "Electricity and the Assembly Line",
+    "hook": "Electric light let factories run all night, and moving belts set the pace for workers.",
+    "what": "In the Second Industrial Revolution, a later wave of change in industry, electricity became a major new source of power. As the 1800s closed, it was taking over from steam. It ran factory machines and lights, and it powered moving assembly lines: belts that carried parts past workers, who each did a step until the product was finished.",
+    "points": [
+      "With electric lights, factory floors could stay lit all day and night in every season.",
+      "Because one slow or missing worker could disrupt the whole line, workers were closely supervised.",
+      "Most tasks needed little skill and were repetitive, so workers could easily be replaced.",
+      "Taylorism, or scientific management, tried to raise output by cutting wasted movements, often timed with a stopwatch."
+    ],
+    "example": "Imagine a sandwich shop where one person adds bread, the next adds cheese and another wraps. Orders move quickly, but if one person stops, everyone waits, and doing the same small step all day can get dull.",
+    "didYouKnow": "Even with long hours and hard conditions, many unmarried women preferred factory jobs to domestic service (working in someone's home). A factory shift ended, leaving evenings free, while a live-in servant could be called on at any hour.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 10: Life and Labor in the Industrial World",
+      "section": "10.1 Inventions, Innovations, and Mechanization",
+      "heading": "The Industrial Workplace",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/10-1-inventions-innovations-and-mechanization",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00002"
+    },
+    "questions": [
+      {
+        "q": "What did a moving assembly line do?",
+        "options": [
+          "Carried workers home at night",
+          "Stored goods for later sale",
+          "Let one artisan build a whole product",
+          "Brought parts to workers who each did a step"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What was the aim of Taylorism?",
+        "options": [
+          "To shorten the school day",
+          "To give workers more free talk time",
+          "To raise output by cutting wasted movements",
+          "To replace electricity with water power"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-european-emigration",
+    "subject": "history",
+    "title": "Europe's Great Wave of Emigrants",
+    "hook": "Tens of millions of Europeans crossed oceans in search of a better life.",
+    "what": "From the 1800s into the early 1900s, roughly sixty million Europeans moved to other continents to find better economic opportunities. Most came from areas with little industry or mainly farming, such as southern Italy. Some were also escaping persecution (cruel treatment for their religion or background), especially Jewish people from the Russian Empire.",
+    "points": [
+      "The United States received the most; Argentina, Brazil, Chile and Uruguay came next.",
+      "Canada took about 5.1 million people between the 1850s and the 1920s.",
+      "Australia, New Zealand and South Africa were also common destinations.",
+      "Newcomers worked in places such as factories, mines, farms, railroads and private homes."
+    ],
+    "example": "Imagine a young farmer whose small plot cannot support a family. A cousin writes that factories abroad are hiring. After saving for the fare, the farmer boards a ship. Millions of real journeys grew from hopes like this.",
+    "didYouKnow": "Welcomes were uneven. A US law of 1924, the Johnson-Reed Act, capped each nationality according to how many of its people had been living in the country in 1890. That favored people from northern and western Europe over Italians, Poles and Russian Jewish people.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 10: Life and Labor in the Industrial World",
+      "section": "10.4 Communities in Diaspora",
+      "heading": "European Immigration",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/10-4-communities-in-diaspora",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00005"
+    },
+    "questions": [
+      {
+        "q": "About how many Europeans moved to other continents in this period?",
+        "options": [
+          "Six thousand",
+          "Six hundred thousand",
+          "Sixty million",
+          "Six hundred million"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which country received the most European immigrants?",
+        "options": [
+          "The United States",
+          "Argentina",
+          "New Zealand",
+          "Canada"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-anzacs-gallipoli",
+    "subject": "history",
+    "title": "The ANZACs at Gallipoli",
+    "hook": "A failed World War I campaign is still remembered every April in Australia and New Zealand.",
+    "what": "The ANZAC forces were the troops of Australia and New Zealand in World War I. In 1915, they saw heavy fighting at Gallipoli, a peninsula (land nearly surrounded by water) near Turkish sea routes. A British-led plan aimed to take control of nearby straits (narrow sea passages), link up with Russia and isolate the Ottoman Empire, a large Turkish-ruled state that was an enemy in the war. Both countries still mark the losses on ANZAC Day, April 25.",
+    "points": [
+      "The plan was the idea of Winston Churchill, then the government minister in charge of the British navy.",
+      "Ships met heavy fire and mines (hidden explosives), and the defenders held strong positions.",
+      "Troops who got ashore could not push far inland, and the British withdrew them after months of fighting.",
+      "Churchill resigned over the failure."
+    ],
+    "example": "Suppose a team plans a surprise move but the other side is ready and waiting. The team gains a small foothold and can go no further. Gallipoli followed that pattern, at a terrible human cost.",
+    "didYouKnow": "Australia and New Zealand were not the only places shaping national memory from this war. For Canada, the 1917 victory at Vimy Ridge became a national rallying point and a source of pride.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 11: The War to End All Wars",
+      "section": "11.3 Total War",
+      "heading": "Colonies, Race, and the War",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/11-3-total-war",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00030"
+    },
+    "questions": [
+      {
+        "q": "Which countries' troops were the ANZAC forces?",
+        "options": [
+          "Austria and Belgium",
+          "Australia and New Zealand",
+          "Algeria and Nigeria",
+          "Canada and India"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How did the Gallipoli campaign end?",
+        "options": [
+          "The British evacuated their troops",
+          "The Ottoman Empire surrendered at once",
+          "Russia took over the peninsula",
+          "The navy sailed through without harm"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-new-economic-policy",
+    "subject": "history",
+    "title": "Lenin's New Economic Policy",
+    "hook": "With Russia's economy in ruins, a communist leader let some private trade return.",
+    "what": "The New Economic Policy (NEP) was introduced by Vladimir Lenin in 1921. Lenin led the Bolsheviks, a party of communists (who sought an economy without private property) that had taken power in Russia. World War I and a civil war had left the economy essentially bankrupt. Under this policy, the state still ran the economy as a whole but permitted some features of capitalism, a system based on private ownership and markets.",
+    "points": [
+      "It replaced an earlier approach called war communism, under which the government decided what to produce and rationed goods.",
+      "Peasants could sell their produce on the market.",
+      "Small businesses could operate under private ownership.",
+      "It was an emergency answer to hardship and growing discontent, not the pure socialist (publicly owned) state Lenin had pictured."
+    ],
+    "example": "Think of a manager who insists on approving every sale. When the business is close to collapse, she lets small stalls sell on their own while keeping the main operations in her hands. The NEP was a compromise of this kind.",
+    "didYouKnow": "After Lenin died in 1924, party leaders argued about whether to keep the NEP. Leon Trotsky wanted to end its more capitalist features and speed up industry, while others preferred a slower path.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 12: The Interwar Period",
+      "section": "12.2 The Formation of the Soviet Union",
+      "heading": "The Birth of the Soviet Union and the Rise of Stalin",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/12-2-the-formation-of-the-soviet-union",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00023"
+    },
+    "questions": [
+      {
+        "q": "What did the NEP allow peasants to do?",
+        "options": [
+          "Elect the tsar",
+          "Sell their produce on the market",
+          "Leave the country freely",
+          "Join the White Army"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Why was the NEP introduced?",
+        "options": [
+          "The economy was booming",
+          "Stalin demanded private banks",
+          "The economy was in ruins and discontent was growing",
+          "Foreign kings required it"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-gandhi-salt-march",
+    "subject": "history",
+    "title": "Gandhi's Salt March",
+    "hook": "A long walk to the sea turned a pinch of salt into a challenge to British rule.",
+    "what": "Under British colonial rule, Indians were not allowed to gather or sell salt. They had to buy it from the British and pay a heavy tax. In 1930, Mohandas Gandhi walked about two hundred miles with his supporters to the shore of the Arabian Sea. There they gathered salt from the sea, openly breaking the law in a nonviolent protest.",
+    "points": [
+      "The march began on March 12, 1930, and lasted twenty-four days.",
+      "It was an act of civil disobedience: peacefully breaking a law to protest it.",
+      "Gandhi and about sixty thousand others were arrested.",
+      "People at other places along the coast also began collecting salt in defiance of the law."
+    ],
+    "example": "Imagine a rule that made you pay a tax to use water from a stream behind your home. If thousands of neighbors calmly filled their buckets anyway, the rule would become very hard to defend.",
+    "didYouKnow": "In 1935, a few years later, Britain passed the Government of India Act, which let Indians run much of the government. The army and relations with other countries stayed in British hands.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 12: The Interwar Period",
+      "section": "12.4 Old Empires and New Colonies",
+      "heading": "An Independent India",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/12-4-old-empires-and-new-colonies",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00025"
+    },
+    "questions": [
+      {
+        "q": "Why did Gandhi choose salt for his protest?",
+        "options": [
+          "Indians had to buy it from the British and pay a heavy tax",
+          "Salt was used as money in India",
+          "The British had banned eating it",
+          "It came only from Britain"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What kind of protest was the Salt March?",
+        "options": [
+          "An armed uprising",
+          "A vote in parliament",
+          "A strike by soldiers",
+          "Nonviolent civil disobedience"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-d-day",
+    "subject": "history",
+    "title": "The D-Day Landings",
+    "hook": "The Allied commander wrote a resignation letter the night before, just in case.",
+    "what": "D-Day, June 6, 1944, was the day the Allies (the countries fighting Nazi Germany, including Britain and the United States) began their invasion of France in World War II. They landed in Normandy, a region of France that had been secretly chosen for the landing. General Eisenhower, who led the operation, spent months assembling and training troops.",
+    "points": [
+      "Germany kept most of its forces in the east to face the advancing Soviet army.",
+      "Only fifteen German divisions (large army units) were near Normandy.",
+      "By the second day, about 160,000 Allied troops were joining up into a continuous line and breaking through German defenses.",
+      "Paris was freed just two months later."
+    ],
+    "example": "Imagine a team that must guard two doors at once and puts most of its people at one. A push through the other door then meets fewer defenders. Germany faced a similar problem between east and west.",
+    "didYouKnow": "Eisenhower had taken charge of nearly every detail, yet he still was not sure he had done enough. That is why he wrote the resignation letter, which in the end was not needed.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 13: The Causes and Consequences of World War II",
+      "section": "13.4 Out of the Ashes",
+      "heading": "Victory in Europe and Plans for Peace",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/13-4-out-of-the-ashes",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00048"
+    },
+    "questions": [
+      {
+        "q": "Where did the Allies land on D-Day?",
+        "options": [
+          "Normandy",
+          "Berlin",
+          "Sicily",
+          "Crimea"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Why were German defenses in France limited?",
+        "options": [
+          "Germany had already surrendered",
+          "France had no coast to defend",
+          "The soldiers were on holiday",
+          "Most German forces were kept in the east"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-bandung-conference",
+    "subject": "history",
+    "title": "The Bandung Conference",
+    "hook": "In 1955, countries from Asia and Africa looked for a path between two superpowers.",
+    "what": "In April 1955, representatives of twenty-nine Asian and African countries met in Bandung, Indonesia. Many countries like these had once been ruled by European powers. Their idea was to help each other develop industry so that they would not need aid from Europe or from the two superpowers, the United States and the Soviet Union.",
+    "points": [
+      "This aim became the basis of the Non-Aligned Movement, an effort by newly independent nations to stay outside both Cold War camps.",
+      "The Cold War was the long rivalry between a Western bloc led by the United States and an Eastern bloc led by the Soviet Union.",
+      "Indonesia took a leading role, and its president, Sukarno, stressed neutrality (not taking a side)."
+    ],
+    "example": "Think of two large groups at school that each want you to join them. You and others in the same spot agree to help one another, so that nobody has to sign up with either group just to get by.",
+    "didYouKnow": "Staying neutral did not mean refusing help. Sukarno took help from the Americans and the Soviets alike. As he saw it, this was fine as long as neither could dictate what Indonesia did.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 14: Cold War Conflicts",
+      "section": "14.3 The Non-Aligned Movement",
+      "heading": "The Bandung Conference and Indonesia",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/14-3-the-non-aligned-movement",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00036"
+    },
+    "questions": [
+      {
+        "q": "Where was the 1955 conference held?",
+        "options": [
+          "In Cairo",
+          "In Bandung",
+          "In New Delhi",
+          "In Belgrade"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What did the countries at the conference want?",
+        "options": [
+          "To join the Soviet Union",
+          "To return to European rule",
+          "To rely on one another rather than the big powers",
+          "To form a single state"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-rise-of-environmentalism",
+    "subject": "history",
+    "title": "The Rise of Environmentalism",
+    "hook": "A best-selling book about pesticides helped inspire a new movement to protect nature.",
+    "what": "After World War II, the United States and Europe grew much richer, and worry about damage to the environment grew too. In 1962, the writer Rachel Carson published Silent Spring, a book attacking the spread of dangerous pesticides (chemicals that kill pests), such as DDT. It influenced a generation of young activists.",
+    "points": [
+      "Oil spills and other disasters also drew public attention.",
+      "In April 1970, about twenty million people in the United States took part in the first Earth Day.",
+      "Green parties, political parties built around environmental concerns, spread across Europe and beyond.",
+      "Worries about nuclear power, the Amazon rainforest and the ozone layer (a shield against harmful sunlight) followed."
+    ],
+    "example": "Picture neighbors who notice that a stream they enjoy has turned foul. One writes about why, others read it and organize a cleanup day, and soon they are asking officials for new rules.",
+    "didYouKnow": "Big chemical firms attacked Carson's book, but it still reached the final round of the National Book Awards. By 1972, American farmers were no longer allowed to use DDT.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 15: The Contemporary World and Ongoing Challenges",
+      "section": "15.2 Debates about the Environment",
+      "heading": "The Rise of Environmentalism",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/15-2-debates-about-the-environment",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00081"
+    },
+    "questions": [
+      {
+        "q": "What was the main target of Silent Spring?",
+        "options": [
+          "Coal mines",
+          "Dangerous pesticides",
+          "Noisy factories",
+          "Space travel"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "About how many Americans joined the first Earth Day?",
+        "options": [
+          "Twenty thousand",
+          "Two hundred thousand",
+          "Twenty million",
+          "Two hundred million"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "history-personal-computer-revolution",
+    "subject": "history",
+    "title": "The Road to the Personal Computer",
+    "hook": "Computers shrank from costly machines for experts into devices for ordinary homes.",
+    "what": "Digital computers handle information as long series of ones and zeros. After World War II, they advanced quickly, helped by the transistor, a small electronic part that replaced the bulkier vacuum tube. At first the machines were large, expensive and hard to run, and were used mostly by universities and the military.",
+    "points": [
+      "In the late 1950s, American inventors used silicon to build integrated circuits, which pack electronic parts together.",
+      "In the 1970s, Intel developed the microprocessor, which holds all of a computer's processing power in one circuit.",
+      "The Altair 8800, sold from 1975 to hobbyists, was the first marketed personal computer.",
+      "By 1982, the United States had 5.5 million personal computers."
+    ],
+    "example": "Think of how a task that once needed a whole room of equipment can now be done on a desk. As the parts got smaller and cheaper, people who were not specialists could own the tool and use it at home.",
+    "didYouKnow": "In 1984, Apple's Macintosh replaced typed code with pictures and icons on screen, and used a mouse. Competitors saw how much easier this was and copied the idea, and it soon became the normal design.",
+    "source": {
+      "book": "World History Volume 2, from 1400",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 15: The Contemporary World and Ongoing Challenges",
+      "section": "15.3 Science and Technology for Today’s World",
+      "heading": "The Digital Computer Revolution",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/15-3-science-and-technology-for-todays-world",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-world-history:m00082"
+    },
+    "questions": [
+      {
+        "q": "What does a microprocessor hold in a single circuit?",
+        "options": [
+          "A library of books",
+          "A screen and keyboard",
+          "A telephone line",
+          "All of a computer's processing power"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Who mainly used digital computers at first?",
+        "options": [
+          "Universities and the military",
+          "Young children",
+          "Farmers",
+          "Shop customers"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
   }
 ]
