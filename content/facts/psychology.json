@@ -1498,7 +1498,7 @@
       "REM sleep may help with learning and memory, and with processing and regulating emotion."
     ],
     "example": "Imagine a person who is woken every time REM sleep starts for several nights. When finally left alone, that person spends extra time in REM sleep to catch up.",
-    "didYouKnow": "The book says sleep deprivation in general is linked with a number of negative consequences.",
+    "didYouKnow": "In one study, women going through divorce dreamed about their former spouses more often when they thought about them more during the day.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1594,7 +1594,7 @@
       "Both theories explain part of the answer. Up to about 4000 Hz both help, but much higher sounds can only be detected using place cues."
     ],
     "example": "A piano's lowest key and highest key make waves of different frequencies. Hair cells at the tip of the basilar membrane respond to the low note. Those at the base respond to the high note.",
-    "didYouKnow": "A nerve cell has a speed limit. At some point it simply cannot fire any faster, so one theory cannot explain every pitch.",
+    "didYouKnow": "The inner ear has a snail-shaped, fluid-filled part called the cochlea. It holds the hair cells that sense sound.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1638,7 +1638,7 @@
     "points": [
       "Pain makes us gentler with injured body parts, which lowers the risk of more injury.",
       "Neuropathic pain happens when damaged neurons send exaggerated pain signals to the brain.",
-      "Treatments range from relaxation therapy to pain-killing medicines (analgesics) to deep brain stimulation. The best choice depends on the person.",
+      "Treatments range from relaxation therapy to pain-killing medicines (analgesics). The best choice depends on the person.",
       "People with congenital insensitivity to pain can feel temperature and pressure but not pain."
     ],
     "example": "A child touches a hot stove and pulls the hand away at once because of pain. A child who cannot feel pain might not move the hand, and the burn could be serious.",
@@ -1690,7 +1690,7 @@
       "Animal trainers use the technique today."
     ],
     "example": "Parents want a child to clean his room. First they reward him for putting away one toy, then five toys, then ten items, then almost everything, and finally for cleaning the whole room.",
-    "didYouKnow": "Skinner linked shaping to Pavlov's dogs. Pavlov trained them to respond to the tone of a bell and not to similar sounds, and this kind of discrimination also matters in shaping.",
+    "didYouKnow": "The book says that telling similar signals apart is an important part of shaping. Pavlov's dogs were trained to respond to a bell tone and not to similar sounds.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1881,7 +1881,7 @@
       "Without a hippocampus, a person can still form implicit memories, which work without conscious effort, thanks to the cerebellum."
     ],
     "example": "After an injury to the hippocampus, a person might meet a new neighbor many times and never remember the name. Yet the person could still remember friends from years before.",
-    "didYouKnow": "The hippocampus also sends information to outer brain areas that give memories meaning. The book calls it more of a processing area for explicit memories, the ones you can consciously recall.",
+    "didYouKnow": "In one experiment, rabbits with a damaged cerebellum could not learn to blink at a puff of air. The cerebellum is a brain area involved in learning without conscious effort.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -1977,7 +1977,7 @@
       "Critics say Zimbardo gave the guards guidelines on how to act, and a later study with no guidelines found different results. Others raise ethical concerns and question how students were recruited."
     ],
     "example": "Think of a student told he is now a guard. The study's authors reported that students in this role began to act harshly, and they took this as a sign of how strongly roles shape behavior.",
-    "didYouKnow": "Zimbardo wrote that even he began to act as if the prison were real. He also said that no guard ever came late, called in sick, or demanded extra pay for overtime.",
+    "didYouKnow": "The book says that even Zimbardo found himself acting as if the prison were real. He also said that no guard ever came late, called in sick, or demanded extra pay for overtime.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -2161,14 +2161,14 @@
     "subject": "psychology",
     "title": "Trait Theories of Personality",
     "hook": "Allport found 4,500 English words for personality. Later theorists tried to shrink the list.",
-    "what": "Trait theorists believe each person has certain traits, which are characteristic ways of behaving. Early theorists tried to list them all. Later theorists reduced the list. Today the most popular view is the Five Factor Model, or Big Five: openness, conscientiousness, extroversion, agreeableness, and neuroticism. A helpful memory word is OCEAN.",
+    "what": "Trait theorists believe each person has certain traits, which are characteristic ways of behaving. Early theorists tried to list them all. Later theorists reduced the list. Today the most popular view is the Five Factor Model, or Big Five, which names five main parts of personality: openness, conscientiousness, extroversion, agreeableness, and neuroticism. A helpful memory word is OCEAN.",
     "points": [
       "Gordon Allport found 4,500 English words that describe people. He sorted traits into cardinal (one trait that rules a life), central (main traits), and secondary (traits seen only in some situations).",
       "Raymond Cattell reduced the list to 16 factors and built the 16PF test. Each factor is scored from low to high.",
       "The Eysencks used two dimensions: extroversion/introversion and neuroticism/stability.",
       "In the Big Five, each person has every factor on a spectrum, and most people sit near the middle."
     ],
-    "example": "Someone who scores high on conscientiousness is hardworking and dependable. Someone high in extroversion is outgoing and warm. Someone high in neuroticism tends to feel anxious and unhappy.",
+    "example": "Someone who scores high on conscientiousness is hardworking and dependable. Someone high in extroversion is outgoing and warm. Someone high in openness is curious and has many interests. Someone high in neuroticism tends to feel anxious and unhappy.",
     "didYouKnow": "Studies have found a positive link between conscientiousness and success in school. One study reported that men low on agreeableness (being pleasant and cooperative) earned more money than men who were more agreeable.",
     "source": {
       "book": "Psychology 2e",
@@ -2208,7 +2208,7 @@
     "subject": "psychology",
     "title": "Organizational Culture",
     "hook": "Every workplace has its own way of doing things.",
-    "what": "Organizational culture covers the values, visions, hierarchies (who reports to whom), norms (usual ways of acting), and interactions among employees. It shapes how an organization runs and makes decisions. Researchers describe three layers: observable artifacts, espoused values, and basic assumptions. Different departments can also build their own subcultures.",
+    "what": "Organizational culture covers the values, visions (hopes for the future), hierarchies (who reports to whom), norms (usual ways of acting), and interactions among employees. It shapes how an organization runs and makes decisions. Researchers describe three layers: observable artifacts, espoused values, and basic assumptions. Different departments can also build their own subcultures.",
     "points": [
       "Observable artifacts are visible signs, such as symbols, language, stories, and rituals.",
       "Espoused values are stated beliefs that management or the whole organization openly supports. They guide which actions employees should take.",
@@ -2216,7 +2216,7 @@
       "Researchers have developed surveys to measure organizational culture."
     ],
     "example": "A company's workers all tell the same story about its founder, use the same jokes, and hold a weekly ritual. These are artifacts. The beliefs behind them, such as valuing teamwork, are the deeper layers.",
-    "didYouKnow": "Many workplaces offer diversity training. It teaches people about cultural differences, with the goal of improving teamwork.",
+    "didYouKnow": "Researchers found that working together moderately reduces prejudice between groups. The effect is stronger when the groups have equal standing and common goals.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -2292,7 +2292,7 @@
         "options": [
           "No difference from anyone else",
           "Differences from control people who were told to fake DID",
-          "Damage in the hippocampus",
+          "Smaller brain size",
           "Only men have it"
         ],
         "answer": 1
