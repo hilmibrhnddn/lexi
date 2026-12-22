@@ -108,7 +108,7 @@
       "Reporter Bob Woodruff had memory and language problems after a brain injury, and intensive therapy helped him recover."
     ],
     "example": "Suppose a person has a stroke and loses some speech. With months of speech therapy, the brain can change and adapt, and the person slowly speaks more clearly again.",
-    "didYouKnow": "Woodruff was hurt when a bomb exploded next to the vehicle he was in while he covered a news story in Iraq.",
+    "didYouKnow": "Woodruff was working as a news reporter in Iraq when a bomb blast beside his vehicle caused his injury.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -183,7 +183,7 @@
         "options": [
           "The spinal cord",
           "The cerebellum",
-          "The suprachiasmatic nucleus of the hypothalamus",
+          "A small group of cells in the hypothalamus",
           "The retina"
         ],
         "answer": 2
@@ -491,7 +491,7 @@
       "A week later, the \"smashed\" group was more than twice as likely to say they saw broken glass."
     ],
     "example": "A witness is asked, \"How fast was the car going when it crashed into the fence?\" Later, they may recall the crash as more violent than it was, because of the word used.",
-    "didYouKnow": "No broken glass was shown in the accident pictures, yet people in the \"smashed\" group were more than twice as likely to remember seeing glass.",
+    "didYouKnow": "Loftus has also studied false memories, which are memories of things that never happened.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -635,7 +635,7 @@
       "Some people criticize the theory because it is hard to measure and does not explain everything that happens in real life."
     ],
     "example": "A family has no steady supply of food this month. The parents focus on getting meals, and they are unlikely to worry about how other people see them.",
-    "didYouKnow": "Maslow later suggested a level above self-actualization, called self-transcendence, which means seeking meaning and purpose beyond yourself. The section gives Gandhi's hunger strikes as an example of such higher motives.",
+    "didYouKnow": "Maslow later suggested a level above self-actualization, called self-transcendence, which means seeking meaning and purpose beyond yourself. One example of such higher motives is Gandhi's hunger strikes.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -661,7 +661,7 @@
         "q": "What does the base of the pyramid contain?",
         "options": [
           "Self-worth",
-          "Physiological needs needed for survival",
+          "The body's basic needs for survival",
           "Love and belonging",
           "Creativity"
         ],
@@ -723,7 +723,7 @@
     "subject": "psychology",
     "title": "Defense Mechanisms",
     "hook": "Freud said the mind has hidden ways to protect us from anxiety.",
-    "what": "Freud described the mind in parts: the id (basic urges), the superego (the moral voice) and the ego (the rational part that balances them). He said anxiety appears when the ego cannot settle the conflict between the other two. To cope, the ego uses defense mechanisms, which are protective behaviors that work outside our awareness. They bend the truth, and Freud said everyone uses them.",
+    "what": "Freud described the mind in parts: the id (basic urges), the superego (the moral voice) and the ego (the rational part that balances them). He said anxiety appears when the ego cannot settle the conflict between the other two. To cope, the ego uses defense mechanisms, which are protective behaviors that work outside our awareness. They change how we see reality, and Freud said everyone uses them.",
     "points": [
       "In repression, the mind pushes upsetting memories out of awareness.",
       "In reaction formation, a person shows the opposite of what they secretly feel.",
@@ -731,7 +731,7 @@
       "In projection, a person denies their own feelings and sees them in someone else. Freud thought that overusing these tools may cause problems."
     ],
     "example": "A student feels very anxious before a big exam. Without noticing, she starts to suck her thumb like a small child. A follower of Freud would call this regression, an unconscious way to feel safer.",
-    "didYouKnow": "The book compares repression to turning up the car radio so you no longer hear a strange noise you cannot afford to fix. Eventually you forget about it.",
+    "didYouKnow": "The textbook compares repression to turning up the car radio so you no longer hear a strange noise you cannot afford to fix. Eventually you forget about it.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -774,12 +774,12 @@
     "what": "Julian Rotter proposed the idea of locus of control in 1966. It describes how much power people believe they have over their own lives. Some people see their own effort as the main cause of what happens to them. Others see other people, luck or chance as the cause.",
     "points": [
       "People with an internal locus, called internals, feel their own effort decides most results.",
-      "People with an external locus, called externals, feel results are mostly out of their hands.",
+      "People with an external locus, called externals, feel results are mostly outside their control.",
       "Internals tend to do better in school and careers.",
       "They are also more independent and healthier, cope better and are less depressed."
     ],
     "example": "Two employees miss a sales target after not preparing for their meetings. One says, \"I should have prepared more,\" and plans better next month. The other blames bad luck and the customers, and changes nothing.",
-    "didYouKnow": "Locus of control is different from self-efficacy, which is belief in your own abilities. Locus of control is about how much power you think you have over your life.",
+    "didYouKnow": "Locus of control is different from self-efficacy, which is belief in your own abilities.",
     "source": {
       "book": "Psychology 2e",
       "publisher": "OpenStax",
@@ -966,9 +966,9 @@
     "what": "Human factors psychology, also called ergonomics, is a part of industrial and organizational psychology, the study of people at work. It looks at how one worker uses machines, a work station, screens and lighting. Its goal is to design machines that fit what people need. In the United States, it grew from both psychology and engineering.",
     "points": [
       "A hard-to-use remote control or a confusing new program shows why this field is needed.",
-      "Many concerns relate to workplace safety, and checklists are one method of reducing accidents.",
+      "Safety is a big concern, and a checklist is one tool that helps prevent accidents.",
       "Pilots go through a checklist before takeoff, and so do astronauts. The World Health Organization made a surgical safety checklist that many hospitals build on.",
-      "Experts help develop safety rules, such as limits on how long a pilot may fly without an overnight break."
+      "Experts also help write safety rules, such as a rule that pilots must rest overnight between long flights."
     ],
     "example": "A hospital uses a checklist before each operation. Staff confirm each step, so a tired worker is less likely to miss something important.",
     "didYouKnow": "In a study of about 45,000 decisions in a bank's security center in Brazil, operators made more false alarms as their number of daily decisions rose.",
@@ -1061,9 +1061,9 @@
     "what": "Flow is a state of deep absorption in an activity. It feels so rewarding that people do the activity just for itself. The idea comes from Csikszentmihalyi. It is often linked to creative work and free-time activities, but people who enjoy their jobs or love studying can feel it too.",
     "points": [
       "People in flow stay focused without trying hard.",
-      "They feel in complete control of their actions, and time seems to pass faster than usual.",
+      "They feel fully in charge of what they do, and hours can go by without notice.",
       "Flow often appears in tasks that are hard but match skills the person knows they have.",
-      "Flow suggests that wealth and possessions are not required for a happy and fulfilling life."
+      "Flow suggests that money and things are not needed for a happy life. An activity that absorbs you can be reward enough."
     ],
     "example": "A woman starts cooking a complex meal for friends. She is so absorbed that she does not notice that three hours have passed. This is a flow experience.",
     "didYouKnow": "About 20% of Americans and Europeans say they have flow-like experiences regularly, according to Csikszentmihalyi (1997).",
@@ -1089,10 +1089,10 @@
         "answer": 3
       },
       {
-        "q": "What happens to time during flow?",
+        "q": "What can happen to time during flow?",
         "options": [
           "It seems to stop",
-          "It seems to pass more quickly",
+          "Hours can go by without notice",
           "It seems to repeat",
           "It is measured exactly"
         ],
