@@ -4,6 +4,13 @@ Lexi gives you a new English word every day, with its pronunciation, meaning,
 examples, synonyms and origin. It also has a daily quiz that brings back words
 you miss, three word games, and Home Screen and Lock Screen widgets.
 
+The **Facts** tab has a fact of the day and a list you can scroll. Each fact is
+a short page in plain English, and you can filter by subject or save facts you
+like. The subjects are Psychology, Economics, Philosophy, History and Science.
+Arts and Geography are planned, but skipped for now, because their free sources
+block automatic downloads. In **Practice**, the **Trivia** game asks ten
+questions about the facts.
+
 Each word's page also has **How to use it**: two example sentences written
 for Lexi, so you see the word in everyday use.
 
@@ -37,9 +44,21 @@ script also sends your daily reminder.
 If you change your level, topics or reminder time, copy the script again and
 paste it over the old one.
 
+### Fact widget
+
+The fact of the day has its own widget. Open **Settings → Set up fact widget**
+and follow the steps there. You'll copy a second script into Scriptable, name it
+**Lexi Facts**, and add another widget to your Home Screen or Lock Screen. It
+shows the same fact of the day as the app. Tap it to read the whole fact and
+its source in Scriptable.
+
+The widget needs internet the first time. After that it also works offline, and
+it gets new facts within a day of an update. If you change your colour in Lexi,
+copy the script again and paste it over the old one.
+
 ## Your data
 
-Your saved words, history and progress stay on your phone. They are never sent
+Your saved words and facts, history and progress stay on your phone. They are never sent
 anywhere. Before you change phones or clear Safari's data, use
 **Settings → Export backup**, then **Import backup** on the new phone.
 
@@ -102,11 +121,56 @@ the coverage test in `tests/usage-data.test.js` fails until you do. Any change
 to `data/words.json` also changes the hash on the `sw.js` `// lexi-` line,
 which `npm test` reports.
 
-### Widget script
+### Facts
 
-`widget/lexi-widget.js` is a template. The app's widget page fills it with your
-settings and the code of `js/daily.js`, so the widget and the app pick the same
-word for each day.
+Facts are written by hand in `content/facts/<subject>.json`, one file per
+subject. `npm run facts` validates them and writes `data/facts.json`. Only facts
+with `"checked": true` ship.
+
+The textbook sources are OpenStax book repositories. This command clones them
+into `.cache/sources/openstax/`:
+
+```sh
+bash tools/fetch_fact_sources.sh
+```
+
+To find and read a section (the Python tools use the `.venv` set up under
+"Rebuilding the word list"):
+
+```sh
+.venv/bin/python -I tools/fact_sources.py list <repo> [<collection>]  # sections and links
+.venv/bin/python -I tools/fact_sources.py show <repo> <module>        # one section's text
+```
+
+To check facts:
+
+1. Build a packet of the unchecked facts and their sections. It is written to
+   `.cache/check/`. `--part N/M` builds one part of a big subject.
+
+   ```sh
+   .venv/bin/python -I tools/fact_check_packet.py <subject> [--part N/M]
+   ```
+
+2. An independent checker (not the writer) reads the packet and follows
+   `tools/fact-check-prompt.md`.
+3. Fix the flagged facts and have them checked again, until none are flagged.
+4. Check every source link:
+
+   ```sh
+   .venv/bin/python -I tools/check_fact_links.py <subject>
+   ```
+
+5. Set `checked` to `true`, then run `npm run facts`.
+
+`tests/facts-data.test.js` lists the shipped subjects in `SHIPPED` and requires
+at least 40 facts for each. Add a subject to that list when it ships.
+
+### Widget scripts
+
+`widget/lexi-widget.js` and `widget/lexi-facts-widget.js` are templates. The
+app's two widget pages fill them with your settings and the code of
+`js/daily.js`, so the widgets and the app pick the same word and fact for each
+day.
 
 ## Credits and licences
 
@@ -120,5 +184,13 @@ word for each day.
   - [wordfreq](https://pypi.org/project/wordfreq/) by Robyn Speer, used only to
     sort words into levels.
   - The LDNOOBW word list, used only to leave words out.
+- `data/facts.json`: CC BY-NC-SA 4.0. The facts are adapted (rewritten in plain
+  English) from these [OpenStax](https://openstax.org/) books, all under
+  CC BY-NC-SA 4.0, and each fact links to its section:
+  - Psychology 2e
+  - Principles of Economics 3e
+  - Introduction to Philosophy 2e
+  - World History Volume 1 and Volume 2
+  - Biology 2e, Chemistry 2e, College Physics 2e and Astronomy 2e
 
 Lexi is a personal project. It is not affiliated with any other vocabulary app.
