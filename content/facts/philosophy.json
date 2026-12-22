@@ -1,1 +1,1202 @@
-[]
+[
+  {
+    "id": "philosophy-ancient-sages",
+    "subject": "philosophy",
+    "title": "Sages Before Philosophers",
+    "hook": "Long before anyone had a job called philosopher, many cultures honored wise people known as sages.",
+    "what": "A sage is a person respected for great wisdom. India, China, Africa and Greece each have their own tradition of sages. Some of these figures belong partly to legend. Others were real people whose ideas were written down. Their stories show early efforts to understand the world and how people should live.",
+    "points": [
+      "In India, the Seven Sages are said to have written the Vedas, which are ancient sacred texts.",
+      "In China, sages were praised as wise rulers and as inventors of useful skills.",
+      "The scholar Henry Odera Oruka interviewed African sages and recorded their reasoned ideas.",
+      "In Greece, Thales was counted first among the seven sages. He claimed that everything was basically made of water."
+    ],
+    "example": "Picture a village where people bring hard questions to one respected elder. She knows the old customs, but she also asks whether there are good reasons for them. That mix is what interested Oruka.",
+    "didYouKnow": "Thales is reported to have turned his knowledge into money. Foreseeing a bumper olive crop, he bought up the presses that squeeze out the oil, then became rich by selling them to growers.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: Introduction to Philosophy",
+      "section": "1.1 What Is Philosophy?",
+      "heading": "The Sages of India, China, Africa, and Greece",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/1-1-what-is-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00002"
+    },
+    "questions": [
+      {
+        "q": "According to tradition, what did India's Seven Sages write?",
+        "options": [
+          "The laws of Athens",
+          "A book about olive farming",
+          "A Greek calendar",
+          "The Vedas"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Who interviewed African sages and recorded their ideas?",
+        "options": [
+          "Thales of Miletus",
+          "Confucius",
+          "Henry Odera Oruka",
+          "The Seven Sages"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-thought-experiments",
+    "subject": "philosophy",
+    "title": "Thought Experiments",
+    "hook": "Philosophers can test an idea without a lab, just by imagining a situation and following it through.",
+    "what": "A thought experiment is an imagined situation built to test an idea. It usually strips things down so that one or two features stand out. By asking what would follow in that made-up case, a thinker can see how ideas connect and where a theory runs into trouble.",
+    "points": [
+      "Philosophers have used imagined cases for as long as there have been written records of philosophy.",
+      "In Plato's Republic, Socrates and friends describe an ideal city to discover where justice comes from.",
+      "In ethics, the study of right and wrong, imagined cases are used to test moral theories.",
+      "A theory looks weaker if applying it to a case gives an absurd or immoral answer."
+    ],
+    "example": "Suppose someone says, \"Keeping a promise is always right.\" Now imagine you promised to return a friend's car keys, but the friend is too drunk to drive. Would keeping the promise still be right? The made-up case puts the rule to the test.",
+    "didYouKnow": "Aristotle used an imagined empty space to argue that no true vacuum can exist. He reasoned that distance must belong to something, so there could be no measurable distance across pure nothing.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: Introduction to Philosophy",
+      "section": "1.2 How Do Philosophers Arrive at Truth?",
+      "heading": "Thought Experiments",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/1-2-how-do-philosophers-arrive-at-truth",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00003"
+    },
+    "questions": [
+      {
+        "q": "What is a thought experiment?",
+        "options": [
+          "A test done with lab equipment",
+          "A survey of many people's opinions",
+          "An imagined situation used to test an idea",
+          "A list of facts to memorize"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "In Plato's Republic, why do the speakers describe an ideal city?",
+        "options": [
+          "To find out where justice comes from",
+          "To plan a new harbor",
+          "To decide who won a war",
+          "To measure empty space"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-socratic-method",
+    "subject": "philosophy",
+    "title": "The Socratic Method",
+    "hook": "Socrates often taught by asking questions instead of handing out answers.",
+    "what": "The Socratic method is a way of exploring a topic through questions. Socrates, a thinker in ancient Athens, usually held back his own views. He asked others to state what they believed, then examined those claims with them. The aim was to help each person discover the truth for themselves.",
+    "points": [
+      "The people being questioned supplied the ideas that were then discussed.",
+      "Socrates compared his role to that of a midwife, who helps someone else give birth.",
+      "On this view, real learning comes from discovering things yourself, and a teacher is a helper.",
+      "Why he did it is debated. Some suspect he only pretended not to know, in order to trap people."
+    ],
+    "example": "A friend says, \"A good job is one that pays well.\" Instead of arguing, you ask, \"Would a well-paid job that harms people be good?\" Your friend thinks again and improves the idea without being told what to think.",
+    "didYouKnow": "Plato reports that the midwife comparison was personal: Socrates's mother worked as a midwife, and he saw himself taking up her role in conversation.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: Introduction to Philosophy",
+      "section": "1.3 Socrates as a Paradigmatic Historical Philosopher",
+      "heading": "The Socratic Method",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/1-3-socrates-as-a-paradigmatic-historical-philosopher",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00004"
+    },
+    "questions": [
+      {
+        "q": "What did Socrates mostly do in his discussions?",
+        "options": [
+          "Gave long speeches about his theories",
+          "Asked other people questions",
+          "Read from books he had written",
+          "Avoided talking with strangers"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "To what did Socrates compare his role?",
+        "options": [
+          "A judge",
+          "A ship captain",
+          "A doctor who sets bones",
+          "A midwife"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-socrates-harm-principle",
+    "subject": "philosophy",
+    "title": "Socrates's Harm Principle",
+    "hook": "Socrates claimed that when you hurt someone else, you also hurt yourself.",
+    "what": "Socrates, a thinker in ancient Athens, held two bold ideas about harm. First, nobody chooses on purpose what is bad for them. Second, whoever harms others damages their own soul, meaning their character. Many people find these claims surprising, and they are open to challenge.",
+    "points": [
+      "Socrates believed all people want what is good for them.",
+      "So, in his view, people do harmful things because they wrongly expect something good to come of it.",
+      "He saw damage to one's character as the worst harm, far worse than death.",
+      "Indian philosophy has a related idea called ahimsa, which means not causing injury or harm."
+    ],
+    "example": "Imagine a shopkeeper who cheats customers to earn more. Socrates would say the shopkeeper thinks this is good for him but is mistaken: each act of cheating makes him a worse person.",
+    "didYouKnow": "In the Jain religion of India, people living very strict lives of self-denial try never to harm any living thing, even by accident, including insects, plants and tiny germs.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 1: Introduction to Philosophy",
+      "section": "1.3 Socrates as a Paradigmatic Historical Philosopher",
+      "heading": "Socrates’s Harm Principle",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/1-3-socrates-as-a-paradigmatic-historical-philosopher",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00004"
+    },
+    "questions": [
+      {
+        "q": "According to Socrates, why do people choose harmful things?",
+        "options": [
+          "Because they enjoy harm for its own sake",
+          "Because the law forces them to",
+          "Because they are ignorant of what is truly good",
+          "Because they are born evil"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does the word ahimsa mean?",
+        "options": [
+          "Not causing harm",
+          "Love of wisdom",
+          "Winning an argument",
+          "Rule by the wise"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-mental-shortcuts",
+    "subject": "philosophy",
+    "title": "The Brain's Mental Shortcuts",
+    "hook": "Your brain likes to save effort, and that can lead you to quick answers that are wrong.",
+    "what": "Much of what we do happens without careful thought. The brain relies on heuristics, which are rules of thumb for reaching quick conclusions. They save energy and usually work well. Slow, deliberate thinking is used for new or difficult tasks, and it takes attention and effort.",
+    "points": [
+      "Quick thinking is automatic and easy, but it can be mistaken or based on stereotypes.",
+      "Careful thinking uses up energy, so people tend to avoid it when they can.",
+      "Experts can often trust their gut reactions in their own field. Beginners should be more cautious.",
+      "A common shortcut swaps a hard question for an easier one, such as \"Do I like this?\""
+    ],
+    "example": "You can tell at a glance that a face looks worried. Working out 24 × 14 in your head is different: you have to stop and concentrate before you reach 336.",
+    "didYouKnow": "Some hard activities can start to feel effortless and enjoyable. This state is called flow, and it is possible only when a person already has some skill at the task.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Critical Thinking, Research, Reading, and Writing",
+      "section": "2.1 The Brain Is an Inference Machine",
+      "heading": "The Evolutionary Advantage of Shortcuts",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/2-1-the-brain-is-an-inference-machine",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00007"
+    },
+    "questions": [
+      {
+        "q": "What are heuristics?",
+        "options": [
+          "Quick rules of thumb",
+          "Long written proofs",
+          "Memory tests",
+          "Parts of the eye"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Who should be most careful about trusting gut reactions?",
+        "options": [
+          "An expert in the field",
+          "Someone doing a daily habit",
+          "A beginner in the field",
+          "Nobody at all"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-confirmation-bias",
+    "subject": "philosophy",
+    "title": "Confirmation Bias",
+    "hook": "We tend to notice whatever agrees with us and pass over whatever does not.",
+    "what": "A cognitive bias is a habit of quick thinking that can lead judgment astray. Confirmation bias is one of the most common. It pushes people to seek out, favor and remember information that backs up what they already believe. Evidence on the other side tends to seem weaker or goes unnoticed.",
+    "points": [
+      "It can be useful: after hearing drops on the roof, you look outside to check for rain.",
+      "Trouble starts when we apply the same habit to questions that need a fair look at both sides.",
+      "Social media programs tend to show people content that matches their views, which strengthens the bias.",
+      "Looking for evidence that could prove your idea wrong is a good way to fight it."
+    ],
+    "example": "Someone believes their neighborhood is getting noisier. They remember every late party but forget the many quiet weekends, so the belief feels more and more certain.",
+    "didYouKnow": "In an early experiment, Peter Wason asked people to find the rule behind numbers such as 2, 4, 8. Many tested only examples that fit their first guess and missed the simple rule: any rising series of numbers.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Critical Thinking, Research, Reading, and Writing",
+      "section": "2.2 Overcoming Cognitive Biases and Engaging in Critical Reflection",
+      "heading": "Confirmation Bias",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/2-2-overcoming-cognitive-biases-and-engaging-in-critical-reflection",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00008"
+    },
+    "questions": [
+      {
+        "q": "What does confirmation bias lead people to do?",
+        "options": [
+          "Favor information that supports what they already believe",
+          "Forget everything they read",
+          "Always agree with strangers",
+          "Doubt their own eyes"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is a good way to fight confirmation bias?",
+        "options": [
+          "Read only sources you like",
+          "Decide as quickly as possible",
+          "Repeat your belief often",
+          "Look for evidence that could prove you wrong"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-sunk-cost-fallacy",
+    "subject": "philosophy",
+    "title": "The Sunk Cost Fallacy",
+    "hook": "Why do people keep pouring money into something that is clearly failing?",
+    "what": "A sunk cost is time, money or effort already spent that you cannot get back. The sunk cost fallacy is the mistake of valuing something more than it is worth today because of what you have put into it. People then hold on when it would be wiser to stop.",
+    "points": [
+      "The usual phrase for this is \"throwing good money after bad.\"",
+      "It can affect choices about businesses, jobs, friendships and marriages.",
+      "A related mistake, the gambler's fallacy, is thinking a chance result is \"due\" because it has not happened lately.",
+      "Better reasoning looks at the situation now and at what is likely to happen next."
+    ],
+    "example": "You have paid for months of guitar lessons that you now dread. You keep going only because of the money, although that money is spent whether you attend or not.",
+    "didYouKnow": "This kind of thinking is not all bad. It helps keep parents committed to raising their children, builds loyalty among friends and family, and encourages long projects.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 2: Critical Thinking, Research, Reading, and Writing",
+      "section": "2.2 Overcoming Cognitive Biases and Engaging in Critical Reflection",
+      "heading": "Sunk Cost Fallacy",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/2-2-overcoming-cognitive-biases-and-engaging-in-critical-reflection",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00008"
+    },
+    "questions": [
+      {
+        "q": "What is a sunk cost?",
+        "options": [
+          "A price that will rise next year",
+          "Something already spent that cannot be recovered",
+          "Money kept safe for emergencies",
+          "A discount offered by a seller"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A coin lands heads five times in a row. What is the gambler's fallacy?",
+        "options": [
+          "Saying each flip is independent",
+          "Saying the chance is still equal",
+          "Refusing to flip again",
+          "Believing tails is now more likely because it is due"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-african-philosophy",
+    "subject": "philosophy",
+    "title": "Indigenous African Philosophy",
+    "hook": "\"I am because we are\" sums up one African idea about what it means to be human.",
+    "what": "Indigenous means belonging to the original peoples of a place. Africa has rich traditions of thought, often passed on by word of mouth. Much knowledge was lost or destroyed, especially under colonialism, when foreign powers ruled. To recover these ideas, some scholars have turned to sayings, tales, songs and artworks.",
+    "points": [
+      "Ubuntu, a Zulu word that can be translated as \"humanity,\" says that people depend deeply on one another.",
+      "This idea has inspired communitarian thinking, which puts the community ahead of the individual.",
+      "In 1945 Placide Tempels, a Belgian missionary, wrote that Bantu-speaking peoples of central and southern Africa believed in a God-given \"vital force.\"",
+      "Later African scholars said Tempels had partly invented what he described."
+    ],
+    "example": "When a family loses its harvest, neighbors share food without being asked. Someone guided by ubuntu might say that no one's well-being stands alone.",
+    "didYouKnow": "The Nigerian philosopher Sophie Olúwọlé argued that Ọ̀rúnmìlà, a high priest in the spoken tradition of the Yoruba people of Nigeria, was a real person with as good a claim as Socrates to be a founder of philosophy.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: The Early History of Philosophy around the World",
+      "section": "3.1 Indigenous Philosophy",
+      "heading": "Indigenous African Philosophy",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/3-1-indigenous-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00014"
+    },
+    "questions": [
+      {
+        "q": "What does the idea of ubuntu stress?",
+        "options": [
+          "Each person should depend only on themselves",
+          "People depend deeply on one another",
+          "Written books matter more than speech",
+          "Wealth shows wisdom"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What did later African scholars say about Tempels's account?",
+        "options": [
+          "It was partly invented",
+          "It was complete and exact",
+          "It was about ancient Greece",
+          "It was copied from Socrates"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-maya-calendar",
+    "subject": "philosophy",
+    "title": "The Maya Calendar and Time",
+    "hook": "The ancient Maya tracked many cycles of time at once and tied them to power and belief.",
+    "what": "The Maya lived in parts of southern Mexico and Central America and built large city-states. They had writing, advanced mathematics and deep knowledge of the sky. Their calendar followed several cycles together and shaped their rituals, sacred celebrations and records of history.",
+    "points": [
+      "One cycle was the solar year. Another, the calendar round, lasted 52 years.",
+      "Although they honored many gods, they also held that the sun's power, K'in, was one divine force, and that time showed it at work.",
+      "Rulers and priests who predicted eclipses or spring seemed to control time, which helped justify their rule.",
+      "They also noticed that boredom or concentration can make time seem longer or shorter."
+    ],
+    "example": "Think of waiting in a slow line compared with being lost in a hobby. The clock moves the same way, yet the time feels very different, something the Maya recognized.",
+    "didYouKnow": "The Maya may have been the first people to use zero in mathematics. Their number system, written with symbols, could show very large numbers.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: The Early History of Philosophy around the World",
+      "section": "3.1 Indigenous Philosophy",
+      "heading": "Maya Calendar",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/3-1-indigenous-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00014"
+    },
+    "questions": [
+      {
+        "q": "How long was the Maya cycle called the calendar round?",
+        "options": [
+          "10 years",
+          "365 years",
+          "1,000 years",
+          "52 years"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What helped rulers and priests keep their people's loyalty?",
+        "options": [
+          "Predicting natural events such as eclipses",
+          "Writing novels",
+          "Refusing to use any calendar",
+          "Sailing across the ocean"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-aztec-teotl",
+    "subject": "philosophy",
+    "title": "Aztec Metaphysics and Teotl",
+    "hook": "Aztec thinkers saw all of reality as one sacred energy that is always changing.",
+    "what": "Metaphysics is the study of what reality is at its most basic. For the Aztecs, the answer was teotl, a godlike force or energy behind everything that exists. It fuels living things and moves lifeless ones. It is both what things are made of and the power that changes them.",
+    "points": [
+      "Teotl is not a person and does not judge right and wrong.",
+      "It is a process that keeps unfolding, moving in cycles instead of a straight line.",
+      "In this view the end of humans and the Earth is one stage in a larger cycle.",
+      "Knowing the truth meant being \"well-rooted,\" or firmly grounded in reality, like a healthy plant."
+    ],
+    "example": "Leaves fall before winter, yet this is not the end of everything. It is one turn in a repeating pattern, which is how the Aztec view pictured even very large changes.",
+    "didYouKnow": "Aztec wisdom described the earth as \"slippery.\" Because life keeps changing under our feet, a central question was how a person can keep their balance.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: The Early History of Philosophy around the World",
+      "section": "3.1 Indigenous Philosophy",
+      "heading": "Aztec Metaphysical Thought",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/3-1-indigenous-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00014"
+    },
+    "questions": [
+      {
+        "q": "What was teotl for the Aztecs?",
+        "options": [
+          "A king who ruled the city",
+          "A sacred energy behind all reality",
+          "A type of stone calendar",
+          "A written law code"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In Aztec thought, what did it mean to know the truth?",
+        "options": [
+          "To memorize many facts",
+          "To win public debates",
+          "To be well-rooted in reality",
+          "To predict the price of goods"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-samkhya",
+    "subject": "philosophy",
+    "title": "Samkhya: Matter and Consciousness",
+    "hook": "One classical Indian school explains everything through two basic things: awareness and matter.",
+    "what": "Samkhya is one of six traditional schools of Hindu philosophy, called darshanas, a word linked to \"viewing.\" It is dualistic, which means it starts from two basic realities. One is purusha, pure consciousness or awareness. The other is prakriti, matter. The school holds that everything comes from the two.",
+    "points": [
+      "When consciousness meets matter, a long process of unfolding begins.",
+      "This mixing produces things such as the mind, the senses, reasoning and the ego (the sense of \"I\").",
+      "Living beings come about when the two are bound together.",
+      "Liberation, or final freedom, happens when the mind is released from the grip of matter."
+    ],
+    "example": "On this view, your sense of being \"me\" is not the deepest part of reality. It is something produced along the way, after pure awareness comes into contact with matter.",
+    "didYouKnow": "The word darshana also names a religious moment in which a believer sees a god, holy person or sacred object and is seen in return. The viewing goes both ways.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: The Early History of Philosophy around the World",
+      "section": "3.2 Classical Indian Philosophy",
+      "heading": "Samkhya",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/3-2-classical-indian-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00015"
+    },
+    "questions": [
+      {
+        "q": "What are the two basic realities in Samkhya?",
+        "options": [
+          "Fire and water",
+          "Consciousness and matter",
+          "Good and evil",
+          "Past and future"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "When does liberation happen, according to Samkhya?",
+        "options": [
+          "When the mind is freed from the bondage of matter",
+          "When a person becomes wealthy",
+          "When the five senses grow sharper",
+          "When matter replaces consciousness"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-confucian-benevolence",
+    "subject": "philosophy",
+    "title": "Confucian Benevolence and Reciprocity",
+    "hook": "Confucius offered a simple guide: do not do to others what you would not want yourself.",
+    "what": "Confucius (551–479 BCE) founded Confucianism, which has shaped East Asia for more than 2,000 years. It stresses good character. Its central virtue is ren, often translated as benevolence, which means care and fellow feeling for other people. Good relationships are at the heart of it.",
+    "points": [
+      "Alongside benevolence, he valued doing what is right, proper conduct and ritual, wisdom, and being worthy of trust.",
+      "Confucius held that rituals are empty without real care behind them.",
+      "Children owe parents respect, but those in higher positions also have duties to those below.",
+      "Everyone deserves compassion, but family is owed more than the local community or the state."
+    ],
+    "example": "A manager expects loyalty from a new worker. In a Confucian spirit, the manager also owes the worker goodwill and fair treatment, and should not treat others in ways the manager would hate.",
+    "didYouKnow": "A lord once told Confucius about an upright man who testified that his father had stolen a sheep. Confucius disagreed: where he came from, being upright meant that fathers and sons shielded each other.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: The Early History of Philosophy around the World",
+      "section": "3.3 Classical Chinese Philosophy",
+      "heading": "Benevolence and Reciprocity",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/3-3-classical-chinese-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00016"
+    },
+    "questions": [
+      {
+        "q": "What does ren mean?",
+        "options": [
+          "Obeying every written law",
+          "Benevolence, or care for others",
+          "Skill at trade",
+          "Freedom from all ties"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In Confucian thought, what do rituals need in order to matter?",
+        "options": [
+          "Costly clothing",
+          "A large audience",
+          "Real care behind them",
+          "Government approval"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-mohist-epistemology",
+    "subject": "philosophy",
+    "title": "Mohist Tests for Knowledge",
+    "hook": "For one ancient Chinese school, knowing something meant being able to pick it out reliably.",
+    "what": "Mohism is a Chinese school of thought named after Mozi, who criticized the Confucians. His followers, the Mohists, were practical about knowledge. Knowing a word meant being able to sort things correctly with it. A perfect definition or a deep theory was not needed.",
+    "points": [
+      "Mohists judged things against \"models,\" such as a rule, a role model or a measuring tool.",
+      "One test looks at the root (what was done in the past), another at the source (what experience shows).",
+      "The most important test is use: whether something brings benefit.",
+      "The purpose of a model was to help a student follow the dao, the right way to act."
+    ],
+    "example": "A child who can reliably choose the ripe bananas from a bunch knows \"ripe\" in this practical sense, even without being able to explain what ripeness is.",
+    "didYouKnow": "Mozi argued that a blind person who uses the words \"white\" and \"black\" correctly still lacks knowledge of those colors, since telling the objects apart is beyond that person.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 3: The Early History of Philosophy around the World",
+      "section": "3.3 Classical Chinese Philosophy",
+      "heading": "Mohist Epistemology",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/3-3-classical-chinese-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00016"
+    },
+    "questions": [
+      {
+        "q": "For Mohists, what counted as knowledge?",
+        "options": [
+          "Memorizing definitions",
+          "Reliably telling things apart",
+          "Winning a debate",
+          "Obeying tradition"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which test of a model came first in importance for Mohists?",
+        "options": [
+          "How old it is",
+          "How beautiful it is",
+          "Whether rulers like it",
+          "Whether it brings benefit"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-akhenaten",
+    "subject": "philosophy",
+    "title": "Akhenaten's Metaphysics",
+    "hook": "An Egyptian king swept aside many gods and declared that one sun god was the source of everything.",
+    "what": "In the middle of the 14th century BCE (before the common era), Akhenaten became pharaoh, or king, of Egypt. He abolished the other gods and made Aten, the sun god, the only true god. His metaphysics, meaning his view of what is most basically real, was that the sun's energy was the element from which everything else came.",
+    "points": [
+      "Part of his motive was to limit how powerful the priests were becoming.",
+      "Aten was an unseen cause that produced the world we can observe.",
+      "After Akhenaten died, Egypt's leading people soon brought back the temples and the many gods.",
+      "Yet the notion of one unseen source behind everything survived in later religious thinking."
+    ],
+    "example": "Think of one light source behind many colored shadows. The shapes differ, but all depend on the same source. Akhenaten saw cities, fields and rivers as forms that came from one god.",
+    "didYouKnow": "Later Egyptian thinkers spoke of \"one and the millions.\" The expression came to mean that the sun god was like a soul, with the whole world serving as its body.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: The Emergence of Classical Philosophy",
+      "section": "4.2 Classical Philosophy",
+      "heading": "Akhenaten’s Metaphysics",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/4-2-classical-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00021"
+    },
+    "questions": [
+      {
+        "q": "Which god did Akhenaten declare the only true one?",
+        "options": [
+          "Aten, the sun god",
+          "A god of the sea",
+          "A god of war",
+          "A moon goddess"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What happened after Akhenaten's death?",
+        "options": [
+          "All religion was banned",
+          "The priests lost all their temples",
+          "His religion spread to Greece at once",
+          "The many gods and temples were restored"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-presocratic-monists",
+    "subject": "philosophy",
+    "title": "The Presocratic Monists",
+    "hook": "Some early Greek thinkers argued that everything in nature is at bottom just one thing.",
+    "what": "Presocratics is the name for early Greek thinkers, most of whom came before Socrates. A monist is someone who thinks that, deep down, there is only one kind of basic stuff. These thinkers disagreed about what that one thing was, and some went as far as doubting that change is real.",
+    "points": [
+      "Thales held that water was the basic substance.",
+      "Anaximander proposed the apeiron, meaning something indefinite or without limits.",
+      "Anaximenes, another early thinker, chose air instead.",
+      "Parmenides argued that what exists is one and unchanging, and that our senses mislead us about change."
+    ],
+    "example": "Ice, steam and a puddle look quite different, yet all are water. A monist takes this kind of thought much further and asks whether everything might be one underlying stuff.",
+    "didYouKnow": "Zeno, a student of Parmenides, argued that you can never reach a park: first you must go halfway, then half of what is left, and so on forever.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: The Emergence of Classical Philosophy",
+      "section": "4.2 Classical Philosophy",
+      "heading": "Prominent Monists",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/4-2-classical-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00021"
+    },
+    "questions": [
+      {
+        "q": "What is a monist?",
+        "options": [
+          "Someone who only trusts the senses",
+          "Someone who believes in four basic elements",
+          "Someone who refuses to study nature",
+          "Someone who believes reality is made of a single substance"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which thinker said the basic substance was air?",
+        "options": [
+          "Thales",
+          "Anaximander",
+          "Anaximenes",
+          "Zeno"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-stoicism",
+    "subject": "philosophy",
+    "title": "Stoicism",
+    "hook": "For the Stoics, a calm mind came from mastering your own judgments and emotions.",
+    "what": "Stoicism was a school of thought that the Romans developed further. It valued reasoned self-control above all. The Stoics worried that strong emotions lead to false judgments and can take over a person. They named four main virtues: courage, justice, temperance (self-restraint) and wisdom.",
+    "points": [
+      "Keeping one's inner freedom took constant work.",
+      "The Stoics wrote on ethics (right and wrong), physics, logic and other subjects.",
+      "They pictured God as a material force within nature that gives life and order to the universe.",
+      "They largely turned away from politics, which may bring calm but can also encourage people to be passive."
+    ],
+    "example": "Your train is canceled. A Stoic would say the event is outside your control, but your judgment that it ruins the whole day is something you can correct.",
+    "didYouKnow": "The Roman emperor Marcus Aurelius wrote his Stoic reflections only for himself. They were later published as the Meditations, now a major source for Stoic thought.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: The Emergence of Classical Philosophy",
+      "section": "4.2 Classical Philosophy",
+      "heading": "Stoicism",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/4-2-classical-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00021"
+    },
+    "questions": [
+      {
+        "q": "What did the Stoics prize above everything else?",
+        "options": [
+          "Great wealth",
+          "Rational self-control",
+          "Strong emotion",
+          "Political fame"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which of these is one of the four Stoic virtues named?",
+        "options": [
+          "Cleverness",
+          "Pride",
+          "Ambition",
+          "Courage"
+        ],
+        "answer": 3
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-ibn-sina",
+    "subject": "philosophy",
+    "title": "Ibn Sina (Avicenna)",
+    "hook": "A Persian scholar wrote on almost everything, and his medical book was taught in Europe for centuries.",
+    "what": "Ibn Sina (c. 970–1037), known in Latin as Avicenna, was a Persian thinker who wrote on philosophy, medicine, astronomy, mathematics, poetry and more. He worked during the Islamic Golden Age, a time of flourishing culture and learning. His ideas influenced both Muslim and Christian scholars.",
+    "points": [
+      "He argued that things which may or may not exist depend on something that must exist, and that this is not material.",
+      "He held that a child's mind starts as a blank slate and builds knowledge through the senses and reflection.",
+      "He favored careful experiments, including looking for cases that would show a supposed link to be false.",
+      "His huge medical encyclopedia, the Canon, has five volumes."
+    ],
+    "example": "Suppose you think a certain plant causes stomach upset. In Ibn Sina's spirit, you would watch for times when someone takes it and nothing happens, not only for times when it seems to work.",
+    "didYouKnow": "Students at European universities learned medicine from the Canon, in Latin and Hebrew versions, for roughly five hundred years, starting in the 12th century.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: The Emergence of Classical Philosophy",
+      "section": "4.3 Jewish, Christian, and Islamic Philosophy",
+      "heading": "Ibn Sina (Avicenna)",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/4-3-jewish-christian-and-islamic-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00022"
+    },
+    "questions": [
+      {
+        "q": "What was Ibn Sina's Canon about?",
+        "options": [
+          "Music",
+          "Sailing",
+          "Farming",
+          "Medicine"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "According to Ibn Sina, what is a child's mind like at birth?",
+        "options": [
+          "Already full of facts",
+          "A blank slate",
+          "Unable to learn from the senses",
+          "A copy of the parents' minds"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-maimonides",
+    "subject": "philosophy",
+    "title": "Moses Maimonides",
+    "hook": "A medieval Jewish thinker argued that people can say what God is not, but never what God is.",
+    "what": "Moses Maimonides (1138–1204) was a Jewish philosopher, doctor, astronomer and scholar of the Torah (Jewish scripture and teaching). He came from Cordova, a city in Spain then under Muslim rule. How faith and philosophy fit together was a central question for him, explored in his most famous book, The Guide for the Perplexed.",
+    "points": [
+      "He held that many biblical passages should be read as figures of speech rather than literally.",
+      "He rejected picturing God in human form, though he allowed that the young may need such images.",
+      "In his view, God is one and cannot be divided into parts or qualities.",
+      "His approach is called negative theology: describing God only by saying what God is not."
+    ],
+    "example": "When a text speaks of God's staff, Maimonides would not imagine a wooden stick in a hand. He would treat the words as a picture pointing to something else.",
+    "didYouKnow": "Maimonides was also the personal doctor of Saladin, who led Muslim political and military forces during the time of the Crusades, a series of religious wars.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: The Emergence of Classical Philosophy",
+      "section": "4.3 Jewish, Christian, and Islamic Philosophy",
+      "heading": "Moses Maimonides",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/4-3-jewish-christian-and-islamic-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00022"
+    },
+    "questions": [
+      {
+        "q": "What is negative theology, as Maimonides taught it?",
+        "options": [
+          "Denying that God exists",
+          "Saying only what God is not",
+          "Reading every text literally",
+          "Studying only the stars"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What was one of Maimonides's other jobs?",
+        "options": [
+          "Ship captain",
+          "Stone carver",
+          "Doctor",
+          "Tax collector"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-zera-yacob",
+    "subject": "philosophy",
+    "title": "Zera Yacob",
+    "hook": "An Ethiopian scholar who fled a civil war argued that reason should test religious teachings.",
+    "what": "Zera Yacob (1592–1692) was a deeply religious thinker from Ethiopia who had studied Christian, Jewish and Islamic thought. In his work Hatata, meaning \"inquiry,\" he argued against treating any one religion as supreme. Instead, people should judge religious writings and customs by reason, which he saw as a God-given light.",
+    "points": [
+      "He believed that reflecting and observing the order of creation would lead a person to truth.",
+      "He believed God made humans intelligent so that they would seek and worship God.",
+      "He accepted Moses as a prophet but rejected stories of miracles by Moses and Mohammed.",
+      "His reason was that God would not break the laws God had set for the world."
+    ],
+    "example": "Someone hears a teaching that everyone around them accepts. Following Yacob's method, they would ask whether it fits with reason and with what can be observed about how the world works.",
+    "didYouKnow": "Yacob wrote much of the Hatata while hiding in the countryside, after the emperor made Catholicism the state religion and civil war broke out.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 4: The Emergence of Classical Philosophy",
+      "section": "4.3 Jewish, Christian, and Islamic Philosophy",
+      "heading": "Zera Yacob",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/4-3-jewish-christian-and-islamic-philosophy",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00022"
+    },
+    "questions": [
+      {
+        "q": "What did Zera Yacob say people should use to judge religious teachings?",
+        "options": [
+          "Reason",
+          "The orders of the emperor",
+          "The age of the teaching",
+          "The number of believers"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Why did Yacob doubt miracle stories?",
+        "options": [
+          "He had never heard any",
+          "He thought God would not break God's own laws",
+          "The emperor had banned them",
+          "He rejected the idea of God"
+        ],
+        "answer": 1
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-noncontradiction",
+    "subject": "philosophy",
+    "title": "The Law of Noncontradiction",
+    "hook": "Can something be true and not true at once? One basic rule of logic says no.",
+    "what": "This law is a basic rule of logic, the study of how to reason. Take any claim, meaning a sentence that is either true or false. The rule says that the claim and its opposite can never both hold at once, as long as the words mean the same thing in each.",
+    "points": [
+      "You can usually form the opposite of a claim, called its negation, just by adding \"not.\"",
+      "\"In the same sense\" matters: the key words must keep one meaning throughout.",
+      "Aristotle thought that without this law there could be no knowledge.",
+      "Logic is called normative because it concerns how we ought to reason."
+    ],
+    "example": "\"The shop is open\" and \"The shop is not open\" cannot both be true right now. If the front counter is open but the back office is closed, you first need to say what \"open\" means.",
+    "didYouKnow": "Aristotle called this the most certain of all principles. In his view, nobody is even able to believe a flat contradiction.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Logic and Reasoning",
+      "section": "5.1 Philosophical Methods for Discovering Truth",
+      "heading": "Noncontradiction",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/5-1-philosophical-methods-for-discovering-truth",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00026"
+    },
+    "questions": [
+      {
+        "q": "What does the law of noncontradiction say?",
+        "options": [
+          "Every statement is true",
+          "A statement and its denial cannot both be true in the same sense at once",
+          "Questions have no answers",
+          "Nothing ever changes"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Why is logic called normative?",
+        "options": [
+          "It concerns how we ought to reason",
+          "It was first written by a man named Norm",
+          "It describes how planets move",
+          "It only counts what most people think"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-necessary-sufficient",
+    "subject": "philosophy",
+    "title": "Necessary and Sufficient Conditions",
+    "hook": "Every square has four sides, yet not every four-sided shape is a square. Logic has names for this link.",
+    "what": "These terms describe how two things depend on each other. A necessary condition is something that must be so for another thing to be so. A sufficient condition is something whose truth guarantees the other thing. An \"if X, then Y\" sentence expresses both.",
+    "points": [
+      "In \"if X, then Y,\" X is sufficient for Y.",
+      "In the same sentence, Y is necessary for X.",
+      "The relation does not automatically work in reverse.",
+      "A counterexample, a case that shows a claim to be wrong, can test whether a condition really holds."
+    ],
+    "example": "\"If a shape is a square, then it has four sides.\" Learning that a shape is a square settles that it has four sides. Learning that it has four sides does not make it a square, since it could be a long, thin rectangle.",
+    "didYouKnow": "Philosophers often use these conditions to pin down slippery words such as \"innocent\" before arguing about them.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Logic and Reasoning",
+      "section": "5.2 Logical Statements",
+      "heading": "Necessary and Sufficient Conditions",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/5-2-logical-statements",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00027"
+    },
+    "questions": [
+      {
+        "q": "In \"If a shape is a square, then it has four sides,\" what is being a square?",
+        "options": [
+          "Necessary for having four sides",
+          "Unrelated to having four sides",
+          "Sufficient for having four sides",
+          "The opposite of having four sides"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does a counterexample do?",
+        "options": [
+          "Shows that a claim is wrong",
+          "Repeats a claim more loudly",
+          "Proves every claim true",
+          "Defines a new animal"
+        ],
+        "answer": 0
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-valid-arguments",
+    "subject": "philosophy",
+    "title": "Valid Deductive Arguments",
+    "hook": "An argument can have a perfectly good shape and still start from a false claim.",
+    "what": "Deduction is reasoning in which the structure can guarantee the result. An argument is valid when it is impossible for its conclusion to be false if its premises are true. Premises are the starting claims. Validity is about the shape of the reasoning, not whether the claims are really true.",
+    "points": [
+      "One valid form: if X then Y; X; therefore Y.",
+      "Another: if X then Y; not Y; therefore not X.",
+      "A third: X or Y; not Y; therefore X.",
+      "One imaginable case in which every premise holds but the conclusion fails is enough to prove an argument invalid."
+    ],
+    "example": "Your keys are either in your coat or on the table. You check, and they are not in the coat. So they must be on the table. If both starting claims are right, the ending cannot be wrong.",
+    "didYouKnow": "A tempting mistake is to say: if it snows a lot, schools close; schools closed; so it snowed a lot. A power cut or a hurricane warning could have closed them instead.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Logic and Reasoning",
+      "section": "5.4 Types of Inferences",
+      "heading": "Valid Deductive Inferences",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00029"
+    },
+    "questions": [
+      {
+        "q": "When is a deductive argument valid?",
+        "options": [
+          "When its conclusion is popular",
+          "When true premises would guarantee a true conclusion",
+          "When it is very long",
+          "When it uses only facts about nature"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How can you show that an argument is invalid?",
+        "options": [
+          "Repeat the conclusion",
+          "Ask who made it",
+          "Find a case with true premises and a false conclusion",
+          "Count the premises"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-best-explanation",
+    "subject": "philosophy",
+    "title": "Inference to the Best Explanation",
+    "hook": "Detectives and doctors reason backward from clues to the story that explains them best.",
+    "what": "This is also called abductive reasoning. You begin with some evidence and look for the explanation that most likely accounts for it. The result is probable, not certain. Its main question is not whether the evidence is true, but what the evidence means.",
+    "points": [
+      "A good explanation accounts for all the evidence.",
+      "It is simple, without extra moving parts that are not needed.",
+      "It is conservative: it lets us keep most of the things we had good reason to accept before.",
+      "It has depth, so it does not lean on puzzles that need explaining themselves."
+    ],
+    "example": "Your car will not start, and the radio and dashboard lights stay dark. A dead or disconnected battery explains all of it at once, so that is your best guess until you check.",
+    "didYouKnow": "The preference for simple explanations is often called Occam's razor, after William of Ockham (1287–1347). Still, the simplest answer is not always the right one.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Logic and Reasoning",
+      "section": "5.4 Types of Inferences",
+      "heading": "Inference to the Best Explanation",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00029"
+    },
+    "questions": [
+      {
+        "q": "What kind of result does this reasoning give?",
+        "options": [
+          "A list of premises",
+          "A certain proof",
+          "A rule of grammar",
+          "A probable explanation"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does a conservative explanation do?",
+        "options": [
+          "Supports one political party",
+          "Ignores the evidence",
+          "Fits with most of what we already believe",
+          "Adds as many causes as possible"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-strawman",
+    "subject": "philosophy",
+    "title": "The Strawman Fallacy",
+    "hook": "It is easy to win an argument against something your opponent never said.",
+    "what": "A fallacy is a poor form of reasoning. In the strawman kind, a person swaps the other side's view for a flimsier copy, knocks the copy down, and acts as if the real view has lost. A figure made of straw is easy to knock over, which gives the fallacy its name.",
+    "points": [
+      "The copied position is usually made more extreme than the original.",
+      "Listeners who are not paying close attention may think the real view has been defeated.",
+      "It is a fallacy of diversion: it pulls attention away from the actual argument.",
+      "Checking what the person really claimed is the way to spot it."
+    ],
+    "example": "Ana says, \"We should spend a bit less on office parties.\" Ben replies, \"So you never want anyone to have fun!\" Ben has swapped her modest point for one that is easy to attack.",
+    "didYouKnow": "A related trick, the red herring, drops the topic altogether. Its name comes from a strong-smelling smoked fish, once pulled along the ground so that hunting dogs could practice following a trail.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 5: Logic and Reasoning",
+      "section": "5.5 Informal Fallacies",
+      "heading": "Strawman",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00030"
+    },
+    "questions": [
+      {
+        "q": "What happens in a strawman fallacy?",
+        "options": [
+          "The speaker praises the opponent",
+          "A weaker version of the opponent's view is attacked",
+          "Both sides agree to stop",
+          "The speaker asks a fair question"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How is the copied position usually changed?",
+        "options": [
+          "It is made more modest",
+          "It is translated",
+          "It is made more extreme",
+          "It is made longer and clearer"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  },
+  {
+    "id": "philosophy-allegory-of-the-cave",
+    "subject": "philosophy",
+    "title": "The Allegory of the Cave",
+    "hook": "Plato asked what people would think was real if all they had ever seen were shadows.",
+    "what": "An allegory is a story whose parts stand for bigger ideas. In Book VII of The Republic, the Greek philosopher Plato describes prisoners chained in a cave since birth. They see only shadows on a wall and take them to be real things. The story contrasts illusion with truth.",
+    "points": [
+      "One prisoner escapes, reaches the cave's mouth and sees the sun for the first time.",
+      "The sun stands for the true source of knowledge.",
+      "He learns that a fire inside the cave had been making the shadows.",
+      "He goes back to free the others, but those still in chains reject what he says."
+    ],
+    "example": "Imagine someone who knows a distant city only from short video clips. A visit shows how much the clips left out, yet friends at home may not believe the report.",
+    "didYouKnow": "Plato linked real knowledge to unchanging \"forms,\" or perfect ideas of things. A form of dog would explain how we recognize spaniels, poodles and retrievers as dogs despite their differences.",
+    "source": {
+      "book": "Introduction to Philosophy 2e",
+      "publisher": "OpenStax",
+      "chapter": "Chapter 6: Metaphysics",
+      "section": "6.1 Substance",
+      "heading": "The Allegory of the Cave",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/6-1-substance",
+      "licence": "CC BY-NC-SA 4.0",
+      "ref": "openstax:osbooks-introduction-philosophy:m00032"
+    },
+    "questions": [
+      {
+        "q": "What do the chained prisoners take to be real?",
+        "options": [
+          "Books they have read",
+          "The sun",
+          "Their own dreams",
+          "Shadows on the wall"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "How do the other prisoners react when the freed man returns?",
+        "options": [
+          "They thank him and leave",
+          "They make him their king",
+          "They reject what he says",
+          "They do not recognize the cave"
+        ],
+        "answer": 2
+      }
+    ],
+    "checked": false
+  }
+]
