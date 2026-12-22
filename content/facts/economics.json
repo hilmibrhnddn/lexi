@@ -6,13 +6,13 @@
     "hook": "The true price of anything is the best thing you give up to get it.",
     "what": "A budget constraint is the set of all combinations of two goods that a person can afford, given their income and the prices. Because money is limited, buying more of one good means buying less of the other. Economists call what you give up the opportunity cost. It is the value of your next best choice, not just the number on the price tag.",
     "points": [
-      "A person with a fixed income can afford any combination on or below the budget line, but nothing beyond it.",
+      "A budget constraint can be drawn as a line. You can afford any mix on or below that line, but nothing above it.",
       "Opportunity cost is counted in the other goods you must give up, not only in dollars.",
       "If a burger costs $2 and a bus ticket costs 50 cents, one more burger costs four bus tickets.",
-      "Every choice has an opportunity cost, whether it involves money or not."
+      "No choice is free. Even one that involves no money makes you give something up."
     ],
     "example": "Maya has $20 to spend this weekend. A movie ticket costs $10 and a concert ticket costs $20. If she buys the concert ticket, her opportunity cost is two movies, because that is what the same money would have bought.",
-    "didYouKnow": "The book notes that even sleeping through a class has an opportunity cost: the learning you miss by not paying attention.",
+    "didYouKnow": "Even a nap in class is not free, the book suggests: you pay for it with the lesson you did not hear.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -55,11 +55,11 @@
     "points": [
       "Moving along the curve toward more education means giving up some healthcare.",
       "The curve bends because resources are not equally good at every job.",
-      "The law of increasing opportunity cost says that making more of one good costs more and more of the other.",
-      "A personal budget line is straight, but this social curve is bent."
+      "The law of increasing opportunity cost (what you give up): the more of one good you make, the more each extra unit costs.",
+      "A person's budget line, a graph of what they can afford, is straight, but this curve is bent."
     ],
     "example": "Imagine an island with a fixed number of workers who can either catch fish or grow rice. If it moves nearly everyone into fishing, the last few rice farmers are probably the ones best at farming. Moving them costs a lot of rice for only a little extra fish.",
-    "didYouKnow": "The book describes an extreme point where children see a doctor every day but no schools exist. It uses this to show that the first resources moved away from healthcare cost very little.",
+    "didYouKnow": "At one extreme in the book, everything goes to healthcare: children see doctors daily but have no schools. Moving a little money to schools then loses very little health.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -81,12 +81,12 @@
         "answer": 3
       },
       {
-        "q": "What can a society produce at a point beyond the curve?",
+        "q": "What does a point beyond the curve show?",
         "options": [
-          "Nothing at all",
-          "More than its resources allow, so it is not possible",
-          "Only education",
-          "Anything it chooses"
+          "A mix that wastes resources",
+          "A mix the society cannot make with its resources",
+          "A mix with no education",
+          "A mix that is easy to make"
         ],
         "answer": 1
       }
@@ -98,15 +98,15 @@
     "subject": "economics",
     "title": "Equilibrium Price and Quantity",
     "hook": "One price is the point where buyers and sellers want exactly the same amount.",
-    "what": "Demand describes how much of a good buyers want, and can pay for, at various prices. Supply describes how much sellers will offer at those prices. When the price goes up, buyers want less and sellers offer more. The equilibrium is the one price where the amount buyers want equals the amount sellers want to sell.",
+    "what": "Demand describes how much of a good (a product) buyers want, and can pay for, at various prices. Supply describes how much sellers will offer at those prices. A higher price tends to shrink what buyers want and raise what sellers offer. At one price, called the equilibrium, shoppers plan to buy just as much as sellers plan to sell.",
     "points": [
-      "The law of demand says a higher price usually means buyers want a smaller quantity.",
-      "The law of supply says a higher price usually means sellers offer a larger quantity.",
+      "Law of demand: when something gets more expensive, people usually buy less of it.",
+      "Law of supply: when something sells for more, producers usually want to make more of it.",
       "Below the equilibrium price there is a shortage, because buyers want more than sellers offer.",
       "Above the equilibrium price there is a surplus, meaning more goods than buyers want.",
       "Either way, the price tends to move back toward equilibrium."
     ],
-    "example": "At a school bake sale, cookies priced at 25 cents sell out in minutes and many students are left empty-handed. A price of $5 leaves most cookies unsold. Somewhere between, a price exists where the sellers sell all they baked.",
+    "example": "At a school bake sale, cookies priced at 25 cents sell out and many students get none. At $5, most are left over. In between is a price where the number students want matches the number for sale.",
     "didYouKnow": "In the book's gasoline example, the equilibrium is $1.40 per gallon and 600 million gallons. At $1.20, buyers want 700 million gallons but sellers offer only 550 million.",
     "source": {
       "book": "Principles of Economics 3e",
@@ -145,17 +145,17 @@
     "id": "economics-price-ceilings",
     "subject": "economics",
     "title": "Price Ceilings and Rent Control",
-    "hook": "Capping a price can make a good cheaper on paper but harder to find.",
+    "hook": "Capping a price can make a good cheaper to buy but harder to find.",
     "what": "A price ceiling is a law that sets a maximum price for a good or service. Rent control, which limits how much landlords can raise rents, is one example. Supporters want to keep necessities affordable. Economists using the supply and demand model predict that a ceiling set below the market price creates a shortage, because more people want the good than sellers will offer.",
     "points": [
-      "A price ceiling is a legal maximum price. A price floor is a legal minimum price.",
+      "A price ceiling is the highest price the law allows. A price floor is the lowest.",
       "In the book's rent example, the ceiling is $500 while the market price would be $600.",
       "At $500, landlords supply 15,000 apartments but renters want 19,000.",
       "The model also predicts that some landlords spend less on upkeep when they cannot raise rents.",
-      "Some people argue the goal of affordability is worth these costs, and others prefer different tools."
+      "Renters who find a home at the capped rent gain. The book argues that other policies can often help people with fewer bad side effects."
     ],
     "example": "Suppose a city caps the price of a popular concert ticket at $20, though many people would pay $60. Far more people line up than there are seats. Many people who want a ticket cannot get one.",
-    "didYouKnow": "The book says that during Hurricane Katrina in 2005, the price of bottled water rose above $5 per gallon. Many people called for controls on the price, but the government did not set a ceiling.",
+    "didYouKnow": "When Hurricane Katrina struck in 2005, bottled water cost more than $5 a gallon. Although many people wanted a legal limit, the government never set one.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -179,7 +179,7 @@
       {
         "q": "In the rent example, what does the model predict when the ceiling is below the market price?",
         "options": [
-          "A surplus of apartments",
+          "Too many empty apartments",
           "A shortage of apartments",
           "Lower demand for apartments",
           "No change in rents"
@@ -194,12 +194,12 @@
     "subject": "economics",
     "title": "Price Elasticity of Demand",
     "hook": "Some buyers barely react when prices rise, while others walk away at once.",
-    "what": "Price elasticity of demand measures how strongly buyers change the amount they purchase when the price changes. Economists divide the percentage change in quantity bought by the percentage change in price. If the answer is above one, demand is elastic, meaning buyers are very responsive. If it is below one, demand is inelastic, meaning buyers respond only a little.",
+    "what": "Price elasticity of demand measures how strongly buyers change the amount they purchase when the price changes. Economists divide the percentage change in quantity bought by the percentage change in price. The result is written without a minus sign, although a higher price means people buy less. If the answer is above one, demand is elastic, meaning buyers are very responsive. If it is below one, demand is inelastic, meaning buyers respond only a little.",
     "points": [
       "Elasticity is a ratio of two percentages, so it has no units.",
       "A value of exactly one is called unitary: both percentages are equal.",
       "The midpoint method uses the average of the starting and ending numbers, so the answer is the same whether the price rises or falls.",
-      "Elasticity is not the same as slope (steepness), and it changes along a straight-line demand curve."
+      "Elasticity differs from slope (steepness). It changes along a straight demand curve, a graph line showing how much people buy at each price."
     ],
     "example": "If the price of a restaurant meal rises 10% and customers buy 20% fewer meals, elasticity is two, so demand is elastic. If the price of table salt rises 10% and people buy only 1% less, demand is inelastic.",
     "didYouKnow": "In the book's calculation, one stretch of a straight demand line has elasticity of 0.45, but another stretch of the same line has 1.47. The same line can be inelastic in one place and elastic in another.",
@@ -249,7 +249,7 @@
       "A buyer can test small swaps, giving up one item for another, and stop when a swap no longer adds satisfaction."
     ],
     "example": "Think of eating slices of pizza when you are hungry. The first slice tastes wonderful. The second is good. By the fifth you are only eating to be polite. Each slice adds less enjoyment than the one before.",
-    "didYouKnow": "In the book's budget of $56, José gets the most satisfaction, 103 utils, from one T-shirt and six movies. Spending it all on T-shirts gives only 81.",
+    "didYouKnow": "In the book, a man named José has $56 for T-shirts and movies. His best mix is one T-shirt and six movies, worth 103 utils. Four T-shirts and no movies give only 81.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -274,7 +274,7 @@
         "q": "Why can utils not be compared between two people?",
         "options": [
           "They are always equal",
-          "They belong to each person and are measured differently",
+          "Each person's utils are their own personal measure",
           "They are set by the government",
           "They only apply to food"
         ],
@@ -290,14 +290,14 @@
     "hook": "A business can show a cash profit and still be a worse choice than a salaried job.",
     "what": "A firm's profit is the money it earns from sales, called revenue, minus its costs. Explicit costs are actual payments, such as wages and rent. Implicit costs are the value of resources the owner already has and uses, such as the owner's own time. Accounting profit subtracts only explicit costs. Economic profit subtracts both kinds, and it shows whether the business is really worthwhile.",
     "points": [
-      "Explicit costs are out-of-pocket payments.",
-      "Implicit costs are opportunity costs of using what the owner already owns.",
+      "Explicit costs are money the firm actually pays out.",
+      "Implicit costs are what an owner loses by using their own time or property here, not elsewhere. Economists call such a loss an opportunity cost.",
       "Accounting profit is revenue minus explicit costs only.",
       "Economic profit is revenue minus explicit and implicit costs.",
       "Lost free time can also count as an implicit cost."
     ],
     "example": "Sam quits a job paying $60,000 a year to run a bike shop. The shop earns $100,000 and has $50,000 of bills. Accounting profit is $50,000. But after counting the $60,000 salary Sam gave up, economic profit is minus $10,000.",
-    "didYouKnow": "The book says a business pays income tax based on its accounting profit. Yet whether the business does well in economic terms depends on its economic profit.",
+    "didYouKnow": "If you turn the downstairs of your own house into a shop, that space has an implicit cost, although you pay no rent.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -336,16 +336,16 @@
     "subject": "economics",
     "title": "Diminishing Marginal Productivity",
     "hook": "Adding more workers to the same equipment eventually helps less and less.",
-    "what": "In the short run, a firm cannot quickly change some inputs, such as its building or machines, so these are called fixed inputs. Inputs it can change fast, such as workers, are variable. Marginal product is the extra output from one more worker. When many workers share the same fixed equipment, each new worker adds less than the one before. This is the law of diminishing marginal product.",
+    "what": "Some inputs (things used to make products), such as a building or machines, cannot be changed quickly. These are fixed inputs. Others, such as workers, can be changed fast and are variable inputs. Marginal product is how much total output, the amount made, goes up when a firm adds one worker. With the same fixed equipment, extra workers sooner or later add less and less. This is the law of diminishing marginal product.",
     "points": [
-      "The short run is a period in which at least some inputs are fixed.",
+      "In the short run, there is at least one thing the firm cannot change yet.",
       "In the long run, all inputs can be changed.",
       "Marginal product can rise at first, when workers help each other.",
       "Sooner or later, extra workers add less, and output may stop growing or even fall.",
       "Fixed machinery is the reason the gains shrink."
     ],
     "example": "A small bakery has one oven. A second baker helps a lot, and a third still helps. But with ten bakers waiting to use one oven, each new baker adds almost nothing, because the oven cannot bake any faster.",
-    "didYouKnow": "In the book's tree-cutting example, one lumberjack with a two-person saw cuts four trees an hour, but two cut ten. The second worker adds more than the first, because the saw works best with two people.",
+    "didYouKnow": "A saw made for two people cuts four trees an hour with one worker, but ten with two. So the second worker adds even more than the first.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -384,15 +384,15 @@
     "subject": "economics",
     "title": "Barriers to Entry",
     "hook": "Some firms keep high profits for years because rivals simply cannot get in.",
-    "what": "Normally, high profits attract new firms, and competition pushes prices down. A barrier to entry is a legal, technological or market force that stops new firms from joining a market. Barriers can leave a single seller, called a monopoly, or just a few sellers. They come in several forms, such as large cost advantages, control of a key resource, laws and patents.",
+    "what": "Normally, high profits attract new firms, and competition pushes prices down. Anything that keeps new competitors out is called a barrier to entry. It might be a law, a technology or the way a market works. Barriers can leave a single seller, called a monopoly, or just a few sellers. They come in several forms, such as large cost advantages, control of a key resource, laws and patents.",
     "points": [
       "A natural monopoly happens when one firm can serve the whole market at lower cost than several firms could. Water pipes are an example.",
-      "Control of a scarce resource can block rivals. ALCOA once controlled most of the bauxite, a mineral used to make aluminum.",
+      "Control of a scarce resource can block rivals. ALCOA, a U.S. aluminum company, once controlled most of the bauxite, a mineral used to make aluminum.",
       "A legal monopoly exists when the law allows only one seller, as with first-class mail in the United States.",
-      "A patent gives an inventor the exclusive right to sell an invention for a limited time, 20 years in the United States."
+      "A patent lets only the inventor make or sell a new invention. In the United States, this protection lasts 20 years."
     ],
     "example": "Imagine a town with one set of water pipes under every street. A new company would have to dig up the whole town and build a second network just to compete. That huge cost keeps rivals away.",
-    "didYouKnow": "A trademark is a name or symbol that identifies a product, such as the Nike swoosh. The U.S. government recorded roughly 6.8 million of them from 2003 to 2019.",
+    "didYouKnow": "A trademark is a name or symbol that identifies a product, such as the Nike swoosh (its curved check mark). The U.S. government recorded roughly 6.8 million of them from 2003 to 2019.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -433,13 +433,13 @@
     "hook": "A few big firms could all profit by cooperating, yet each is tempted to cheat.",
     "what": "An oligopoly is a market where a few large firms make most of the sales, such as airlines or cable television. They could agree to keep output low and prices high, which is called collusion. A formal group that does this is a cartel. But each firm is tempted to sell more. Game theory, a way to study choices that depend on other people's choices, shows why cooperation often breaks down.",
     "points": [
-      "Collusion is illegal in the United States and many other countries, because it harms competition.",
+      "The United States and many other countries ban collusion because it blocks fair competition.",
       "The prisoner's dilemma is a story in which two people each do better by acting selfishly, yet both end up worse off.",
-      "In the book's duopoly, two firms holding down output each earn $1,000, but both increase output and earn $400.",
+      "In the book's duopoly (two-firm market), each earns $1,000 if both hold output down, but only $400 if both increase it.",
       "Selling more is called a dominant strategy because it is best whatever the other firm does."
     ],
     "example": "Two gas stations on a road agree to keep prices high. Each secretly thinks it could win many customers by cutting its price. If both cut, both earn less than before. Yet neither wants to be the one who trusts the other.",
-    "didYouKnow": "In the first half of the 1990s, the world's main lysine producers met in hotel rooms to fix how much each sold and at what price. The FBI listened in on their calls. Lysine is a feed additive for farm animals.",
+    "didYouKnow": "Real firms have tried it. In the early 1990s, leading makers of lysine, an ingredient added to pig and poultry feed, secretly agreed on sales and prices while the FBI, a U.S. police agency, recorded them.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -478,7 +478,7 @@
     "subject": "economics",
     "title": "Tradable Pollution Permits",
     "hook": "Letting firms trade the right to pollute can cut pollution at a lower cost.",
-    "what": "In a marketable permit program, often called cap-and-trade, the government decides the total amount of a pollutant that is allowed. It then hands out or sells permits that add up to that amount. Firms can buy and sell the permits. Over time the permits shrink, so total pollution falls. Firms that can clean up cheaply do so and sell spare permits to firms for which cleaning is costly.",
+    "what": "In a marketable permit program, often called cap-and-trade, the government decides the total amount of a pollutant that is allowed. It then hands out or sells permits that add up to that amount. Firms can buy and sell the permits. The permits can also be designed to shrink over time, so total pollution falls. Firms that can clean up cheaply do so and sell spare permits to firms for which cleaning is costly.",
     "points": [
       "The government sets an overall limit and divides it into permits.",
       "A shrinkable permit allows less pollution each year.",
@@ -487,7 +487,7 @@
       "The total pollution goes down, and the firms with the cheapest cleanup cut the most."
     ],
     "example": "Two factories each may release 100 tons of smoke. Factory A can cut to 40 tons cheaply, so it sells a permit for 60 tons. Factory B finds cutting very costly, so it buys that permit. Together they stay within the limit.",
-    "didYouKnow": "In 1990 the United States changed the Clean Air Act to cut sulfur dioxide from power plants to half of the 1980 level. The gas was linked to acid rain, which harms forests and buildings. The permits were given free to the plants.",
+    "didYouKnow": "The United States used this idea against acid rain. A 1990 law aimed to halve power plants' sulfur dioxide, a harmful gas, compared with 1980, and gave the plants their permits for free.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -579,10 +579,10 @@
       "A cheap used car carries more risk, because the seller may hide problems.",
       "Established dealers have a reputation to protect, so they have a reason to sell good cars.",
       "Employers cannot see a worker's skills in advance, so they look at degrees and references as signals.",
-      "When the information problem is severe, fewer buyers and sellers join the market."
+      "When the information problem is severe, often fewer buyers and sellers join the market."
     ],
     "example": "You want to buy a used bicycle online. The seller says it is in perfect shape, but you cannot test it. You might offer a lower price or choose a shop with a good name instead.",
-    "didYouKnow": "In 1997 a television program bought emeralds at four well-known New York jewelry stores. Every clerk said the stones were untreated. Lab tests showed that every stone had in fact been filled with oil or resin, a kind of glue, to hide flaws.",
+    "didYouKnow": "A 1997 TV show secretly filmed staff at four leading New York shops selling emeralds (green gems). They claimed nothing had been done to the stones, but a lab found oil or resin, a kind of glue, in every one.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -621,16 +621,16 @@
     "subject": "economics",
     "title": "Gross Domestic Product",
     "hook": "One number adds up everything a country makes in a year.",
-    "what": "Gross domestic product, or GDP, puts a money value on everything a country produces for final use in one year, both objects and services. Economists find it by multiplying the amount of each item by its selling price, then adding everything. Looked at from the buying side, GDP has four parts: consumer spending, business investment, government purchases and net exports, which are exports minus imports.",
+    "what": "Gross domestic product, or GDP, puts a money value on everything a country produces for final use in one year, both objects and services. Economists find it by multiplying the amount of each item by its selling price, then adding everything. Looked at from the buying side, GDP has four parts: consumer spending, business investment, government purchases and net exports, which are exports (sales to other countries) minus imports (purchases from them).",
     "points": [
-      "In 2020, U.S. GDP was $20.9 trillion, the largest in the world.",
-      "Consumer spending was $14.0 trillion, about 67% of the total.",
+      "The book puts U.S. GDP in 2020 at $20.9 trillion, more than any other country.",
+      "In 2020, consumer spending was $14.0 trillion, about 67% of the total.",
       "Investment means buying new buildings, equipment and homes. It does not mean buying stocks.",
-      "Government payments such as Social Security are left out, because the government gets no new good in return.",
+      "GDP skips payments like Social Security (money for retired people), since nothing new is made or done in exchange.",
       "Business investment changes more from year to year than consumer spending."
     ],
     "example": "Suppose a tiny country makes only bread and shirts. It bakes 1,000 loaves at $2 and sews 100 shirts at $20. Its GDP is $2,000 plus $2,000, which is $4,000 for the year.",
-    "didYouKnow": "Imports are subtracted in the demand-side count. The book shows them as minus $2.7 trillion in 2020, while exports add $2.1 trillion.",
+    "didYouKnow": "In 2020 the United States had $2.1 trillion of exports and $2.7 trillion of imports. Imports are taken away from GDP because they were made in other countries.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -669,12 +669,12 @@
     "subject": "economics",
     "title": "Nominal and Real Values",
     "hook": "A bigger number does not always mean more goods, because prices change too.",
-    "what": "A nominal value is measured in the prices of the time. A real value has been adjusted to remove the effect of inflation, which is a general rise in prices. Without this step, a rise in GDP (gross domestic product, the value of a country's yearly output) could come from higher prices instead of more production. To find real GDP, economists divide nominal GDP by a price index, a measure of average prices, set to 100 in a base year.",
+    "what": "A nominal value is measured in the prices of the time. A real value has been adjusted to remove the effect of inflation, which is a general rise in prices. Without this step, a rise in GDP (gross domestic product, the value of all a country produces in a year) could come from higher prices instead of more production. To find real GDP, economists take a price index, a measure of average prices set to 100 in a base year, and divide it by 100. Then they divide nominal GDP by the result.",
     "points": [
       "Nominal GDP can grow because output grows, because prices grow, or both.",
-      "The GDP deflator is a price index for all final goods and services in an economy.",
-      "Real GDP equals nominal GDP divided by the price index divided by 100.",
-      "The base year is the year whose prices are used as the standard."
+      "One such index, the GDP deflator, tracks average prices across everything counted in GDP.",
+      "First divide the price index by 100. Then divide nominal GDP by that number to get real GDP.",
+      "Prices from one chosen year, the base year, are used to value output in every year."
     ],
     "example": "A bakery sells 10 loaves at $3 and earns $30. Next year it sells the same 10 loaves at $4 and earns $40. Nominal income rose by a third, yet real output did not change at all.",
     "didYouKnow": "Nominal U.S. GDP in 2020 was about 38 times its 1960 level. But prices were about seven times higher in 2020, so much of the growth was inflation rather than extra output.",
@@ -703,7 +703,7 @@
         "options": [
           "Workers work less",
           "The base year changed",
-          "Imports have fallen",
+          "Factories have closed",
           "Prices have risen"
         ],
         "answer": 3
@@ -718,13 +718,13 @@
     "hook": "Being out of work is not enough to count as unemployed. You must also be looking.",
     "what": "Economists sort adults into three groups. People with paid work are employed. People without work who are available and have actively looked for a job in the past four weeks are unemployed. Everyone else, such as retirees or full-time parents, is out of the labor force. The unemployment rate is the number of unemployed people divided by the labor force, which is the employed plus the unemployed.",
     "points": [
-      "The unemployment rate is not the share of all adults without a job.",
+      "Do not divide by all adults. People with no job who are not searching for one are left out of the sum.",
       "In November 2021, about 6.9 million U.S. people were unemployed in a labor force of about 162 million, a rate of 4.2%.",
-      "A person who wants a job but has stopped looking is counted as out of the labor force.",
+      "Someone who would like a job but has given up searching belongs to the group out of the labor force.",
       "A change of 0.1 percentage point in the rate means about 160,000 people."
     ],
     "example": "Imagine a town of 1,000 adults. 600 have jobs, 40 want jobs and are searching, and 360 are students, retirees or caring for children. The labor force is 640, and the unemployment rate is 40 divided by 640, or about 6%.",
-    "didYouKnow": "In April 2020, at the lowest point of the recession linked to the pandemic, over 20 million people in the United States were out of work.",
+    "didYouKnow": "The pandemic hit jobs hard. In the sharp economic slump that came with it, April 2020 saw more than 20 million Americans out of work.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -763,15 +763,15 @@
     "subject": "economics",
     "title": "The Consumer Price Index",
     "hook": "A shopping basket of goods is how a country tracks the rising cost of living.",
-    "what": "The Consumer Price Index, or CPI, is the most widely quoted measure of inflation, which is a general rise in prices. Government statisticians price a fixed basket of goods and services that stands for what an average family buys. If the basket costs more over time, prices have risen. The method has flaws, because people change what they buy and products improve.",
+    "what": "The Consumer Price Index, or CPI, is the most quoted U.S. measure of inflation, a general rise in prices. Government experts keep checking the price of one set list of items, called a basket, chosen to match a typical family's shopping. When that list costs more, prices have risen. The method has flaws, because people change what they buy and products improve.",
     "points": [
-      "Substitution bias: when a price rises, people buy less of it and switch to alternatives. A fixed basket ignores this and overstates the rise in living costs.",
+      "Substitution bias: shoppers swap costly items for cheaper ones, but a fixed basket assumes they do not. So it tends to overstate how much living costs rose.",
       "Quality bias: a higher price may reflect a better product, not just inflation.",
       "New goods enter the basket slowly, so the CPI lags behind new inventions.",
       "The U.S. Bureau of Labor Statistics calculates the CPI."
     ],
     "example": "Suppose the price of beef doubles and a family eats chicken instead. A basket that still counts the same amount of beef would say the family's costs jumped. In truth, the family adjusted and spent much less extra.",
-    "didYouKnow": "Room air conditioners were widely sold by the early 1950s, but they only joined the CPI basket in 1964. By 1996 more than 40 million Americans had cell phones that were not in the basket yet.",
+    "didYouKnow": "New products can wait years to be counted. Stores sold many room air conditioners in the early 1950s, yet the CPI ignored them until 1964. In 1996, cell phones were still missing.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -810,11 +810,11 @@
     "subject": "economics",
     "title": "Trade Balances",
     "hook": "A country's trade with the world can be in surplus in some areas and in deficit in others.",
-    "what": "The merchandise trade balance compares the value of the goods a country exports with the goods it imports. If imports are larger, there is a trade deficit. If exports are larger, there is a surplus. Economists usually prefer broader measures. The balance of trade also counts services, and the current account balance adds investment income and gifts or aid sent across borders.",
+    "what": "The merchandise trade balance compares the value of the goods a country exports (sells abroad) with the goods it imports (buys from abroad). If imports are larger, there is a trade deficit. If exports are larger, there is a surplus. Economists usually prefer broader measures. The balance of trade also counts services, and the current account balance adds investment income and gifts or aid sent across borders.",
     "points": [
-      "Goods make up less than half of production in most high-income economies, while services make up more than half.",
+      "In most rich economies, services are a bigger part of what gets produced than physical goods are.",
       "In the last quarter of 2015, the United States had a deficit in goods but a surplus in services.",
-      "In 2020, U.S. service exports were about half of its goods exports, up from one-fifth in 1980.",
+      "Services have grown: compared with goods exports, U.S. service exports rose from about a fifth in 1980 to about half in 2020.",
       "Services such as software or advice can be traded over a phone line or network, with nothing shipped."
     ],
     "example": "A country sells $100 million of coffee and buys $130 million of cars. Its goods balance is a deficit of $30 million. If it also earns $40 million selling tourism and design work abroad, its overall position could still be a surplus.",
@@ -843,7 +843,7 @@
         "q": "What does the current account balance include beyond goods and services?",
         "options": [
           "Only taxes",
-          "Investment income and transfers such as aid",
+          "Investment income, plus gifts and aid",
           "Only wages",
           "Stock prices"
         ],
@@ -857,15 +857,15 @@
     "subject": "economics",
     "title": "Aggregate Demand and Aggregate Supply",
     "hook": "Two curves explain how a whole economy settles on its total output and average price.",
-    "what": "Aggregate supply is the total output, adjusted for price changes, that firms will produce at each average price level. Aggregate demand is the total spending on a country's goods and services at each price level. Where the two meet is the economy's equilibrium. GDP, or gross domestic product, is the value of a country's yearly output. Potential GDP is the output an economy can make when it uses its workers, equipment and technology fully, with low unemployment.",
+    "what": "Aggregate supply is the total output, adjusted for price changes, that firms will produce at each average price level. Aggregate demand is the total spending on a country's goods and services at each price level. Where the two meet is the economy's equilibrium. GDP, or gross domestic product, is the value of all a country produces in a year. Potential GDP is the output an economy can make when it uses its workers, equipment and technology fully, with low unemployment.",
     "points": [
-      "The price level is an index of average prices, such as the GDP deflator, which tracks the prices of all final goods. It differs from the inflation rate, which is how fast the price level changes.",
+      "The price level is an index (a number that tracks average prices), such as the GDP deflator. It differs from inflation, which is how fast the price level changes.",
       "Aggregate demand slopes down: a higher price level means less total spending.",
-      "Aggregate supply slopes up: higher output prices encourage firms to produce more, if input costs stay fixed.",
+      "Aggregate supply slopes up: if firms can sell at higher prices while workers and materials cost the same, they produce more.",
       "Output can pass potential GDP for a short time, but not for the long term."
     ],
     "example": "Think of a factory town. When many workers are idle, a small rise in prices can bring a big jump in production. When every worker and machine is already busy, higher prices cannot raise output much more.",
-    "didYouKnow": "The book gives aggregate demand as consumption plus investment plus government spending plus exports minus imports. It says economists find the three reasons for the downward slope to be controversial, because they do not seem very large.",
+    "didYouKnow": "The book draws the aggregate demand curve, the line for total spending, fairly steep. That means a change in the price level does not change the amount of total spending very much.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -903,17 +903,17 @@
     "id": "economics-phillips-curve",
     "subject": "economics",
     "title": "The Phillips Curve",
-    "hook": "An old rule said lower unemployment costs higher inflation, until it stopped working.",
+    "hook": "For years, lower unemployment seemed to mean higher inflation. Then both rose together.",
     "what": "The Phillips curve is a pattern showing a tradeoff between unemployment and inflation, which is a general rise in prices. When unemployment is low, inflation tends to be higher, and the reverse. In the 1960s, many economists treated it like a menu from which a government could choose. Later experience showed that the curve can shift, and then both problems can grow together.",
     "points": [
       "A.W. Phillips found the pattern by studying 60 years of British data.",
       "Trying to use the tradeoff in the 1970s brought both higher inflation and higher unemployment.",
-      "Stagflation is the unhealthy mix of high unemployment and high inflation.",
+      "Stagflation means many people are out of work while prices are also rising fast.",
       "Two causes of shifts are supply shocks (sudden events that raise costs), like oil crises, and changes in what people expect about inflation.",
       "The downward-sloping curve holds best for short periods of a few years."
     ],
-    "example": "Imagine a government that pushes spending up to cut unemployment. At first it works. But once people expect prices to keep rising, they ask for higher pay, and the tradeoff disappears. Unemployment returns while inflation stays high.",
-    "didYouKnow": "The United States experienced stagflation in the deep recession of 1973 to 1975 and again in the back-to-back recessions of 1980 to 1982. The main economic theory of the time could not explain it.",
+    "example": "Imagine a government that spends more to cut unemployment. At first, more people find work but prices rise faster. Once people expect rising prices, the tradeoff can vanish, and high inflation may bring no extra jobs.",
+    "didYouKnow": "Stagflation hit the United States hard from 1973 to 1975 and from 1980 to 1982. The leading theory of the time, built on the ideas of the economist Keynes, had no explanation for it.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -952,15 +952,15 @@
     "subject": "economics",
     "title": "The Functions of Money",
     "hook": "Money does four jobs that make trade much easier than swapping goods.",
-    "what": "Before money, people used barter, which means trading one good directly for another. Barter needs a double coincidence of wants: each person must have what the other wants. Money solves this. First, sellers accept it as payment, so economists call it a medium of exchange. It also holds value over time (store of value), measures worth (unit of account) and lets people buy now and pay later (standard of deferred payment).",
+    "what": "Without money, people have to barter, which means swapping one thing straight for another. Barter needs a double coincidence of wants: each person must have what the other wants. Money solves this. First, sellers accept it as payment, so economists call it a medium of exchange. It also holds value over time (store of value), measures worth (unit of account) and lets people buy now and pay later (standard of deferred payment).",
     "points": [
-      "As a store of value, money lets you keep buying power for later. It does not need to be perfect, because inflation, a rise in prices, slowly lowers its value.",
-      "As a unit of account, money is the ruler for measuring what things are worth.",
-      "As a standard of deferred payment, money allows loans and future agreements to be stated in amounts.",
+      "As a store of value, money keeps buying power for later. Inflation, a rise in prices, eats away a little each year, yet money still counts as money.",
+      "As a unit of account, money gives one common scale for comparing very different things.",
+      "As a standard of deferred payment, money lets people set a loan or a future deal as a sum to pay later.",
       "Barter wastes time that people could spend making things or resting."
     ],
     "example": "A baker wants a haircut but the barber does not want bread. With barter, the baker must find a barber who wants bread. With money, the baker sells bread to anyone, then pays the barber in cash.",
-    "didYouKnow": "Cowrie shells, cigarettes and cocoa beans have all served as money, as have gold and silver. Economists call this commodity money: the item is also worth something for another use.",
+    "didYouKnow": "Money has not always been coins and paper. Cowrie shells (small sea shells), cocoa beans and cigarettes have done the job. Items with another use that serve as money are called commodity money.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -982,12 +982,12 @@
         "answer": 0
       },
       {
-        "q": "Which function lets people measure what things are worth?",
+        "q": "What does money do as a unit of account?",
         "options": [
-          "Medium of exchange",
-          "Deferred payment",
-          "Store of value",
-          "Unit of account"
+          "Keeps buying power for later",
+          "Lets buyers pay later",
+          "Is accepted as payment",
+          "Measures what things are worth"
         ],
         "answer": 3
       }
@@ -999,15 +999,15 @@
     "subject": "economics",
     "title": "How Banks Create Money",
     "hook": "When banks lend out deposits, the amount of money in the economy grows.",
-    "what": "Banks must keep only part of their deposits as reserves, which is money held back and not lent. They lend the rest. The borrower spends or deposits that money at another bank, which can lend most of it again. Each round adds to the total amount of money in the economy. The money multiplier, which is one divided by the reserve requirement (the share that must be kept), shows how large the final increase can be.",
+    "what": "Banks have to hold back a share of their deposits, called reserves, and can lend the rest. The borrower spends or deposits that money at another bank, which can lend most of it again. Each round adds to the total amount of money in the economy. The money multiplier, which is one divided by the reserve requirement (the share that must be kept), shows how large the final increase can be.",
     "points": [
       "In the book's example, a bank with $10 million in deposits must keep 10%, or $1 million, and can lend $9 million.",
       "The loan is deposited at a second bank, which keeps $900,000 and can lend $8.1 million.",
       "With a 10% reserve requirement, the multiplier is 10, so $9 million of lending can grow into $90 million.",
       "The effect weakens if banks hold extra reserves or if people keep cash at home instead of depositing it."
     ],
-    "example": "You deposit $100 and the bank keeps $10 and lends $90 to a shop. The shop deposits the $90 at another bank, which keeps $9 and lends $81. Your original $100 has already become $271 of deposits.",
-    "didYouKnow": "The book says that in a recession banks tend to hold more reserves, because they fear customers will not repay loans. That lowers the money multiplier.",
+    "example": "You deposit $100. The bank keeps $10 and lends $90 to a shop. The shop's bank receives the $90, keeps $9 and lends $81. When that $81 is deposited in a third bank, deposits total $271.",
+    "didYouKnow": "When the economy is shrinking, called a recession, banks often grow cautious. Worried that borrowers may not pay them back, they keep extra money and lend less.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1046,15 +1046,15 @@
     "subject": "economics",
     "title": "Comparative Advantage",
     "hook": "Even a country that is worse at making everything can still gain from trade.",
-    "what": "A country has an absolute advantage in a good if it can make more of it with the same resources. A country has a comparative advantage if it gives up less of other goods to make it. This second idea is based on opportunity cost, the value of what you give up. In 1817, David Ricardo argued that specialization and free trade help all partners, even less efficient ones.",
+    "what": "A country has an absolute advantage in a good if it can make more of it with the same resources. A country has a comparative advantage if it gives up less of other goods to make it. What you give up is called the opportunity cost. In 1817, David Ricardo wrote that every trading partner can gain, even a weak producer, if each specializes (focuses on certain goods) and trades freely.",
     "points": [
       "Absolute advantage can come from natural gifts, such as rich farmland, a suitable climate or mineral deposits.",
       "Trade happens because of comparative advantage, not just geography.",
-      "In the book's example, if mining one ton of copper takes two hours and harvesting a bushel of corn takes one hour, one ton of copper costs two bushels of corn.",
-      "Countries that grew fast in recent decades, such as Japan, South Korea, China and India, did so by trading more."
+      "In the book's example, one ton of copper takes two hours and one bushel (a large basket measure) of corn takes one hour. So a ton of copper costs two bushels.",
+      "Japan, South Korea, China and India are among many fast-growing economies that turned strongly toward international trade."
     ],
     "example": "A top lawyer can also type faster than her assistant. Still, her hour is worth more in legal work. By leaving typing to the assistant, both do what costs them the least to give up, and the office gets more done.",
-    "didYouKnow": "According to the book, no country in modern times has become prosperous while cutting itself off from trade with the world. Benjamin Franklin claimed that trade had never ruined any nation.",
+    "didYouKnow": "The book cannot point to any nation in modern times that grew rich while refusing to trade with others. Benjamin Franklin claimed that trade had never ruined any nation.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1092,16 +1092,16 @@
     "id": "economics-accumulating-personal-wealth",
     "subject": "economics",
     "title": "Accumulating Personal Wealth",
-    "hook": "Slow saving over decades can beat trying to pick the next star stock.",
-    "what": "Prices of stocks (shares in companies) rest on what people expect about a company's future. Since nobody can predict future news, prices follow a pattern called a random walk with a trend: on any day, a rise is as likely as a fall, but over many years prices drift upward. For that reason, picking winning stocks is risky. The book says a more dependable path is education plus saving early, so that compound interest has time to work.",
+    "hook": "Slow saving over decades can beat trying to guess which shares will soar.",
+    "what": "Prices of stocks (shares in companies) rest on what people expect about a company's future. Since nobody can predict future news, prices follow a pattern called a random walk with a trend: on any day, a rise is as likely as a fall, but over many years prices drift upward. For that reason, picking winning stocks is risky. The book says a more dependable path is education plus saving early, so that compound interest, meaning interest earned on past interest, has time to work.",
     "points": [
-      "Compound interest means you earn interest on your earlier interest too.",
-      "The book assumes a 7% yearly return above inflation on a spread-out mix of stocks.",
+      "With compound interest, each year's gain is added to your savings and then earns gains of its own.",
+      "The book assumes a 7% yearly return above inflation (the general rise in prices) on a spread-out mix of stocks.",
       "At that rate, $3,000 saved at age 25 grows to about $44,923 after 40 years.",
       "In 2020, full-time workers aged 25 and over with a bachelor's degree earned a median (middle value) of $67,860 a year, against $40,612 with a high school diploma."
     ],
     "example": "Two friends each want to save for retirement. One puts $100 a month away from age 25. The other waits until 45. The early saver gets many more years of compounding, so the first friend usually ends up with far more.",
-    "didYouKnow": "Looking back over time, half or two-thirds of the mutual funds that tried to beat the market average ended up doing worse than it. A mutual fund pools money from many investors to buy stocks.",
+    "didYouKnow": "Even experts struggle. Mutual funds pool many investors' money to buy stocks. Among funds that tried to pick winners, typically half to two-thirds did worse than the market as a whole.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
@@ -1140,15 +1140,15 @@
     "subject": "economics",
     "title": "Automatic Stabilizers",
     "hook": "Some government spending and taxes soften booms and recessions without any new law.",
-    "what": "Automatic stabilizers are taxes and spending programs that react to the economy on their own, with no new law needed. When the economy slows, people earn less and pay less tax, and more people receive unemployment benefits. This boosts total spending in the economy. In a boom, the opposite happens: tax payments rise and benefit payments fall, which holds spending back.",
+    "what": "Automatic stabilizers are taxes and spending programs that react to the economy on their own, with no new law needed. When the economy slows, as in a recession, people earn less and pay less tax, and more people receive unemployment benefits. This boosts total spending in the economy. In a boom, a time of fast growth, the opposite happens: tax payments rise and benefit payments fall, which holds spending back.",
     "points": [
-      "Discretionary fiscal policy, meaning chosen changes to government taxes or spending, needs a new law to change taxes or spending, such as stimulus checks.",
+      "By contrast, discretionary fiscal policy means lawmakers pass a new law on taxes or spending, such as the 2020 stimulus checks (government payments to people).",
       "Unemployment insurance and food stamps are examples of automatic stabilizers.",
-      "Stronger demand raises tax payments and lowers the need for benefits.",
+      "Stronger demand, meaning more spending, raises tax payments and lowers the need for benefits.",
       "Weaker demand lowers taxes owed and raises spending on benefits."
     ],
     "example": "A factory worker loses her job in a recession. She pays less income tax and starts to receive unemployment benefits. Without any new law, the government is now adding money to the economy at the moment it is most needed.",
-    "didYouKnow": "The U.S. government was once tiny: federal spending was about 2% of GDP (the value of yearly output) around 1900. In recent decades government spending has often been 20% or more, which makes stabilizers far stronger.",
+    "didYouKnow": "The U.S. government was once tiny: federal (national government) spending was about 2% of GDP (the value of all a country produces in a year) around 1900. In recent decades government spending has often been 20% or more, which makes stabilizers far stronger.",
     "source": {
       "book": "Principles of Economics 3e",
       "publisher": "OpenStax",
