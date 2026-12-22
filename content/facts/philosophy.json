@@ -45,7 +45,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-thought-experiments",
@@ -93,7 +93,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-socratic-method",
@@ -141,7 +141,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-socrates-harm-principle",
@@ -189,7 +189,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-mental-shortcuts",
@@ -237,7 +237,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-confirmation-bias",
@@ -285,7 +285,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-sunk-cost-fallacy",
@@ -333,7 +333,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-african-philosophy",
@@ -381,7 +381,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-maya-calendar",
@@ -429,7 +429,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-aztec-teotl",
@@ -477,7 +477,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-samkhya",
@@ -525,7 +525,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-confucian-benevolence",
@@ -573,7 +573,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-mohist-epistemology",
@@ -621,7 +621,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-akhenaten",
@@ -669,7 +669,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-presocratic-monists",
@@ -717,7 +717,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-stoicism",
@@ -765,7 +765,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-ibn-sina",
@@ -813,7 +813,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-maimonides",
@@ -861,7 +861,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-zera-yacob",
@@ -909,7 +909,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-noncontradiction",
@@ -957,7 +957,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-necessary-sufficient",
@@ -1005,7 +1005,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-valid-arguments",
@@ -1053,7 +1053,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-best-explanation",
@@ -1101,7 +1101,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-strawman",
@@ -1148,7 +1148,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-allegory-of-the-cave",
@@ -1196,7 +1196,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-indian-atomism",
@@ -1244,7 +1244,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-ship-of-theseus",
@@ -1292,7 +1292,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-buddhist-no-self",
@@ -1340,7 +1340,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-ontological-argument",
@@ -1388,7 +1388,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-libertarian-free-will",
@@ -1436,7 +1436,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-dharmakirtis-mirage",
@@ -1484,7 +1484,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-internalism-externalism",
@@ -1532,7 +1532,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-dream-argument",
@@ -1580,7 +1580,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-epistemic-injustice",
@@ -1628,7 +1628,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-is-ought-problem",
@@ -1676,7 +1676,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-euthyphro-problem",
@@ -1724,7 +1724,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-experience-machine",
@@ -1772,7 +1772,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-intentional-fallacy",
@@ -1820,7 +1820,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-trolley-problem",
@@ -1868,7 +1868,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-categorical-imperative",
@@ -1916,7 +1916,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-rosss-prima-facie-duties",
@@ -1964,7 +1964,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-daoist-wu-wei",
@@ -2012,7 +2012,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-ethics-of-care",
@@ -2060,7 +2060,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-deep-ecology",
@@ -2108,7 +2108,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-shareholders-and-stakeholders",
@@ -2156,7 +2156,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-al-farabi-rulership",
@@ -2204,7 +2204,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-hobbes-absolute-monarchy",
@@ -2252,7 +2252,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-positive-negative-liberty",
@@ -2300,7 +2300,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-du-bois-empirical-sociology",
@@ -2348,7 +2348,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "philosophy-existentialism",
@@ -2396,6 +2396,6 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   }
 ]
