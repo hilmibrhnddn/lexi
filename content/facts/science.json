@@ -45,7 +45,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-ice-floats",
@@ -93,7 +93,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-cell-theory",
@@ -142,7 +142,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-photosynthesis",
@@ -189,7 +189,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-mendels-peas",
@@ -237,7 +237,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-dna-double-helix",
@@ -285,7 +285,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-natural-selection",
@@ -334,7 +334,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-helpful-microbes",
@@ -381,7 +381,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-endosymbiosis",
@@ -430,7 +430,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-pollination",
@@ -477,7 +477,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-homeostasis",
@@ -524,7 +524,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-immune-memory",
@@ -572,7 +572,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-energy-flow",
@@ -619,7 +619,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-states-of-matter",
@@ -667,7 +667,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-dalton-atomic-theory",
@@ -714,7 +714,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-isotopes",
@@ -762,7 +762,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-periodic-table",
@@ -810,7 +810,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-ionic-bonds",
@@ -858,7 +858,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-covalent-bonds",
@@ -906,7 +906,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-intermolecular-forces",
@@ -953,7 +953,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-catalysts",
@@ -1000,7 +1000,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-le-chatelier",
@@ -1047,7 +1047,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-acids-bases-ph",
@@ -1094,7 +1094,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-batteries",
@@ -1141,7 +1141,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-half-life",
@@ -1189,7 +1189,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-inertia",
@@ -1236,7 +1236,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-third-law",
@@ -1283,7 +1283,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-falling-objects",
@@ -1330,7 +1330,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-conservation-of-energy",
@@ -1377,7 +1377,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-angular-momentum",
@@ -1425,7 +1425,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-entropy",
@@ -1472,7 +1472,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-resonance",
@@ -1519,7 +1519,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-doppler-effect",
@@ -1566,7 +1566,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-static-electricity",
@@ -1613,7 +1613,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-electromagnets",
@@ -1661,7 +1661,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-rainbows",
@@ -1708,7 +1708,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-time-dilation",
@@ -1755,7 +1755,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-looking-back-in-time",
@@ -1802,7 +1802,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-universal-gravitation",
@@ -1849,7 +1849,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-seasons",
@@ -1896,7 +1896,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-tides",
@@ -1944,7 +1944,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-origin-of-the-moon",
@@ -1991,7 +1991,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-runaway-greenhouse",
@@ -2039,7 +2039,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-comets",
@@ -2086,7 +2086,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-how-the-sun-shines",
@@ -2134,7 +2134,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-supernovae",
@@ -2181,7 +2181,7 @@
         "answer": 1
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-black-holes",
@@ -2228,7 +2228,7 @@
         "answer": 2
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-types-of-galaxies",
@@ -2276,7 +2276,7 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-expanding-universe",
@@ -2324,7 +2324,7 @@
         "answer": 3
       }
     ],
-    "checked": false
+    "checked": true
   },
   {
     "id": "science-cosmic-microwave-background",
@@ -2371,6 +2371,6 @@
         "answer": 0
       }
     ],
-    "checked": false
+    "checked": true
   }
 ]
