@@ -12,7 +12,7 @@
       "In Greece, Thales was counted first among the seven sages. He claimed that everything was basically made of water."
     ],
     "example": "Picture a village where people bring hard questions to one respected elder. She knows the old customs, but she also asks whether there are good reasons for them. That mix is what interested Oruka.",
-    "didYouKnow": "Thales is reported to have turned his knowledge into money. Foreseeing a bumper olive crop, he bought up the presses that squeeze out the oil, then became rich by selling them to growers.",
+    "didYouKnow": "Thales is reported to have turned his knowledge into money. Foreseeing a very large olive crop, he bought up the presses that squeeze out the oil, then became rich by selling them to growers.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -52,15 +52,15 @@
     "subject": "philosophy",
     "title": "Thought Experiments",
     "hook": "Philosophers can test an idea without a lab, just by imagining a situation and following it through.",
-    "what": "A thought experiment is an imagined situation built to test an idea. It usually strips things down so that one or two features stand out. By asking what would follow in that made-up case, a thinker can see how ideas connect and where a theory runs into trouble.",
+    "what": "A thought experiment is an imagined situation built to test an idea. It usually leaves out extra details so that one or two features are easy to see. By asking what would follow in that made-up case, a thinker can see how ideas connect and where a theory runs into trouble.",
     "points": [
-      "Philosophers have used imagined cases for as long as there have been written records of philosophy.",
+      "This tool is very old: imagined cases appear in the earliest philosophy that was written down.",
       "In Plato's Republic, Socrates and friends describe an ideal city to discover where justice comes from.",
       "In ethics, the study of right and wrong, imagined cases are used to test moral theories.",
-      "A theory looks weaker if applying it to a case gives an absurd or immoral answer."
+      "A theory looks weaker if applying it to a case gives a silly or immoral answer."
     ],
     "example": "Suppose someone says, \"Keeping a promise is always right.\" Now imagine you promised to return a friend's car keys, but the friend is too drunk to drive. Would keeping the promise still be right? The made-up case puts the rule to the test.",
-    "didYouKnow": "Aristotle used an imagined empty space to argue that no true vacuum can exist. He reasoned that distance must belong to something, so there could be no measurable distance across pure nothing.",
+    "didYouKnow": "Aristotle imagined a vacuum, a completely empty space, and argued that it cannot exist. Distance, he said, must belong to something, so pure nothing could have no distance to measure.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -173,7 +173,7 @@
         "options": [
           "Because they enjoy harm for its own sake",
           "Because the law forces them to",
-          "Because they are ignorant of what is truly good",
+          "Because they wrongly expect something good to come of it",
           "Because they are born evil"
         ],
         "answer": 2
@@ -196,15 +196,15 @@
     "subject": "philosophy",
     "title": "The Brain's Mental Shortcuts",
     "hook": "Your brain likes to save effort, and that can lead you to quick answers that are wrong.",
-    "what": "Much of what we do happens without careful thought. The brain relies on heuristics, which are rules of thumb for reaching quick conclusions. They save energy and usually work well. Slow, deliberate thinking is used for new or difficult tasks, and it takes attention and effort.",
+    "what": "Much of what we do happens without careful thought. The brain relies on heuristics, which are simple shortcuts for reaching quick conclusions. They save energy and usually work well. Slow, careful thinking is used for new or difficult tasks, and it takes attention and effort.",
     "points": [
-      "Quick thinking is automatic and easy, but it can be mistaken or based on stereotypes.",
+      "Quick thinking is automatic and easy, but it can be mistaken or based on stereotypes (oversimple ideas about groups of people).",
       "Careful thinking uses up energy, so people tend to avoid it when they can.",
-      "Experts can often trust their gut reactions in their own field. Beginners should be more cautious.",
+      "Experts can often trust their first feelings about things in their own field. Beginners should be more careful.",
       "A common shortcut swaps a hard question for an easier one, such as \"Do I like this?\""
     ],
-    "example": "You can tell at a glance that a face looks worried. Working out 24 × 14 in your head is different: you have to stop and concentrate before you reach 336.",
-    "didYouKnow": "Some hard activities can start to feel effortless and enjoyable. This state is called flow, and it is possible only when a person already has some skill at the task.",
+    "example": "You can tell at once that a friend sounds happy. Sharing a 96-dollar bill among four people, after adding a 20 percent tip, is different: you must stop and work it out before you reach 28.80 each.",
+    "didYouKnow": "A skilled person can become so absorbed in a hard task that it seems easy and enjoyable. This is called \"flow.\" A beginner doing the same task may feel stressed instead.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -219,7 +219,7 @@
       {
         "q": "What are heuristics?",
         "options": [
-          "Quick rules of thumb",
+          "Quick shortcuts in thinking",
           "Long written proofs",
           "Memory tests",
           "Parts of the eye"
@@ -227,7 +227,7 @@
         "answer": 0
       },
       {
-        "q": "Who should be most careful about trusting gut reactions?",
+        "q": "Who should be most careful about trusting a first feeling?",
         "options": [
           "An expert in the field",
           "Someone doing a daily habit",
@@ -244,15 +244,15 @@
     "subject": "philosophy",
     "title": "Confirmation Bias",
     "hook": "We tend to notice whatever agrees with us and pass over whatever does not.",
-    "what": "A cognitive bias is a habit of quick thinking that can lead judgment astray. Confirmation bias is one of the most common. It pushes people to seek out, favor and remember information that backs up what they already believe. Evidence on the other side tends to seem weaker or goes unnoticed.",
+    "what": "A cognitive bias is a habit of quick thinking that can lead judgment in the wrong direction. Confirmation bias is one of the most common. It pushes people to seek out, favor and remember information that backs up what they already believe. Evidence on the other side tends to seem weaker or goes unnoticed.",
     "points": [
-      "It can be useful: after hearing drops on the roof, you look outside to check for rain.",
+      "It can be useful: when the sky turns dark, you look for more signs of a storm before leaving home.",
       "Trouble starts when we apply the same habit to questions that need a fair look at both sides.",
       "Social media programs tend to show people content that matches their views, which strengthens the bias.",
       "Looking for evidence that could prove your idea wrong is a good way to fight it."
     ],
     "example": "Someone believes their neighborhood is getting noisier. They remember every late party but forget the many quiet weekends, so the belief feels more and more certain.",
-    "didYouKnow": "In an early experiment, Peter Wason asked people to find the rule behind numbers such as 2, 4, 8. Many tested only examples that fit their first guess and missed the simple rule: any rising series of numbers.",
+    "didYouKnow": "In an early experiment, a researcher named Peter Wason asked people to find the rule behind numbers such as 2, 4, 8. Many tested only examples that fit their first guess and missed the simple rule: any rising series of numbers.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -294,13 +294,13 @@
     "hook": "Why do people keep pouring money into something that is clearly failing?",
     "what": "A sunk cost is time, money or effort already spent that you cannot get back. The sunk cost fallacy is the mistake of valuing something more than it is worth today because of what you have put into it. People then hold on when it would be wiser to stop.",
     "points": [
-      "The usual phrase for this is \"throwing good money after bad.\"",
+      "People call this \"throwing good money after bad,\" which means spending even more on something that is already failing.",
       "It can affect choices about businesses, jobs, friendships and marriages.",
-      "A related mistake, the gambler's fallacy, is thinking a chance result is \"due\" because it has not happened lately.",
+      "A related mistake, the gambler's fallacy, is thinking a chance result is \"due\" (bound to come soon) because it has not happened lately.",
       "Better reasoning looks at the situation now and at what is likely to happen next."
     ],
     "example": "You have paid for months of guitar lessons that you now dread. You keep going only because of the money, although that money is spent whether you attend or not.",
-    "didYouKnow": "This kind of thinking is not all bad. It helps keep parents committed to raising their children, builds loyalty among friends and family, and encourages long projects.",
+    "didYouKnow": "The textbook sees a good side too. Thinking about what they have already given can help parents stay devoted, friends stay loyal, and people finish large tasks.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -328,7 +328,7 @@
           "Saying each flip is independent",
           "Saying the chance is still equal",
           "Refusing to flip again",
-          "Believing tails is now more likely because it is due"
+          "Believing tails is now more likely because it has not come up lately"
         ],
         "answer": 3
       }
@@ -342,10 +342,10 @@
     "hook": "\"I am because we are\" sums up one African idea about what it means to be human.",
     "what": "Indigenous means belonging to the original peoples of a place. Africa has rich traditions of thought, often passed on by word of mouth. Much knowledge was lost or destroyed, especially under colonialism, when foreign powers ruled. To recover these ideas, some scholars have turned to sayings, tales, songs and artworks.",
     "points": [
-      "Ubuntu, a Zulu word that can be translated as \"humanity,\" says that people depend deeply on one another.",
+      "Ubuntu, a Zulu word that can be translated as \"humanity,\" expresses the view that people depend deeply on one another.",
       "This idea has inspired communitarian thinking, which puts the community ahead of the individual.",
-      "In 1945 Placide Tempels, a Belgian missionary, wrote that Bantu-speaking peoples of central and southern Africa believed in a God-given \"vital force.\"",
-      "Later African scholars said Tempels had partly invented what he described."
+      "In 1945 Placide Tempels, a Belgian who had come to spread his religion, wrote that Bantu-speaking peoples of central and southern Africa believed in a God-given \"vital force.\"",
+      "Later African scholars said Tempels had added some of his own invention to his account."
     ],
     "example": "When a family loses its harvest, neighbors share food without being asked. Someone guided by ubuntu might say that no one's well-being stands alone.",
     "didYouKnow": "The Nigerian philosopher Sophie Olúwọlé argued that Ọ̀rúnmìlà, a high priest in the spoken tradition of the Yoruba people of Nigeria, was a real person with as good a claim as Socrates to be a founder of philosophy.",
@@ -373,7 +373,7 @@
       {
         "q": "What did later African scholars say about Tempels's account?",
         "options": [
-          "It was partly invented",
+          "It added some of his own invention",
           "It was complete and exact",
           "It was about ancient Greece",
           "It was copied from Socrates"
@@ -388,11 +388,11 @@
     "subject": "philosophy",
     "title": "The Maya Calendar and Time",
     "hook": "The ancient Maya tracked many cycles of time at once and tied them to power and belief.",
-    "what": "The Maya lived in parts of southern Mexico and Central America and built large city-states. They had writing, advanced mathematics and deep knowledge of the sky. Their calendar followed several cycles together and shaped their rituals, sacred celebrations and records of history.",
+    "what": "The Maya lived in parts of southern Mexico and Central America and built large city-states (cities that ruled themselves). They had writing, advanced mathematics and deep knowledge of the sky. Their calendar followed several cycles together and shaped their rituals, sacred celebrations and records of history.",
     "points": [
       "One cycle was the solar year. Another, the calendar round, lasted 52 years.",
-      "Although they honored many gods, they also held that the sun's power, K'in, was one divine force, and that time showed it at work.",
-      "Rulers and priests who predicted eclipses or spring seemed to control time, which helped justify their rule.",
+      "The Maya had many gods. Yet they also saw one sacred power in the sun's energy, which they named K'in, and they thought time showed it at work.",
+      "Because rulers and priests could foretell spring and eclipses (when the sun or moon is hidden), they seemed to have power over time. This supported their right to rule.",
       "They also noticed that boredom or concentration can make time seem longer or shorter."
     ],
     "example": "Think of waiting in a slow line compared with being lost in a hobby. The clock moves the same way, yet the time feels very different, something the Maya recognized.",
@@ -419,7 +419,7 @@
         "answer": 3
       },
       {
-        "q": "What helped rulers and priests keep their people's loyalty?",
+        "q": "What helped rulers and priests support their right to rule?",
         "options": [
           "Predicting natural events such as eclipses",
           "Writing novels",
@@ -436,15 +436,15 @@
     "subject": "philosophy",
     "title": "Aztec Metaphysics and Teotl",
     "hook": "Aztec thinkers saw all of reality as one sacred energy that is always changing.",
-    "what": "Metaphysics is the study of what reality is at its most basic. For the Aztecs, the answer was teotl, a godlike force or energy behind everything that exists. It fuels living things and moves lifeless ones. It is both what things are made of and the power that changes them.",
+    "what": "Metaphysics is the study of what reality is at its most basic. For the Aztecs, the answer was teotl, a godlike force or energy behind everything that exists. In their view, it fuels living things and moves lifeless ones. They saw it as both what things are made of and the power that changes them.",
     "points": [
-      "Teotl is not a person and does not judge right and wrong.",
-      "It is a process that keeps unfolding, moving in cycles instead of a straight line.",
+      "For the Aztecs, teotl was not a person and did not judge right and wrong.",
+      "Aztec thinkers saw it as a process that keeps unfolding, moving in cycles instead of a straight line.",
       "In this view the end of humans and the Earth is one stage in a larger cycle.",
-      "Knowing the truth meant being \"well-rooted,\" or firmly grounded in reality, like a healthy plant."
+      "In Aztec thought, knowing the truth meant being \"well-rooted,\" or firmly grounded in reality, like a healthy plant."
     ],
     "example": "Leaves fall before winter, yet this is not the end of everything. It is one turn in a repeating pattern, which is how the Aztec view pictured even very large changes.",
-    "didYouKnow": "Aztec wisdom described the earth as \"slippery.\" Because life keeps changing under our feet, a central question was how a person can keep their balance.",
+    "didYouKnow": "Aztec wisdom described the earth as \"slippery.\" Since life, in this view, keeps changing under our feet, a central question was how a person can keep their balance.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -486,13 +486,13 @@
     "hook": "One classical Indian school explains everything through two basic things: awareness and matter.",
     "what": "Samkhya is one of six traditional schools of Hindu philosophy, called darshanas, a word linked to \"viewing.\" It is dualistic, which means it starts from two basic realities. One is purusha, pure consciousness or awareness. The other is prakriti, matter. The school holds that everything comes from the two.",
     "points": [
-      "When consciousness meets matter, a long process of unfolding begins.",
-      "This mixing produces things such as the mind, the senses, reasoning and the ego (the sense of \"I\").",
-      "Living beings come about when the two are bound together.",
-      "Liberation, or final freedom, happens when the mind is released from the grip of matter."
+      "According to Samkhya, a long process of unfolding begins when consciousness meets matter.",
+      "Followers hold that this mixing produces things such as the mind, the senses, reasoning and the ego (the sense of \"I\").",
+      "In this view, living beings appear when the two are bound together.",
+      "The school teaches that liberation, or final freedom, comes when the mind is released from the hold of matter."
     ],
     "example": "On this view, your sense of being \"me\" is not the deepest part of reality. It is something produced along the way, after pure awareness comes into contact with matter.",
-    "didYouKnow": "The word darshana also names a religious moment in which a believer sees a god, holy person or sacred object and is seen in return. The viewing goes both ways.",
+    "didYouKnow": "In Hindu belief, darshana also names a religious moment: a believer sees a god, holy person or sacred object and is seen in return. The viewing goes both ways.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -517,7 +517,7 @@
       {
         "q": "When does liberation happen, according to Samkhya?",
         "options": [
-          "When the mind is freed from the bondage of matter",
+          "When the mind is released from the hold of matter",
           "When a person becomes wealthy",
           "When the five senses grow sharper",
           "When matter replaces consciousness"
@@ -532,15 +532,15 @@
     "subject": "philosophy",
     "title": "Confucian Benevolence and Reciprocity",
     "hook": "Confucius offered a simple guide: do not do to others what you would not want yourself.",
-    "what": "Confucius (551–479 BCE) founded Confucianism, which has shaped East Asia for more than 2,000 years. It stresses good character. Its central virtue is ren, often translated as benevolence, which means care and fellow feeling for other people. Good relationships are at the heart of it.",
+    "what": "Confucius (551–479 BCE, before the common era) founded Confucianism, which has shaped East Asia for more than 2,000 years. It stresses good character. Its central virtue is ren, often translated as benevolence, which means care and concern for other people. Good relationships matter greatly in his teaching.",
     "points": [
       "Alongside benevolence, he valued doing what is right, proper conduct and ritual, wisdom, and being worthy of trust.",
       "Confucius held that rituals are empty without real care behind them.",
-      "Children owe parents respect, but those in higher positions also have duties to those below.",
-      "Everyone deserves compassion, but family is owed more than the local community or the state."
+      "He taught that children owe parents respect, but that people in higher positions also have duties to those below.",
+      "In his view, everyone deserves compassion, but family is owed more than the local community or the state."
     ],
     "example": "A manager expects loyalty from a new worker. In a Confucian spirit, the manager also owes the worker goodwill and fair treatment, and should not treat others in ways the manager would hate.",
-    "didYouKnow": "A lord once told Confucius about an upright man who testified that his father had stolen a sheep. Confucius disagreed: where he came from, being upright meant that fathers and sons shielded each other.",
+    "didYouKnow": "A lord once told Confucius about an upright (honest) man who testified that his father had stolen a sheep. Confucius disagreed: where he came from, being upright meant that fathers and sons shielded each other.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -580,15 +580,15 @@
     "subject": "philosophy",
     "title": "Mohist Tests for Knowledge",
     "hook": "For one ancient Chinese school, knowing something meant being able to pick it out reliably.",
-    "what": "Mohism is a Chinese school of thought named after Mozi, who criticized the Confucians. His followers, the Mohists, were practical about knowledge. Knowing a word meant being able to sort things correctly with it. A perfect definition or a deep theory was not needed.",
+    "what": "Mohism is a Chinese school of thought named after Mozi, who criticized the Confucians. His followers, the Mohists, were practical about knowledge. For them, knowing a word meant being able to sort things correctly with it. In their view, a perfect definition or a deep theory was not needed.",
     "points": [
       "Mohists judged things against \"models,\" such as a rule, a role model or a measuring tool.",
-      "One test looks at the root (what was done in the past), another at the source (what experience shows).",
-      "The most important test is use: whether something brings benefit.",
-      "The purpose of a model was to help a student follow the dao, the right way to act."
+      "To judge something, they looked at its root (what was done in the past) and its source (what experience shows).",
+      "They gave the most weight to a third test, use: whether something brings benefit.",
+      "Students used these models as guides to the dao, the right way to act."
     ],
     "example": "A child who can reliably choose the ripe bananas from a bunch knows \"ripe\" in this practical sense, even without being able to explain what ripeness is.",
-    "didYouKnow": "Mozi argued that a blind person who uses the words \"white\" and \"black\" correctly still lacks knowledge of those colors, since telling the objects apart is beyond that person.",
+    "didYouKnow": "Mozi gave the example of a blind person who uses the words \"white\" and \"black\" correctly. That person still does not know these colors, he said, because they cannot pick out which things are white.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -611,7 +611,7 @@
         "answer": 1
       },
       {
-        "q": "Which test of a model came first in importance for Mohists?",
+        "q": "Which test was the most important for Mohists?",
         "options": [
           "How old it is",
           "How beautiful it is",
@@ -628,15 +628,15 @@
     "subject": "philosophy",
     "title": "Akhenaten's Metaphysics",
     "hook": "An Egyptian king swept aside many gods and declared that one sun god was the source of everything.",
-    "what": "In the middle of the 14th century BCE (before the common era), Akhenaten became pharaoh, or king, of Egypt. He abolished the other gods and made Aten, the sun god, the only true god. His metaphysics, meaning his view of what is most basically real, was that the sun's energy was the element from which everything else came.",
+    "what": "In the middle of the 14th century BCE (before the common era), Akhenaten became pharaoh, or king, of Egypt. He abolished the other gods and declared Aten, the sun god, the only true god. His metaphysics, meaning his view of what is most basically real, was that the sun's energy was the element from which everything else came.",
     "points": [
       "Part of his motive was to limit how powerful the priests were becoming.",
-      "Aten was an unseen cause that produced the world we can observe.",
+      "In his teaching, Aten was an unseen cause that produced the world we can observe.",
       "After Akhenaten died, Egypt's leading people soon brought back the temples and the many gods.",
       "Yet the notion of one unseen source behind everything survived in later religious thinking."
     ],
-    "example": "Think of one light source behind many colored shadows. The shapes differ, but all depend on the same source. Akhenaten saw cities, fields and rivers as forms that came from one god.",
-    "didYouKnow": "Later Egyptian thinkers spoke of \"one and the millions.\" The expression came to mean that the sun god was like a soul, with the whole world serving as its body.",
+    "example": "Think of many streams that all flow from a single spring. In a similar way, Akhenaten taught that cities, fields and rivers were all forms coming from one god.",
+    "didYouKnow": "Later Egyptian thinkers spoke of \"one and the millions.\" The expression came to stand for the belief that the sun god was like a soul, with the whole world serving as its body.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -676,7 +676,7 @@
     "subject": "philosophy",
     "title": "The Presocratic Monists",
     "hook": "Some early Greek thinkers argued that everything in nature is at bottom just one thing.",
-    "what": "Presocratics is the name for early Greek thinkers, most of whom came before Socrates. A monist is someone who thinks that, deep down, there is only one kind of basic stuff. These thinkers disagreed about what that one thing was, and some went as far as doubting that change is real.",
+    "what": "Presocratics is the name for early Greek thinkers, most of whom came before Socrates. A monist is someone who thinks that there is really only one kind of basic stuff. These thinkers disagreed about what that one thing was, and some even doubted that change is real.",
     "points": [
       "Thales held that water was the basic substance.",
       "Anaximander proposed the apeiron, meaning something indefinite or without limits.",
@@ -684,7 +684,7 @@
       "Parmenides argued that what exists is one and unchanging, and that our senses mislead us about change."
     ],
     "example": "Ice, steam and a puddle look quite different, yet all are water. A monist takes this kind of thought much further and asks whether everything might be one underlying stuff.",
-    "didYouKnow": "Zeno, a student of Parmenides, argued that you can never reach a park: first you must go halfway, then half of what is left, and so on forever.",
+    "didYouKnow": "Zeno, a student of Parmenides, argued that movement is impossible. To cross any distance, you must first go half, then half of what is left, and so on without end.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -726,13 +726,13 @@
     "hook": "For the Stoics, a calm mind came from mastering your own judgments and emotions.",
     "what": "Stoicism was a school of thought that the Romans developed further. It valued reasoned self-control above all. The Stoics worried that strong emotions lead to false judgments and can take over a person. They named four main virtues: courage, justice, temperance (self-restraint) and wisdom.",
     "points": [
-      "Keeping one's inner freedom took constant work.",
+      "Stoics held that keeping one's inner freedom takes constant work.",
       "The Stoics wrote on ethics (right and wrong), physics, logic and other subjects.",
       "They pictured God as a material force within nature that gives life and order to the universe.",
-      "They largely turned away from politics, which may bring calm but can also encourage people to be passive."
+      "The Stoics mostly stayed out of politics. The textbook notes that this can make life calmer, but can also lead people to do nothing."
     ],
     "example": "Your train is canceled. A Stoic would say the event is outside your control, but your judgment that it ruins the whole day is something you can correct.",
-    "didYouKnow": "The Roman emperor Marcus Aurelius wrote his Stoic reflections only for himself. They were later published as the Meditations, now a major source for Stoic thought.",
+    "didYouKnow": "The Meditations, an important book for understanding Stoicism, began as private writing. Its author, the Roman emperor Marcus Aurelius, never meant other people to read it.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -748,7 +748,7 @@
         "q": "What did the Stoics prize above everything else?",
         "options": [
           "Great wealth",
-          "Rational self-control",
+          "Reasoned self-control",
           "Strong emotion",
           "Political fame"
         ],
@@ -772,12 +772,12 @@
     "subject": "philosophy",
     "title": "Ibn Sina (Avicenna)",
     "hook": "A Persian scholar wrote on almost everything, and his medical book was taught in Europe for centuries.",
-    "what": "Ibn Sina (c. 970–1037), known in Latin as Avicenna, was a Persian thinker who wrote on philosophy, medicine, astronomy, mathematics, poetry and more. He worked during the Islamic Golden Age, a time of flourishing culture and learning. His ideas influenced both Muslim and Christian scholars.",
+    "what": "Ibn Sina (born around 970, died 1037), known in Latin as Avicenna, was a Persian thinker who wrote on philosophy, medicine, astronomy, mathematics, poetry and more. He worked during the Islamic Golden Age, a time when culture and learning grew strongly. His ideas influenced both Muslim and Christian scholars.",
     "points": [
-      "He argued that things which may or may not exist depend on something that must exist, and that this is not material.",
-      "He held that a child's mind starts as a blank slate and builds knowledge through the senses and reflection.",
+      "He argued that things which may or may not exist depend on something that must exist, and that this is not made of physical matter.",
+      "He held that a child's mind starts empty, like a clean page, and builds knowledge through the senses and reflection.",
       "He favored careful experiments, including looking for cases that would show a supposed link to be false.",
-      "His huge medical encyclopedia, the Canon, has five volumes."
+      "His huge medical encyclopedia (a work covering a whole subject), the Canon, has five volumes."
     ],
     "example": "Suppose you think a certain plant causes stomach upset. In Ibn Sina's spirit, you would watch for times when someone takes it and nothing happens, not only for times when it seems to work.",
     "didYouKnow": "Students at European universities learned medicine from the Canon, in Latin and Hebrew versions, for roughly five hundred years, starting in the 12th century.",
@@ -806,7 +806,7 @@
         "q": "According to Ibn Sina, what is a child's mind like at birth?",
         "options": [
           "Already full of facts",
-          "A blank slate",
+          "Empty, like a clean page",
           "Unable to learn from the senses",
           "A copy of the parents' minds"
         ],
@@ -819,16 +819,16 @@
     "id": "philosophy-maimonides",
     "subject": "philosophy",
     "title": "Moses Maimonides",
-    "hook": "A medieval Jewish thinker argued that people can say what God is not, but never what God is.",
-    "what": "Moses Maimonides (1138–1204) was a Jewish philosopher, doctor, astronomer and scholar of the Torah (Jewish scripture and teaching). He came from Cordova, a city in Spain then under Muslim rule. How faith and philosophy fit together was a central question for him, explored in his most famous book, The Guide for the Perplexed.",
+    "hook": "A Jewish thinker of the Middle Ages argued that people can say what God is not, but never what God is.",
+    "what": "Moses Maimonides (1138–1204) was a Jewish philosopher, doctor, astronomer and scholar of the Torah (Jewish scripture and teaching). He came from Cordova, a city in Spain then under Muslim rule. How faith and philosophy fit together was a central question for him, explored in his most famous book, The Guide for the Perplexed (people who feel puzzled).",
     "points": [
-      "He held that many biblical passages should be read as figures of speech rather than literally.",
+      "He held that many biblical passages should be read as picture language rather than literally.",
       "He rejected picturing God in human form, though he allowed that the young may need such images.",
       "In his view, God is one and cannot be divided into parts or qualities.",
       "His approach is called negative theology: describing God only by saying what God is not."
     ],
     "example": "When a text speaks of God's staff, Maimonides would not imagine a wooden stick in a hand. He would treat the words as a picture pointing to something else.",
-    "didYouKnow": "Maimonides was also the personal doctor of Saladin, who led Muslim political and military forces during the time of the Crusades, a series of religious wars.",
+    "didYouKnow": "Maimonides was also the personal doctor of Saladin, who led the Muslim side in politics and war during the Crusades, a series of religious wars.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -924,7 +924,7 @@
       "Logic is called normative because it concerns how we ought to reason."
     ],
     "example": "\"The shop is open\" and \"The shop is not open\" cannot both be true right now. If the front counter is open but the back office is closed, you first need to say what \"open\" means.",
-    "didYouKnow": "Aristotle called this the most certain of all principles. In his view, nobody is even able to believe a flat contradiction.",
+    "didYouKnow": "Aristotle called this the most certain of all principles. In his view, nobody is able to believe a contradiction, such as that something both is and is not.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -972,7 +972,7 @@
       "A counterexample, a case that shows a claim to be wrong, can test whether a condition really holds."
     ],
     "example": "\"If a shape is a square, then it has four sides.\" Learning that a shape is a square settles that it has four sides. Learning that it has four sides does not make it a square, since it could be a long, thin rectangle.",
-    "didYouKnow": "Philosophers often use these conditions to pin down slippery words such as \"innocent\" before arguing about them.",
+    "didYouKnow": "Philosophers often use these conditions to explain exactly what they mean by a word such as \"innocent\" before they argue about it.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -1020,7 +1020,7 @@
       "One imaginable case in which every premise holds but the conclusion fails is enough to prove an argument invalid."
     ],
     "example": "Your keys are either in your coat or on the table. You check, and they are not in the coat. So they must be on the table. If both starting claims are right, the ending cannot be wrong.",
-    "didYouKnow": "A tempting mistake is to say: if it snows a lot, schools close; schools closed; so it snowed a lot. A power cut or a hurricane warning could have closed them instead.",
+    "didYouKnow": "One tempting mistake is called affirming the consequent, the part after \"then.\" Example: if it rains, the grass gets wet; the grass is wet; so it rained. A sprinkler could have wet it instead.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
@@ -1060,14 +1060,14 @@
     "subject": "philosophy",
     "title": "Inference to the Best Explanation",
     "hook": "Detectives and doctors reason backward from clues to the story that explains them best.",
-    "what": "This is also called abductive reasoning. You begin with some evidence and look for the explanation that most likely accounts for it. The result is probable, not certain. Its main question is not whether the evidence is true, but what the evidence means.",
+    "what": "This is also called abductive reasoning. You begin with some evidence and look for the explanation that most likely accounts for it. The result is probable, not certain. People usually agree on the facts at the start. The puzzle is what those facts add up to.",
     "points": [
       "A good explanation accounts for all the evidence.",
-      "It is simple, without extra moving parts that are not needed.",
+      "It is simple and does not add ideas or causes that are not needed.",
       "It is conservative: it lets us keep most of the things we had good reason to accept before.",
-      "It has depth, so it does not lean on puzzles that need explaining themselves."
+      "It has depth, so it does not depend on new mysteries that also need to be explained."
     ],
-    "example": "Your car will not start, and the radio and dashboard lights stay dark. A dead or disconnected battery explains all of it at once, so that is your best guess until you check.",
+    "example": "You come home to find water on the kitchen floor and a drip falling from the pipe under the sink. A leaking pipe accounts for both clues, so that is your best guess until you check.",
     "didYouKnow": "The preference for simple explanations is often called Occam's razor, after William of Ockham (1287–1347). Still, the simplest answer is not always the right one.",
     "source": {
       "book": "Introduction to Philosophy 2e",
@@ -1083,7 +1083,7 @@
       {
         "q": "What kind of result does this reasoning give?",
         "options": [
-          "A list of premises",
+          "A list of clues",
           "A certain proof",
           "A rule of grammar",
           "A probable explanation"
@@ -1108,12 +1108,11 @@
     "subject": "philosophy",
     "title": "The Strawman Fallacy",
     "hook": "It is easy to win an argument against something your opponent never said.",
-    "what": "A fallacy is a poor form of reasoning. In the strawman kind, a person swaps the other side's view for a flimsier copy, knocks the copy down, and acts as if the real view has lost. A figure made of straw is easy to knock over, which gives the fallacy its name.",
+    "what": "A fallacy is a poor form of reasoning. In the strawman kind, a person swaps the other side's view for a weaker copy, knocks the copy down, and acts as if the real view has lost. A figure made of straw is easy to knock over, which gives the fallacy its name.",
     "points": [
       "The copied position is usually made more extreme than the original.",
       "Listeners who are not paying close attention may think the real view has been defeated.",
-      "It is a fallacy of diversion: it pulls attention away from the actual argument.",
-      "Checking what the person really claimed is the way to spot it."
+      "It is a fallacy of diversion: it pulls attention away from the actual argument."
     ],
     "example": "Ana says, \"We should spend a bit less on office parties.\" Ben replies, \"So you never want anyone to have fun!\" Ben has swapped her modest point for one that is easy to attack.",
     "didYouKnow": "A related trick, the red herring, drops the topic altogether. Its name comes from a strong-smelling smoked fish, once pulled along the ground so that hunting dogs could practice following a trail.",
@@ -1159,12 +1158,12 @@
     "what": "An allegory is a story whose parts stand for bigger ideas. In Book VII of The Republic, the Greek philosopher Plato describes prisoners chained in a cave since birth. They see only shadows on a wall and take them to be real things. The story contrasts illusion with truth.",
     "points": [
       "One prisoner escapes, reaches the cave's mouth and sees the sun for the first time.",
-      "The sun stands for the true source of knowledge.",
+      "In the story, the sun stands for the true source of knowledge.",
       "He learns that a fire inside the cave had been making the shadows.",
       "He goes back to free the others, but those still in chains reject what he says."
     ],
     "example": "Imagine someone who knows a distant city only from short video clips. A visit shows how much the clips left out, yet friends at home may not believe the report.",
-    "didYouKnow": "Plato linked real knowledge to unchanging \"forms,\" or perfect ideas of things. A form of dog would explain how we recognize spaniels, poodles and retrievers as dogs despite their differences.",
+    "didYouKnow": "Plato linked what is really real to unchanging \"forms,\" or basic ideas of things. In his view, a form of dog explains how we recognize spaniels, poodles and retrievers as dogs despite their differences.",
     "source": {
       "book": "Introduction to Philosophy 2e",
       "publisher": "OpenStax",
