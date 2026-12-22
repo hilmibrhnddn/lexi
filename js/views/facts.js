@@ -77,6 +77,11 @@ export function render(app, { query }) {
         moreBtn.remove();
         sentinel.remove();
         if (observer) observer.disconnect();
+      } else if (observer) {
+        // It only reports changes, and a fast scroll can put the sentinel back in view before it
+        // sees it leave. Observing afresh reports where the sentinel is now.
+        observer.unobserve(sentinel);
+        observer.observe(sentinel);
       }
     };
     moreBtn.addEventListener('click', more);

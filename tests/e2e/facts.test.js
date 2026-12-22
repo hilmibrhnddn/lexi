@@ -118,6 +118,23 @@ test('a long list loads 20 at a time as it scrolls', async () => {
   } finally { await app.close(); }
 });
 
+test('a list scrolled back to the bottom as soon as it grows still loads to the end', async () => {
+  const template = FIXTURE.facts[0];
+  const facts = Array.from({ length: 45 }, (_, i) => ({ ...template, id: `history-gen-${String(i).padStart(2, '0')}`, title: `Generated ${i}` }));
+  const app = await open({ facts: { ...FIXTURE, facts } });
+  try {
+    await app.page.waitForSelector('.fact-item');
+    // Scrolls in the same task as each append, so no frame ever shows the sentinel out of view.
+    await app.page.evaluate(() => {
+      const toBottom = () => window.scrollTo(0, document.body.scrollHeight);
+      new MutationObserver(toBottom).observe(document.querySelector('.fact-list'), { childList: true });
+      toBottom();
+    });
+    await app.page.waitForFunction(() => document.querySelectorAll('.fact-item').length === 44);
+    assert.deepEqual(app.errors, []);
+  } finally { await app.close(); }
+});
+
 test('when facts cannot load, words still work and Facts says so', async () => {
   const app = await open({ facts: 404, hash: '#/today' });
   try {
