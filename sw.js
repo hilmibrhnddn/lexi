@@ -70,6 +70,7 @@ const ASSETS = [
   'data/books/deep-work.json',
   'data/books/how-to-win-friends.json',
   'data/books/ikigai.json',
+  'data/books/mindset.json',
   'data/books/rich-dad-poor-dad.json',
   'data/books/start-with-why.json',
   'data/books/the-5am-club.json',
@@ -82,6 +83,7 @@ const ASSETS = [
   'covers/deep-work.png',
   'covers/how-to-win-friends.png',
   'covers/ikigai.png',
+  'covers/mindset.png',
   'covers/rich-dad-poor-dad.png',
   'covers/start-with-why.png',
   'covers/the-5am-club.png',
@@ -165,4 +167,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
 // lexi-4 491748052278
-// lexi-5 f5bbbcb4d322
+// lexi-5 62fbe82a2003

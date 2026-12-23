@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+<rect width="200" height="300" fill="#5a3f7d"/>
+<path d="M18 246 C40 246 34 196 62 190 C98 182 104 236 76 242 C46 248 44 204 78 202 C116 198 116 250 88 250 C60 250 66 212 94 212 C116 212 112 236 128 236 C142 236 146 214 184 188" fill="none" stroke="#f3b95f" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M172 182 L190 184 L180 199 Z" fill="#f3b95f"/>
+<g font-family="Liberation Serif, Georgia, serif" font-weight="700" font-size="42" fill="#fbf3e4" text-anchor="start"><text x="20" y="60">Mindset</text></g>
+<text x="20" y="84" font-family="Inter, sans-serif" font-weight="600" font-size="11.5" fill="#e2c6f2" text-anchor="start">Carol S. Dweck</text><rect width="7" height="300" fill="#000" opacity=".10"/><rect x="7" width="1.5" height="300" fill="#fff" opacity=".18"/>
+</svg>
