@@ -300,6 +300,9 @@ test('Listen on the book page says when the book cannot load, where you can see 
     hash: `#/book/${ONE.id}`, allowErrors: true,
     setup: (page) => page.route(`**/data/books/${ONE.id}.json`, (route) => (broken ? route.fulfill({ status: 500, body: 'no' }) : route.fallback())),
   }, async (page) => {
+    // A short screen, where the buttons sit just above the bottom bar.
+    const { y, height } = await button(page, 'Listen').boundingBox();
+    await page.setViewportSize({ width: 390, height: Math.round(y + height + (await page.locator('nav.tabbar').boundingBox()).height + 8) });
     await listen(page);
     const note = page.getByText("This book couldn't load, so it can't play yet.");
     await note.waitFor();

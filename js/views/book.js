@@ -114,6 +114,7 @@ export function render(app, { id }) {
   }, () => {
     note.textContent = "This book couldn't load, so it can't play yet. Check your internet connection, then try again.";
     load();
+    note.scrollIntoView({ block: 'center' });
   });
 
   return h('section', { class: 'view book-page' },
