@@ -72,6 +72,7 @@ const ASSETS = [
   'data/books/rich-dad-poor-dad.json',
   'data/books/the-5am-club.json',
   'data/books/the-7-habits.json',
+  'data/books/the-let-them-theory.json',
   'data/books/the-psychology-of-money.json',
   'data/books/think-and-grow-rich.json',
   'covers/atomic-habits.png',
@@ -80,6 +81,7 @@ const ASSETS = [
   'covers/rich-dad-poor-dad.png',
   'covers/the-5am-club.png',
   'covers/the-7-habits.png',
+  'covers/the-let-them-theory.png',
   'covers/the-psychology-of-money.png',
   'covers/think-and-grow-rich.png',
 ];
@@ -157,4 +159,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
 // lexi-4 491748052278
-// lexi-5 03cff0f78da0
+// lexi-5 9fc00b7b9e28
