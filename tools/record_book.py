@@ -21,6 +21,7 @@ START_SPEED = 0.822
 SLOWEST, MIDDLE, FASTEST = 155, 165, 175
 LOUDNESS, PEAK = -16, -1.5
 NOISE = -9
+BITRATES = (56, 58, 60)  # in kbps; the next one is used when the encoder adds a click
 
 
 def assemble(parts, synth, sr):
@@ -93,7 +94,7 @@ def limited(wav):
     return Path(wav).with_suffix('.limited.wav')
 
 
-def encode(wav, target):
+def encode(wav, target, kbps=BITRATES[0]):
     """Writes the m4a at LOUDNESS with its peaks held below PEAK. Every timing stays where it was."""
     gain, ceiling = LOUDNESS - float(loudness(wav)['input_i']), PEAK - 2
     run = ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i']
@@ -105,7 +106,7 @@ def encode(wav, target):
                         '-ac', '1', str(limited(wav))], check=True)
         # At 24 kHz, or with noise substitution, ffmpeg's encoder adds short bursts of noise to this voice.
         subprocess.run([*run, str(limited(wav)), '-ar', '44100', '-c:a', 'aac', '-aac_coder', 'fast', '-aac_pns', '0', '-aac_tns', '0',
-                        '-b:a', '56k', '-movflags', '+faststart', '-map_metadata', '-1', str(target)], check=True)
+                        '-b:a', f'{kbps}k', '-movflags', '+faststart', '-map_metadata', '-1', str(target)], check=True)
         after = loudness(target)
         short, over = LOUDNESS - float(after['input_i']), float(after['input_tp']) - PEAK
         if abs(short) <= 0.3 and over <= 0:
@@ -119,6 +120,16 @@ def added_noise(before, after):
                           '[0:a]aresample=44100[a];[1:a]aresample=44100,aeval=-val(0)[b];[a][b]amix=inputs=2:normalize=0:duration=shortest,volumedetect',
                           '-f', 'null', '-'], capture_output=True, text=True, check=True).stderr
     return float(re.search(r'max_volume: (\S+) dB', out)[1])
+
+
+def encode_clean(wav, target, encode=encode, noise=added_noise):
+    """Encodes, a little larger each time, until the encoder adds no click. Returns the noise it did add."""
+    for kbps in BITRATES:
+        encode(wav, target, kbps)
+        found = noise(limited(wav), target)
+        if found <= NOISE:
+            return found
+    raise SystemExit(f'the encoder added noise as loud as {found} dB')
 
 
 def duration(path):
@@ -149,16 +160,13 @@ def main(book_id):
     audio = ROOT / 'audio'
     audio.mkdir(exist_ok=True)
     target = audio / f'{book_id}-{ver}.m4a'
-    encode(wav, target)
+    noise = encode_clean(wav, target)
     seconds = duration(target)
     if abs(seconds - len(samples) / SAMPLE_RATE) > 0.2:
         raise SystemExit('the encoded file has a different length')
     after = loudness(target)
     if float(after['input_tp']) > PEAK:
         raise SystemExit(f"peak is {after['input_tp']} dB")
-    noise = added_noise(limited(wav), target)
-    if noise > NOISE:
-        raise SystemExit(f'the encoder added noise as loud as {noise} dB')
 
     for name in outdated([f.name for f in audio.iterdir()], book_id, ver):
         (audio / name).unlink()

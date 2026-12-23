@@ -32,14 +32,15 @@ export function minutesLeft(book, progress) {
   return Math.max(1, Math.ceil(sec / 60));
 }
 
-/** Read ideas to ask about: those due for review first, then the ones known least well. */
+/** Read ideas to ask about: those due for review first, then the ones known least well, then the ones asked least. */
 export function quizIdeas(index, books, today, n = 5) {
   const read = new Map(index.flatMap((b) => b.ideas
     .filter((i) => books.progress[b.id]?.read[i.id])
     .map((i) => [`${b.id}/${i.id}`, { bookId: b.id, ideaId: i.id }])));
   const due = dueIds(books.srs, today).filter((key) => read.has(key));
   const box = (key) => books.srs[key]?.box ?? 0;
-  const rest = [...read.keys()].filter((key) => !due.includes(key)).sort((a, b) => box(a) - box(b));
+  const asked = (key) => (books.srs[key] ? books.srs[key].right + books.srs[key].wrong : 0);
+  const rest = [...read.keys()].filter((key) => !due.includes(key)).sort((a, b) => box(a) - box(b) || asked(a) - asked(b));
   return [...due, ...rest].slice(0, n).map((key) => read.get(key));
 }
 

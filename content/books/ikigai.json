@@ -538,7 +538,7 @@
       "words": [
         {
           "t": "worn",
-          "d": "damaged a little because it has been used a lot"
+          "lexi": "worn"
         },
         {
           "t": "stirred",

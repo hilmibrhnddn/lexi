@@ -53,3 +53,14 @@ for (const book of authored) {
 test('audio/ holds only the recordings in use', () => {
   assert.deepEqual(readdirSync(url('audio/')).map((f) => `audio/${f}`).sort(), order.map((id) => audio[id]?.file).sort());
 });
+
+test('the voice reads names and numbers from say.json, and every entry there is used', () => {
+  const plain = authored.flatMap((b) => speechScript(b).parts.map((p) => p.text));
+  const spoken = authored.flatMap((b) => speechScript(b, say).parts.map((p) => p.text));
+  assert.deepEqual(spoken.filter((s) => /\d\/\d/.test(s)), [], 'the voice says "slash"');
+  for (const name of ['Covey', 'Sinek', 'Kiyosaki', 'ikigai', 'Miralles', 'Csikszentmihalyi', 'Bergen-Belsen']) {
+    assert.ok(plain.some((s) => s.includes(name)), name);
+    assert.deepEqual(spoken.filter((s) => s.includes(name)), [], name);
+  }
+  assert.deepEqual(Object.keys(say).filter((k) => !plain.some((s) => s.includes(k))), [], 'not in any book');
+});

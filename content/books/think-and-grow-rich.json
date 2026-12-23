@@ -152,7 +152,7 @@
         },
         {
           "t": "doubtful",
-          "d": "probably not true or not certain"
+          "lexi": "doubtful"
         },
         {
           "t": "in advance",

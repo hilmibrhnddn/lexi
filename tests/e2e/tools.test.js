@@ -80,7 +80,7 @@ test('the sorter gives a reason for every card and a total, by tapping only', ()
     assert.equal(said.includes(`It goes under "${label(card.group)}".`), i === 0, said);
     await tool.getByRole('button', { name: i + 1 < cards.length ? 'Next card' : 'See how you did' }).tap();
   }
-  assert.match(await tool.textContent(), /You put 4 of 5 where the book would\./);
+  assert.match(await tool.textContent(), /You put 4 of 5 in the right group\./);
   await tool.getByRole('button', { name: 'Sort again' }).tap();
   assert.equal(await tool.locator('.tool-prompt').textContent(), cards[0].text);
 }));
@@ -112,7 +112,7 @@ test('the timer pauses, skips, and is right after the phone was asleep', async (
     const left = () => tool.locator('.tool-value').textContent();
     const tap = (name) => tool.getByRole('button', { name, exact: true }).tap();
     assert.equal(await left(), '20:00');
-    assert.match(await tool.textContent(), /Keep Lexi open/);
+    assert.match(await tool.textContent(), /keeps the time if your phone locks or you leave this page/);
     await page.clock.pauseAt(new Date(`${DAY}T09:01:00`));
     await tap('Start');
     await page.clock.runFor(61000);
@@ -160,4 +160,38 @@ test('the new tools fit a small phone, with buttons of at least 44px', async () 
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false);
     });
   }
+});
+
+test('a running timer goes on after midnight, after leaving the page, and after a reload', async () => {
+  const app = await openApp({ clock: new Date(`${DAY}T23:40:00`), books: BOOKS, hash: `#/read/${ONE.id}/${ids[4]}`, state: start() });
+  try {
+    const { page } = app;
+    const tool = page.locator('.tool-timer');
+    const left = () => tool.locator('.tool-value').textContent();
+    await page.clock.pauseAt(new Date(`${DAY}T23:45:00`));
+    await tool.getByRole('button', { name: 'Start', exact: true }).tap();
+    await page.clock.runFor(16 * 60000);
+    assert.equal(await left(), '4:00', 'after midnight');
+    assert.equal(await tool.getByRole('button', { name: 'Pause' }).count(), 1);
+    await page.getByRole('button', { name: 'Next idea' }).tap();
+    await page.clock.runFor(60000);
+    await page.evaluate((h) => { location.hash = h; }, `#/read/${ONE.id}/${ids[4]}`);
+    await page.clock.runFor(1000);
+    assert.equal(await left(), '2:59', 'after another page');
+    await page.reload();
+    await tool.waitFor();
+    await page.clock.runFor(1000);
+    const [min] = (await left()).split(':').map(Number);
+    assert.ok(min === 2 && await tool.getByRole('button', { name: 'Pause' }).count() === 1, `after a reload: ${await left()}`);
+    await tool.getByRole('button', { name: 'Pause' }).tap();
+    const paused = await left();
+    await page.reload();
+    await tool.waitFor();
+    assert.equal(await left(), paused, 'paused, after a reload');
+    assert.equal(await tool.getByRole('button', { name: 'Go on' }).count(), 1);
+    await page.evaluate((h) => { location.hash = h; }, `#/book/${ONE.id}`);
+    await page.locator('.worth').waitFor();
+    assert.doesNotMatch(await page.textContent('#app'), /What you wrote/);
+    assert.deepEqual(app.errors, []);
+  } finally { await app.close(); }
 });

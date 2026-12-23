@@ -87,7 +87,7 @@ function more(app, book) {
     h('h2', { class: 'shelf-title' }, 'Worth knowing'),
     h('p', { class: 'plain worth' }, book.worth),
     h('div', { class: 'book-source' }, h('p', {}, "This is Lexi's own summary, written from scratch."),
-      h('p', {}, 'For the full book, see ', h('a', { class: 'source-link', href: book.link.url, target: '_blank', rel: 'noopener' }, book.link.label))),
+      h('p', {}, 'To find out more, see ', h('a', { class: 'source-link', href: book.link.url, target: '_blank', rel: 'noopener' }, book.link.label))),
   ].flat();
 }
 

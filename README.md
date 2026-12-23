@@ -15,7 +15,7 @@ Each word's page also has **How to use it**: two example sentences written
 for Lexi, so you see the word in everyday use.
 
 The **Books** tab has summaries of 15 popular self-help books, written for Lexi.
-Each one takes 11 to 14 minutes and is split into 8 or 9 ideas.
+Each one takes 12 to 15 minutes and is split into 8 or 9 ideas.
 
 | Shelf | Books |
 |---|---|

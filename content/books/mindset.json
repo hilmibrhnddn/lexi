@@ -189,7 +189,7 @@
       "words": [
         {
           "t": "harmful",
-          "d": "causing damage"
+          "lexi": "harmful"
         },
         {
           "t": "proof",
@@ -414,7 +414,7 @@
       "words": [
         {
           "t": "selfish",
-          "d": "thinking only about yourself"
+          "lexi": "selfish"
         },
         {
           "t": "impatient",
@@ -497,7 +497,7 @@
         },
         {
           "t": "childish",
-          "d": "like a child, not like an adult"
+          "lexi": "childish"
         }
       ],
       "ask": {

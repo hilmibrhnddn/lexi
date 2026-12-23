@@ -65,6 +65,7 @@ test('the book page tells you what is inside', () => withApp({ hash: `#/book/${O
   const link = page.locator('.book-source a');
   assert.deepEqual([await link.getAttribute('href'), await link.getAttribute('target'), await link.getAttribute('rel')],
     [src.link.url, '_blank', 'noopener']);
+  assert.match(await page.textContent('.book-source'), new RegExp(`To find out more, see ${src.link.label}`));
   assert.equal(await page.getAttribute('nav.tabbar a[data-tab="books"]', 'aria-current'), 'page');
 }));
 
@@ -172,4 +173,30 @@ test('no sideways scrolling on a small phone, even with long names', () => {
       assert.equal(over, 0, hash);
     }
   });
+});
+
+test('coming back to Books keeps your place on the page and on each shelf', async () => {
+  // The real books: the shelves have to be longer than the screen.
+  const app = await openApp({ date: DAY, hash: '#/books', state: start(), contextOptions: { serviceWorkers: 'block' } });
+  try {
+    const { page } = app;
+    const place = () => page.evaluate(() => [window.scrollY, ...[...document.querySelectorAll('.shelf')].map((s) => s.scrollLeft)].map(Math.round));
+    await page.locator('.shelf').first().evaluate((s) => { s.scrollLeft = 60; });
+    const tile = page.locator('.shelf').last().locator('.book-tile').last();
+    await tile.scrollIntoViewIfNeeded();
+    const before = await place();
+    assert.ok(before[0] > 100 && before[1] === 60 && before.at(-1) > 100, String(before));
+    await tile.tap();
+    await page.locator('.worth').waitFor();
+    assert.equal(await page.evaluate(() => window.scrollY), 0);
+    await page.getByRole('link', { name: 'Back' }).tap();
+    await page.locator('.shelf').first().waitFor();
+    assert.deepEqual(await place(), before, "the app's Back");
+    await page.locator('.shelf').last().locator('.book-tile').last().tap();
+    await page.locator('.worth').waitFor();
+    await page.goBack();
+    await page.locator('.shelf').first().waitFor();
+    assert.deepEqual(await place(), before, "the phone's Back");
+    assert.deepEqual(app.errors, []);
+  } finally { await app.close(); }
 });

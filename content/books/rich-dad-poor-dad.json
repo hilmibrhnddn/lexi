@@ -541,7 +541,7 @@
       "words": [
         {
           "t": "bankrupt",
-          "d": "unable to pay what you owe"
+          "lexi": "bankrupt"
         },
         {
           "t": "nervous",

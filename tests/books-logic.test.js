@@ -78,6 +78,20 @@ test('quizIdeas: due first, then the least known, never unread or unknown ideas'
   assert.deepEqual(quizIdeas(index, fresh(), TODAY), []);
 });
 
+test('quizIdeas: a second quiz on the same day asks about other ideas', () => {
+  let s = defaultState();
+  for (const { id } of index) s = finish(s, id);
+  const seen = [];
+  for (let run = 0; run < 2; run++) {
+    for (const { bookId, ideaId } of quizIdeas(index, s.books, TODAY)) {
+      seen.push(`${bookId}/${ideaId}`);
+      s = recordBookAnswer(s, `${bookId}/${ideaId}`, seen.length % 2 === 0, TODAY);
+    }
+  }
+  assert.equal(seen.length, 10);
+  assert.equal(new Set(seen).size, 10);
+});
+
 test('bookQuestion keeps the right answer after shuffling', () => {
   const book = built().books['fixture-one'];
   const { quiz } = book.ideas[1];

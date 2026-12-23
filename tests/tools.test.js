@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { compound, savings, sliderResult } from '../js/tools/slider.js';
 import { fillSentence } from '../js/tools/fillin.js';
-import { clockText, timerAt } from '../js/tools/timer.js';
+import { clockText, resume, timerAt } from '../js/tools/timer.js';
 import { authored } from './fixtures/books.mjs';
 
 const [SLIDER, FILLIN] = authored()[0].ideas.map((i) => i.tool);
@@ -48,4 +48,20 @@ test('clockText counts down in whole seconds and never shows 0:00 early', () => 
   assert.equal(clockText(61001), '1:02');
   assert.equal(clockText(1), '0:01');
   assert.equal(clockText(0), '0:00');
+});
+
+test('resume brings a timer back as it was left, until it is too old to go back to', () => {
+  const min = 60000;
+  const steps = [{ label: 'A', minutes: 20 }, { label: 'B', minutes: 5 }];
+  const now = Date.parse('2026-12-23T09:00:00Z');
+  const fresh = { before: 0, at: now, on: false };
+  const running = { before: 3 * min, at: now - 10 * min, on: true };
+  assert.deepEqual(resume(steps, JSON.stringify(running), now), running);
+  const paused = { before: 3 * min, at: now - 80 * min, on: false };
+  assert.deepEqual(resume(steps, JSON.stringify(paused), now), paused);
+  assert.deepEqual(resume(steps, JSON.stringify({ ...running, at: now - 84 * min }), now).on, true, 'just finished');
+  assert.deepEqual(resume(steps, JSON.stringify({ ...running, at: now - 86 * min }), now), fresh, 'an hour after it could have ended');
+  for (const bad of [undefined, '', 'x', 'null', '{}', '{"before":"5","at":1,"on":true}', JSON.stringify({ ...running, at: now + min }), JSON.stringify({ ...running, before: -1 })]) {
+    assert.deepEqual(resume(steps, bad, now), fresh, String(bad));
+  }
 });

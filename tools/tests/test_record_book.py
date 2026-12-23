@@ -100,6 +100,13 @@ class Volume(unittest.TestCase):
             self.assertAlmostEqual(rb.duration(target), 30, delta=0.1)
             self.assertLess(rb.added_noise(rb.limited(wav), target), rb.NOISE)
 
+    def test_a_click_from_the_encoder_is_recorded_again_a_little_larger(self):
+        tried, noise = [], {56: -8.4, 58: -14.1, 60: -14.5}
+        found = rb.encode_clean('a.wav', 'a.m4a', lambda wav, target, kbps: tried.append(kbps), lambda before, after: noise[tried[-1]])
+        self.assertEqual((tried, found), ([56, 58], -14.1))
+        with self.assertRaises(SystemExit):
+            rb.encode_clean('a.wav', 'a.m4a', lambda *_: None, lambda *_: -3)
+
     def test_noise_the_encoder_adds_is_measured(self):
         with tempfile.TemporaryDirectory() as folder:
             clean, spoiled = Path(folder) / 'clean.wav', Path(folder) / 'spoiled.wav'

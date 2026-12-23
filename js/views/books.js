@@ -75,11 +75,22 @@ export function render(app) {
   const header = viewHeader('Books');
   if (app.booksError) return h('section', { class: 'view' }, header, booksFailed(app));
   if (!app.books.length) return h('section', { class: 'view' }, header, h('p', { class: 'empty' }, 'No books yet.'));
-  return h('section', { class: 'view' }, header, goalLine(app), continueCard(app),
+  const view = h('section', { class: 'view' }, header, goalLine(app), continueCard(app),
     SHELVES.map((s) => [s, app.books.filter((b) => b.shelf === s.id)]).filter(([, books]) => books.length).map(([s, books]) => [
       h('h2', { class: 'shelf-title' }, s.label),
       h('div', { class: 'shelf', 'data-shelf': s.id }, books.map((b) => tile(app, b))),
     ]));
+  // Coming back keeps your place on the page and on each shelf. A shelf can only scroll once it is on the screen.
+  const shelves = [...view.querySelectorAll('.shelf')];
+  const last = app.booksPlace;
+  if (last) {
+    app.scrollTo = last.scrollY;
+    queueMicrotask(() => shelves.forEach((s) => { s.scrollLeft = last.shelves[s.dataset.shelf] || 0; }));
+  }
+  app.onLeave(() => {
+    app.booksPlace = { scrollY: window.scrollY, shelves: Object.fromEntries(shelves.map((s) => [s.dataset.shelf, s.scrollLeft])) };
+  });
+  return view;
 }
 
 /** One row on Today; nothing when there are no books. */

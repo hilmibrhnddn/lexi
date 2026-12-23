@@ -1,4 +1,4 @@
-// Try it: put each card in the group the book would, and see why.
+// Try it: put each card in the right group, and see why.
 import { h } from '../ui.js';
 
 export function render(tool) {
@@ -27,7 +27,7 @@ export function render(tool) {
     if (focus) prompt.focus({ preventScroll: true });
   }
   function finish() {
-    const total = h('p', { class: 'tool-prompt', tabindex: -1 }, `You put ${right} of ${tool.cards.length} where the book would.`);
+    const total = h('p', { class: 'tool-prompt', tabindex: -1 }, `You put ${right} of ${tool.cards.length} in the right group.`);
     box.replaceChildren(total, h('button', { class: 'btn btn-soft', onClick: () => { right = 0; show(0, true); } }, 'Sort again'));
     total.focus({ preventScroll: true });
   }

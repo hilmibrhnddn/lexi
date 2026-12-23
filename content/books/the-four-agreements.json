@@ -352,7 +352,7 @@
       "words": [
         {
           "t": "insult",
-          "d": "something rude that is said to hurt you"
+          "lexi": "insult"
         },
         {
           "t": "compliments",

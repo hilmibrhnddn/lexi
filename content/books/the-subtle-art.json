@@ -194,7 +194,7 @@
         },
         {
           "t": "cheerful",
-          "d": "happy and full of energy"
+          "lexi": "cheerful"
         },
         {
           "t": "obeying",
@@ -231,7 +231,7 @@
         [
           "Here is something that you won't see on a mug.",
           "In most things, you are about average.",
-          "So am I, and so is nearly everyone else, because that is what the word means."
+          "So is nearly everyone else, because that is what the word means."
         ],
         [
           "Manson says it to cheer you up.",
