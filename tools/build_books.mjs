@@ -6,6 +6,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { SHELVES } from '../js/constants.js';
+import { wholeWord } from '../js/books.js';
 
 const VOICE = 'af_heart';
 const WORDS_PER_MINUTE = 165;
@@ -19,7 +20,6 @@ const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
 const isNum = (v) => typeof v === 'number' && Number.isFinite(v);
 const sha = (value, n) => createHash('sha256').update(JSON.stringify(value)).digest('hex').slice(0, n);
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const wholeWord = (t) => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(t)}(?![\\p{L}\\p{N}])`, 'iu');
 
 function isHttps(v) {
   if (!isText(v)) return false;

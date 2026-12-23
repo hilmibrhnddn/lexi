@@ -8,6 +8,7 @@ const ASSETS = [
   'manifest.webmanifest',
   'css/app.css',
   'js/app.js',
+  'js/books.js',
   'js/constants.js',
   'js/daily.js',
   'js/facts.js',
@@ -99,4 +100,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-1 025d68e09990
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
-// lexi-4 759f05abda7b
+// lexi-4 22d3e89b6836
