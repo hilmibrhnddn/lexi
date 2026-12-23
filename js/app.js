@@ -9,6 +9,7 @@ import * as onboarding from './views/onboarding.js';
 import * as today from './views/today.js';
 import * as word from './views/word.js';
 import * as words from './views/words.js';
+import * as books from './views/books.js';
 import * as facts from './views/facts.js';
 import * as fact from './views/fact.js';
 import * as practice from './views/practice.js';
@@ -26,6 +27,7 @@ const ROUTES = [
   { path: '/onboarding', view: onboarding, chrome: false },
   { path: '/today', view: today, tab: 'today' },
   { path: /^\/word\/(.+)$/, keys: ['id'], view: word, tab: 'today' },
+  { path: '/books', view: books, tab: 'books' },
   { path: '/facts', view: facts, tab: 'facts' },
   { path: /^\/fact\/(.+)$/, keys: ['id'], view: fact, tab: 'facts' },
   { path: '/words', view: words, tab: 'words' },
@@ -35,7 +37,7 @@ const ROUTES = [
   { path: '/practice/gaps', view: gaps, tab: 'practice' },
   { path: '/practice/relay', view: relay, tab: 'practice' },
   { path: '/practice/trivia', view: trivia, tab: 'practice' },
-  { path: '/progress', view: progress, tab: 'progress' },
+  { path: '/progress', view: progress },
   { path: '/settings', view: settings },
   { path: '/settings/widget', view: widget },
   { path: '/settings/fact-widget', view: factWidget },
@@ -130,9 +132,8 @@ export async function createApp({ root, storage, fetchWords, fetchFacts = () => 
     const chip = document.getElementById('streak-chip');
     if (chip) {
       const n = currentStreak(app.state.activity, app.today);
-      chip.hidden = n === 0;
-      chip.innerHTML = `${ICONS.flame}<span>${n}</span>`;
-      chip.setAttribute('aria-label', `${n} day streak`);
+      chip.innerHTML = `<span class="streak-pill${n ? '' : ' cold'}">${ICONS.flame}<span>${n}</span></span>`;
+      chip.setAttribute('aria-label', `Progress, ${n} day streak`);
     }
     if (tab !== undefined) {
       document.querySelectorAll('nav.tabbar a').forEach((a) => {

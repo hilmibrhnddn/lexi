@@ -10,7 +10,10 @@ export const subjectLabel = (id) => SUBJECTS.find((s) => s.id === id)?.label || 
 
 const factHref = (id) => `#/fact/${encodeURIComponent(id)}`;
 
-function row(app, fact) {
+export const FACTS_FAILED = "Facts couldn't load. Open Lexi with internet once, then try again.";
+export const NO_SAVED_FACTS = 'No saved facts yet. Tap the bookmark on a fact to save it.';
+
+export function factRow(app, fact) {
   return h('a', { class: 'list-item fact-item', href: factHref(fact.id), 'data-id': fact.id },
     h('span', { class: 'grow' },
       h('span', { class: 'eyebrow', style: { display: 'block' } }, subjectLabel(fact.subject)),
@@ -25,7 +28,7 @@ export function render(app, { query }) {
   const header = viewHeader('Facts');
   if (app.factsError) {
     return h('section', { class: 'view' }, header,
-      h('p', { class: 'empty' }, "Facts couldn't load. Open Lexi with internet once, then try again."));
+      h('p', { class: 'empty' }, FACTS_FAILED));
   }
   if (!app.facts.length) {
     return h('section', { class: 'view' }, header, h('p', { class: 'empty' }, 'No facts yet.'));
@@ -68,7 +71,7 @@ export function render(app, { query }) {
   let body;
   if (!feed.length) {
     body = h('p', { class: 'empty' }, filter === 'saved'
-      ? 'No saved facts yet. Tap the bookmark on a fact to save it.'
+      ? NO_SAVED_FACTS
       : 'No facts here yet.');
   } else {
     let shown = 0;
@@ -79,7 +82,7 @@ export function render(app, { query }) {
     const more = (count = PAGE) => {
       const next = feed.slice(shown, shown + count);
       shown += next.length;
-      list.append(...next.map((f) => row(app, f)));
+      list.append(...next.map((f) => factRow(app, f)));
       if (shown >= feed.length) {
         moreBtn.remove();
         sentinel.remove();

@@ -8,7 +8,7 @@ export function render(app) {
   const stat = (n, label) => h('div', { class: 'stat' }, h('div', { class: 'n' }, n), h('div', { class: 'l' }, label));
 
   return h('section', { class: 'view' },
-    viewHeader('Progress'),
+    viewHeader('Progress', { back: '#/today' }),
     h('div', { class: 'card streak row' },
       h('div', { class: 'big-number' }, String(s.streak)),
       h('div', {},

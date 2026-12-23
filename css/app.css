@@ -86,12 +86,14 @@ p { margin: 0; }
 }
 .brand { font: 700 22px/1 var(--serif); color: var(--ink); letter-spacing: -0.01em; padding: 10px 0; }
 .topbar-spacer { flex: 1; }
-.streak-chip {
+.streak-chip { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+.streak-pill {
   display: inline-flex; align-items: center; gap: 4px;
   padding: 6px 10px; border-radius: 999px;
   background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; font-size: 15px;
 }
-.streak-chip svg { width: 18px; height: 18px; }
+.streak-pill.cold { background: var(--surface-2); color: var(--muted); }
+.streak-pill svg { width: 18px; height: 18px; }
 .icon-btn {
   display: inline-flex; align-items: center; justify-content: center;
   min-width: 44px; min-height: 44px; border-radius: 12px;

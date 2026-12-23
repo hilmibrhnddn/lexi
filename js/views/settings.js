@@ -88,6 +88,9 @@ export function render(app) {
   return h('section', { class: 'view' },
     viewHeader('Settings', { back: '#/today' }),
 
+    h('div', { class: 'list' },
+      h('a', { class: 'setting', href: '#/progress' }, h('span', { class: 'label row' }, icon('progress'), 'Progress'), icon('next'))),
+
     h('p', { class: 'section-title' }, 'Learning'),
     h('div', { class: 'list' },
       row('Level', level, 'level'),

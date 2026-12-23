@@ -36,7 +36,7 @@ export function wordCard(app, word, { headline, kind = '' } = {}) {
   saveBtn.addEventListener('click', () => {
     app.setState(toggleSaved(app.state, word.id, app.today), { render: false });
     paintSave();
-    toast(app.state.saved[word.id] ? 'Saved to My Words' : 'Removed from My Words');
+    toast(app.state.saved[word.id] ? 'Saved' : 'Removed from Saved');
   });
   paintSave();
 

@@ -1,5 +1,9 @@
-// My Words: saved words, history, and search across every word.
+// Saved: words (with history and search across every word) and facts.
 import { h, icon, viewHeader, formatDate } from '../ui.js';
+import { factFeed } from '../facts.js';
+import { factRow, FACTS_FAILED, NO_SAVED_FACTS } from './facts.js';
+
+const KINDS = [['words', 'Words'], ['facts', 'Facts']];
 
 let lastTab = 'saved';
 
@@ -11,7 +15,26 @@ function item(word, trail) {
     trail ? h('span', { class: 'trail' }, trail) : null);
 }
 
-export function render(app) {
+function factsPart(app) {
+  if (app.factsError) return h('p', { class: 'empty' }, FACTS_FAILED);
+  const feed = factFeed(app.facts, { subject: 'saved', saved: app.state.facts.saved, date: app.today });
+  return feed.length
+    ? h('div', { class: 'list fact-list' }, feed.map((f) => factRow(app, f)))
+    : h('p', { class: 'empty' }, NO_SAVED_FACTS);
+}
+
+export function render(app, { query }) {
+  const asked = query.get('s');
+  const kind = KINDS.some(([id]) => id === asked) ? asked : 'words';
+  const kinds = h('div', { class: 'wrap saved-kinds', role: 'group', 'aria-label': 'Kind' }, KINDS.map(([id, label]) =>
+    h('button', {
+      class: 'chip', 'data-kind': id, 'aria-pressed': String(id === kind),
+      onClick: () => app.go(id === 'words' ? '#/words' : `#/words?s=${id}`),
+    }, label)));
+  return h('section', { class: 'view' }, viewHeader('Saved'), kinds, kind === 'facts' ? factsPart(app) : wordsPart(app));
+}
+
+function wordsPart(app) {
   const body = h('div', { class: 'stack' });
   const results = h('div', { class: 'search-results' });
   const tabs = h('div', { class: 'segmented', role: 'group', 'aria-label': 'Show' });
@@ -61,8 +84,5 @@ export function render(app) {
   });
 
   paintTabs();
-  return h('section', { class: 'view' },
-    viewHeader('My Words'),
-    h('div', { class: 'search' }, icon('search'), input),
-    results, tabs, body);
+  return [h('div', { class: 'search' }, icon('search'), input), results, tabs, body];
 }
