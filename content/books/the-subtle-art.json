@@ -1,0 +1,746 @@
+{
+  "id": "the-subtle-art",
+  "shelf": "mind",
+  "title": "The Subtle Art of Not Giving a F*ck",
+  "author": "Mark Manson",
+  "year": 2016,
+  "promise": "Care about fewer things, choose them well, and stop fighting every bad day.",
+  "link": {
+    "label": "markmanson.net",
+    "url": "https://markmanson.net/books/subtle-art"
+  },
+  "worth": "Manson is a blogger, not a psychologist, and he uses his own life as proof more often than research. He swears a lot, which some readers enjoy and others don't. Many of his points are much older than the book, and you can find them in Stoic and Buddhist writing. His tone can also be hard on people who are having a really bad time. If you feel low for weeks, that isn't a wrong choice of values, and a doctor can help.",
+  "ideas": [
+    {
+      "id": "less",
+      "title": "You only have so much care to give",
+      "text": [
+        [
+          "A stranger was rude to you in the parking lot this morning.",
+          "It is now four in the afternoon, and you're still answering him in your head.",
+          "Meanwhile your daughter has told you something twice."
+        ],
+        [
+          "Mark Manson's title makes people think that he is against caring.",
+          "He isn't.",
+          "He says that you have a limited amount of care to spend in one life.",
+          "Many of us spend it like tourists on their first day.",
+          "Some goes on the man in the parking lot, some on the color of a neighbor's new fence, and some on a comment from a person we'll never meet.",
+          "Then there isn't much left for the few things that we'd name if somebody asked."
+        ],
+        [
+          "He also says that you're choosing all the time, whether you notice or not.",
+          "If you want to know what you really care about, don't ask yourself.",
+          "Look at where your last ten hours went."
+        ],
+        [
+          "This isn't the same as shrugging at everything.",
+          "A person who cares about nothing is only hiding.",
+          "What he's after is a person who can let small troubles stay small, because something bigger is waiting."
+        ],
+        [
+          "It's almost impossible to stop caring about a rude stranger by trying.",
+          "It is quite easy when you turn around and ask your daughter to say it a third time."
+        ]
+      ],
+      "words": [
+        {
+          "t": "limited",
+          "d": "not more than a certain amount"
+        },
+        {
+          "t": "tourists",
+          "d": "people who visit a place for pleasure"
+        },
+        {
+          "t": "shrugging",
+          "d": "lifting your shoulders to show that you don't care"
+        }
+      ],
+      "ask": {
+        "q": "What does Manson really want you to do?",
+        "options": [
+          "Save your care for a few important things",
+          "Stop caring about what happens around you",
+          "Care for as many people as you can",
+          "Answer rude people as soon as they speak"
+        ],
+        "answer": 0,
+        "why": "He isn't against caring. He thinks that we waste it on things that don't matter."
+      },
+      "quiz": {
+        "q": "How can you find out what you really care about?",
+        "options": [
+          "Ask yourself what you would like to value",
+          "Think about what makes you the angriest",
+          "Ask other people what they think of you",
+          "See how you spent the past few hours"
+        ],
+        "answer": 3,
+        "why": "We say one thing and do another. The hours show which one is true."
+      }
+    },
+    {
+      "id": "problems",
+      "title": "Which problems would you like?",
+      "text": [
+        [
+          "Try to imagine a life with no problems.",
+          "You'd have to imagine it without a job, a family, a body or a roof, because each of those comes with its own."
+        ],
+        [
+          "Manson says that problems never stop.",
+          "You only exchange them for others, and if you are lucky, the new ones are better.",
+          "A person without a garden may long for one.",
+          "A person with one has slugs."
+        ],
+        [
+          "So he thinks that we ask the wrong question about the future.",
+          "\"What do I want?\" is too easy, since we all want much the same things.",
+          "He would ask what you're willing to struggle for.",
+          "The answer tells you more, because the struggle is what you will actually be doing on most days."
+        ],
+        [
+          "Kofi was sure for years that he wanted to live on a boat, and then he bought one.",
+          "He liked the evenings on deck.",
+          "He didn't like scraping the hull in March, or getting up at three in the rain to look at the pump.",
+          "His friend Zanele loves that pump, and she can tell by the sound when it needs her."
+        ],
+        [
+          "There's no shame in finding out that you wanted a picture and not a life.",
+          "Kofi sold her the boat, and he now spends his weekends repairing old radios, burning his fingers, and forgetting to eat."
+        ],
+        [
+          "Which of your problems would you miss if somebody took them away?"
+        ]
+      ],
+      "words": [
+        {
+          "t": "exchange",
+          "d": "give one thing and get another"
+        },
+        {
+          "t": "slugs",
+          "d": "small, soft animals that eat plants"
+        },
+        {
+          "t": "scraping",
+          "d": "rubbing a surface with something hard to clean it"
+        }
+      ],
+      "ask": {
+        "q": "Which question does Manson find more useful than \"What do I want?\"",
+        "options": [
+          "What would make my family proud of me?",
+          "What can I get with the least effort?",
+          "What am I willing to struggle for?",
+          "What did I want when I was a child?"
+        ],
+        "answer": 2,
+        "why": "Nearly everybody wants the same good things. The struggle is what fills your days."
+      },
+      "quiz": {
+        "q": "What did Kofi find out about himself?",
+        "options": [
+          "He knew more about pumps than Zanele did",
+          "He liked the evenings but not the work",
+          "He needed a bigger boat to be happy",
+          "He was afraid of deep water at night"
+        ],
+        "answer": 1,
+        "why": "He wanted the picture of life on a boat. The daily problems of it weren't his."
+      }
+    },
+    {
+      "id": "bad-day",
+      "title": "A bad day isn't a mistake",
+      "text": [
+        [
+          "You wake up sad.",
+          "Then you notice that you're sad, and you feel guilty about it, because the sun is shining and you have a good life.",
+          "Now you're sad and guilty, and a little annoyed with yourself for both."
+        ],
+        [
+          "Manson describes this kind of circle, and says that much of modern life makes it worse.",
+          "Everywhere we look, people seem to be having a wonderful time.",
+          "So an ordinary bad mood begins to look like something that has gone wrong with us."
+        ],
+        [
+          "His answer sounds upside down.",
+          "Wanting to feel better all the time is itself a bad feeling, because it keeps reminding you of what you haven't got.",
+          "Letting yourself feel bad for a while is often the quickest way through."
+        ],
+        [
+          "Anya tried it on a gray Thursday.",
+          "She didn't look for the lesson in it, and she didn't go for a cheerful run.",
+          "She said, \"Today is a bad day,\" did her work slowly, had toast for dinner and went to bed.",
+          "Friday was just Friday."
+        ],
+        [
+          "Manson also sees unpleasant feelings as messages.",
+          "Anger may be telling you that something isn't fair, and fear may be telling you to prepare.",
+          "You can listen to the message without obeying every word."
+        ],
+        [
+          "But if the gray days don't stop for two weeks or more, or if life begins to seem not worth living, don't wait for it to pass.",
+          "Tell a doctor, or somebody you trust, today.",
+          "If you might hurt yourself, call your local emergency number or a crisis line now."
+        ]
+      ],
+      "words": [
+        {
+          "t": "guilty",
+          "d": "feeling bad because you think you did something wrong"
+        },
+        {
+          "t": "cheerful",
+          "d": "happy and full of energy"
+        },
+        {
+          "t": "obeying",
+          "d": "doing what you are told"
+        }
+      ],
+      "ask": {
+        "q": "Why can it feel bad to want to feel good all the time?",
+        "options": [
+          "It takes too much time away from your work",
+          "Other people will notice that you are trying",
+          "Good feelings always cost a lot of money",
+          "It keeps reminding you of what is missing"
+        ],
+        "answer": 3,
+        "why": "The wish itself tells you that now isn't good enough."
+      },
+      "quiz": {
+        "q": "What did Anya do on her bad day?",
+        "options": [
+          "She accepted it and did simple things",
+          "She looked for the reason behind it",
+          "She went for a run to feel better",
+          "She asked her friends to cheer her up"
+        ],
+        "answer": 0,
+        "why": "She added no second bad feeling to the first one, and the day ended by itself."
+      }
+    },
+    {
+      "id": "ordinary",
+      "title": "You are probably ordinary",
+      "text": [
+        [
+          "Here is something that you won't see on a mug.",
+          "In most things, you are about average.",
+          "So am I, and so is nearly everyone else, because that is what the word means."
+        ],
+        [
+          "Manson says it to cheer you up.",
+          "He thinks that we've been taught that each of us is special, and that a life only counts if it's extraordinary.",
+          "On our phones we then see the best goal, the best kitchen and the worst disaster of the day, chosen from billions of people.",
+          "Next to that, a normal Wednesday looks like failure."
+        ],
+        [
+          "There is a second trap that looks like the opposite.",
+          "You can also feel special because your troubles are so much worse than anybody else's.",
+          "Millions of people have had your exact problem, he says, and some of them are having it this week.",
+          "That may sound cold, but it means that you aren't alone, and that somebody has already found a way through."
+        ],
+        [
+          "Manson also argues that improvement starts with admitting that you aren't very good yet.",
+          "If you already feel great, why would you practice?"
+        ],
+        [
+          "Once you no longer need to be extraordinary, the ordinary things get their taste back.",
+          "You can fix a wobbly chair, sit with a neighbor who is lonely, or walk the long way home with your son.",
+          "Nobody will film it.",
+          "For the people who are there, it may be the best part of the week."
+        ]
+      ],
+      "words": [
+        {
+          "t": "average",
+          "d": "normal, neither very good nor very bad"
+        },
+        {
+          "t": "extraordinary",
+          "d": "very unusual or special"
+        },
+        {
+          "t": "wobbly",
+          "d": "moving from side to side because it isn't steady"
+        }
+      ],
+      "ask": {
+        "q": "Why does a normal day look like failure to many people?",
+        "options": [
+          "They have been told that they are only average",
+          "They compare it with the most extreme things on their phones",
+          "They don't have enough to do on most days",
+          "They remember that their childhood was better"
+        ],
+        "answer": 1,
+        "why": "We see the best and the worst out of billions, so ordinary life looks small."
+      },
+      "quiz": {
+        "q": "According to Manson, how do people get better at something?",
+        "options": [
+          "They believe from the start that they are special",
+          "They avoid everyone who is better than they are",
+          "They admit that they aren't good yet and practice",
+          "They wait until they find a hidden talent"
+        ],
+        "answer": 2,
+        "why": "Knowing that you are average gives you a reason to work on it."
+      }
+    },
+    {
+      "id": "measure",
+      "title": "Change the ruler",
+      "text": [
+        [
+          "Jonas finished the race in 38th place and was miserable.",
+          "Fatima finished 214th and called everybody she knew.",
+          "Last year she couldn't run to the bus stop."
+        ],
+        [
+          "The race was the same, but they were measuring different things.",
+          "Manson says that our values work like rulers, and that a bad ruler can turn a good life into a sad one."
+        ],
+        [
+          "How do you tell a good ruler from a bad one?",
+          "He asks, among other things, whether it is in your hands.",
+          "Being honest is, and so are being on time and being kind.",
+          "Being popular isn't, because other people decide about it, and they can change their minds by Friday."
+        ],
+        [
+          "He doesn't say that popularity, pleasure or money are bad things.",
+          "They are nice when they come.",
+          "They only make poor goals, since you can chase them for years and still depend on luck and on strangers.",
+          "He says the same about always being right, which has a further cost.",
+          "Somebody who must always be right can't learn anything."
+        ],
+        [
+          "Look for the ruler behind your last bad mood.",
+          "You may find a sentence such as \"Everyone should like me\" or \"I should be further along by now.\"",
+          "You don't have to shout it down.",
+          "You can try another ruler for a week, like \"Did I do what I said I would?\""
+        ],
+        [
+          "Sort the cards below with his question in mind."
+        ]
+      ],
+      "words": [
+        {
+          "t": "miserable",
+          "d": "very unhappy"
+        },
+        {
+          "t": "values",
+          "d": "ideas about what is important in life"
+        },
+        {
+          "t": "popular",
+          "d": "liked by many people"
+        }
+      ],
+      "ask": {
+        "q": "What makes a value a poor one, according to this page?",
+        "options": [
+          "It is different from what other people value",
+          "It takes a long time to learn",
+          "It depends on things that you can't control",
+          "It costs money to follow it"
+        ],
+        "answer": 2,
+        "why": "If strangers or luck decide the result, you can do everything well and still feel like a failure."
+      },
+      "quiz": {
+        "q": "Why was Fatima happy with 214th place?",
+        "options": [
+          "She didn't know that Jonas was faster",
+          "She had expected to finish even later",
+          "She had trained harder than anyone else",
+          "She measured herself against last year"
+        ],
+        "answer": 3,
+        "why": "She used a different ruler, and that made the same race into good news."
+      },
+      "tool": {
+        "kind": "sorter",
+        "id": "rulers",
+        "title": "Is it in your hands?",
+        "groups": [
+          {
+            "id": "good",
+            "label": "A good ruler"
+          },
+          {
+            "id": "poor",
+            "label": "A poor ruler"
+          }
+        ],
+        "cards": [
+          {
+            "text": "Keeping the promises that I make",
+            "group": "good",
+            "why": "Nobody else can do it for you or take it away."
+          },
+          {
+            "text": "Being liked by everyone at work",
+            "group": "poor",
+            "why": "Other people decide this one, and somebody will always disagree."
+          },
+          {
+            "text": "Telling the truth when it's uncomfortable",
+            "group": "good",
+            "why": "It can be hard, but the choice is yours each time."
+          },
+          {
+            "text": "Never being wrong in a discussion",
+            "group": "poor",
+            "why": "It can't be done, and trying to do it stops you from learning."
+          },
+          {
+            "text": "Getting a thousand likes on a photo",
+            "group": "poor",
+            "why": "It depends on strangers, on luck and on a program that nobody can explain."
+          },
+          {
+            "text": "Listening before I answer",
+            "group": "good",
+            "why": "You can do it today, whoever is speaking."
+          }
+        ]
+      }
+    },
+    {
+      "id": "responsibility",
+      "title": "Not your fault, still your move",
+      "text": [
+        [
+          "In the night a storm breaks your kitchen window.",
+          "You didn't do anything to cause it.",
+          "All the same, the rain is coming in, and what happens in the next five minutes is up to you."
+        ],
+        [
+          "Manson separates two words that we often mix up.",
+          "Fault is about the past, and it asks who did it.",
+          "Responsibility is about now, and it asks who will do something.",
+          "You can have the second without the first."
+        ],
+        [
+          "It matters because many of us refuse the one in order to escape the other.",
+          "\"Why should I fix it?",
+          "I didn't break it.\"",
+          "That may be perfectly fair, and the floor will still be wet."
+        ],
+        [
+          "Rafael lost his job when the factory closed, and he had done nothing wrong.",
+          "For three months he told the story of the factory to everyone he met.",
+          "In the fourth month he told it to a woman who asked, \"And what are you looking for?\"",
+          "He didn't have an answer, so he went home and wrote one."
+        ],
+        [
+          "This idea can be misused, so be careful with it.",
+          "It must never be turned into \"you chose this\" when somebody has been attacked, cheated or treated unfairly.",
+          "The person who did it is to blame, and may have to answer for it in court.",
+          "Asking for help, going to the police or simply resting for a while can be the responsible thing to do."
+        ],
+        [
+          "What is yours in all this is only the next move.",
+          "You don't have to make it alone."
+        ]
+      ],
+      "words": [
+        {
+          "t": "fault",
+          "d": "being the person who caused something bad"
+        },
+        {
+          "t": "cheated",
+          "d": "tricked in order to take something from them"
+        },
+        {
+          "t": "court",
+          "d": "the place where a judge decides about a crime"
+        }
+      ],
+      "ask": {
+        "q": "What is the difference between fault and responsibility here?",
+        "options": [
+          "Fault is about other people, and responsibility is about yourself",
+          "Fault looks back, and responsibility asks what happens next",
+          "Fault can be forgiven, and responsibility can't",
+          "There isn't really a difference between the two"
+        ],
+        "answer": 1,
+        "why": "You can be free of all blame and still be the one who has to act."
+      },
+      "quiz": {
+        "q": "What helped Rafael in the fourth month?",
+        "options": [
+          "A question about what he wanted next",
+          "An apology from the owner of the factory",
+          "A friend who told him to stop complaining",
+          "An offer of work from someone he had met"
+        ],
+        "answer": 0,
+        "why": "The question turned him from the past to the next step, and that step was his."
+      }
+    },
+    {
+      "id": "wrong",
+      "title": "A little less wrong",
+      "text": [
+        [
+          "At twelve you were sure that olives were disgusting and that your uncle was the strongest man alive.",
+          "At twenty you were sure about love.",
+          "What are you sure about today?"
+        ],
+        [
+          "Manson thinks that we never go from wrong to right.",
+          "We go from wrong to slightly less wrong, and we will do so for as long as we live.",
+          "He finds that a relief, because it means you don't have to defend everything that you believe this year."
+        ],
+        [
+          "What gets in the way, he says, is the picture that we have of ourselves.",
+          "We stay away from things that could spoil it, whether the picture is good or bad.",
+          "A person who thinks \"I'm clever\" won't sign up for a course where they'd be the worst one there.",
+          "A person who thinks \"I'm hopeless with people\" stays home from the party, and so never finds out."
+        ],
+        [
+          "Mina always said that she couldn't draw.",
+          "On a rainy day in a mountain hut there was nothing else to do.",
+          "Her goat looked like a suitcase with legs, and everybody wanted one."
+        ],
+        [
+          "It isn't necessary to doubt all of it at once, and there are plenty of facts that you can rely on.",
+          "Take one sentence that you often say about yourself.",
+          "Put the word \"maybe\" in front of it, and go on with your day.",
+          "\"Maybe I'm bad at languages\" already leaves the door open a little, and you, after all, are reading this in English."
+        ]
+      ],
+      "words": [
+        {
+          "t": "relief",
+          "d": "the good feeling when something bad ends or doesn't happen"
+        },
+        {
+          "t": "defend",
+          "d": "argue that something is right"
+        },
+        {
+          "t": "rely on",
+          "d": "trust or depend on"
+        }
+      ],
+      "ask": {
+        "q": "How do we learn, according to Manson?",
+        "options": [
+          "We move from wrong to right in one step",
+          "We find out the truth when we are adults",
+          "We learn best from people who agree with us",
+          "We become a little less wrong over time"
+        ],
+        "answer": 3,
+        "why": "Nobody arrives at being completely right. You keep correcting yourself."
+      },
+      "quiz": {
+        "q": "Why might someone who thinks \"I'm clever\" avoid a hard course?",
+        "options": [
+          "They already know everything that it teaches",
+          "It could spoil the picture they have of themselves",
+          "They don't enjoy being with other students",
+          "They think that courses are too expensive"
+        ],
+        "answer": 1,
+        "why": "We protect our picture of ourselves, even when it keeps us from learning."
+      }
+    },
+    {
+      "id": "begin",
+      "title": "Move first, feel like it later",
+      "text": [
+        [
+          "Most of us believe that it goes in this order.",
+          "You feel inspired, then you want to do the thing, and then you do it.",
+          "So we wait for the first step, on the couch, with a phone."
+        ],
+        [
+          "Manson turns it around.",
+          "Doing something, even something small and badly done, often brings the wish to go on.",
+          "He calls it the \"do something\" principle.",
+          "When you are stuck, don't look for the right answer.",
+          "Do any small part of the work, and let the next part come from there."
+        ],
+        [
+          "Noor hadn't written to her brother for two years.",
+          "Every letter in her head was either too angry or too sweet.",
+          "In the end she wrote down his address, and that was all she did on Sunday.",
+          "On Monday the envelope was lying there, looking a little silly, so she wrote \"I've started this many times.\"",
+          "The rest took twenty minutes."
+        ],
+        [
+          "If you're afraid of failing, he adds, change what counts as success.",
+          "When your goal is only to try, you succeed the moment you begin."
+        ],
+        [
+          "It doesn't work with everything.",
+          "If you're exhausted or ill, the small step may be to lie down.",
+          "And a person who is deeply depressed can't always start by starting, and shouldn't be told that it's easy."
+        ],
+        [
+          "For an ordinary Tuesday, though, it is a good rule.",
+          "What is the smallest piece of it that you could do today?"
+        ]
+      ],
+      "words": [
+        {
+          "t": "inspired",
+          "d": "full of energy and new ideas"
+        },
+        {
+          "t": "principle",
+          "d": "a basic rule or idea"
+        },
+        {
+          "t": "exhausted",
+          "d": "extremely tired"
+        }
+      ],
+      "ask": {
+        "q": "What does the \"do something\" principle say?",
+        "options": [
+          "You should plan each step before you begin",
+          "It's best to do the hardest part first",
+          "Action often comes before the wish to act",
+          "You must finish what you start on the same day"
+        ],
+        "answer": 2,
+        "why": "We wait to feel like it, but the feeling often arrives after we have started."
+      },
+      "quiz": {
+        "q": "What was Noor's first step?",
+        "options": [
+          "She wrote her brother's address",
+          "She called her brother on Sunday",
+          "She wrote a long and angry letter",
+          "She asked someone else to write for her"
+        ],
+        "answer": 0,
+        "why": "It was tiny and not even part of the letter, but the envelope made the next step easier."
+      }
+    },
+    {
+      "id": "no",
+      "title": "What you leave out",
+      "text": [
+        [
+          "When you say yes to one thing, you have said no to a hundred others.",
+          "We don't always notice, because the hundred are very polite about it."
+        ],
+        [
+          "Manson came to this after years of travel.",
+          "He'd seen dozens of countries and made many friends, and it had been fun, but little of it went deep.",
+          "Freedom alone, he decided, doesn't mean very much.",
+          "It gets its meaning when you use it to choose a person, a place or a kind of work, and stop shopping for others."
+        ],
+        [
+          "It follows that you'll have to disappoint people.",
+          "If you care about something, there will be things that you refuse for its sake.",
+          "And in a good friendship, both sides can hear a no without falling over.",
+          "When a person can say no to you, you know that their yes is real."
+        ],
+        [
+          "Near the end he writes about death, and he does it calmly.",
+          "We won't be here forever, and he thinks that remembering it now and then is healthy.",
+          "It makes most of our worries look their real size.",
+          "He suggests asking what you'd like to leave a little better than you found it."
+        ],
+        [
+          "For Beatriz it was a row of apple trees behind the school.",
+          "She will be over eighty when they are at their best.",
+          "She has given up the choir and the book club for them.",
+          "Every Saturday she's out there with a bucket, and she looks as though she has all the time in the world."
+        ]
+      ],
+      "words": [
+        {
+          "t": "dozens",
+          "d": "a lot of; one dozen is twelve"
+        },
+        {
+          "t": "refuse",
+          "d": "say that you will not do or accept something"
+        },
+        {
+          "t": "bucket",
+          "d": "an open container for carrying water"
+        }
+      ],
+      "ask": {
+        "q": "What did Manson learn from years of travel?",
+        "options": [
+          "People everywhere have the same few problems",
+          "It is better never to leave the place you know",
+          "Freedom needs something that you choose to stay with",
+          "You should meet as many people as you can"
+        ],
+        "answer": 2,
+        "why": "It was fun, but it stayed on the surface. Meaning came with choosing."
+      },
+      "quiz": {
+        "q": "Why can you trust the yes of someone who sometimes says no?",
+        "options": [
+          "You know that they mean it",
+          "They have more time than others",
+          "They never want to hurt you",
+          "They always think for a long time"
+        ],
+        "answer": 0,
+        "why": "If a person says yes to everything, their yes tells you nothing."
+      }
+    }
+  ],
+  "plan": [
+    "Write down three things that upset you this week, and cross out the ones that won't matter in a year.",
+    "Say no to one thing that you'd only do to be liked.",
+    "Do five minutes of something you've been avoiding, before you feel ready."
+  ],
+  "quotes": [],
+  "sources": [
+    {
+      "url": "https://markmanson.net/books/subtle-art",
+      "for": "what the book is about, better problems, being comfortable with not knowing"
+    },
+    {
+      "url": "https://markmanson.net/question",
+      "for": "what are you willing to struggle for"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Subtle_Art_of_Not_Giving_a_Fuck",
+      "for": "publication year, values that you can control, certainty, style"
+    },
+    {
+      "url": "https://jamesclear.com/book-summaries/the-subtle-art-of-not-giving-a-fck",
+      "for": "wanting to feel good, being average, responsibility and fault, being less wrong, action before motivation"
+    },
+    {
+      "url": "https://supersummary.com/the-subtle-art-of-not-giving-a-f-ck/chapter-8-summary",
+      "for": "his years of travel, choosing and refusing (seen in search results, page not opened)"
+    },
+    {
+      "url": "https://supersummary.com/the-subtle-art-of-not-giving-a-f-ck/chapter-9-summary",
+      "for": "thinking about death (seen in search results, page not opened)"
+    },
+    {
+      "url": "https://www.shortform.com/blog/the-subtle-art-of-not-giving-a-fck-review/",
+      "for": "what critics say, the older traditions behind it (seen in search results, page not opened)"
+    },
+    {
+      "url": "https://www.psychologytoday.com/us/blog/one-true-thing/201612/new-book-the-subtle-art-not-giving-fck",
+      "for": "Manson on highs and happiness, actions show what you value"
+    }
+  ],
+  "checked": true
+}
