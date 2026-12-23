@@ -68,8 +68,10 @@ const ASSETS = [
   'js/tools/timer.js',
   'data/books/atomic-habits.json',
   'data/books/the-5am-club.json',
+  'data/books/the-7-habits.json',
   'covers/atomic-habits.png',
   'covers/the-5am-club.png',
+  'covers/the-7-habits.png',
 ];
 
 self.addEventListener('install', (event) => {
@@ -145,4 +147,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
 // lexi-4 491748052278
-// lexi-5 456a0c89744c
+// lexi-5 094c5af58217
