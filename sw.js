@@ -63,6 +63,8 @@ const ASSETS = [
   'js/tools/fillin.js',
   'js/tools/index.js',
   'js/tools/slider.js',
+  'data/books/atomic-habits.json',
+  'covers/atomic-habits.png',
 ];
 
 self.addEventListener('install', (event) => {
@@ -137,4 +139,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-1 025d68e09990
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
-// lexi-4 66fb2703cbb4
+// lexi-4 e9a743a5ad8b

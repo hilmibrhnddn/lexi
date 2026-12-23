@@ -17,9 +17,10 @@ ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.cache' / 'voice'
 VOICE = 'af_heart'
 SAMPLE_RATE = 24000
-START_SPEED = 0.85
+START_SPEED = 0.822
 SLOWEST, MIDDLE, FASTEST = 155, 165, 175
 LOUDNESS, PEAK = -16, -1.5
+NOISE = -9
 
 
 def assemble(parts, synth, sr):
@@ -40,9 +41,20 @@ def words_per_minute(parts, seconds):
     return sum(len(p['text'].split()) for p in parts) / seconds * 60
 
 
-def next_speed(speed, wpm):
-    """The same speed if the pace is right, or one that brings the book to the middle of the range."""
-    return speed if SLOWEST <= wpm <= FASTEST else round(speed * MIDDLE / wpm, 3)
+def next_speed(tried):
+    """The last speed if its pace was right, or a new one that aims for the middle of the range.
+
+    tried: [(speed, words a minute), ...], latest last. The voice slows down more than its speed says,
+    so once there is a try on each side, the next one goes between them.
+    """
+    speed, wpm = tried[-1]
+    if SLOWEST <= wpm <= FASTEST:
+        return speed
+    slow = max((t for t in tried if t[1] < MIDDLE), key=lambda t: t[1], default=None)
+    fast = min((t for t in tried if t[1] > MIDDLE), key=lambda t: t[1], default=None)
+    if slow and fast:
+        return round(slow[0] + (fast[0] - slow[0]) * (MIDDLE - slow[1]) / (fast[1] - slow[1]), 3)
+    return round(speed * MIDDLE / wpm, 3)
 
 
 def outdated(names, book_id, ver):
@@ -77,13 +89,36 @@ def loudness(path, tail=':print_format=json'):
     return json.loads(out[out.rindex('{'):out.rindex('}') + 1])
 
 
+def limited(wav):
+    return Path(wav).with_suffix('.limited.wav')
+
+
 def encode(wav, target):
-    m = loudness(wav)
-    # The second pass only turns the volume up or down, so every timing stays where it was.
-    fix = (f"loudnorm=I={LOUDNESS}:TP=-2:LRA=11:linear=true:measured_I={m['input_i']}:measured_TP={m['input_tp']}"
-           f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}")
-    subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', str(wav), '-af', fix, '-ar', str(SAMPLE_RATE),
-                    '-ac', '1', '-c:a', 'aac', '-b:a', '48k', '-movflags', '+faststart', '-map_metadata', '-1', str(target)], check=True)
+    """Writes the m4a at LOUDNESS with its peaks held below PEAK. Every timing stays where it was."""
+    gain, ceiling = LOUDNESS - float(loudness(wav)['input_i']), PEAK - 2
+    run = ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i']
+    for _ in range(4):
+        # The voice is soft with a few sharp peaks, so turning it up needs a limiter. AAC adds a little
+        # to the peaks again, so the finished file is measured and the settings corrected.
+        limit = f'alimiter=limit={10 ** (ceiling / 20):.4f}:level=false:attack=2:release=60:latency=true'
+        subprocess.run([*run, str(wav), '-af', f'volume={gain:.2f}dB,aresample=96000,{limit},aresample={SAMPLE_RATE}',
+                        '-ac', '1', str(limited(wav))], check=True)
+        # At 24 kHz, or with noise substitution, ffmpeg's encoder adds short bursts of noise to this voice.
+        subprocess.run([*run, str(limited(wav)), '-ar', '44100', '-c:a', 'aac', '-aac_coder', 'fast', '-aac_pns', '0', '-aac_tns', '0',
+                        '-b:a', '56k', '-movflags', '+faststart', '-map_metadata', '-1', str(target)], check=True)
+        after = loudness(target)
+        short, over = LOUDNESS - float(after['input_i']), float(after['input_tp']) - PEAK
+        if abs(short) <= 0.3 and over <= 0:
+            break
+        gain, ceiling = gain + short, ceiling - (over + 0.2 if over > 0 else 0)
+
+
+def added_noise(before, after):
+    """The loudest moment, in dB, of what is left when one file is taken away from the other."""
+    out = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', str(before), '-i', str(after), '-filter_complex',
+                          '[0:a]aresample=44100[a];[1:a]aresample=44100,aeval=-val(0)[b];[a][b]amix=inputs=2:normalize=0:duration=shortest,volumedetect',
+                          '-f', 'null', '-'], capture_output=True, text=True, check=True).stderr
+    return float(re.search(r'max_volume: (\S+) dB', out)[1])
 
 
 def duration(path):
@@ -96,11 +131,12 @@ def main(book_id):
     script = json.loads(subprocess.run(['node', 'tools/build_books.mjs', '--script', book_id],
                                        cwd=ROOT, capture_output=True, text=True, check=True).stdout)
     parts, ver = script['parts'], script['ver']
-    speed = START_SPEED
-    for _ in range(3):
+    speed, tried = START_SPEED, []
+    for _ in range(4):
         samples, ideas = assemble(parts, make_synth(speed), SAMPLE_RATE)
         wpm = words_per_minute(parts, len(samples) / SAMPLE_RATE)
-        better = next_speed(speed, wpm)
+        tried.append((speed, wpm))
+        better = next_speed(tried)
         print(f'speed {speed}: {wpm:.0f} words a minute', flush=True)
         if better == speed:
             break
@@ -120,6 +156,9 @@ def main(book_id):
     after = loudness(target)
     if float(after['input_tp']) > PEAK:
         raise SystemExit(f"peak is {after['input_tp']} dB")
+    noise = added_noise(limited(wav), target)
+    if noise > NOISE:
+        raise SystemExit(f'the encoder added noise as loud as {noise} dB')
 
     for name in outdated([f.name for f in audio.iterdir()], book_id, ver):
         (audio / name).unlink()
@@ -129,7 +168,7 @@ def main(book_id):
     lines = [f'  {json.dumps(k)}: {json.dumps(known[k])}' for k in sorted(known)]
     index.write_text('{\n' + ',\n'.join(lines) + '\n}\n')
     print(f"{target.name}: {seconds / 60:.1f} min, {target.stat().st_size / 1e6:.1f} MB, "
-          f"{wpm:.0f} words a minute, {after['input_i']} LUFS, peak {after['input_tp']} dB")
+          f"{wpm:.0f} words a minute, {after['input_i']} LUFS, peak {after['input_tp']} dB, added noise {noise} dB")
 
 
 if __name__ == '__main__':

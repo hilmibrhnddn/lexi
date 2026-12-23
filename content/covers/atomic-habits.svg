@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+<rect width="200" height="300" fill="#f3ead8"/>
+<g fill="#c4872b">
+  <circle cx="24.0" cy="262.0" r="1.60"/>
+  <circle cx="39.2" cy="261.5" r="1.95"/>
+  <circle cx="54.4" cy="259.5" r="2.38"/>
+  <circle cx="69.6" cy="255.4" r="2.91"/>
+  <circle cx="84.8" cy="248.9" r="3.54"/>
+  <circle cx="100.0" cy="239.6" r="4.32"/>
+  <circle cx="115.2" cy="227.4" r="5.28"/>
+  <circle cx="130.4" cy="211.9" r="6.44"/>
+  <circle cx="145.6" cy="192.9" r="7.85"/>
+  <circle cx="159.8" cy="170.4" r="9.58"/>
+  <circle cx="174.0" cy="144.0" r="11.69"/>
+</g>
+<g font-family="Liberation Serif, Georgia, serif" font-weight="700" font-size="34" fill="#2b2620">
+  <text x="20" y="52">Atomic</text>
+  <text x="20" y="86">Habits</text>
+</g>
+<text x="20" y="109" font-family="Inter, sans-serif" font-weight="600" font-size="12" fill="#6b5d48">James Clear</text>
+<rect width="7" height="300" fill="#000" opacity=".10"/>
+<rect x="7" width="1.5" height="300" fill="#fff" opacity=".18"/>
+</svg>
