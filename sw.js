@@ -67,9 +67,11 @@ const ASSETS = [
   'js/tools/sorter.js',
   'js/tools/timer.js',
   'data/books/atomic-habits.json',
+  'data/books/deep-work.json',
   'data/books/the-5am-club.json',
   'data/books/the-7-habits.json',
   'covers/atomic-habits.png',
+  'covers/deep-work.png',
   'covers/the-5am-club.png',
   'covers/the-7-habits.png',
 ];
@@ -147,4 +149,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
 // lexi-4 491748052278
-// lexi-5 094c5af58217
+// lexi-5 0da472981286

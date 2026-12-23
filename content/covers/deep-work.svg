@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+<rect y="0" width="200" height="97" fill="#d7e6ea"/>
+<rect y="96" width="200" height="33" fill="#a9ccd6"/>
+<rect y="128" width="200" height="31" fill="#6fa6b8"/>
+<rect y="158" width="200" height="29" fill="#3f7c94"/>
+<rect y="186" width="200" height="27" fill="#235970"/>
+<rect y="212" width="200" height="27" fill="#143c50"/>
+<rect y="238" width="200" height="63" fill="#0b2636"/>
+<path d="M112 246 L86 282 H146 L122 246 Z" fill="#f6d684" opacity=".9"/>
+<path d="M150.0 282.0 L150.0 252.0 L122.0 240.0" fill="none" stroke="#f4efdf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M108 247 L126 247 L121 235 L113 235 Z" fill="#f4efdf"/>
+<path d="M58.0 282.0 L164.0 282.0" fill="none" stroke="#f4efdf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<g font-family="Liberation Serif, Georgia, serif" font-weight="700" font-size="40" fill="#12303f" text-anchor="start"><text x="20" y="50">Deep</text><text x="20" y="91">Work</text></g>
+<text x="20" y="114" font-family="Inter, sans-serif" font-weight="600" font-size="11.5" fill="#12303f" text-anchor="start">Cal Newport</text><rect width="7" height="300" fill="#000" opacity=".10"/><rect x="7" width="1.5" height="300" fill="#fff" opacity=".18"/>
+</svg>
