@@ -2,8 +2,9 @@
 import { h, icon } from '../ui.js';
 import { fnv1a, isoDate, shuffled } from '../daily.js';
 import { ideaToOpen, markWords } from '../books.js';
-import { finishIdea, isHighlight, openIdea, setReading, SIZES, toggleHighlight, toggleSaved } from '../store.js';
+import { finishIdea, isHighlight, openIdea, saveAnswer, setReading, SIZES, toggleHighlight, toggleSaved } from '../store.js';
 import { speak } from '../speech.js';
+import { renderTool } from '../tools/index.js';
 import { bookHref, readHref, retry } from './books.js';
 import { bookMissing, planList } from './book.js';
 
@@ -132,7 +133,12 @@ function ideaPage(app, book, index) {
     app.setState(finishIdea(app.state, book.id, idea, ids, isoDate(app.now())), { render: false });
     turnTo(book.id, ids[index + 1] || 'end');
   };
+  const { tool } = idea;
   const article = h('article', { class: 'reader-page' }, title, text,
+    tool ? renderTool(tool, {
+      values: app.state.books.answers[book.id]?.[tool.id],
+      onSave: (field, value) => app.setState(saveAnswer(app.state, book.id, tool.id, field, value), { render: false }),
+    }) : null,
     askBlock(book, idea),
     h('div', { class: 'reader-foot' },
       index ? h('button', { class: 'btn', onClick: () => turnTo(book.id, ids[index - 1]) }, 'Back') : null,

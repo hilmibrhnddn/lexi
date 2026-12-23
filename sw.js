@@ -56,6 +56,9 @@ const ASSETS = [
   'icons/icon.svg',
   'widget/lexi-facts-widget.js',
   'widget/lexi-widget.js',
+  'js/tools/fillin.js',
+  'js/tools/index.js',
+  'js/tools/slider.js',
 ];
 
 self.addEventListener('install', (event) => {
@@ -104,4 +107,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-1 025d68e09990
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
-// lexi-4 ccd29e8889d1
+// lexi-4 daa5b24fc0c1

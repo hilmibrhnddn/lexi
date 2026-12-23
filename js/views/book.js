@@ -2,6 +2,7 @@
 import { h, icon, toast } from '../ui.js';
 import { toggleBookSaved, togglePlanStep } from '../store.js';
 import { minutesLeft } from '../books.js';
+import { toolAnswer } from '../tools/index.js';
 import { booksFailed, place, readHref, retry } from './books.js';
 import { cover } from './cover.js';
 
@@ -35,11 +36,25 @@ export function bookMissing(app) {
       h('a', { class: 'btn btn-soft', href: '#/books' }, 'Back to Books')]);
 }
 
+/** What the reader wrote in the book's tools. */
+function answers(app, book) {
+  const kept = app.state.books.answers[book.id] || {};
+  const written = book.ideas.filter((i) => i.tool)
+    .map((idea) => ({ idea, lines: toolAnswer(idea.tool, kept[idea.tool.id]) }))
+    .filter(({ lines }) => lines.length);
+  if (!written.length) return [];
+  return [h('h2', { class: 'shelf-title' }, 'What you wrote'),
+    h('div', { class: 'list answers' }, written.map(({ idea, lines }) => h('a', { class: 'list-item', href: readHref(book.id, idea.id) },
+      h('span', { class: 'grow' }, h('span', { class: 'muted small' }, idea.tool.title), lines.map((l) => h('span', { class: 'plain' }, l))),
+      icon('next'))))];
+}
+
 /** The parts that need the book's own file. */
 function more(app, book) {
   const finished = app.state.books.progress[book.id]?.finished;
   return [
     finished ? [h('h2', { class: 'shelf-title' }, 'Your plan'), planList(app, book)] : [],
+    answers(app, book),
     h('h2', { class: 'shelf-title' }, 'Worth knowing'),
     h('p', { class: 'plain worth' }, book.worth),
     h('p', { class: 'book-source' }, "This is Lexi's own summary, written from scratch. For the full book, see ",
