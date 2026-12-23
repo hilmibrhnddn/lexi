@@ -68,6 +68,7 @@ const ASSETS = [
   'js/tools/timer.js',
   'data/books/atomic-habits.json',
   'data/books/deep-work.json',
+  'data/books/how-to-win-friends.json',
   'data/books/rich-dad-poor-dad.json',
   'data/books/the-5am-club.json',
   'data/books/the-7-habits.json',
@@ -75,6 +76,7 @@ const ASSETS = [
   'data/books/think-and-grow-rich.json',
   'covers/atomic-habits.png',
   'covers/deep-work.png',
+  'covers/how-to-win-friends.png',
   'covers/rich-dad-poor-dad.png',
   'covers/the-5am-club.png',
   'covers/the-7-habits.png',
@@ -155,4 +157,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
 // lexi-4 491748052278
-// lexi-5 9dafdc06d8e7
+// lexi-5 03cff0f78da0
