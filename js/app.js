@@ -4,6 +4,7 @@ import { loadState, saveState } from './store.js';
 import { currentStreak } from './stats.js';
 import { ACCENTS } from './constants.js';
 import { ICONS } from './icons.js';
+import { cleanAudio } from './audioStore.js';
 import { h, viewHeader } from './ui.js';
 import * as onboarding from './views/onboarding.js';
 import * as today from './views/today.js';
@@ -117,6 +118,7 @@ export async function createApp({
     testMode: /(^|[?&])test=1(&|$)/.test(location.search.slice(1)),
     now,
   };
+  if (!app.booksError) cleanAudio(app.books).catch(() => {});
   let currentPath = null;
   let cleanup = null;
 

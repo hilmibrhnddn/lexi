@@ -8,6 +8,7 @@ const ASSETS = [
   'manifest.webmanifest',
   'css/app.css',
   'js/app.js',
+  'js/audioStore.js',
   'js/books.js',
   'js/constants.js',
   'js/daily.js',
@@ -15,6 +16,7 @@ const ASSETS = [
   'js/games.js',
   'js/icons.js',
   'js/main.js',
+  'js/player.js',
   'js/quiz.js',
   'js/speech.js',
   'js/srs.js',
@@ -32,6 +34,7 @@ const ASSETS = [
   'js/views/facts.js',
   'js/views/gaps.js',
   'js/views/hangman.js',
+  'js/views/listen.js',
   'js/views/onboarding.js',
   'js/views/practice.js',
   'js/views/progress.js',
@@ -80,6 +83,31 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+// Saved recordings live in their own cache, which app updates leave alone (see js/audioStore.js).
+const AUDIO_CACHE = 'audio-v1';
+
+// iPhone asks for sound in pieces, so a saved file has to be able to answer with just one piece.
+async function audio(request) {
+  const saved = await (await caches.open(AUDIO_CACHE)).match(request.url);
+  if (!saved) return fetch(request);
+  const range = /^bytes=(\d*)-(\d*)$/.exec(request.headers.get('range') || '');
+  if (!range || (!range[1] && !range[2])) return saved;
+  const bytes = await saved.arrayBuffer();
+  const size = bytes.byteLength;
+  const from = range[1] ? Number(range[1]) : Math.max(0, size - Number(range[2]));
+  const to = range[1] && range[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
+  if (from > to) return new Response(null, { status: 416, headers: { 'content-range': `bytes */${size}` } });
+  return new Response(bytes.slice(from, to + 1), {
+    status: 206,
+    headers: {
+      'content-type': saved.headers.get('content-type') || 'audio/mp4',
+      'content-length': String(to - from + 1),
+      'content-range': `bytes ${from}-${to}/${size}`,
+      'accept-ranges': 'bytes',
+    },
+  });
+}
+
 async function respond(request) {
   const cache = await caches.open(VERSION);
   const isPage = request.mode === 'navigate';
@@ -100,12 +128,13 @@ async function respond(request) {
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
-  if (new URL(request.url).origin !== self.location.origin) return;
-  event.respondWith(respond(request));
+  const { origin, pathname } = new URL(request.url);
+  if (origin !== self.location.origin) return;
+  event.respondWith(pathname.includes('/audio/') ? audio(request) : respond(request));
 });
 
 // Released versions and a hash of their files (checked by tests/sw-assets.test.js):
 // lexi-1 025d68e09990
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
-// lexi-4 bf96441ccd4c
+// lexi-4 66fb2703cbb4

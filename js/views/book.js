@@ -1,10 +1,12 @@
 // One book: cover, promise, its ideas, what critics say, and a link to the real book.
 import { h, icon, toast } from '../ui.js';
 import { toggleBookSaved, togglePlanStep } from '../store.js';
-import { minutesLeft } from '../books.js';
+import { ideaToOpen, minutesLeft } from '../books.js';
+import { audioStatus, canSaveAudio, isSaving, removeAudio, saveAudio } from '../audioStore.js';
 import { toolAnswer } from '../tools/index.js';
 import { booksFailed, place, readHref, retry } from './books.js';
 import { cover } from './cover.js';
+import { startListening } from './listen.js';
 
 const backBtn = () => h('a', { class: 'icon-btn back', href: '#/books', 'aria-label': 'Back' }, icon('back'));
 
@@ -34,6 +36,33 @@ export function bookMissing(app) {
     app.booksError ? booksFailed(app) : [
       h('p', { class: 'muted' }, 'That book is not in Lexi.'),
       h('a', { class: 'btn btn-soft', href: '#/books' }, 'Back to Books')]);
+}
+
+/** Keeping the recording on the phone, so it plays without internet. */
+function audioBox(info) {
+  const box = h('div', { class: 'audio-box' });
+  const size = `about ${Math.max(1, Math.round(info.audio.bytes / 1e6))} MB`;
+  const show = (...parts) => box.replaceChildren(...parts);
+
+  async function refresh(note = '') {
+    const status = await audioStatus(info).catch(() => 'none');
+    if (status === 'saved') {
+      show(h('span', { class: 'muted small' }, 'Audio saved for offline'),
+        h('button', { class: 'btn', onClick: () => removeAudio(info).then(() => refresh(), () => refresh()) }, 'Remove audio'));
+      return;
+    }
+    show(h('button', { class: 'btn', onClick: save }, icon('download'), `${status === 'outdated' ? 'Update audio' : 'Save audio for offline'} (${size})`),
+      h('p', { class: 'muted small', role: 'status' }, note));
+  }
+  function save() {
+    const btn = h('button', { class: 'btn', disabled: true }, 'Saving audio');
+    show(btn);
+    saveAudio(info, (part) => { btn.textContent = `Saving audio, ${Math.round(part * 100)}%`; }).then(() => refresh(),
+      () => refresh("The audio couldn't be saved. Check your internet connection and the free space on your phone, then try again."));
+  }
+  if (isSaving(info)) save();
+  else refresh();
+  return box;
 }
 
 /** What the reader wrote in the book's tools. */
@@ -76,6 +105,12 @@ export function render(app, { id }) {
     );
   };
   load();
+  const listen = () => app.loadBook(id).then((book) => {
+    if (!rest.isConnected) return;
+    const ideaId = ideaToOpen(book, progress);
+    startListening(app, book, ideaId);
+    app.go(readHref(id, ideaId));
+  }, load);
 
   return h('section', { class: 'view book-page' },
     h('div', { class: 'view-header' }, backBtn(), saveButton(app, id)),
@@ -85,7 +120,9 @@ export function render(app, { id }) {
     at.started ? h('p', { class: 'muted' }, at.text) : null,
     h('div', { class: 'card-actions' },
       h('a', { class: 'btn btn-primary', href: at.href },
-        at.started ? 'Continue' : `${at.finished ? 'Read again' : 'Read'}, ${minutesLeft(info)} min`)),
+        at.started ? 'Continue' : `${at.finished ? 'Read again' : 'Read'}, ${minutesLeft(info)} min`),
+      info.audio ? h('button', { class: 'btn btn-soft', onClick: () => listen() }, icon('speaker'), 'Listen') : null),
+    info.audio && canSaveAudio() ? audioBox(info) : null,
     h('h2', { class: 'shelf-title' }, `The ${info.ideas.length} ideas`),
     h('div', { class: 'list idea-list' }, info.ideas.map((idea, i) => h('a', { class: 'list-item', href: readHref(id, idea.id) },
       h('span', { class: 'num' }, String(i + 1)),

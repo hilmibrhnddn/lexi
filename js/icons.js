@@ -7,6 +7,8 @@ export const ICONS = {
   books: svg('<path d="M12 6.2C10 4.6 7.2 4.2 3.8 4.5v13.7c3.4-.3 6.2.1 8.2 1.7 2-1.6 4.8-2 8.2-1.7V4.5C16.8 4.2 14 4.6 12 6.2zM12 6.2v13.7"/>'),
   play: svg('<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>'),
   pause: svg('<path d="M8.5 5.5v13M15.5 5.5v13" stroke-width="3"/>'),
+  skipBack: svg('<path d="M18 6v12l-9-6z" fill="currentColor"/><path d="M6.5 6v12"/>'),
+  skipNext: svg('<path d="M6 6v12l9-6z" fill="currentColor"/><path d="M17.5 6v12"/>'),
   highlight: svg('<path d="M14.5 4.5l5 5-8.5 8.5H6v-5zM12 7l5 5M4 21h16"/>'),
   facts: svg('<path d="M9 18h6M10 21h4M12 3.5a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V17h5v-.6c0-.8.4-1.5 1-2A6 6 0 0 0 12 3.5z"/>'),
   practice: svg('<rect x="3.5" y="4" width="17" height="16" rx="3"/><path d="M8 9.5h8M8 14h5"/>'),

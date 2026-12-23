@@ -7,6 +7,8 @@ import { cover } from './cover.js';
 
 export const bookHref = (id) => `#/book/${encodeURIComponent(id)}`;
 export const readHref = (id, ideaId) => `#/read/${encodeURIComponent(id)}/${encodeURIComponent(ideaId)}`;
+/** Turning a page replaces the address, so the phone's Back always leaves the reader. */
+export const turnTo = (id, ideaId) => location.replace(readHref(id, ideaId));
 
 /** Where to go next in a book, in words and as a link. */
 export function place(app, book) {

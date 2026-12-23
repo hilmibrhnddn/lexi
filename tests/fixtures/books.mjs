@@ -1,5 +1,5 @@
 // Two valid authored books made from filler text, for unit and browser tests.
-import { buildBooks } from '../../tools/build_books.mjs';
+import { buildBooks, speechScript } from '../../tools/build_books.mjs';
 
 const TITLES = ['Start small', 'Keep a record', 'Rest on purpose', 'Ask better questions', 'Finish one thing', 'Look back often'];
 const slug = (s) => s.toLowerCase().replace(/ /g, '-');
@@ -51,3 +51,31 @@ export const LEXI_IDS = new Set(['aberrant']);
 /** What the app would load: { index, books }. */
 export const built = ({ list = authored(), order = list.map((b) => b.id), audio = {}, say = {} } = {}) =>
   buildBooks(list, { order, audio, say, lexiIds: LEXI_IDS });
+
+/** Silent recordings of the fixture books: { audio } for built(), and { files } by path for a test site. */
+export function recorded({ list = authored(), seconds = 2.5 } = {}) {
+  const audio = {};
+  const files = {};
+  for (const b of list) {
+    const { ver } = speechScript(b);
+    const file = `audio/${b.id}-${ver}.wav`;
+    const sec = b.ideas.length * seconds;
+    const ideas = Object.fromEntries(b.ideas.map((idea, k) => {
+      const n = idea.text.flat().length;
+      return [idea.id, { start: k * seconds, at: Array.from({ length: n }, (_, i) => Number((k * seconds + 0.2 + (i * (seconds - 0.3)) / n).toFixed(3))) }];
+    }));
+    files[file] = silence(sec);
+    audio[b.id] = { file, ver, sec, bytes: files[file].length, ideas };
+  }
+  return { audio, files };
+}
+
+function silence(sec, rate = 8000) {
+  const n = Math.round(sec * rate);
+  const head = Buffer.alloc(44);
+  head.write('RIFF', 0); head.writeUInt32LE(36 + n, 4); head.write('WAVEfmt ', 8);
+  head.writeUInt32LE(16, 16); head.writeUInt16LE(1, 20); head.writeUInt16LE(1, 22);
+  head.writeUInt32LE(rate, 24); head.writeUInt32LE(rate, 28); head.writeUInt16LE(1, 32); head.writeUInt16LE(8, 34);
+  head.write('data', 36); head.writeUInt32LE(n, 40);
+  return Buffer.concat([head, Buffer.alloc(n, 0x80)]);
+}

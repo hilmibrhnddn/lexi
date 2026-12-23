@@ -5,12 +5,11 @@ import { ideaToOpen, markWords } from '../books.js';
 import { finishIdea, isHighlight, openIdea, saveAnswer, setReading, SIZES, toggleHighlight, toggleSaved } from '../store.js';
 import { speak } from '../speech.js';
 import { renderTool } from '../tools/index.js';
-import { bookHref, readHref, retry } from './books.js';
+import { bookHref, readHref, retry, turnTo } from './books.js';
 import { bookMissing, planList } from './book.js';
+import { leaveReader, moveTo, playerBar, startListening, stopListening } from './listen.js';
 
 const SIZE_NAMES = ['small', 'medium', 'large'];
-// Turning a page replaces the address, so the phone's Back always leaves the reader.
-const turnTo = (bookId, page) => location.replace(readHref(bookId, page));
 
 function close(app, bookId) {
   if (window.history.length > 1) window.history.back();
@@ -62,7 +61,7 @@ function wordSheet(app, word, { onClose }) {
   const sheet = h('div', { class: 'word-sheet', role: 'dialog', 'aria-modal': 'true', 'aria-label': name, tabindex: -1 },
     h('div', { class: 'row spread' },
       h('div', { class: 'row' }, h('strong', { class: 'sheet-word' }, name),
-        h('button', { class: 'icon-btn', 'aria-label': `Hear ${name}`, onClick: () => speak(name, app.state.voice) }, icon('speaker'))),
+        h('button', { class: 'icon-btn', 'aria-label': `Hear ${name}`, onClick: () => { if (app.listening?.playing) app.player.toggle(); speak(name, app.state.voice); } }, icon('speaker'))),
       h('button', { class: 'icon-btn', 'aria-label': 'Close', onClick: onClose }, icon('close'))),
     h('p', { class: 'definition' }, lexi ? [h('span', { class: 'pos' }, `${lexi.pos}. `), lexi.senses[0].def] : word.d),
     lexi ? h('div', { class: 'card-actions' }, save, h('a', { class: 'btn btn-soft', href: `#/word/${encodeURIComponent(lexi.id)}` }, 'See more')) : null);
@@ -108,14 +107,16 @@ function ideaPage(app, book, index) {
   const isMarked = (i) => app.state.books.highlights.some((x) => isHighlight(x, mark(i)));
   sentences.forEach((s, i) => s.classList.toggle('hl', isMarked(i)));
 
-  const dock = h('div', { class: 'reader-dock' });
+  const bar = h('div', {});
+  const controls = h('div', {});
+  const dock = h('div', { class: 'reader-dock' }, bar, controls);
   let picked = -1;
   function pick(i) {
     if (picked >= 0) sentences[picked].classList.remove('picked');
     picked = i === picked ? -1 : i;
-    if (picked < 0) return dock.replaceChildren();
+    if (picked < 0) return bar.replaceChildren();
     sentences[picked].classList.add('picked');
-    dock.replaceChildren(h('div', { class: 'sentence-bar', role: 'group', 'aria-label': 'This sentence' },
+    bar.replaceChildren(h('div', { class: 'sentence-bar', role: 'group', 'aria-label': 'This sentence' },
       h('button', {
         class: 'btn btn-soft',
         onClick: () => {
@@ -124,6 +125,7 @@ function ideaPage(app, book, index) {
           pick(i);
         },
       }, icon('highlight'), isMarked(i) ? 'Remove highlight' : 'Highlight'),
+      book.audio ? h('button', { class: 'btn btn-soft', onClick: () => { pick(i); startListening(app, book, idea.id, i); } }, icon('speaker'), 'Listen from here') : ' ',
       h('button', { class: 'icon-btn', 'aria-label': 'Close', onClick: () => pick(i) }, icon('close'))));
   }
 
@@ -131,7 +133,8 @@ function ideaPage(app, book, index) {
   const next = () => {
     // The clock, not app.today: the day may have changed since the last check.
     app.setState(finishIdea(app.state, book.id, idea, ids, isoDate(app.now())), { render: false });
-    turnTo(book.id, ids[index + 1] || 'end');
+    if (index + 1 < ids.length) moveTo(app, book.id, ids[index + 1]);
+    else turnTo(book.id, 'end');
   };
   const { tool } = idea;
   const article = h('article', { class: 'reader-page' }, title, text,
@@ -141,10 +144,15 @@ function ideaPage(app, book, index) {
     }) : null,
     askBlock(book, idea),
     h('div', { class: 'reader-foot' },
-      index ? h('button', { class: 'btn', onClick: () => turnTo(book.id, ids[index - 1]) }, 'Back') : null,
+      index ? h('button', { class: 'btn', onClick: () => moveTo(app, book.id, ids[index - 1]) }, 'Back') : null,
       h('button', { class: 'btn btn-primary', onClick: next }, index + 1 < ids.length ? 'Next idea' : 'Finish')));
+  const listen = book.audio ? h('button', {
+    class: 'icon-btn',
+    'aria-label': 'Listen',
+    onClick: () => (app.listening ? stopListening(app) : startListening(app, book, idea.id)),
+  }, icon('speaker')) : null;
   const top = topRow(app, book.id, {
-    place: `Idea ${index + 1} of ${ids.length}`, on: index + 1, of: ids.length, tools: sizeButton(app, article),
+    place: `Idea ${index + 1} of ${ids.length}`, on: index + 1, of: ids.length, tools: [listen, sizeButton(app, article)],
   });
   const view = h('section', { class: 'view reader' }, top, article, dock);
 
@@ -171,6 +179,43 @@ function ideaPage(app, book, index) {
   article.addEventListener('keydown', (e) => {
     if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('.w')) { e.preventDefault(); openWord(e.target); }
   });
+
+  // ---- the sentence being read aloud ----
+  let spoken = -1;
+  const between = (el, whole) => {
+    const { top: a, bottom: b } = el.getBoundingClientRect();
+    const [from, to] = [top.getBoundingClientRect().bottom, dock.getBoundingClientRect().top];
+    return whole ? a >= from && b <= to : b > from && a < to;
+  };
+  function showSpoken(i) {
+    if (i === spoken) return;
+    // Keep the voice on screen, unless the reader has scrolled somewhere else.
+    const following = view.isConnected && (spoken < 0 ? window.scrollY < 40 : between(sentences[spoken]));
+    sentences[spoken]?.classList.remove('now');
+    spoken = i;
+    if (i < 0) return;
+    sentences[i].classList.add('now');
+    if (following && !between(sentences[i], true)) {
+      window.scrollBy({
+        top: sentences[i].getBoundingClientRect().top - window.innerHeight * 0.25,
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+      });
+    }
+  }
+  let player = null;
+  function paint() {
+    const now = app.listening;
+    if (!now) player = null;
+    else player ||= playerBar(app);
+    if (player?.node !== (controls.firstChild || undefined)) controls.replaceChildren(...(player ? [player.node] : []));
+    player?.paint();
+    listen?.setAttribute('aria-pressed', String(Boolean(now)));
+    showSpoken(now?.ideaId === idea.id ? now.sentence : -1);
+  }
+  app.readerView = { ideaId: idea.id, paint };
+  app.onLeave(() => leaveReader(app, book.id));
+  paint();
+
   queueMicrotask(() => title.focus({ preventScroll: true }));
   return view;
 }
