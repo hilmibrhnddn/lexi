@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+<rect width="200" height="300" fill="#efe6d2"/>
+<rect width="200" height="152" fill="#234b3a"/>
+<ellipse cx="156" cy="138" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<ellipse cx="156" cy="130" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<ellipse cx="156" cy="122" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<ellipse cx="156" cy="114" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<ellipse cx="156" cy="106" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<ellipse cx="156" cy="98" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<ellipse cx="156" cy="90" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<ellipse cx="156" cy="82" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<ellipse cx="156" cy="74" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<ellipse cx="156" cy="66" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<ellipse cx="156" cy="58" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<ellipse cx="156" cy="282" rx="20" ry="6.5" fill="#e4b13f" stroke="#b9862a" stroke-width="1.6"/>
+<g font-family="Liberation Serif, Georgia, serif" font-weight="700" font-size="38" fill="#f6e7bd" text-anchor="start"><text x="20" y="54">Rich</text><text x="20" y="93">Dad</text></g>
+<g font-family="Liberation Serif, Georgia, serif" font-weight="700" font-size="38" fill="#234b3a" text-anchor="start"><text x="20" y="206">Poor</text><text x="20" y="245">Dad</text></g>
+<text x="20" y="134" font-family="Inter, sans-serif" font-weight="600" font-size="10.5" fill="#d9c48a" text-anchor="start">Robert T. Kiyosaki</text><rect width="7" height="300" fill="#000" opacity=".10"/><rect x="7" width="1.5" height="300" fill="#fff" opacity=".18"/>
+</svg>
