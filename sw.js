@@ -1,6 +1,6 @@
 // Lexi offline cache. Bump VERSION whenever any file in ASSETS changes,
 // so phones download the new files the next time Lexi opens online.
-const VERSION = 'lexi-5';
+const VERSION = 'lexi-6';
 
 const ASSETS = [
   './',
@@ -172,3 +172,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-3 87d8ae2ae241
 // lexi-4 491748052278
 // lexi-5 962773976f6c
+// lexi-6 c0eec8069f31
