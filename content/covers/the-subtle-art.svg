@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+<rect width="200" height="300" fill="#ee9b86"/>
+<circle cx="29.0" cy="176.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="52.6" cy="176.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="76.2" cy="176.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="99.8" cy="176.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="123.4" cy="176.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="147.0" cy="176.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="170.6" cy="176.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="29.0" cy="198.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="52.6" cy="198.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="76.2" cy="198.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="99.8" cy="198.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="123.4" cy="198.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="147.0" cy="198.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="170.6" cy="198.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="29.0" cy="220.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="52.6" cy="220.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="76.2" cy="220.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="99.8" cy="220.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="123.4" cy="220.0" r="7.4" fill="#24202a" />
+<circle cx="147.0" cy="220.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="170.6" cy="220.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="29.0" cy="242.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="52.6" cy="242.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="76.2" cy="242.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="99.8" cy="242.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="123.4" cy="242.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="147.0" cy="242.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="170.6" cy="242.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="29.0" cy="264.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="52.6" cy="264.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="76.2" cy="264.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="99.8" cy="264.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="123.4" cy="264.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="147.0" cy="264.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<circle cx="170.6" cy="264.0" r="7.4" fill="none" stroke="#a9503d" stroke-width="1.6"/>
+<g font-family="Liberation Serif, Georgia, serif" font-weight="700" font-size="34" fill="#24202a" text-anchor="start"><text x="20" y="48">The Subtle</text><text x="20" y="83">Art</text></g>
+<g font-family="Liberation Serif, Georgia, serif" font-weight="400" font-size="20" fill="#24202a" text-anchor="start"><text x="20" y="106">of Not Giving</text><text x="20" y="127">a F*ck</text></g>
+<text x="20" y="150" font-family="Inter, sans-serif" font-weight="600" font-size="11.5" fill="#7d3426" text-anchor="start">Mark Manson</text><rect width="7" height="300" fill="#000" opacity=".10"/><rect x="7" width="1.5" height="300" fill="#fff" opacity=".18"/>
+</svg>

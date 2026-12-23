@@ -75,6 +75,7 @@ const ASSETS = [
   'data/books/the-7-habits.json',
   'data/books/the-let-them-theory.json',
   'data/books/the-psychology-of-money.json',
+  'data/books/the-subtle-art.json',
   'data/books/think-and-grow-rich.json',
   'covers/atomic-habits.png',
   'covers/deep-work.png',
@@ -85,6 +86,7 @@ const ASSETS = [
   'covers/the-7-habits.png',
   'covers/the-let-them-theory.png',
   'covers/the-psychology-of-money.png',
+  'covers/the-subtle-art.png',
   'covers/think-and-grow-rich.png',
 ];
 
@@ -161,4 +163,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
 // lexi-4 491748052278
-// lexi-5 b4460771c718
+// lexi-5 2cc77eb29612
