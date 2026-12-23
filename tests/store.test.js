@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {
   STORAGE_KEY, defaultState, normalizeState, loadState, saveState, recordView, toggleSaved,
   recordQuizAnswer, markQuizDone, recordGame, markFactRead, toggleFactSaved, updateSettings, exportBackup, importBackup,
+  openIdea, finishIdea, toggleBookSaved, toggleHighlight, saveAnswer, togglePlanStep, recordBookAnswer, setReading,
 } from '../js/store.js';
 
 function memoryStorage(initial) {
@@ -207,4 +208,123 @@ test('recordGame trivia counts plays and keeps the best score', () => {
   let s = recordGame(defaultState(), 'trivia', { score: 7 });
   s = recordGame(s, 'trivia', { score: 4 });
   assert.deepEqual(s.games.trivia, { played: 2, best: 7 });
+});
+
+const NO_BOOKS = {
+  last: '', progress: {}, saved: {}, highlights: [], answers: {}, plan: {}, srs: {}, days: {}, goal: 15, size: 1, speed: 1,
+};
+
+test('default state has empty books with a 15 minute goal', () => {
+  assert.deepEqual(defaultState().books, NO_BOOKS);
+});
+
+test('saved data from before books loads with defaults and nothing lost', () => {
+  const { books, ...old } = { ...defaultState(), onboarded: true, level: 3, saved: { abject: '2026-12-20' }, facts: { read: { f: '2026-12-20' }, saved: {} } };
+  const s = normalizeState(JSON.parse(JSON.stringify(old)));
+  assert.deepEqual(s, { ...old, books: NO_BOOKS });
+});
+
+test('junk in books is repaired field by field', () => {
+  const good = { book: 'b', idea: 'i1', text: 'A line.', date: '2026-12-20' };
+  const s = normalizeState({
+    books: {
+      last: 5, goal: 7, size: 9, speed: 3,
+      progress: { b: { at: 'i2' }, c: 'x', d: { at: 4, read: { i1: '2026-12-20', i2: true }, finished: 'soon' } },
+      saved: { b: '2026-12-20', c: true },
+      highlights: [5, null, good, { ...good, text: 3 }, { ...good, date: 'x' }],
+      answers: { b: { stack: { a: 'tea', z: 4 }, bad: 'x' }, c: 3 },
+      plan: { b: [true, 'x', false, true], c: 'yes' },
+      srs: { 'b/i1': { box: 2, due: '2026-12-22', right: 1, wrong: -4 }, 'b/i2': { box: 99, due: '2026-12-22' }, x: 1 },
+      days: { x: 1, '2026-12-20': { 'b/i1': 90, 'b/i2': 'long', 'b/i3': -5 }, '2026-12-21': 'x' },
+    },
+  }).books;
+  assert.deepEqual(s, {
+    ...NO_BOOKS,
+    progress: { b: { at: 'i2', read: {}, finished: '' }, d: { at: '', read: { i1: '2026-12-20' }, finished: '' } },
+    saved: { b: '2026-12-20' },
+    highlights: [good],
+    answers: { b: { stack: { a: 'tea' } } },
+    plan: { b: [true, false, false] },
+    srs: { 'b/i1': { box: 2, due: '2026-12-22', right: 1, wrong: 0 } },
+    days: { '2026-12-20': { 'b/i1': 90 } },
+  });
+  for (const books of [null, 5, [], 'x']) assert.deepEqual(normalizeState({ books }).books, NO_BOOKS);
+});
+
+test('openIdea remembers the place without counting anything', () => {
+  let s = finishIdea(defaultState(), 'b', { id: 'i1', sec: 90 }, ['i1', 'i2'], today);
+  s = openIdea(s, 'b', 'i2');
+  assert.equal(s.books.last, 'b');
+  assert.deepEqual(s.books.progress.b, { at: 'i2', read: { i1: today }, finished: '' });
+  assert.deepEqual(openIdea(defaultState(), 'b', 'i1').books.days, {});
+  assert.deepEqual(openIdea(defaultState(), 'b', 'i1').activity, {});
+});
+
+test('an idea counts once per day and again on another day', () => {
+  let s = finishIdea(defaultState(), 'b', { id: 'i1', sec: 90 }, ['i1', 'i2'], '2026-12-23');
+  s = finishIdea(s, 'b', { id: 'i1', sec: 90 }, ['i1', 'i2'], '2026-12-23');
+  assert.deepEqual(s.books.days, { '2026-12-23': { 'b/i1': 90 } });
+  s = finishIdea(s, 'b', { id: 'i1', sec: 90 }, ['i1', 'i2'], '2026-12-24');
+  assert.equal(s.books.progress.b.read.i1, '2026-12-23');
+  assert.deepEqual(s.books.days['2026-12-24'], { 'b/i1': 90 });
+});
+
+test('finishing every idea finishes the book, and the first finish date stays', () => {
+  const ids = ['i1', 'i2'];
+  let s = finishIdea(defaultState(), 'b', { id: 'i2', sec: 90 }, ids, '2026-12-23');
+  assert.equal(s.books.progress.b.finished, '');
+  s = finishIdea(s, 'b', { id: 'i1', sec: 80 }, ids, '2026-12-24');
+  assert.equal(s.books.progress.b.finished, '2026-12-24');
+  assert.equal(finishIdea(s, 'b', { id: 'i1', sec: 80 }, ids, '2026-12-25').books.progress.b.finished, '2026-12-24');
+  assert.equal(s.books.last, 'b');
+});
+
+test('finishing an idea again does not reset its quiz schedule', () => {
+  let s = finishIdea(defaultState(), 'b', { id: 'i1', sec: 90 }, ['i1'], '2026-12-23');
+  assert.deepEqual(s.books.srs, { 'b/i1': { box: 1, due: '2026-12-24', right: 0, wrong: 0 } });
+  s = recordBookAnswer(s, 'b/i1', true, '2026-12-24');
+  assert.equal(s.books.srs['b/i1'].box, 2);
+  assert.equal(finishIdea(s, 'b', { id: 'i1', sec: 90 }, ['i1'], '2026-12-25').books.srs['b/i1'].box, 2);
+  s = recordBookAnswer(s, 'b/i1', false, '2026-12-25');
+  assert.deepEqual([s.books.srs['b/i1'].box, s.books.srs['b/i1'].due], [1, '2026-12-26']);
+  assert.deepEqual(s.quiz, { answered: 0, correct: 0 }, 'word accuracy is untouched');
+});
+
+test('books can be saved and unsaved', () => {
+  const s = toggleBookSaved(defaultState(), 'b', today);
+  assert.deepEqual(s.books.saved, { b: today });
+  assert.deepEqual(toggleBookSaved(s, 'b', today).books.saved, {});
+});
+
+test('highlights are added newest first and removed by their exact text', () => {
+  const a = { book: 'b', idea: 'i1', text: 'One.' };
+  let s = toggleHighlight(defaultState(), a, '2026-12-22');
+  s = toggleHighlight(s, { ...a, text: 'Two.' }, '2026-12-23');
+  assert.deepEqual(s.books.highlights.map((h) => [h.text, h.date]), [['Two.', '2026-12-23'], ['One.', '2026-12-22']]);
+  s = toggleHighlight(s, { ...a, idea: 'i2' }, '2026-12-23');
+  assert.equal(s.books.highlights.length, 3, 'the same sentence in another idea is another highlight');
+  assert.deepEqual(toggleHighlight(s, a, '2026-12-24').books.highlights.map((h) => [h.idea, h.text]), [['i2', 'One.'], ['i1', 'Two.']]);
+});
+
+test('typed answers and plan ticks are kept per book', () => {
+  let s = saveAnswer(defaultState(), 'b', 'stack', 'a', 'pour coffee');
+  s = saveAnswer(s, 'b', 'stack', 'c', 'read');
+  s = saveAnswer(s, 'c', 'stack', 'a', 'x');
+  assert.deepEqual(s.books.answers, { b: { stack: { a: 'pour coffee', c: 'read' } }, c: { stack: { a: 'x' } } });
+  s = togglePlanStep(s, 'b', 1);
+  assert.deepEqual(s.books.plan, { b: [false, true, false] });
+  assert.deepEqual(togglePlanStep(s, 'b', 1).books.plan, { b: [false, false, false] });
+});
+
+test('reading settings accept only offered values', () => {
+  const s = setReading(defaultState(), { goal: 0, size: 2, speed: 1.2 });
+  assert.deepEqual([s.books.goal, s.books.size, s.books.speed], [0, 2, 1.2]);
+  const same = setReading(s, { goal: 7, size: 5, speed: 9, last: 'x' });
+  assert.deepEqual(same.books, s.books);
+});
+
+test('books survive a backup', () => {
+  let s = finishIdea(defaultState(), 'b', { id: 'i1', sec: 90 }, ['i1'], today);
+  s = toggleHighlight(saveAnswer(togglePlanStep(toggleBookSaved(s, 'b', today), 'b', 0), 'b', 't', 'a', 'x'), { book: 'b', idea: 'i1', text: 'One.' }, today);
+  assert.deepEqual(importBackup(exportBackup(s)), s);
 });

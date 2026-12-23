@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { currentStreak, bestStreak, summary } from '../js/stats.js';
-import { defaultState, markFactRead, toggleFactSaved } from '../js/store.js';
+import { currentStreak, bestStreak, minutesOn, summary } from '../js/stats.js';
+import { defaultState, finishIdea, markFactRead, toggleFactSaved } from '../js/store.js';
 
 const act = (...days) => Object.fromEntries(days.map((d) => [d, { viewed: true }]));
 
@@ -72,4 +72,30 @@ test('reading facts does not change the streak', () => {
   const s = markFactRead(defaultState(), 'a', '2026-12-21');
   assert.equal(currentStreak(s.activity, '2026-12-21'), 0);
   assert.equal(summary(s, '2026-12-21').streak, 0);
+});
+
+test('finishing an idea keeps the streak and schedules it for the quiz', () => {
+  const s = finishIdea(defaultState(), 'b', { id: 'i1', sec: 90 }, ['i1'], '2026-12-23');
+  assert.equal(currentStreak(s.activity, '2026-12-23'), 1);
+  assert.equal(bestStreak(s.activity), 1);
+  assert.equal(s.books.srs['b/i1'].due, '2026-12-24');
+  assert.equal(s.books.progress.b.finished, '2026-12-23');
+});
+
+test('minutesOn adds up the day and rounds once', () => {
+  let s = defaultState();
+  for (const id of ['i1', 'i2', 'i3']) s = finishIdea(s, 'b', { id, sec: 80 }, ['i1', 'i2', 'i3', 'i4'], '2026-12-23');
+  assert.equal(minutesOn(s, '2026-12-23'), 4);
+  assert.equal(minutesOn(s, '2026-12-24'), 0);
+});
+
+test('summary counts books, ideas and minutes, only known ones when the list is given', () => {
+  let s = finishIdea(defaultState(), 'b', { id: 'i1', sec: 90 }, ['i1'], '2026-12-23');
+  s = finishIdea(s, 'gone', { id: 'i1', sec: 90 }, ['i1'], '2026-12-23');
+  s = finishIdea(s, 'c', { id: 'old', sec: 60 }, ['old', 'i2'], '2026-12-23');
+  s = finishIdea(s, 'c', { id: 'i2', sec: 60 }, ['i2', 'i3'], '2026-12-23');
+  const pick = ({ booksFinished, ideasRead, minutesToday }) => ({ booksFinished, ideasRead, minutesToday });
+  assert.deepEqual(pick(summary(s, '2026-12-23')), { booksFinished: 2, ideasRead: 4, minutesToday: 5 });
+  const index = new Map([['b', { ideas: [{ id: 'i1' }] }], ['c', { ideas: [{ id: 'i2' }, { id: 'i3' }] }]]);
+  assert.deepEqual(pick(summary(s, '2026-12-23', undefined, index)), { booksFinished: 1, ideasRead: 2, minutesToday: 5 });
 });
