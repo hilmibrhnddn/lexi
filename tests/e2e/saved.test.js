@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { openApp, FIXTURE, WORDS } from './helpers.js';
+import { defaultState } from '../../js/store.js';
+import { built } from '../fixtures/books.mjs';
 
 const DAY = '2026-12-23';
 const base = { onboarded: true };
@@ -66,3 +68,50 @@ test('saving a word says Saved', () => withApp({ hash: '#/today' }, async (page)
   await page.click('.word-card.today .save-btn');
   assert.equal(await page.locator('.toast').textContent(), 'Saved');
 }));
+
+const BOOKS = built();
+const [ONE, TWO] = BOOKS.index.books;
+const withBooks = (patch) => ({ books: { ...defaultState().books, ...patch } });
+const line = (book, i, date) => ({ book: book.id, idea: book.ideas[i].id, text: BOOKS.books[book.id].ideas[i].text[1][0], date });
+
+test('Saved lists saved books newest first', () => withApp({
+  hash: '#/words?s=books', books: BOOKS, state: withBooks({ saved: { [ONE.id]: '2026-12-20', gone: '2026-12-21', [TWO.id]: '2026-12-22' } }),
+}, async (page) => {
+  assert.deepEqual(await page.locator('.saved-books .title').allTextContents(), [TWO.title, ONE.title]);
+  await page.locator('.saved-books .list-item').nth(1).click();
+  await page.waitForSelector(`#app[data-route="/book/${ONE.id}"]`);
+}));
+
+test('highlights are grouped by book, open their idea, and can be removed', () => {
+  const lost = { book: 'gone', idea: 'x', text: 'A line from a book that left.', date: '2026-12-01' };
+  return withApp({
+    hash: '#/words?s=highlights', books: BOOKS, state: withBooks({ highlights: [line(TWO, 1, '2026-12-22'), line(ONE, 0, '2026-12-21'), line(TWO, 0, '2026-12-20'), lost] }),
+  }, async (page, app) => {
+    assert.deepEqual(await page.locator('.hl-group h2').allTextContents(), [TWO.title, ONE.title, 'No longer in Lexi']);
+    assert.equal(await page.locator('.hl-group').nth(0).locator('.hl-item').count(), 2);
+    const gone = page.locator('.hl-group').nth(2);
+    assert.ok((await gone.textContent()).includes(lost.text));
+    assert.equal(await gone.getByRole('link').count(), 0);
+    await page.getByRole('button', { name: 'Remove highlight' }).nth(1).click();
+    assert.equal(await page.locator('.hl-item').count(), 3);
+    assert.deepEqual((await app.stored()).books.highlights.map((h) => h.date), ['2026-12-22', '2026-12-21', '2026-12-01']);
+    await page.locator('.hl-group').nth(1).getByRole('link').click();
+    await page.waitForSelector(`#app[data-route="/read/${ONE.id}/${ONE.ideas[0].id}"]`);
+  });
+});
+
+test('empty saved books and highlights say how to add some', () => withApp({ hash: '#/words?s=books', books: BOOKS }, async (page) => {
+  assert.match(await page.textContent('.empty'), /No saved books yet/);
+  await page.click('.saved-kinds [data-kind="highlights"]');
+  await page.waitForSelector('.saved-kinds [data-kind="highlights"][aria-pressed="true"]');
+  assert.match(await page.textContent('.empty'), /No highlights yet/);
+}));
+
+test('highlights are still there when books cannot load', async () => {
+  const app = await openApp({ date: DAY, books: 404, hash: '#/words?s=highlights', state: { ...base, ...withBooks({ highlights: [line(ONE, 0, '2026-12-21')] }) } });
+  try {
+    assert.ok((await app.page.textContent('.hl-item')).includes(line(ONE, 0).text));
+    await app.page.click('.saved-kinds [data-kind="books"]');
+    await app.page.getByRole('button', { name: 'Try again' }).waitFor();
+  } finally { await app.close(); }
+});

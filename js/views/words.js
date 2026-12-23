@@ -1,9 +1,12 @@
-// Saved: words (with history and search across every word) and facts.
-import { h, icon, viewHeader, formatDate } from '../ui.js';
+// Saved: words (with history and search across every word), facts, books and highlights.
+import { h, icon, viewHeader, formatDate, toast } from '../ui.js';
+import { toggleHighlight } from '../store.js';
 import { factFeed } from '../facts.js';
 import { factRow, FACTS_FAILED, NO_SAVED_FACTS } from './facts.js';
+import { bookHref, booksFailed, readHref } from './books.js';
+import { cover } from './cover.js';
 
-const KINDS = [['words', 'Words'], ['facts', 'Facts']];
+const KINDS = [['words', 'Words'], ['facts', 'Facts'], ['books', 'Books'], ['highlights', 'Highlights']];
 
 let lastTab = 'saved';
 
@@ -23,6 +26,45 @@ function factsPart(app) {
     : h('p', { class: 'empty' }, NO_SAVED_FACTS);
 }
 
+function booksPart(app) {
+  if (app.booksError) return booksFailed(app);
+  const { saved } = app.state.books;
+  const books = Object.keys(saved).filter((id) => app.bookIndex.has(id))
+    .sort((a, b) => (saved[a] < saved[b] ? 1 : saved[a] > saved[b] ? -1 : a < b ? -1 : 1))
+    .map((id) => app.bookIndex.get(id));
+  if (!books.length) return h('p', { class: 'empty' }, "No saved books yet. Tap the bookmark on a book's page to save it.");
+  return h('div', { class: 'list saved-books' }, books.map((b) => h('a', { class: 'list-item', href: bookHref(b.id) },
+    cover(b, { small: true, decorative: true }),
+    h('span', { class: 'grow' }, h('span', { class: 'title' }, b.title), h('span', { class: 'sub' }, b.author)))));
+}
+
+// Newest book first. Highlights hold their own text, so they show even when their book does not load.
+function highlightsPart(app) {
+  const { highlights } = app.state.books;
+  if (!highlights.length) return h('p', { class: 'empty' }, 'No highlights yet. Tap a sentence in a book to highlight it.');
+  const groups = new Map();
+  for (const x of highlights) {
+    const key = app.bookIndex.has(x.book) ? x.book : '';
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(x);
+  }
+  const heading = (id) => (id ? app.bookIndex.get(id).title : app.booksError ? 'Your highlights' : 'No longer in Lexi');
+  return h('div', { class: 'stack' }, [...groups].map(([id, items]) => h('div', { class: 'hl-group stack' },
+    h('h2', { class: 'shelf-title' }, heading(id)),
+    h('div', { class: 'list' }, items.map((x) => h('div', { class: 'hl-item' },
+      id ? h('a', { class: 'plain', href: readHref(id, x.idea) }, x.text) : h('p', { class: 'plain' }, x.text),
+      h('button', {
+        class: 'icon-btn', 'aria-label': 'Remove highlight',
+        onClick: () => {
+          app.scrollTo = window.scrollY;
+          app.setState(toggleHighlight(app.state, x, app.today));
+          toast('Highlight removed');
+        },
+      }, icon('close'))))))));
+}
+
+const PARTS = { words: wordsPart, facts: factsPart, books: booksPart, highlights: highlightsPart };
+
 export function render(app, { query }) {
   const asked = query.get('s');
   const kind = KINDS.some(([id]) => id === asked) ? asked : 'words';
@@ -31,7 +73,7 @@ export function render(app, { query }) {
       class: 'chip', 'data-kind': id, 'aria-pressed': String(id === kind),
       onClick: () => app.go(id === 'words' ? '#/words' : `#/words?s=${id}`),
     }, label)));
-  return h('section', { class: 'view' }, viewHeader('Saved'), kinds, kind === 'facts' ? factsPart(app) : wordsPart(app));
+  return h('section', { class: 'view' }, viewHeader('Saved'), kinds, PARTS[kind](app));
 }
 
 function wordsPart(app) {

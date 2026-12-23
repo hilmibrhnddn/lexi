@@ -447,3 +447,9 @@ button.chip { min-height: 44px; }
 .tool-field { display: flex; flex-direction: column; gap: 6px; font-weight: 500; }
 .made { font: 400 20px/1.45 var(--serif); overflow-wrap: anywhere; }
 .answers .grow { display: flex; flex-direction: column; gap: 2px; overflow-wrap: anywhere; }
+
+.saved-kinds { gap: 6px; }
+.saved-books .title, .saved-books .sub { display: block; white-space: normal; }
+.hl-item { display: flex; align-items: center; gap: 6px; padding: 8px 6px 8px 16px; border-bottom: 1px solid var(--line); }
+.hl-item:last-child { border-bottom: 0; }
+.hl-item .plain { flex: 1; min-width: 0; padding: 6px 0; color: var(--ink); overflow-wrap: anywhere; }

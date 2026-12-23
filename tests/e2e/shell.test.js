@@ -4,7 +4,7 @@ import { openApp, FIXTURE } from './helpers.js';
 import { built } from '../fixtures/books.mjs';
 
 const ROUTES = ['#/onboarding', '#/today', '#/books', '#/facts', `#/fact/${FIXTURE.facts[0].id}`, '#/words', '#/practice', '#/practice/quiz', '#/practice/hangman',
-  '#/practice/gaps', '#/practice/relay', '#/practice/trivia', '#/book/fixture-one', '#/read/fixture-one/start-small', '#/read/fixture-one/end', '#/progress', '#/settings', '#/settings/widget', '#/settings/fact-widget'];
+  '#/practice/gaps', '#/practice/relay', '#/practice/trivia', '#/practice/books', '#/words?s=books', '#/words?s=highlights', '#/book/fixture-one', '#/read/fixture-one/start-small', '#/read/fixture-one/end', '#/progress', '#/settings', '#/settings/widget', '#/settings/fact-widget'];
 
 test('a fresh visit goes to onboarding', async () => {
   const app = await openApp();
