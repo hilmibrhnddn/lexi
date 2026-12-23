@@ -10,6 +10,7 @@ import * as today from './views/today.js';
 import * as word from './views/word.js';
 import * as words from './views/words.js';
 import * as books from './views/books.js';
+import * as book from './views/book.js';
 import * as facts from './views/facts.js';
 import * as fact from './views/fact.js';
 import * as practice from './views/practice.js';
@@ -28,6 +29,7 @@ const ROUTES = [
   { path: '/today', view: today, tab: 'today' },
   { path: /^\/word\/(.+)$/, keys: ['id'], view: word, tab: 'today' },
   { path: '/books', view: books, tab: 'books' },
+  { path: /^\/book\/(.+)$/, keys: ['id'], view: book, tab: 'books' },
   { path: '/facts', view: facts, tab: 'facts' },
   { path: /^\/fact\/(.+)$/, keys: ['id'], view: fact, tab: 'facts' },
   { path: '/words', view: words, tab: 'words' },
@@ -79,8 +81,23 @@ async function loadFacts(fetchFacts) {
   }
 }
 
-export async function createApp({ root, storage, fetchWords, fetchFacts = () => Promise.reject(new Error('no facts')), now = () => new Date() }) {
-  const [data, factData] = await Promise.all([fetchWords(), loadFacts(fetchFacts)]);
+// Books are optional in the same way. Each book's text is its own file, loaded when it is opened.
+async function loadBooks(fetchBooks) {
+  try {
+    const data = await fetchBooks();
+    if (!data || !Array.isArray(data.books)) throw new Error('bad books file');
+    return { books: data.books, bookIndex: new Map(data.books.map((b) => [b.id, b])), booksError: false };
+  } catch {
+    return { books: [], bookIndex: new Map(), booksError: true };
+  }
+}
+
+const missing = (what) => () => Promise.reject(new Error(`no ${what}`));
+
+export async function createApp({
+  root, storage, fetchWords, fetchFacts = missing('facts'), fetchBooks = missing('books'), fetchBook = missing('book'), now = () => new Date(),
+}) {
+  const [data, factData, bookData] = await Promise.all([fetchWords(), loadFacts(fetchFacts), loadBooks(fetchBooks)]);
   const app = {
     words: data.words,
     byId: new Map(data.words.map((w) => [w.id, w])),
@@ -90,6 +107,7 @@ export async function createApp({ root, storage, fetchWords, fetchFacts = () => 
     factById: new Map(factData.facts.map((f) => [f.id, f])),
     factCredits: factData.credits,
     factsError: factData.error,
+    ...bookData,
     state: loadState(storage),
     today: isoDate(now()),
     testMode: /(^|[?&])test=1(&|$)/.test(location.search.slice(1)),
@@ -108,6 +126,20 @@ export async function createApp({ root, storage, fetchWords, fetchFacts = () => 
   app.go = (hash) => {
     if (location.hash === hash) render();
     else location.hash = hash;
+  };
+  app.reloadBooks = async () => { Object.assign(app, await loadBooks(fetchBooks)); };
+  const openBooks = new Map();
+  /** A book's full text. Kept once loaded; a failure is not kept, so asking again tries again. */
+  app.loadBook = (id) => {
+    if (!openBooks.has(id)) {
+      const loading = fetchBook(id).then((b) => {
+        if (!b || b.id !== id || !Array.isArray(b.ideas)) throw new Error('bad book file');
+        return b;
+      });
+      openBooks.set(id, loading);
+      loading.catch(() => openBooks.delete(id));
+    }
+    return openBooks.get(id);
   };
   app.refreshDay = () => {
     const t = isoDate(now());

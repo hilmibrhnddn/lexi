@@ -22,8 +22,10 @@ const ASSETS = [
   'js/store.js',
   'js/trivia.js',
   'js/ui.js',
+  'js/views/book.js',
   'js/views/books.js',
   'js/views/choice.js',
+  'js/views/cover.js',
   'js/views/fact.js',
   'js/views/factWidget.js',
   'js/views/facts.js',
@@ -101,4 +103,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-1 025d68e09990
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
-// lexi-4 fdb84cf5ce12
+// lexi-4 ee35dd099a8e

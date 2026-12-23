@@ -12,19 +12,21 @@ function pickStorage() {
   }
 }
 
+async function getJson(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return r.json();
+}
+
 const root = document.getElementById('app');
 
 createApp({
   root,
   storage: pickStorage(),
-  fetchWords: () => fetch('data/words.json').then((r) => {
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    return r.json();
-  }),
-  fetchFacts: () => fetch('data/facts.json').then((r) => {
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    return r.json();
-  }),
+  fetchWords: () => getJson('data/words.json'),
+  fetchFacts: () => getJson('data/facts.json'),
+  fetchBooks: () => getJson('data/books.json'),
+  fetchBook: (id) => getJson(`data/books/${id}.json`),
 }).catch((err) => {
   root.textContent = '';
   const p = document.createElement('p');

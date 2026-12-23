@@ -3,6 +3,7 @@ import { h, icon, formatDate } from '../ui.js';
 import { dailyWord, recentDailyWords, pickExtraWord } from '../daily.js';
 import { recordView } from '../store.js';
 import { wordCard } from './wordCard.js';
+import { todayBook } from './books.js';
 
 export function render(app) {
   const { level, topics } = app.state;
@@ -24,6 +25,7 @@ export function render(app) {
     wordCard(app, word, { headline: `Word of the day · ${formatDate(app.today)}`, kind: 'today' }),
     h('button', { class: 'btn btn-soft btn-block', onClick: next }, icon('shuffle'), 'Next word'),
     extraSlot,
+    todayBook(app),
     h('p', { class: 'section-title' }, 'Recent words'),
     h('div', { class: 'recent' }, recent.map((r) => h('a', { href: `#/word/${encodeURIComponent(r.word.id)}` },
       h('div', { class: 'd' }, formatDate(r.date, { weekday: 'short', day: 'numeric' })),

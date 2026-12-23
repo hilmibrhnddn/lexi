@@ -12,6 +12,8 @@ export const ROOT = fileURLToPath(new URL('../..', import.meta.url));
 export const FIXTURE = JSON.parse(readFileSync(new URL('../fixtures/facts.json', import.meta.url), 'utf8'));
 export const WORDS = JSON.parse(readFileSync(new URL('../../data/words.json', import.meta.url), 'utf8')).words;
 
+const COVER = '<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720"><rect width="480" height="720" fill="#c4872b"/></svg>';
+
 const { defaultBrowserType, ...IPHONE } = devices['iPhone 13'];
 
 /**
@@ -22,18 +24,27 @@ const { defaultBrowserType, ...IPHONE } = devices['iPhone 13'];
  *  hash:  route to open, e.g. '#/settings'
  *  contextOptions: extra Playwright context options
  *  facts: object → data/facts.json answers with it; a number → that HTTP status
+ *  books: built() from tests/fixtures/books.mjs → the book files answer with it; a number → that HTTP status
  *  setup: async (page) => {} run before the first navigation (init scripts, routes)
  */
-export async function openApp({ state, date, clock, hash = '', contextOptions = {}, facts, setup } = {}) {
+export async function openApp({ state, date, clock, hash = '', contextOptions = {}, facts, books, setup } = {}) {
   const server = process.env.LEXI_URL ? null : await startServer(ROOT);
   const base = process.env.LEXI_URL ? process.env.LEXI_URL.replace(/\/$/, '') : server.url;
   const browser = await chromium.launch();
-  const context = await browser.newContext({ ...IPHONE, ...(facts === undefined ? {} : { serviceWorkers: 'block' }), ...contextOptions });
+  const context = await browser.newContext({ ...IPHONE, ...(facts === undefined && books === undefined ? {} : { serviceWorkers: 'block' }), ...contextOptions });
   const page = await context.newPage();
   if (facts !== undefined) {
     await page.route('**/data/facts.json', (route) => (typeof facts === 'number'
       ? route.fulfill({ status: facts, body: 'no' })
       : route.fulfill({ json: facts })));
+  }
+  if (books !== undefined) {
+    const json = (route, body) => (typeof books === 'number' || !body
+      ? route.fulfill({ status: typeof books === 'number' ? books : 404, body: 'no' })
+      : route.fulfill({ json: body }));
+    await page.route('**/data/books.json', (route) => json(route, books.index));
+    await page.route('**/data/books/*.json', (route) => json(route, books.books?.[route.request().url().match(/([^/]+)\.json/)[1]]));
+    await page.route('**/covers/*.png', (route) => route.fulfill({ contentType: 'image/svg+xml', body: COVER }));
   }
   page.setDefaultTimeout(10000);
   const errors = [];

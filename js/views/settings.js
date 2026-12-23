@@ -1,7 +1,7 @@
 // Settings: learning, look, widget & reminder, backup, reset, about.
 import { h, icon, viewHeader, toast } from '../ui.js';
 import { LEVELS, TOPICS, ACCENTS, APP_VERSION } from '../constants.js';
-import { updateSettings, exportBackup, importBackup, defaultState } from '../store.js';
+import { updateSettings, setReading, exportBackup, importBackup, defaultState, GOALS } from '../store.js';
 
 function row(label, control, forId) {
   return h('div', { class: 'setting' }, h('label', { for: forId || null, class: 'label' }, label), control);
@@ -33,6 +33,9 @@ export function render(app) {
 
   const level = h('select', { id: 'level', onChange: (e) => set({ level: Number(e.target.value) }) },
     LEVELS.map((l) => h('option', { value: String(l.id), selected: l.id === s.level }, l.label)));
+
+  const goal = h('select', { id: 'goal', onChange: (e) => app.setState(setReading(app.state, { goal: Number(e.target.value) })) },
+    GOALS.map((g) => h('option', { value: String(g), selected: g === s.books.goal }, g ? `${g} minutes` : 'Off')));
 
   const toggleTopic = (id) => {
     let topics = s.topics.includes(id) ? s.topics.filter((t) => t !== id) : [...s.topics, id];
@@ -94,6 +97,7 @@ export function render(app) {
     h('p', { class: 'section-title' }, 'Learning'),
     h('div', { class: 'list' },
       row('Level', level, 'level'),
+      row('Daily reading goal', goal, 'goal'),
       h('a', { class: 'setting', href: '#/onboarding?retake=1' }, h('span', { class: 'label' }, 'Retake level test'), icon('next')),
       h('div', {}, h('div', { class: 'setting', style: { borderBottom: 0, minHeight: '40px', paddingBottom: 0 } },
         h('span', { class: 'label' }, 'Topics')), topics)),
