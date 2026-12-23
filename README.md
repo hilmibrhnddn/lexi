@@ -165,6 +165,34 @@ To check facts:
 `tests/facts-data.test.js` lists the shipped subjects in `SHIPPED` and requires
 at least 40 facts for each. Add a subject to that list when it ships.
 
+### Books
+
+Each summary is written by hand in `content/books/<id>.json`, and
+`content/books/order.json` sets the order. `npm run books` validates them and
+writes `data/books.json` plus one file per book in `data/books/`. Only books
+with `"checked": true` ship.
+
+To record a book's audio, set up the voice once. It needs ffmpeg and two model
+files from the [kokoro-onnx releases](https://github.com/thewh1teagle/kokoro-onnx/releases)
+(tag `model-files-v1.0`): `kokoro-v1.0.onnx` and `voices-v1.0.bin`, both saved in
+`.cache/voice/`.
+
+```sh
+python3 -m venv .cache/voice/venv
+.cache/voice/venv/bin/pip install -r tools/voice-requirements.txt
+```
+
+Then record a book and build again:
+
+```sh
+.cache/voice/venv/bin/python tools/record_book.py <id>
+npm run books
+```
+
+If the voice misreads a name, add it to `content/books/say.json` as
+`"written": "spoken"`. Changing any spoken word makes the old recording out of
+date, so `npm run books` leaves it out until you record again.
+
 ### Widget scripts
 
 `widget/lexi-widget.js` and `widget/lexi-facts-widget.js` are templates. The
