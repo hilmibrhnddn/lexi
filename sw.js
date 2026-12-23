@@ -70,6 +70,7 @@ const ASSETS = [
   'data/books/deep-work.json',
   'data/books/how-to-win-friends.json',
   'data/books/rich-dad-poor-dad.json',
+  'data/books/start-with-why.json',
   'data/books/the-5am-club.json',
   'data/books/the-7-habits.json',
   'data/books/the-let-them-theory.json',
@@ -79,6 +80,7 @@ const ASSETS = [
   'covers/deep-work.png',
   'covers/how-to-win-friends.png',
   'covers/rich-dad-poor-dad.png',
+  'covers/start-with-why.png',
   'covers/the-5am-club.png',
   'covers/the-7-habits.png',
   'covers/the-let-them-theory.png',
@@ -159,4 +161,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
 // lexi-4 491748052278
-// lexi-5 9fc00b7b9e28
+// lexi-5 b4460771c718
