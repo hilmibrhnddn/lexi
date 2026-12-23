@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+<defs><linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3340"/>
+<stop offset=".62" stop-color="#56606b"/>
+<stop offset=".74" stop-color="#d9b98a"/>
+<stop offset=".78" stop-color="#f3dfb8"/>
+</linearGradient></defs><rect width="200" height="300" fill="url(#d)"/>
+<rect y="236" width="200" height="64" fill="#191e26"/>
+<circle cx="150.0" cy="168.0" r="2.6" fill="#fff6df" />
+<g font-family="Liberation Serif, Georgia, serif" font-weight="700" font-size="34" fill="#f5ecd9" text-anchor="start"><text x="20" y="52">Man’s</text><text x="20" y="87">Search for</text><text x="20" y="122">Meaning</text></g>
+<text x="20" y="144" font-family="Inter, sans-serif" font-weight="600" font-size="11.5" fill="#d9b98a" text-anchor="start">Viktor E. Frankl</text><rect width="7" height="300" fill="#000" opacity=".10"/><rect x="7" width="1.5" height="300" fill="#fff" opacity=".18"/>
+</svg>
