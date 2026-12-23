@@ -1,6 +1,6 @@
 # Lexi Books: the main ideas of popular books in about 15 minutes (design)
 
-Status: draft for the user's approval.
+Status: approved by the user on 2026-12-23.
 
 ## Intent
 
@@ -155,8 +155,9 @@ What the reader types stays on their phone and in their own backup file.
   Carnegie.
 - **Questions:** two per idea, one for the reader and a different one for the Book quiz,
   each with four options, one right, answerable from that page.
-- **Record** in voice A at a calm pace (about 165 words a minute), one file per idea,
-  with the start time of each sentence.
+- **Record** in voice A at a calm pace (about 165 words a minute), one file per book,
+  with the start time of each idea and sentence. *(Changed after approval from one file
+  per idea: with the screen locked, an iPhone may stop between two files.)*
 - **Draw** a cover from the book's central idea. It may share the mood of the published
   cover but not its artwork, layout or lettering. Title and author stay readable at
   118 px wide. Covers are saved as pictures or outlines so the lettering looks the same
