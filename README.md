@@ -14,6 +14,24 @@ questions about the facts.
 Each word's page also has **How to use it**: two example sentences written
 for Lexi, so you see the word in everyday use.
 
+The **Books** tab has summaries of popular self-help books, written for Lexi.
+Each one takes about 15 minutes and is split into 6 to 10 ideas.
+
+- **Read** one idea per page. Tap an underlined word for its meaning, or tap a
+  sentence to highlight it. **Aa** changes the text size.
+- **Listen** instead: the sentence being read is marked, and the buttons on your
+  Lock Screen work too. Books stream over the internet unless you tap
+  **Save audio for offline** on the book's page (about 6 MB a book).
+- **Try it** with the small tools inside some ideas, answer a quick question
+  after each one, and take away three steps at the end.
+- **Come back to it** with the Book quiz in **Practice**.
+
+The daily reading goal is 15 minutes. Lexi counts the reading time of each idea
+you finish.
+
+**Saved** keeps your words, facts, books and highlights together. To see your
+**Progress**, tap the flame at the top of the screen.
+
 Everything is free and unlocked. There are no ads and no accounts, and nothing
 is tracked.
 
@@ -58,7 +76,7 @@ copy the script again and paste it over the old one.
 
 ## Your data
 
-Your saved words and facts, history and progress stay on your phone. They are never sent
+Your saved words, facts, books and highlights, your history and your progress stay on your phone. They are never sent
 anywhere. Before you change phones or clear Safari's data, use
 **Settings → Export backup**, then **Import backup** on the new phone.
 
@@ -172,6 +190,20 @@ Each summary is written by hand in `content/books/<id>.json`, and
 writes `data/books.json` plus one file per book in `data/books/`. Only books
 with `"checked": true` ship.
 
+To add a book:
+
+1. Write it by following `tools/book-writing-guide.md`, and add its id to
+   `order.json`.
+2. Give it to an independent checker (not the writer) with
+   `tools/book-check-prompt.md`. Fix what they flag and have it checked again,
+   until nothing is flagged. Then set `checked` to `true`.
+3. Draw its cover in `content/covers/<id>.svg` and run
+   `node tools/build_covers.mjs <id>`. Covers are new drawings, not copies of
+   the published ones.
+4. Record it, as described below, and run `npm run books`.
+5. Add `data/books/<id>.json` and `covers/<id>.png` to `ASSETS` in `sw.js`.
+   Leave the audio out: it is too big to download before someone asks for it.
+
 To record a book's audio, set up the voice once. It needs ffmpeg and two model
 files from the [kokoro-onnx releases](https://github.com/thewh1teagle/kokoro-onnx/releases)
 (tag `model-files-v1.0`): `kokoro-v1.0.onnx` and `voices-v1.0.bin`, both saved in
@@ -221,4 +253,12 @@ day.
   - World History Volume 1 and Volume 2
   - Biology 2e, Chemistry 2e, College Physics 2e and Astronomy 2e
 
-Lexi is a personal project. It is not affiliated with any other vocabulary app.
+- Book summaries (`content/books/`, `data/books/`), covers and recordings:
+  original work for Lexi. They describe each book's ideas in new words and are
+  not a replacement for the book. Each book's page links to its author or
+  publisher.
+- The recordings use the [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)
+  voice model (Apache 2.0).
+
+Lexi is a personal project. It is not affiliated with any other vocabulary or
+book summary app, or with the authors and publishers of the books.

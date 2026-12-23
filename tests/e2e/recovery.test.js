@@ -30,7 +30,7 @@ test('a screen that fails shows a way back instead of a dead end', async () => {
   });
   try {
     const text = await app.page.textContent('#app');
-    assert.match(text, /Something went wrong on this screen/);
+    assert.match(text, /This screen couldn't open/);
     await app.page.getByRole('link', { name: 'Open Settings' }).click();
     await app.page.waitForSelector('#app[data-route="/settings"]');
     assert.ok(await app.page.getByRole('button', { name: 'Reset Lexi' }).isVisible());

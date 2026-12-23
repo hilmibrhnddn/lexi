@@ -70,7 +70,7 @@ function match(path) {
 // Shown when a screen throws: keeps the tab bar and offers a way out.
 function failedView(err) {
   return h('section', { class: 'view' },
-    viewHeader('Something went wrong on this screen'),
+    viewHeader("This screen couldn't open"),
     h('p', { class: 'muted' }, `${err && err.message ? err.message : err}. Try another tab. If this keeps happening, Settings can restore a backup or reset Lexi.`),
     h('a', { class: 'btn btn-soft btn-block', href: '#/settings' }, 'Open Settings'));
 }

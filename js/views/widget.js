@@ -8,7 +8,7 @@ export function render(app) {
   const s = app.state;
   const level = LEVELS.find((l) => l.id === s.level).label;
   const topics = s.topics.length ? s.topics.map((id) => TOPICS.find((t) => t.id === id).label).join(', ') : 'all topics';
-  const summary = `Set for ${level} · ${topics} · reminder ${s.reminder.on ? `at ${s.reminder.time}` : 'off'}.`;
+  const summary = `Set for ${level} words, ${topics}, with the reminder ${s.reminder.on ? `at ${s.reminder.time}` : 'off'}.`;
 
   return scriptSetupView({
     title: 'Widget & reminder',

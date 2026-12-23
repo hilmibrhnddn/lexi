@@ -86,8 +86,8 @@ function more(app, book) {
     answers(app, book),
     h('h2', { class: 'shelf-title' }, 'Worth knowing'),
     h('p', { class: 'plain worth' }, book.worth),
-    h('p', { class: 'book-source' }, "This is Lexi's own summary, written from scratch. For the full book, see ",
-      h('a', { class: 'source-link', href: book.link.url, target: '_blank', rel: 'noopener' }, book.link.label)),
+    h('div', { class: 'book-source' }, h('p', {}, "This is Lexi's own summary, written from scratch."),
+      h('p', {}, 'For the full book, see ', h('a', { class: 'source-link', href: book.link.url, target: '_blank', rel: 'noopener' }, book.link.label))),
   ].flat();
 }
 

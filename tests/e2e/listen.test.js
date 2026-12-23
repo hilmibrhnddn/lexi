@@ -97,6 +97,21 @@ test('Play reads the page on screen, even after turning pages while paused', () 
   assert.ok(t >= 2.5 && t < 5, `time ${t}`);
 }));
 
+test('the buttons for a sentence fit on one line on a small phone', () => withApp({}, async (page) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  for (const label of ['Highlight', 'Remove highlight']) {
+    if (label !== 'Highlight') await button(page, 'Highlight').click(); // the bar closes after it
+    await page.locator('.s').first().evaluate((s) => s.click());
+    await button(page, label).waitFor();
+    const crowded = await page.locator('.sentence-bar .btn').evaluateAll((all) => all.filter((b) => {
+      const range = document.createRange(); range.selectNodeContents(b.lastChild);
+      const text = range.getBoundingClientRect(), box = b.getBoundingClientRect();
+      return range.getClientRects().length > 1 || text.height > 24 || text.right > box.right - 8 || text.left < box.left + 8;
+    }).map((b) => b.textContent));
+    assert.deepEqual(crowded, [], label);
+  }
+}));
+
 test('Listen from here starts at the tapped sentence', () => withApp({}, async (page) => {
   await page.locator('.s[data-i="9"]').evaluate((e) => e.click());
   await button(page, 'Listen from here').click();

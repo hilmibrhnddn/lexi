@@ -83,7 +83,7 @@ function askBlock(book, idea) {
     feedback.replaceChildren(h('div', { class: `feedback ${o.right ? 'good' : 'bad'}` }, h('strong', {}, o.right ? 'Right. ' : 'Not quite. '), why));
   }
   return h('div', { class: 'ask stack' },
-    h('h2', { class: 'shelf-title' }, 'Quick question'), h('p', { class: 'ask-q' }, q), h('div', { class: 'options' }, buttons), feedback);
+    h('h2', { class: 'ask-label' }, 'Quick question'), h('p', { class: 'ask-q' }, q), h('div', { class: 'options' }, buttons), feedback);
 }
 
 function wordNode(word, text) {
@@ -118,14 +118,14 @@ function ideaPage(app, book, index) {
     sentences[picked].classList.add('picked');
     bar.replaceChildren(h('div', { class: 'sentence-bar', role: 'group', 'aria-label': 'This sentence' },
       h('button', {
-        class: 'btn btn-soft',
+        class: 'btn btn-soft', 'aria-label': isMarked(i) ? 'Remove highlight' : null,
         onClick: () => {
           app.setState(toggleHighlight(app.state, mark(i), app.today), { render: false });
           sentences[i].classList.toggle('hl', isMarked(i));
           pick(i);
         },
-      }, icon('highlight'), isMarked(i) ? 'Remove highlight' : 'Highlight'),
-      book.audio ? h('button', { class: 'btn btn-soft', onClick: () => { pick(i); startListening(app, book, idea.id, i); } }, icon('speaker'), 'Listen from here') : ' ',
+      }, icon('highlight'), isMarked(i) ? 'Remove' : 'Highlight'),
+      book.audio ? h('button', { class: 'btn btn-soft', 'aria-label': 'Listen from here', onClick: () => { pick(i); startListening(app, book, idea.id, i); } }, icon('speaker'), 'Listen') : ' ',
       h('button', { class: 'icon-btn', 'aria-label': 'Close', onClick: () => pick(i) }, icon('close'))));
   }
 
