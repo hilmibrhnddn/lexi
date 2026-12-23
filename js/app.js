@@ -11,6 +11,7 @@ import * as word from './views/word.js';
 import * as words from './views/words.js';
 import * as books from './views/books.js';
 import * as book from './views/book.js';
+import * as read from './views/read.js';
 import * as facts from './views/facts.js';
 import * as fact from './views/fact.js';
 import * as practice from './views/practice.js';
@@ -30,6 +31,7 @@ const ROUTES = [
   { path: /^\/word\/(.+)$/, keys: ['id'], view: word, tab: 'today' },
   { path: '/books', view: books, tab: 'books' },
   { path: /^\/book\/(.+)$/, keys: ['id'], view: book, tab: 'books' },
+  { path: /^\/read\/([^/]+)\/([^/]+)$/, keys: ['bookId', 'ideaId'], view: read, chrome: false },
   { path: '/facts', view: facts, tab: 'facts' },
   { path: /^\/fact\/(.+)$/, keys: ['id'], view: fact, tab: 'facts' },
   { path: '/words', view: words, tab: 'words' },
@@ -129,11 +131,14 @@ export async function createApp({
   };
   app.reloadBooks = async () => { Object.assign(app, await loadBooks(fetchBooks)); };
   const openBooks = new Map();
+  /** Book texts loaded so far, for screens that can't wait. */
+  app.bookTexts = new Map();
   /** A book's full text. Kept once loaded; a failure is not kept, so asking again tries again. */
   app.loadBook = (id) => {
     if (!openBooks.has(id)) {
       const loading = fetchBook(id).then((b) => {
         if (!b || b.id !== id || !Array.isArray(b.ideas)) throw new Error('bad book file');
+        app.bookTexts.set(id, b);
         return b;
       });
       openBooks.set(id, loading);

@@ -35,6 +35,7 @@ const ASSETS = [
   'js/views/practice.js',
   'js/views/progress.js',
   'js/views/quiz.js',
+  'js/views/read.js',
   'js/views/relay.js',
   'js/views/scriptSetup.js',
   'js/views/settings.js',
@@ -103,4 +104,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-1 025d68e09990
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
-// lexi-4 ee35dd099a8e
+// lexi-4 ccd29e8889d1

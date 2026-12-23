@@ -1,9 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { openApp, FIXTURE } from './helpers.js';
+import { built } from '../fixtures/books.mjs';
 
 const ROUTES = ['#/onboarding', '#/today', '#/books', '#/facts', `#/fact/${FIXTURE.facts[0].id}`, '#/words', '#/practice', '#/practice/quiz', '#/practice/hangman',
-  '#/practice/gaps', '#/practice/relay', '#/practice/trivia', '#/progress', '#/settings', '#/settings/widget', '#/settings/fact-widget'];
+  '#/practice/gaps', '#/practice/relay', '#/practice/trivia', '#/book/fixture-one', '#/read/fixture-one/start-small', '#/read/fixture-one/end', '#/progress', '#/settings', '#/settings/widget', '#/settings/fact-widget'];
 
 test('a fresh visit goes to onboarding', async () => {
   const app = await openApp();
@@ -51,7 +52,7 @@ test('the current tab is marked', async () => {
 });
 
 test('every route renders without console errors', async () => {
-  const app = await openApp({ state: { onboarded: true }, facts: FIXTURE });
+  const app = await openApp({ state: { onboarded: true }, facts: FIXTURE, books: built() });
   try {
     for (const r of ROUTES) {
       await app.page.evaluate((h) => { location.hash = h; }, r);

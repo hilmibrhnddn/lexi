@@ -1,6 +1,6 @@
 // One book: cover, promise, its ideas, what critics say, and a link to the real book.
 import { h, icon, toast } from '../ui.js';
-import { toggleBookSaved } from '../store.js';
+import { toggleBookSaved, togglePlanStep } from '../store.js';
 import { minutesLeft } from '../books.js';
 import { booksFailed, place, readHref, retry } from './books.js';
 import { cover } from './cover.js';
@@ -19,25 +19,37 @@ function saveButton(app, id) {
   return btn;
 }
 
+/** The book's three steps, to tick off. */
+export function planList(app, book) {
+  const done = app.state.books.plan[book.id] || [];
+  return h('div', { class: 'list plan' }, book.plan.map((step, i) => h('label', { class: 'list-item' },
+    h('input', { type: 'checkbox', checked: done[i] === true, onChange: () => app.setState(togglePlanStep(app.state, book.id, i), { render: false }) }),
+    h('span', { class: 'grow' }, step))));
+}
+
+export function bookMissing(app) {
+  return h('section', { class: 'view' },
+    h('div', { class: 'view-header' }, backBtn(), h('h1', {}, app.booksError ? 'Books' : 'Book not found')),
+    app.booksError ? booksFailed(app) : [
+      h('p', { class: 'muted' }, 'That book is not in Lexi.'),
+      h('a', { class: 'btn btn-soft', href: '#/books' }, 'Back to Books')]);
+}
+
 /** The parts that need the book's own file. */
 function more(app, book) {
+  const finished = app.state.books.progress[book.id]?.finished;
   return [
+    finished ? [h('h2', { class: 'shelf-title' }, 'Your plan'), planList(app, book)] : [],
     h('h2', { class: 'shelf-title' }, 'Worth knowing'),
     h('p', { class: 'plain worth' }, book.worth),
     h('p', { class: 'book-source' }, "This is Lexi's own summary, written from scratch. For the full book, see ",
       h('a', { class: 'source-link', href: book.link.url, target: '_blank', rel: 'noopener' }, book.link.label)),
-  ];
+  ].flat();
 }
 
 export function render(app, { id }) {
   const info = app.bookIndex.get(id);
-  if (!info) {
-    return h('section', { class: 'view' },
-      h('div', { class: 'view-header' }, backBtn(), h('h1', {}, app.booksError ? 'Books' : 'Book not found')),
-      app.booksError ? booksFailed(app) : [
-        h('p', { class: 'muted' }, 'That book is not in Lexi.'),
-        h('a', { class: 'btn btn-soft', href: '#/books' }, 'Back to Books')]);
-  }
+  if (!info) return bookMissing(app);
   const at = place(app, info);
   const progress = app.state.books.progress[id];
   const rest = h('div', { class: 'book-more' });
