@@ -35,7 +35,7 @@ test('sw.js names a lexi- cache version and listens for install, activate and fe
 test('every app file is precached', () => {
   const { ASSETS } = loadSw();
   const expected = ['index.html', 'manifest.webmanifest',
-    ...['css', 'js', 'data', 'icons', 'widget'].flatMap(filesUnder)];
+    ...['css', 'js', 'data', 'icons', 'widget', 'covers'].filter((d) => existsSync(join(ROOT, d))).flatMap(filesUnder)];
   const missing = expected.filter((f) => !ASSETS.includes(f));
   assert.deepEqual(missing, []);
   assert.ok(ASSETS.includes('./'), 'the start URL ./ is precached');
@@ -47,6 +47,7 @@ test('every precached path exists and none repeat', () => {
   assert.deepEqual(absent, []);
   assert.equal(new Set(ASSETS).size, ASSETS.length);
   assert.ok(ASSETS.every((f) => !f.startsWith('/') && !/^https?:/.test(f)), 'paths are relative');
+  assert.ok(ASSETS.every((f) => !f.startsWith('audio/')), 'book audio is too big to download with the app');
 });
 
 // sw.js ends with lines like "// lexi-3 1a2b3c4d5e6f": one per released version,

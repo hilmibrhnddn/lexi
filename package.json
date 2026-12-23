@@ -10,6 +10,7 @@
     "test:e2e": "node --test --test-concurrency=1 \"tests/e2e/*.test.js\"",
     "serve": "node tools/serve.mjs",
     "usage": "node tools/usage.mjs build",
-    "facts": "node tools/build_facts.mjs"
+    "facts": "node tools/build_facts.mjs",
+    "books": "node tools/build_books.mjs"
   }
 }

@@ -33,3 +33,10 @@ export const ACCENTS = [
 ];
 
 export const APP_VERSION = '1.0.0';
+
+export const SHELVES = [
+  { id: 'habits', label: 'Habits and time' },
+  { id: 'money', label: 'Money' },
+  { id: 'people', label: 'People' },
+  { id: 'mind', label: 'Mind and meaning' },
+];
