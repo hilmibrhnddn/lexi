@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { compound, savings, sliderResult } from '../js/tools/slider.js';
 import { fillSentence } from '../js/tools/fillin.js';
+import { clockText, timerAt } from '../js/tools/timer.js';
 import { authored } from './fixtures/books.mjs';
 
 const [SLIDER, FILLIN] = authored()[0].ideas.map((i) => i.tool);
@@ -30,4 +31,21 @@ test('the fill-in sentence shows what is typed and a blank for the rest', () => 
   assert.equal(fillSentence(FILLIN, { a: 'pour my coffee', b: '  ' }), 'After I pour my coffee, I will ____.');
   assert.equal(fillSentence(FILLIN, {}), 'After I ____, I will ____.');
   assert.equal(fillSentence(FILLIN, { a: '{b}', b: '$&' }), 'After I {b}, I will $&.');
+});
+
+test('timerAt says which step it is and how much of it is left', () => {
+  const steps = [{ minutes: 20 }, { minutes: 5 }];
+  const min = 60000;
+  assert.deepEqual(timerAt(steps, 0), { step: 0, left: 20 * min, done: false });
+  assert.deepEqual(timerAt(steps, 19.5 * min), { step: 0, left: 0.5 * min, done: false });
+  assert.deepEqual(timerAt(steps, 20 * min), { step: 1, left: 5 * min, done: false });
+  assert.deepEqual(timerAt(steps, 25 * min), { step: 1, left: 0, done: true });
+  assert.deepEqual(timerAt(steps, 999 * min), { step: 1, left: 0, done: true });
+});
+
+test('clockText counts down in whole seconds and never shows 0:00 early', () => {
+  assert.equal(clockText(20 * 60000), '20:00');
+  assert.equal(clockText(61001), '1:02');
+  assert.equal(clockText(1), '0:01');
+  assert.equal(clockText(0), '0:00');
 });

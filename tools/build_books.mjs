@@ -26,6 +26,8 @@ function isHttps(v) {
   try { return new URL(v).protocol === 'https:'; } catch { return false; }
 }
 
+const listOf = (v, min, max, ok) => Array.isArray(v) && v.length >= min && v.length <= max && v.every((x) => isObj(x) && ok(x));
+
 const TOOL_RULES = {
   slider(t, bad) {
     for (const k of ['label', 'unit']) if (!isText(t[k])) bad(`${k} must be text`);
@@ -52,6 +54,23 @@ const TOOL_RULES = {
     if (!isText(t.sentence)) return bad('sentence must be text');
     const unknown = [...t.sentence.matchAll(/\{([^}]*)\}/g)].map((m) => m[1]).filter((id) => !ids.includes(id));
     if (unknown.length) bad(`sentence uses unknown fields: ${unknown.join(', ')}`);
+  },
+  sorter(t, bad) {
+    if (!listOf(t.groups, 2, 4, (g) => isStr(g.id) && SLUG.test(g.id) && isText(g.label))) return bad('groups must be 2 to 4 items with id and label');
+    const ids = t.groups.map((g) => g.id);
+    if (new Set(ids).size !== ids.length) bad('groups must have different ids');
+    if (!listOf(t.cards, 5, 8, (c) => isText(c.text) && isText(c.why) && ids.includes(c.group))) return bad('cards must be 5 to 8 items with text, why and one of the groups');
+    const unused = ids.filter((id) => !t.cards.some((c) => c.group === id));
+    if (unused.length) bad(`no card goes in: ${unused.join(', ')}`);
+  },
+  reply(t, bad) {
+    const option = (o) => isText(o.text) && isText(o.why) && typeof o.good === 'boolean';
+    if (!listOf(t.scenes, 2, 4, (s) => isText(s.scene) && listOf(s.options, 2, 3, option))) return bad('scenes must be 2 to 4 items with a scene and 2 or 3 options (text, good, why)');
+    if (t.scenes.some((s) => s.options.filter((o) => o.good).length !== 1)) bad('each scene needs exactly one good option');
+  },
+  timer(t, bad) {
+    const step = (s) => isText(s.label) && isText(s.hint) && Number.isInteger(s.minutes) && s.minutes >= 1 && s.minutes <= 90;
+    if (!listOf(t.steps, 1, 3, step)) bad('steps must be 1 to 3 items with label, hint and minutes (1 to 90)');
   },
 };
 

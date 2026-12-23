@@ -1,6 +1,6 @@
 // Lexi offline cache. Bump VERSION whenever any file in ASSETS changes,
 // so phones download the new files the next time Lexi opens online.
-const VERSION = 'lexi-4';
+const VERSION = 'lexi-5';
 
 const ASSETS = [
   './',
@@ -62,7 +62,10 @@ const ASSETS = [
   'widget/lexi-widget.js',
   'js/tools/fillin.js',
   'js/tools/index.js',
+  'js/tools/reply.js',
   'js/tools/slider.js',
+  'js/tools/sorter.js',
+  'js/tools/timer.js',
   'data/books/atomic-habits.json',
   'covers/atomic-habits.png',
 ];
@@ -140,3 +143,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
 // lexi-4 491748052278
+// lexi-5 b6e9cda09072

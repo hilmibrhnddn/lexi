@@ -64,3 +64,100 @@ test('the book page shows no answers when there are none, or only blanks', () =>
     assert.equal(await page.locator('.answers').count(), 0);
   });
 });
+
+test('the sorter gives a reason for every card and a total, by tapping only', () => withApp(2, start(), async (page) => {
+  const tool = page.locator('.tool-sorter');
+  const { cards, groups } = BOOKS.books[ONE.id].ideas[2].tool;
+  const label = (id) => groups.find((g) => g.id === id).label;
+  for (const [i, card] of cards.entries()) {
+    assert.equal(await tool.locator('.tool-prompt').textContent(), card.text);
+    assert.equal(await tool.locator('.tool-count').textContent(), `Card ${i + 1} of ${cards.length}`);
+    // The first card goes to the wrong group on purpose.
+    const pick = i ? card.group : groups.find((g) => g.id !== card.group).id;
+    await tool.getByRole('button', { name: label(pick), exact: true }).tap();
+    const said = await tool.locator('.feedback').textContent();
+    assert.ok(said.includes(card.why), said);
+    assert.equal(said.includes(`It goes under "${label(card.group)}".`), i === 0, said);
+    await tool.getByRole('button', { name: i + 1 < cards.length ? 'Next card' : 'See how you did' }).tap();
+  }
+  assert.match(await tool.textContent(), /You put 4 of 5 where the book would\./);
+  await tool.getByRole('button', { name: 'Sort again' }).tap();
+  assert.equal(await tool.locator('.tool-prompt').textContent(), cards[0].text);
+}));
+
+test('better reply explains a poor choice and a good one, then goes on', () => withApp(3, start(), async (page) => {
+  const tool = page.locator('.tool-reply');
+  const [first, second] = BOOKS.books[ONE.id].ideas[3].tool.scenes;
+  assert.equal(await tool.locator('.tool-prompt').textContent(), first.scene);
+  assert.equal(await tool.locator('.option').count(), 3);
+  await tool.getByRole('button', { name: 'Mine is worse.' }).tap();
+  assert.ok((await tool.locator('.feedback').textContent()).includes('Now the talk is about you.'));
+  assert.equal(await tool.getByRole('button', { name: 'Next scene' }).count(), 0, 'try another reply first');
+  assert.equal(await tool.getByRole('button', { name: 'Mine is worse.' }).isDisabled(), true);
+  await tool.getByRole('button', { name: 'What part of it is hardest?' }).tap();
+  assert.ok((await tool.locator('.feedback').textContent()).includes('It lets your friend choose'));
+  await tool.getByRole('button', { name: 'Next scene' }).tap();
+  assert.equal(await tool.locator('.tool-prompt').textContent(), second.scene);
+  await tool.getByRole('button', { name: 'How did you sleep?' }).tap();
+  assert.equal(await tool.getByRole('button', { name: 'Next scene' }).count(), 0);
+  await tool.getByRole('button', { name: 'Start again' }).tap();
+  assert.equal(await tool.locator('.tool-prompt').textContent(), first.scene);
+}));
+
+test('the timer pauses, skips, and is right after the phone was asleep', async () => {
+  const app = await openApp({ clock: new Date(`${DAY}T09:00:00`), books: BOOKS, hash: `#/read/${ONE.id}/${ids[4]}`, state: start() });
+  try {
+    const { page } = app;
+    const tool = page.locator('.tool-timer');
+    const left = () => tool.locator('.tool-value').textContent();
+    const tap = (name) => tool.getByRole('button', { name, exact: true }).tap();
+    assert.equal(await left(), '20:00');
+    assert.match(await tool.textContent(), /Keep Lexi open/);
+    await page.clock.pauseAt(new Date(`${DAY}T09:01:00`));
+    await tap('Start');
+    await page.clock.runFor(61000);
+    assert.equal(await left(), '18:59');
+    await page.clock.fastForward(5 * 60000);
+    assert.equal(await left(), '13:59');
+    await tap('Pause');
+    await page.clock.runFor(60000);
+    assert.equal(await left(), '13:59');
+    await tap('Go on');
+    await page.clock.runFor(1000);
+    assert.equal(await left(), '13:58');
+    await tap('Skip');
+    assert.equal(await left(), '5:00');
+    assert.equal(await tool.locator('.tool-prompt').textContent(), 'Rest');
+    assert.match(await tool.textContent(), /look out of the window/);
+    await page.clock.fastForward(30 * 60000);
+    assert.match(await tool.textContent(), /All done/);
+    await tap('Start again');
+    assert.equal(await left(), '20:00');
+    await page.getByRole('button', { name: 'Next idea' }).tap();
+    await page.clock.runFor(5000);
+    assert.deepEqual(app.errors, []);
+  } finally { await app.close(); }
+});
+
+test('a timer that ran out while the phone slept is at the right step', async () => {
+  const app = await openApp({ clock: new Date(`${DAY}T09:00:00`), books: BOOKS, hash: `#/read/${ONE.id}/${ids[4]}`, state: start() });
+  try {
+    const { page } = app;
+    await page.clock.pauseAt(new Date(`${DAY}T09:01:00`));
+    await page.locator('.tool-timer').getByRole('button', { name: 'Start', exact: true }).tap();
+    await page.clock.fastForward(22 * 60000);
+    assert.equal(await page.locator('.tool-timer .tool-value').textContent(), '3:00');
+    assert.equal(await page.locator('.tool-timer .tool-prompt').textContent(), 'Rest');
+  } finally { await app.close(); }
+});
+
+test('the new tools fit a small phone, with buttons of at least 44px', async () => {
+  for (const n of [2, 3, 4]) {
+    await withApp(n, start(), async (page) => {
+      await page.setViewportSize({ width: 320, height: 640 });
+      const small = await page.locator('.tool button').evaluateAll((all) => all.map((b) => b.getBoundingClientRect()).filter((r) => r.height < 43.5 || r.width < 43.5).length);
+      assert.equal(small, 0, `idea ${n + 1}`);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false);
+    });
+  }
+});

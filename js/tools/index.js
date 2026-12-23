@@ -2,8 +2,11 @@
 import { h } from '../ui.js';
 import * as slider from './slider.js';
 import * as fillin from './fillin.js';
+import * as sorter from './sorter.js';
+import * as reply from './reply.js';
+import * as timer from './timer.js';
 
-const KINDS = { slider, fillin };
+const KINDS = { slider, fillin, sorter, reply, timer };
 
 export function renderTool(tool, { values = {}, onSave = () => {} } = {}) {
   const kind = KINDS[tool.kind];

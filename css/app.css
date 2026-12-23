@@ -461,6 +461,15 @@ button.chip { min-height: 44px; }
 .tool-graph path { fill: none; stroke: var(--accent-ink); stroke-width: 4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .tool-graph .all { stroke: var(--line); stroke-width: 3; }
 .tool-result { font-weight: 600; }
+.tool-body { display: flex; flex-direction: column; gap: 10px; }
+.tool-body:empty { display: none; }
+.tool-prompt { font: 600 19px/1.35 var(--serif); }
+.tool-prompt:focus { outline: none; }
+.tool .options.two { flex-direction: row; }
+.tool .options.two .option { flex: 1; text-align: center; }
+.tool-steps { list-style: none; margin: 0; padding: 0; color: var(--muted); font-size: 14px; }
+.tool-steps .past { text-decoration: line-through; }
+.tool-timer .tool-value { font-variant-numeric: tabular-nums; }
 .tool-field { display: flex; flex-direction: column; gap: 6px; font-weight: 500; }
 .made { font: 400 20px/1.45 var(--serif); overflow-wrap: anywhere; }
 .answers .grow { display: flex; flex-direction: column; gap: 2px; overflow-wrap: anywhere; }

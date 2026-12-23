@@ -31,6 +31,35 @@ function book(no, id, shelf, title) {
     kind: 'fillin', id: 'stack', title: 'Write your own', sentence: 'After I {a}, I will {b}.',
     fields: [{ id: 'a', label: 'Something you already do', placeholder: 'pour my coffee' }, { id: 'b', label: 'Your new habit', placeholder: 'read one page' }],
   };
+  ideas[2].tool = {
+    kind: 'sorter', id: 'sort', title: 'Work or rest?',
+    groups: [{ id: 'work', label: 'Work' }, { id: 'rest', label: 'Rest' }],
+    cards: [
+      { text: 'Answering email in bed', group: 'work', why: 'Your body is lying down but your head is at your desk.' },
+      { text: 'A slow walk without a phone', group: 'rest', why: 'Nothing is asked of you on the way.' },
+      { text: 'Planning the trip', group: 'work', why: 'Deciding things takes effort, even pleasant things.' },
+      { text: 'Sitting in the garden', group: 'rest', why: 'There is nothing to finish.' },
+      { text: 'Reading a report at lunch', group: 'work', why: 'Lunch is only the place, and the job goes on.' },
+    ],
+  };
+  ideas[3].tool = {
+    kind: 'reply', id: 'reply', title: 'What would you ask?',
+    scenes: [
+      { scene: 'A friend says the new job is hard.', options: [
+        { text: 'What part of it is hardest?', good: true, why: 'It lets your friend choose what to talk about.' },
+        { text: 'Why did you take it, then?', good: false, why: 'It sounds like blame, so the talk ends there.' },
+        { text: 'Mine is worse.', good: false, why: 'Now the talk is about you.' },
+      ] },
+      { scene: 'Your neighbor looks tired.', options: [
+        { text: 'You look awful.', good: false, why: 'It is a verdict, and it asks nothing.' },
+        { text: 'How did you sleep?', good: true, why: 'It is easy to answer in one word or in ten.' },
+      ] },
+    ],
+  };
+  ideas[4].tool = {
+    kind: 'timer', id: 'block', title: 'One small block',
+    steps: [{ label: 'Work', minutes: 20, hint: 'One task, no phone.' }, { label: 'Rest', minutes: 5, hint: 'Stand up and look out of the window.' }],
+  };
   return {
     id, shelf, title, author: `Author ${no}`, year: 2000 + no,
     promise: `Small steps, taken often, change more than one big effort ever will (${no}).`,
