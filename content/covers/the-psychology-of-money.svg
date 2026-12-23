@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+<rect width="200" height="300" fill="#dfeaf0"/>
+<rect y="178" width="200" height="122" fill="#2f6f8f"/>
+<path d="M84 178 L104 140 L118 152 L134 132 L152 178 Z" fill="#ffffff"/>
+<path d="M104 140 L118 152 L112 178 L84 178 Z" fill="#dbe7ee"/>
+<path d="M66 178 H170 L160 222 L138 270 L116 288 L92 258 L74 220 Z" fill="#9fc6d6"/>
+<path d="M66 178 H112 L104 226 L116 288 L92 258 L74 220 Z" fill="#7fb0c5"/>
+<g font-family="Liberation Serif, Georgia, serif" font-weight="700" font-size="30" fill="#173a4c" text-anchor="start"><text x="20" y="48">The</text><text x="20" y="79">Psychology</text><text x="20" y="110">of Money</text></g>
+<text x="20" y="130" font-family="Inter, sans-serif" font-weight="600" font-size="11.5" fill="#2f6f8f" text-anchor="start">Morgan Housel</text><rect width="7" height="300" fill="#000" opacity=".10"/><rect x="7" width="1.5" height="300" fill="#fff" opacity=".18"/>
+</svg>

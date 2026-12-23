@@ -71,11 +71,13 @@ const ASSETS = [
   'data/books/rich-dad-poor-dad.json',
   'data/books/the-5am-club.json',
   'data/books/the-7-habits.json',
+  'data/books/the-psychology-of-money.json',
   'covers/atomic-habits.png',
   'covers/deep-work.png',
   'covers/rich-dad-poor-dad.png',
   'covers/the-5am-club.png',
   'covers/the-7-habits.png',
+  'covers/the-psychology-of-money.png',
 ];
 
 self.addEventListener('install', (event) => {
@@ -151,4 +153,4 @@ self.addEventListener('fetch', (event) => {
 // lexi-2 6164063fed69
 // lexi-3 87d8ae2ae241
 // lexi-4 491748052278
-// lexi-5 52bfffdfcbd0
+// lexi-5 f7e64c850369
