@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+<rect width="200" height="300" fill="#f0c14b"/>
+<path d="M22 268 C66 268 112 248 132 190" fill="none" stroke="#3a2a12" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(132 190) rotate(28)"><path d="M0 0 L-7 -18 H7 Z" fill="#f7e6c4"/>
+<path d="M0 0 L-2.6 -6.6 H2.6 Z" fill="#3a2a12"/>
+<rect x="-7" y="-74" width="14" height="56" fill="#a63d2f"/>
+<rect x="-2.3" y="-74" width="4.6" height="56" fill="#c65645"/>
+<rect x="-7" y="-82" width="14" height="8" fill="#d9d2c3"/>
+<rect x="-7" y="-92" width="14" height="10" rx="3" fill="#e7a59a"/>
+</g>
+<g font-family="Liberation Serif, Georgia, serif" font-weight="700" font-size="33" fill="#3a2a12" text-anchor="start"><text x="20" y="50">Think</text><text x="20" y="84">and Grow</text><text x="20" y="118">Rich</text></g>
+<text x="20" y="140" font-family="Inter, sans-serif" font-weight="600" font-size="11.5" fill="#7a4f12" text-anchor="start">Napoleon Hill</text><rect width="7" height="300" fill="#000" opacity=".10"/><rect x="7" width="1.5" height="300" fill="#fff" opacity=".18"/>
+</svg>
