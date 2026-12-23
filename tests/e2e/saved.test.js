@@ -100,6 +100,26 @@ test('highlights are grouped by book, open their idea, and can be removed', () =
   });
 });
 
+test('looking at a highlight does not move the place in the book', () => {
+  const ids = ONE.ideas.map((i) => i.id);
+  const place = { [ONE.id]: { at: ids[4], read: { [ids[0]]: DAY }, finished: '' } };
+  return withApp({
+    hash: '#/words?s=highlights', books: BOOKS,
+    state: withBooks({ highlights: [line(ONE, 0, '2026-12-21')], progress: place, last: TWO.id }),
+  }, async (page, app) => {
+    await page.locator('.hl-item').getByRole('link').click();
+    await page.waitForSelector(`#app[data-route="/read/${ONE.id}/${ids[0]}"]`);
+    let { books } = await app.stored();
+    assert.deepEqual([books.progress, books.last], [place, TWO.id]);
+    await page.getByRole('button', { name: 'Close' }).click();
+    await page.locator('.hl-item').getByRole('link').click();
+    await page.getByRole('button', { name: 'Next idea' }).click();
+    await page.waitForSelector(`#app[data-route="/read/${ONE.id}/${ids[1]}"]`);
+    ({ books } = await app.stored());
+    assert.deepEqual([books.progress[ONE.id].at, books.last], [ids[1], ONE.id], 'turning the page is reading again');
+  });
+});
+
 test('empty saved books and highlights say how to add some', () => withApp({ hash: '#/words?s=books', books: BOOKS }, async (page) => {
   assert.match(await page.textContent('.empty'), /No saved books yet/);
   await page.click('.saved-kinds [data-kind="highlights"]');

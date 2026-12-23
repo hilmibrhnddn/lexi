@@ -5,7 +5,7 @@ import { currentStreak } from './stats.js';
 import { ACCENTS } from './constants.js';
 import { ICONS } from './icons.js';
 import { cleanAudio } from './audioStore.js';
-import { h, viewHeader } from './ui.js';
+import { h, toast, viewHeader } from './ui.js';
 import * as onboarding from './views/onboarding.js';
 import * as today from './views/today.js';
 import * as word from './views/word.js';
@@ -87,13 +87,17 @@ async function loadFacts(fetchFacts) {
 }
 
 // Books are optional in the same way. Each book's text is its own file, loaded when it is opened.
+const usableBook = (b) => Boolean(b?.id && Array.isArray(b.ideas) && b.ideas.length && b.ideas.every((i) => i?.id));
+
 async function loadBooks(fetchBooks) {
   try {
     const data = await fetchBooks();
     if (!data || !Array.isArray(data.books)) throw new Error('bad books file');
-    return { books: data.books, bookIndex: new Map(data.books.map((b) => [b.id, b])), booksError: false };
+    const books = data.books.filter(usableBook);
+    if (data.books.length && !books.length) throw new Error('bad books file');
+    return { books, bookIndex: new Map(books.map((b) => [b.id, b])), booksError: false, booksWhole: books.length === data.books.length };
   } catch {
-    return { books: [], bookIndex: new Map(), booksError: true };
+    return { books: [], bookIndex: new Map(), booksError: true, booksWhole: false };
   }
 }
 
@@ -118,13 +122,21 @@ export async function createApp({
     testMode: /(^|[?&])test=1(&|$)/.test(location.search.slice(1)),
     now,
   };
-  if (!app.booksError) cleanAudio(app.books).catch(() => {});
+  // Only a complete list can say which recordings are no longer needed.
+  if (app.booksWhole) cleanAudio(app.books).catch(() => {});
   let currentPath = null;
   let cleanup = null;
+  let unsaved = false;
 
   app.setState = (next, { render: rerender = true } = {}) => {
     app.state = next;
-    saveState(next, storage);
+    try {
+      saveState(next, storage);
+      unsaved = false;
+    } catch {
+      if (!unsaved) toast("Lexi can't save right now. Your phone may be out of space.");
+      unsaved = true; // said once, until saving works again
+    }
     applyTheme();
     updateChrome();
     if (rerender) render();

@@ -7,6 +7,8 @@ import { cover } from './cover.js';
 
 export const bookHref = (id) => `#/book/${encodeURIComponent(id)}`;
 export const readHref = (id, ideaId) => `#/read/${encodeURIComponent(id)}/${encodeURIComponent(ideaId)}`;
+/** Opens an idea just to look at it: the reader's place in the book stays where it was. */
+export const lookHref = (id, ideaId) => `${readHref(id, ideaId)}?look=1`;
 /** Turning a page replaces the address, so the phone's Back always leaves the reader. */
 export const turnTo = (id, ideaId) => location.replace(readHref(id, ideaId));
 

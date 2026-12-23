@@ -422,6 +422,11 @@ button.chip { min-height: 44px; }
 .ask-q { font: 600 19px/1.35 var(--serif); }
 .reader-foot { display: flex; gap: 10px; margin-top: auto; padding-top: 14px; }
 .reader-foot .btn-primary { flex: 1; }
+/* Only the text fades in. On the whole page the movement would carry the fixed bar at the bottom away. */
+.reader { animation: none; }
+.reader-page { animation: fade .18s ease-out; }
+/* Not controls: focus goes there so VoiceOver reads what has just opened. */
+.reader-page h1:focus, .word-sheet:focus { outline: none; }
 .reader-dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--surface); }
 .reader-dock:has(.sentence-bar, .player) { border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
 .reader:has(.sentence-bar) { padding-bottom: 72px; }
@@ -466,6 +471,7 @@ button.chip { min-height: 44px; }
 .hl-item:last-child { border-bottom: 0; }
 .hl-item .plain { flex: 1; min-width: 0; padding: 6px 0; color: var(--ink); overflow-wrap: anywhere; }
 .audio-box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
+.listen-note:not(:empty) { margin-top: 10px; }
 .audio-box .btn { flex: 0 1 auto; }
 .audio-box .btn:first-child { flex: 1 1 100%; }
 .audio-box p { flex-basis: 100%; }

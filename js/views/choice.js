@@ -1,6 +1,6 @@
 // A multiple-choice question with right/wrong feedback, shared by the quizzes and Fill the Gap.
 import { h } from '../ui.js';
-import { readHref } from './books.js';
+import { lookHref } from './books.js';
 
 const ASK = {
   meaning: 'What does this word mean?',
@@ -31,7 +31,7 @@ export function choiceQuestion(app, q, i, total, { onAnswer, onNext, title }) {
   const word = q.wordId ? app.byId.get(q.wordId) : null;
   const fact = q.factId ? app.factById.get(q.factId) : null;
   const explain = () => {
-    if (q.type === 'book') return [`${q.why} `, h('a', { href: readHref(q.bookId, q.ideaId) }, 'Read the idea')];
+    if (q.type === 'book') return [`${q.why} `, h('a', { href: lookHref(q.bookId, q.ideaId) }, 'Read the idea')];
     if (fact) return h('a', { href: `#/fact/${encodeURIComponent(fact.id)}` }, `Read the fact: ${fact.title}`);
     return [h('a', { href: `#/word/${encodeURIComponent(word.id)}` }, word.w), ` — ${word.senses[0].def}`];
   };

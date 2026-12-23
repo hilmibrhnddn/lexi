@@ -83,7 +83,7 @@ export function render(app) {
   });
 
   const reset = () => {
-    if (!window.confirm('Reset Lexi? This deletes your saved words, history and progress on this phone.')) return;
+    if (!window.confirm('Reset Lexi? This deletes your saved words, facts and books, your highlights and written answers, and all your history and progress on this phone.')) return;
     app.setState(defaultState(), { render: false });
     app.go('#/onboarding');
   };

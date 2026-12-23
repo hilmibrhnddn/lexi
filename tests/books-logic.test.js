@@ -18,6 +18,16 @@ test('an unfinished book you opened last is the one to continue', () => {
   assert.equal(bookPick(index, gone.books, TODAY).kind, 'suggested');
 });
 
+test('after finishing or losing a book, the half-read one read last is the one to continue', () => {
+  let s = openIdea(defaultState(), 'b1', 'x');
+  s = finishIdea(s, 'b4', { id: 'x', sec: 90 }, ids, '2026-12-20');
+  s = finishIdea(s, 'b2', { id: 'x', sec: 90 }, ids, '2026-12-22');
+  for (const now of [finish(s, 'b0'), openIdea(s, 'removed', 'x')]) {
+    for (let i = 0; i < 6; i += 1) assert.deepEqual(bookPick(index, now.books, addDays(TODAY, i)), { book: index[2], kind: 'continue' });
+  }
+  assert.equal(bookPick(index, finish(openIdea(defaultState(), 'b1', 'x'), 'b0').books, TODAY).book.id, 'b1', 'opened but nothing read yet');
+});
+
 test('the suggestion stays all day, moves with the days, and skips finished books', () => {
   const first = bookPick(index, fresh(), TODAY);
   assert.equal(first.kind, 'suggested');

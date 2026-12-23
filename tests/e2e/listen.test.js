@@ -262,6 +262,72 @@ for (const [how, cut] of [['breaks off', (c) => c.error(new Error('cut'))], ['en
   }));
 }
 
+test('the player stays still while the page turns', () => withApp({}, async (page) => {
+  await listen(page);
+  await button(page, 'Pause').waitFor();
+  const seen = await page.evaluate(async () => {
+    const places = new Set();
+    document.querySelector('.reader-foot .btn-primary').click();
+    for (let i = 0; i < 24; i += 1) {
+      await new Promise(requestAnimationFrame);
+      const player = document.querySelector('.player');
+      if (!player) { places.add('gone'); continue; }
+      let shown = 1;
+      for (let e = player; e; e = e.parentElement) shown *= getComputedStyle(e).opacity;
+      places.add(`${Math.round(player.getBoundingClientRect().bottom)} ${shown}`);
+    }
+    return [...places];
+  });
+  await onIdea(page, 1);
+  assert.equal(seen.length, 1, seen.join(', '));
+}));
+
+test('listening from a page opened to look moves the place in the book there', () => {
+  const place = { [ONE.id]: { at: ids[4], read: {}, finished: '' } };
+  const state = start();
+  return withApp({ hash: `${at(2)}?look=1`, state: { ...state, books: { ...state.books, progress: place } } }, async (page, app) => {
+    await onIdea(page, 2);
+    assert.equal((await app.stored()).books.progress[ONE.id].at, ids[4]);
+    await listen(page);
+    await button(page, 'Pause').waitFor();
+    assert.equal((await app.stored()).books.progress[ONE.id].at, ids[2]);
+  });
+});
+
+test('Listen on the book page says when the book cannot load, where you can see it', () => {
+  let broken = true;
+  return withApp({
+    hash: `#/book/${ONE.id}`, allowErrors: true,
+    setup: (page) => page.route(`**/data/books/${ONE.id}.json`, (route) => (broken ? route.fulfill({ status: 500, body: 'no' }) : route.fallback())),
+  }, async (page) => {
+    await listen(page);
+    const note = page.getByText("This book couldn't load, so it can't play yet.");
+    await note.waitFor();
+    const box = await note.boundingBox();
+    assert.ok(box.y + box.height < (await page.locator('nav.tabbar').boundingBox()).y, JSON.stringify(box));
+    broken = false;
+    await listen(page);
+    await onIdea(page, 0);
+  });
+});
+
+test('saved recordings are kept when the list of books cannot be trusted', () => withApp({ hash: '#/today' }, async (page) => {
+  const names = () => page.evaluate(async (n) => (await (await caches.open(n)).keys()).map((r) => r.url.split('/').pop()), AUDIO_CACHE);
+  const mine = ONE.audio.file.split('/').pop();
+  await page.evaluate(async ([cache, n]) => (await caches.open(cache)).put(`audio/${n}`, new Response('mine')), [AUDIO_CACHE, mine]);
+  const clean = (books) => page.evaluate(async (list) => (await import(new URL('js/audioStore.js', document.baseURI))).cleanAudio(list), books);
+  await clean([]);
+  assert.deepEqual(await names(), [mine], 'an empty list');
+  await clean([{ ...ONE, audio: null }, TWO]);
+  assert.deepEqual(await names(), [mine], 'a book whose recording is missing from the list');
+  const { ideas, ...broken } = ONE;
+  await page.route('**/data/books.json', (route) => route.fulfill({ json: { ...BOOKS.index, books: [broken, TWO] } }));
+  await page.reload();
+  await page.waitForSelector('#app[data-ready]');
+  await page.waitForTimeout(300);
+  assert.deepEqual(await names(), [mine], 'a book whose entry is broken');
+}));
+
 test('old recordings are cleaned up, and a re-recorded book offers Update audio', () => withApp({ hash: '#/today' }, async (page, app) => {
   const put = (names) => page.evaluate(async ([cache, list]) => {
     const c = await caches.open(cache);

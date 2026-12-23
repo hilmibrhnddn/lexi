@@ -3,7 +3,7 @@ import { h, icon, viewHeader, formatDate, toast } from '../ui.js';
 import { toggleHighlight } from '../store.js';
 import { factFeed } from '../facts.js';
 import { factRow, FACTS_FAILED, NO_SAVED_FACTS } from './facts.js';
-import { bookHref, booksFailed, readHref } from './books.js';
+import { bookHref, booksFailed, lookHref } from './books.js';
 import { cover } from './cover.js';
 
 const KINDS = [['words', 'Words'], ['facts', 'Facts'], ['books', 'Books'], ['highlights', 'Highlights']];
@@ -52,7 +52,7 @@ function highlightsPart(app) {
   return h('div', { class: 'stack' }, [...groups].map(([id, items]) => h('div', { class: 'hl-group stack' },
     h('h2', { class: 'shelf-title' }, heading(id)),
     h('div', { class: 'list' }, items.map((x) => h('div', { class: 'hl-item' },
-      id ? h('a', { class: 'plain', href: readHref(id, x.idea) }, x.text) : h('p', { class: 'plain' }, x.text),
+      id ? h('a', { class: 'plain', href: lookHref(id, x.idea) }, x.text) : h('p', { class: 'plain' }, x.text),
       h('button', {
         class: 'icon-btn', 'aria-label': 'Remove highlight',
         onClick: () => {

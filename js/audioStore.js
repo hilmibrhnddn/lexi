@@ -60,17 +60,17 @@ export async function audioStatus(book) {
 
 /**
  * Deletes recordings that can never be played again: books no longer in Lexi, and older versions of a saved one.
- * A lone older version stays, so the book's page can offer the new recording.
+ * A lone older version stays, so the book's page can offer the new recording. So does everything when the list
+ * names no books, or no recording for a book: that is more likely a mistake in the list than a reason to delete.
  */
 export async function cleanAudio(books) {
-  if (!canSaveAudio() || !(await caches.has(AUDIO_CACHE))) return;
+  if (!books.length || !canSaveAudio() || !(await caches.has(AUDIO_CACHE))) return;
   const cache = await caches.open(AUDIO_CACHE);
   const urls = await savedFiles(cache);
   const keep = new Set();
   for (const b of books) {
-    if (!b.audio) continue;
     const mine = urls.filter((url) => ofBook(b.id).test(url));
-    if (mine.includes(address(b.audio.file))) keep.add(address(b.audio.file));
+    if (b.audio && mine.includes(address(b.audio.file))) keep.add(address(b.audio.file));
     else mine.forEach((url) => keep.add(url));
   }
   for (const url of urls) if (!keep.has(url)) await cache.delete(url);

@@ -176,6 +176,61 @@ test('skipped ideas are pointed out at the end', () => withApp({ hash: at(5), st
   await onIdea(page, 2);
 }));
 
+for (const [name, leave] of [
+  ['Close', async () => {}],
+  ['Done', async (page) => { for (const n of [2, 3, 4, 5]) { await onIdea(page, n); await next(page); } await page.waitForSelector('.plan'); }],
+]) {
+  test(`after going back for a skipped idea, ${name} leaves the reader with one tap`, () => withApp({ hash: `#/book/${ONE.id}`, state: readAll(2) }, async (page) => {
+    await page.locator('.idea-list a').nth(5).click();
+    await onIdea(page, 5);
+    await next(page);
+    await page.getByRole('link', { name: 'Go to the next unread idea' }).click();
+    await onIdea(page, 2);
+    await leave(page);
+    await page.getByRole('button', { name }).click();
+    await page.waitForSelector(`#app[data-route="/book/${ONE.id}"]`);
+  }));
+}
+
+test('See more on a word, then Back, returns to the same place in the text', () => withApp({}, async (page) => {
+  await onIdea(page, 0);
+  await page.evaluate(() => window.scrollTo(0, 260));
+  await page.locator('.w').first().evaluate((w) => w.click());
+  await page.getByRole('link', { name: 'See more' }).click();
+  await page.waitForSelector('#app[data-route^="/word/"]');
+  await page.goBack();
+  await onIdea(page, 0);
+  assert.equal(await page.evaluate(() => window.scrollY), 260);
+  await next(page);
+  await onIdea(page, 1);
+  await page.getByRole('button', { name: 'Back', exact: true }).click();
+  await onIdea(page, 0);
+  assert.equal(await page.evaluate(() => window.scrollY), 0, 'only once');
+}));
+
+test('when the phone cannot save, reading goes on and Lexi says so', () => withApp({
+  setup: (page) => page.addInitScript(() => {
+    const { setItem } = Storage.prototype;
+    Storage.prototype.setItem = function (...a) { if (window.full) throw new DOMException('full', 'QuotaExceededError'); return setItem.apply(this, a); };
+  }),
+}, async (page) => {
+  await onIdea(page, 0);
+  await page.evaluate(() => { window.full = true; });
+  await next(page);
+  await onIdea(page, 1);
+  await page.getByText("Lexi can't save right now.").first().waitFor();
+}));
+
+test('no box is drawn around the title or the word sheet when a page opens by itself', () => withApp({}, async (page) => {
+  await onIdea(page, 0);
+  const line = (sel) => page.waitForFunction((s) => document.activeElement?.matches(s), sel)
+    .then(() => page.evaluate((s) => getComputedStyle(document.querySelector(s)).outlineStyle, sel));
+  assert.equal(await line('.reader h1'), 'none');
+  await page.locator('.w').first().focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await line('.word-sheet'), 'none');
+}));
+
 test('text size has three steps and is remembered', () => withApp({}, async (page) => {
   const px = () => page.locator('.rt').first().evaluate((e) => getComputedStyle(e).fontSize);
   const btn = page.getByRole('button', { name: /^Text size/ });

@@ -3,7 +3,7 @@ import { h, viewHeader } from '../ui.js';
 import { bookQuestion, quizIdeas } from '../books.js';
 import { recordBookAnswer } from '../store.js';
 import { choiceQuestion } from './choice.js';
-import { booksFailed, readHref, retry } from './books.js';
+import { booksFailed, lookHref, retry } from './books.js';
 
 // Ideas to ask about, once their books are loaded. A book that won't load is left out.
 async function pickQuestions(app) {
@@ -58,7 +58,7 @@ export function render(app) {
       h('h2', { class: 'tool-title' }, 'Quiz complete'),
       h('p', { class: 'big-number' }, `${questions.length - missed.length}/${questions.length}`),
       h('p', {}, missed.length ? 'The ideas you missed come back tomorrow.' : 'All right. These ideas will now wait longer before they come back.'),
-      missed.length ? h('div', { class: 'wrap' }, missed.map((q) => h('a', { class: 'chip', href: readHref(q.bookId, q.ideaId) }, ideaTitle(app, q)))) : null,
+      missed.length ? h('div', { class: 'wrap' }, missed.map((q) => h('a', { class: 'chip', href: lookHref(q.bookId, q.ideaId) }, ideaTitle(app, q)))) : null,
       h('a', { class: 'btn btn-primary btn-block', href: '#/practice' }, 'Done')));
   }
 

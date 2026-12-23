@@ -41,7 +41,7 @@ function sizeButton(app, article) {
 }
 
 /** The meaning of a dotted word. Words from Lexi's own list can be saved here too. */
-function wordSheet(app, word, { onClose }) {
+function wordSheet(app, word, { onClose, onMore }) {
   const lexi = word.lexi ? app.byId.get(word.lexi) : null;
   const name = lexi ? lexi.w : word.t;
   const save = lexi ? h('button', { class: 'btn' }) : null;
@@ -64,7 +64,7 @@ function wordSheet(app, word, { onClose }) {
         h('button', { class: 'icon-btn', 'aria-label': `Hear ${name}`, onClick: () => { if (app.listening?.playing) app.player.toggle(); speak(name, app.state.voice); } }, icon('speaker'))),
       h('button', { class: 'icon-btn', 'aria-label': 'Close', onClick: onClose }, icon('close'))),
     h('p', { class: 'definition' }, lexi ? [h('span', { class: 'pos' }, `${lexi.pos}. `), lexi.senses[0].def] : word.d),
-    lexi ? h('div', { class: 'card-actions' }, save, h('a', { class: 'btn btn-soft', href: `#/word/${encodeURIComponent(lexi.id)}` }, 'See more')) : null);
+    lexi ? h('div', { class: 'card-actions' }, save, h('a', { class: 'btn btn-soft', href: `#/word/${encodeURIComponent(lexi.id)}`, onClick: onMore }, 'See more')) : null);
   sheet.addEventListener('keydown', (e) => { if (e.key === 'Escape') onClose(); });
   return [h('div', { class: 'sheet-back', onClick: onClose }), sheet];
 }
@@ -90,10 +90,16 @@ function wordNode(word, text) {
   return h('span', { class: 'w', role: 'button', tabindex: 0, 'aria-haspopup': 'dialog', 'data-word': word.t }, text);
 }
 
-function ideaPage(app, book, index) {
+function ideaPage(app, book, index, look) {
   const idea = book.ideas[index];
   const ids = book.ideas.map((i) => i.id);
-  app.setState(openIdea(app.state, book.id, idea.id), { render: false });
+  const keepPlace = () => app.setState(openIdea(app.state, book.id, idea.id), { render: false });
+  if (!look) keepPlace();
+  const listenHere = (sentence) => { keepPlace(); startListening(app, book, idea.id, sentence); };
+  // Back from a word's own page returns to the same line.
+  const key = `${book.id}/${idea.id}`;
+  if (app.readerLeft?.key === key) app.scrollTo = app.readerLeft.y;
+  app.readerLeft = null;
 
   const words = new Map(idea.words.map((w) => [w.t, w]));
   const sentences = [];
@@ -125,7 +131,7 @@ function ideaPage(app, book, index) {
           pick(i);
         },
       }, icon('highlight'), isMarked(i) ? 'Remove' : 'Highlight'),
-      book.audio ? h('button', { class: 'btn btn-soft', 'aria-label': 'Listen from here', onClick: () => { pick(i); startListening(app, book, idea.id, i); } }, icon('speaker'), 'Listen') : ' ',
+      book.audio ? h('button', { class: 'btn btn-soft', 'aria-label': 'Listen from here', onClick: () => { pick(i); listenHere(i); } }, icon('speaker'), 'Listen') : ' ',
       h('button', { class: 'icon-btn', 'aria-label': 'Close', onClick: () => pick(i) }, icon('close'))));
   }
 
@@ -149,7 +155,7 @@ function ideaPage(app, book, index) {
   const listen = book.audio ? h('button', {
     class: 'icon-btn',
     'aria-label': 'Listen',
-    onClick: () => (app.listening ? stopListening(app) : startListening(app, book, idea.id)),
+    onClick: () => (app.listening ? stopListening(app) : listenHere()),
   }, icon('speaker')) : null;
   const top = topRow(app, book.id, {
     place: `Idea ${index + 1} of ${ids.length}`, on: index + 1, of: ids.length, tools: [listen, sizeButton(app, article)],
@@ -164,6 +170,7 @@ function ideaPage(app, book, index) {
         article.inert = top.inert = false;
         el.focus({ preventScroll: true });
       },
+      onMore: () => { app.readerLeft = { key, y: window.scrollY }; },
     });
     article.inert = top.inert = true;
     view.append(...parts);
@@ -226,12 +233,14 @@ function endPage(app, book) {
   const progress = app.state.books.progress[book.id];
   const read = book.ideas.filter((i) => progress.read[i.id]).length;
   const all = read === book.ideas.length;
+  const unread = ideaToOpen(book, progress);
+  const turnBack = (e) => { e.preventDefault(); turnTo(book.id, unread); };
   return h('section', { class: 'view reader' },
     topRow(app, book.id, { on: read, of: book.ideas.length }),
     h('article', { class: 'reader-page' },
       h('h1', { class: 'book-title' }, all ? `You finished ${book.title}` : 'Your plan'),
       all ? null : h('p', { class: 'plain' }, `You've read ${read} of ${book.ideas.length} ideas. `,
-        h('a', { class: 'source-link', href: readHref(book.id, ideaToOpen(book, progress)) }, 'Go to the next unread idea')),
+        h('a', { class: 'source-link', href: readHref(book.id, unread), onClick: turnBack }, 'Go to the next unread idea')),
       h('p', { class: 'plain' }, 'Three small steps to try. Tick them off as you go; they are also on the book\'s page.'),
       planList(app, book),
       h('h2', { class: 'shelf-title' }, 'Worth knowing'),
@@ -239,7 +248,7 @@ function endPage(app, book) {
       h('div', { class: 'reader-foot' }, h('button', { class: 'btn btn-primary', onClick: () => close(app, book.id) }, 'Done'))));
 }
 
-export function render(app, { bookId, ideaId }) {
+export function render(app, { bookId, ideaId, query }) {
   if (!app.bookIndex.has(bookId)) return bookMissing(app);
   const book = app.bookTexts.get(bookId);
   if (!book) {
@@ -254,5 +263,5 @@ export function render(app, { bookId, ideaId }) {
   const asked = book.ideas.findIndex((i) => i.id === ideaId);
   // An idea that was renamed or removed: open where the reader left off instead.
   const index = asked >= 0 ? asked : book.ideas.findIndex((i) => i.id === ideaToOpen(book, app.state.books.progress[bookId]));
-  return ideaPage(app, book, index);
+  return ideaPage(app, book, index, query.has('look'));
 }

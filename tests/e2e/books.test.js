@@ -121,6 +121,19 @@ test('when books cannot load, Lexi works, says why, and recovers', () => {
   });
 });
 
+test('a broken entry in the list of books is left out, and the rest of Lexi works', () => withApp({
+  hash: '#/today', books: { ...BOOKS, index: { ...BOOKS.index, books: [{ id: 'bad', shelf: 'habits', title: 'Bad' }, null, { id: 'none', shelf: 'mind', title: 'None', ideas: [] }, ...BOOKS.index.books] } },
+}, async (page) => {
+  assert.equal(await page.locator('.word-card.today').count(), 1);
+  assert.equal(await page.locator('.today-book').count(), 1);
+  await page.click('nav.tabbar a[data-tab="books"]');
+  await page.waitForSelector('.book-continue');
+  assert.deepEqual(await page.locator('.book-tile').evaluateAll((all) => all.map((t) => t.dataset.id)), [ONE.id, TWO.id]);
+  await page.click('nav.tabbar a[data-tab="practice"]');
+  await page.waitForSelector('#app[data-route="/practice"]');
+  assert.doesNotMatch(await page.textContent('#app'), /couldn't open/);
+}));
+
 test('one broken book file leaves its page usable and the others fine', () => {
   let broken = true;
   return withApp({

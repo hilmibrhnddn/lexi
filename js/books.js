@@ -9,6 +9,10 @@ export function bookPick(index, books, today) {
   const done = (b) => Boolean(books.progress[b.id]?.finished);
   const last = index.find((b) => b.id === books.last);
   if (last && !done(last)) return { book: last, kind: 'continue' };
+  // Finishing one book goes back to another that is half read, the one read most recently first.
+  const lastDay = (b) => Object.values(books.progress[b.id].read).sort().at(-1) || '';
+  const [halfRead] = index.filter((b) => books.progress[b.id] && !done(b)).sort((a, b) => lastDay(b).localeCompare(lastDay(a)));
+  if (halfRead) return { book: halfRead, kind: 'continue' };
   // Walking on from the day's book means finishing some other book never changes today's suggestion.
   const order = shuffled(index, fnv1a('lexi-books'));
   const start = dayNumber(today) % order.length;

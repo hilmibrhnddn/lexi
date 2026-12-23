@@ -103,9 +103,11 @@ test('reset returns to onboarding with fresh data', async () => {
   const app = await openApp({ state: { onboarded: true, level: 3, saved: { [WORDS[1].id]: DAY } }, date: DAY, hash: '#/settings' });
   try {
     const { page } = app;
-    page.once('dialog', (d) => d.accept());
+    let asked = '';
+    page.once('dialog', (d) => { asked = d.message(); d.accept(); });
     await page.getByRole('button', { name: 'Reset Lexi' }).click();
     await page.waitForFunction(() => location.hash === '#/onboarding');
+    for (const lost of ['words', 'facts', 'books', 'highlights', 'answers', 'progress']) assert.ok(asked.includes(lost), `${lost}: ${asked}`);
     const s = await app.stored();
     assert.equal(s.onboarded, false);
     assert.deepEqual(s.saved, {});

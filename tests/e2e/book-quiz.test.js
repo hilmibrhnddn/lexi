@@ -48,7 +48,7 @@ test('five questions, reasons, and missed ideas come back tomorrow', () => withA
   }
   assert.equal(new Set(seen.map((q) => q.key)).size, 5);
   assert.match(await page.textContent('.quiz-result'), /4\/5/);
-  assert.equal(await page.locator('.quiz-result a.chip').getAttribute('href'), `#/read/${seen[1].bookId}/${seen[1].ideaId}`);
+  assert.equal(await page.locator('.quiz-result a.chip').getAttribute('href'), `#/read/${seen[1].bookId}/${seen[1].ideaId}?look=1`);
   const s = await app.stored();
   assert.deepEqual([s.books.srs[seen[1].key].box, s.books.srs[seen[1].key].due], [1, '2026-12-24']);
   assert.equal(s.books.srs[seen[0].key].box, 2);
@@ -56,12 +56,14 @@ test('five questions, reasons, and missed ideas come back tomorrow', () => withA
   assert.deepEqual(s.srs, {});
 }));
 
-test('leaving to read the idea does not lose the run or ask it again', () => withApp({}, async (page) => {
+test('leaving to read the idea does not lose the run or ask it again', () => withApp({}, async (page, app) => {
   await page.waitForSelector('.question[data-index="0"]');
   const q = await current(page);
+  const before = (await app.stored()).books.progress;
   await choose(page, q.right);
   await page.getByRole('link', { name: 'Read the idea' }).click();
   await page.waitForSelector(`#app[data-route="/read/${q.bookId}/${q.ideaId}"]`);
+  assert.deepEqual((await app.stored()).books.progress, before, 'looking does not move the place in the book');
   await page.getByRole('button', { name: 'Close' }).click();
   await page.waitForSelector('.question[data-index="1"]');
 }));

@@ -105,12 +105,16 @@ export function render(app, { id }) {
     );
   };
   load();
+  const note = h('p', { class: 'listen-note muted small', role: 'status' });
   const listen = () => app.loadBook(id).then((book) => {
     if (!rest.isConnected) return;
     const ideaId = ideaToOpen(book, progress);
     startListening(app, book, ideaId);
     app.go(readHref(id, ideaId));
-  }, load);
+  }, () => {
+    note.textContent = "This book couldn't load, so it can't play yet. Check your internet connection, then try again.";
+    load();
+  });
 
   return h('section', { class: 'view book-page' },
     h('div', { class: 'view-header' }, backBtn(), saveButton(app, id)),
@@ -118,10 +122,10 @@ export function render(app, { id }) {
     h('div', {}, h('h1', { class: 'book-title' }, info.title), h('p', { class: 'muted' }, `${info.author}, ${info.year}`)),
     h('p', { class: 'book-promise' }, info.promise),
     at.started ? h('p', { class: 'muted' }, at.text) : null,
-    h('div', { class: 'card-actions' },
+    h('div', {}, h('div', { class: 'card-actions' },
       h('a', { class: 'btn btn-primary', href: at.href },
         at.started ? 'Continue' : `${at.finished ? 'Read again' : 'Read'}, ${minutesLeft(info)} min`),
-      info.audio ? h('button', { class: 'btn btn-soft', onClick: () => listen() }, icon('speaker'), 'Listen') : null),
+      info.audio ? h('button', { class: 'btn btn-soft', onClick: () => listen() }, icon('speaker'), 'Listen') : null), note),
     info.audio && canSaveAudio() ? audioBox(info) : null,
     h('h2', { class: 'shelf-title' }, `The ${info.ideas.length} ideas`),
     h('div', { class: 'list idea-list' }, info.ideas.map((idea, i) => h('a', { class: 'list-item', href: readHref(id, idea.id) },
