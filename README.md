@@ -92,6 +92,14 @@ anywhere. Before you change phones or clear Safari's data, use
 Lexi updates itself. The next time you open it while online, it downloads the
 new version in the background. The new version shows up the time after that.
 
+The Home Screen icon is different: iPhone usually keeps the old one until you
+add Lexi again. Deleting Lexi from the Home Screen can also delete your data, so
+do it in this order:
+
+1. In Lexi, go to **Settings → Export backup** and save the file.
+2. Delete Lexi from your Home Screen, then add it again from Safari.
+3. In the new Lexi, go to **Settings → Import backup** and choose the file.
+
 ---
 
 ## Developer notes
