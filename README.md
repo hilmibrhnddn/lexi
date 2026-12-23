@@ -14,8 +14,15 @@ questions about the facts.
 Each word's page also has **How to use it**: two example sentences written
 for Lexi, so you see the word in everyday use.
 
-The **Books** tab has summaries of popular self-help books, written for Lexi.
-Each one takes about 15 minutes and is split into 6 to 10 ideas.
+The **Books** tab has summaries of 15 popular self-help books, written for Lexi.
+Each one takes 11 to 14 minutes and is split into 8 or 9 ideas.
+
+| Shelf | Books |
+|---|---|
+| Habits and time | Atomic Habits, The 5AM Club, The 7 Habits of Highly Effective People, Deep Work |
+| Money | Rich Dad Poor Dad, The Psychology of Money, Think and Grow Rich |
+| People | How to Win Friends and Influence People, The Let Them Theory, Start with Why |
+| Mind and meaning | The Subtle Art of Not Giving a F*ck, Ikigai, Mindset, The Four Agreements, Man's Search for Meaning |
 
 - **Read** one idea per page. Tap an underlined word for its meaning, or tap a
   sentence to highlight it. **Aa** changes the text size.
