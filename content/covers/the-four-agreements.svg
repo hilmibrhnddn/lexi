@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+<rect width="200" height="300" fill="#5b1f2a"/>
+<g transform="translate(104 208) rotate(45)"><path d="M0 0 C-30 -18 -26 -58 0 -70 C26 -58 30 -18 0 0 Z" transform="rotate(0)" fill="#f0a63c"/>
+<path d="M0 0 C-30 -18 -26 -58 0 -70 C26 -58 30 -18 0 0 Z" transform="rotate(90)" fill="#e2703a"/>
+<path d="M0 0 C-30 -18 -26 -58 0 -70 C26 -58 30 -18 0 0 Z" transform="rotate(180)" fill="#f4cf74"/>
+<path d="M0 0 C-30 -18 -26 -58 0 -70 C26 -58 30 -18 0 0 Z" transform="rotate(270)" fill="#d9886a"/>
+<circle cx="0.0" cy="0.0" r="9.0" fill="#5b1f2a" />
+<circle cx="0.0" cy="0.0" r="5.0" fill="#f8e7bf" />
+</g>
+<g font-family="Liberation Serif, Georgia, serif" font-weight="700" font-size="33" fill="#f8e7bf" text-anchor="start"><text x="20" y="52">The Four</text><text x="20" y="86">Agreements</text></g>
+<text x="20" y="110" font-family="Inter, sans-serif" font-weight="600" font-size="11.5" fill="#f0a63c" text-anchor="start">Don Miguel Ruiz</text><rect width="7" height="300" fill="#000" opacity=".10"/><rect x="7" width="1.5" height="300" fill="#fff" opacity=".18"/>
+</svg>
